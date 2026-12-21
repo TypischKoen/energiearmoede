@@ -1,0 +1,515 @@
+@site.name
+Rue du Colombier 26 and 28
+@site.desc
+Two holiday houses on the river Cure in Saint-Père, below Vézelay in Burgundy. See free weeks and prices and book with Koert.
+@nav.book
+Prices and booking
+@nav.area
+Surroundings
+@nav.faq
+Questions
+@nav.contact
+Contact
+@nav.menu
+Menu
+@nav.skip
+Skip to content
+@hero.title
+Two old houses on the Cure, with Vézelay on the hill behind
+@hero.sub
+You hear the river and not much else. Numbers 26 and 28 are in Saint-Père, at the northern edge of the Morvan.
+@hero.house
+Which house?
+@hero.week
+Which week?
+@hero.go
+See this week
+@house.26.name
+Riverhouse
+@house.26.title
+Riverhouse: eat, read and sleep above the water
+@house.26.short
+An old farmhouse with a barn that reaches down to the river. You eat on the terrace above the water and sleep under the beams, if you don't mind the climb.
+@house.26.body
+A farming family once lived here. The barn, or grange, is now part of the house and stands right on the water. Upstairs is a large living room overlooking the river, with a heavy timber roof and a sleeping loft with a double bed.
+
+Across the lane is a watermill that has been silent for as long as anyone remembers. Farmers used to bring their grain here.
+
+There are two kitchens. In the country kitchen at the front you cook on gas, next to the wood stove. The kitchen downstairs in the barn is for summer: two steps and you are on the terrace with your plate.
+
+The small living room has a big collection of LPs, plus a bookcase and games.
+@house.26.facts
+- Up to 7 people: 5 single beds and a double bed (190 x 140 cm) in the sleeping loft
+- Terrace on the river
+- Two kitchens, dishwasher, coffee machine and washing machine
+- Wood stoves, firewood included, and electric heaters
+- Fast fibre internet, TV with Netflix and YouTube (your own account)
+- Two canoes, a life jacket and bicycles
+@house.26.know
+- The sleeping loft is the best spot, but the toilet is downstairs. It is quite a walk.
+- You can park in the front garden. The gate is just over 2.40 metres wide, so a large car is better off outside.
+- The house has stairs and is not suitable for people with reduced mobility.
+- The old tiles in the small living room lie loose in lime. Sweep them, don't vacuum.
+@house.28.name
+Fisherhouse
+@house.28.title
+Fisherhouse: a courtyard on the street, a garden on the river
+@house.28.short
+Four bedrooms, a large courtyard for the car and the table tennis table, and behind the house a sunny garden running sixteen metres down to the water.
+@house.28.body
+The vaulted cellar still has the basins where fish from the river were kept alive. That is where the name comes from.
+
+The kitchen is where everyone ends up, around a long table by the wood stove. In summer you carry your tray out to the garden. It gets the sun and looks across to hills, woods and meadows.
+
+Inside there are old floor tiles, sturdy beams, built-in cupboards and an old fireplace. The 'gigajukebox' in the living room holds thousands of hours of music.
+
+The courtyard has a picnic table under a roof, a swing and a table tennis table.
+@house.28.facts
+- Up to 7 people in four bedrooms: 5 single beds and a double bed (200 x 160 cm)
+- Garden 16 metres deep on the river, with a barbecue
+- Kitchen with dishwasher and oven, and a washing machine
+- Wood stoves, firewood included, and electric heaters
+- Fast fibre internet, TV with Chromecast
+- Two canoes and two mountain bikes
+@house.28.know
+- The bathroom and toilet are in the extension by the stairs. From the kitchen, the easiest way is a few metres outside.
+- The furniture is old and the style is simple. If you want sleek and new, this is not your house.
+- The house has stairs and is not suitable for people with reduced mobility.
+@house.facts
+What you get
+@house.know
+Good to know
+@house.plan
+Floor plan
+@house.360
+Look around in 360 degrees
+@house.360note
+Opens on momento360.com
+@house.photos
+Photos of the {house}
+@house.other
+See the {house} too
+@house.cta
+Free weeks and prices
+@house.more
+See the {house}
+@cmp.title
+Which house suits you?
+@cmp.intro
+The price is the same and they are next door to each other. With a large group you can rent both.
+@cmp.out
+Outside
+@cmp.out.26
+Terrace right on the water
+@cmp.out.28
+Deep riverside garden and a courtyard
+@cmp.car
+Car
+@cmp.car.26
+Small car in the front garden
+@cmp.car.28
+Room in the courtyard
+@cmp.sleep
+Sleeping
+@cmp.sleep.26
+Bedrooms and an open sleeping loft
+@cmp.sleep.28
+Four separate bedrooms
+@cmp.fun
+Inside
+@cmp.fun.26
+LPs, books and two kitchens
+@cmp.fun.28
+Jukebox, books and a long table
+@cmp.best
+Good for
+@cmp.best.26
+Readers, cooks and anyone who wants to hear the river
+@cmp.best.28
+Families who want space to play
+@river.title
+How the Cure runs
+@river.intro
+The river flows from south to north, past the houses. This is what you find along the way.
+@river.1
+Lac du Crescent
+@river.1.t
+Lake with a small beach, fifteen minutes by car.
+@river.2
+Malassis
+@river.2.t
+Dam. The canoe trip back to the house starts here.
+@river.3
+Pierre-Perthuis
+@river.3.t
+Village high above the river, with the Roche Percée.
+@river.4
+Saint-Père
+@river.4.t
+The houses are here. Vézelay is on the hill above.
+@river.5
+Asquins
+@river.5.t
+A calm stretch to paddle. There is a café and a supermarket.
+@river.6
+Sermizelles
+@river.6.t
+Railway station, 12 kilometres from the houses.
+@river.7
+Arcy-sur-Cure
+@river.7.t
+Caves with drawings of mammoths.
+@river.more
+More about the surroundings
+@reviews.title
+What guests say
+@reviews.src
+Excerpts from Google reviews, in the original Dutch
+@reviews.all
+Read all reviews on Google
+@koert.title
+You rent from Koert
+@koert.body
+"I think Vézelay is a beautiful place. I have been coming here for 30 years. The nature, the history and the religion are overwhelming."
+
+Koert van der Velde turned the two houses into holiday homes and rents them out himself. He answers your request, and if something comes up during your stay, you call him.
+@koert.cta
+Ask Koert a question
+@book.title
+Prices and free weeks
+@book.intro
+Choose a week and tap the house number. You see the total price straight away. A request is free: the week is held for you for {hours} hours while Koert gets back to you.
+@book.legend.free
+Free
+@book.legend.taken
+Taken
+@book.taken
+{house}, {week}: taken
+@book.pick
+{house}, {week}, {price}: choose
+@book.none
+There are no weeks online at the moment. Send Koert a message and he will see what is possible.
+@book.other
+From mid-October to mid-April you can also come for a shorter stay or on other days, by arrangement.
+@book.ask
+Ask Koert
+@book.incl.title
+What is included?
+@book.incl
+- Gas, water, electricity, wifi and firewood, with normal use
+- Canoes and bicycles
+- Two adults and two children, or three adults
+@book.excl.title
+What comes on top?
+@book.excl
+- Cleaning: {cleaning}
+- Tourist tax: {tax} per adult per night
+- Extra adult: {extra_adult} per week, extra child: {extra_child} per week
+- Dog, by arrangement only: {dog} per week
+- Linen, if you don't bring your own: {sheets_single} per single bed, {sheets_double} for the double bed, {kitchen} for kitchen towels, {towels} per person for bath towels
+- Electricity for electric heaters: {kwh} per kWh
+- Deposit: {borg}, plus {borg_heating} per week in the heating season
+@book.solo
+Coming alone? In the quietest weeks the rent is {solo_price} per week.
+@form.title
+Your request
+@form.house
+House
+@form.from
+Arrival
+@form.weeks
+Number of weeks
+@form.adults
+Adults
+@form.children
+Children
+@form.dog
+We would like to bring a dog
+@form.linen
+Rent linen (leave empty if you bring your own)
+@form.sheets_single
+Sheets, single bed
+@form.sheets_double
+Sheets, double bed
+@form.kitchen
+Kitchen towel set
+@form.towels
+Bath towels per person
+@form.name
+Name
+@form.email
+Email address
+@form.phone
+Phone (optional)
+@form.message
+Message to Koert (optional)
+@form.agree
+I have read the terms
+@form.terms
+Read the terms
+@form.send
+Request this week
+@form.note
+You pay nothing yet.
+@form.recalc
+Update price
+@form.times
+Arrival on Saturday from 15:00, departure on Saturday before 10:00.
+@quote.title
+Total price
+@quote.total
+Total
+@quote.down
+Down payment after approval
+@quote.borg
+Deposit, which you get back
+@line.rent
+Rent, {n} week(s)
+@line.extra_adult
+Extra adults ({n} x per week)
+@line.extra_child
+Extra children ({n} x per week)
+@line.dog
+Dog ({n} x per week)
+@line.sheets_single
+Sheets, single bed ({n} x)
+@line.sheets_double
+Sheets, double bed ({n} x)
+@line.kitchen
+Kitchen towels ({n} x)
+@line.towels
+Bath towels ({n} x)
+@line.cleaning
+Cleaning
+@line.tax
+Tourist tax ({n} nights)
+@err.house
+Choose the Riverhouse or the Fisherhouse.
+@err.date
+Choose a Saturday in the future, for 1 to 4 weeks.
+@err.people
+A house sleeps 7 at most, with at least 1 adult.
+@err.noprice
+There is no price online for this period yet. Choose fewer weeks or ask Koert.
+@err.taken
+This week has just been taken. Choose another week or the other house.
+@err.name
+Enter your name.
+@err.email
+This email address is not valid. Please check it.
+@err.agree
+Read the terms and tick the box.
+@err.message
+Write a message.
+@err.rate
+You have just sent several messages. Wait an hour or call Koert.
+@status.title
+Your booking of the {house}
+@status.requested
+Your request has arrived. Koert replies within {hours} hours. Until then he holds the week for you and you don't pay anything.
+@status.accepted
+Koert has approved your request. Transfer the down payment and your booking is final.
+@status.paid
+Your down payment has arrived. The booking is final. Below is everything you need for your stay.
+@status.declined
+Unfortunately this request can't go ahead. Have a look at another week.
+@status.expired
+This request has expired. The week is no longer held for you. Contact Koert if you would still like to come.
+@status.cancelled
+This booking has been cancelled.
+@status.pay
+Transfer {down} to {iban} in the name of {holder}. Add this reference: {ref}.
+@status.keep
+Keep this page. The link is also in your email.
+@guide.title
+For your stay
+@guide.wifi
+Wifi
+@guide.key
+Key
+@guide.common
+## Groceries
+The Vival in Vézelay is open Monday to Saturday from 8:00 to 13:00 and from 15:00 to 20:00, and on Sunday until 13:00. In winter it is closed on Mondays. The large supermarkets are in Avallon, which also has a market every Saturday morning.
+
+## Heating
+Firewood is included. If you burn more than one stove at a time, we charge 5 euros per extra basket. Ash and charcoal go in the red bin, not in the garden.
+
+## Waste
+Put the bins on the corner of the lane late on Monday afternoon. Red is general waste, yellow is plastic, paper and cans. Take glass to the bottle banks across the bridge.
+
+## Canoes
+Check the water level on Vigicrues first, at Foissy-lès-Vézelay. Below 33 cm you will hit the bottom, so better not go.
+
+## If something happens
+The emergency number is 112. The hospital in Avallon is on +33 3 86 34 66 00. Check for ticks after a walk in the woods.
+@guide.26
+## Arrival
+The lane beside the house is for loading and unloading only. The key to the garden gate is on the key board in the kitchen. If the power was off, hot water takes about five hours.
+
+## Kitchens
+The blue plates and the induction pans belong in the barn, the rest in the front kitchen. Don't light the big stove downstairs in the barn while the one above is burning: they share a flue.
+@guide.28
+## Arrival
+You can park in the courtyard. If the power was off, hot water takes about five hours. The fuse box is in the stairwell by the bathroom.
+
+## Canoes and laundry
+The canoes are in the cellar under the kitchen. The washing machine is in the boiler room. The water here is very hard, so add an anti-limescale tablet.
+@area.title
+Around Saint-Père
+@area.intro
+The pilgrims' path starts at the front door. For the rest you need a bike, a canoe or a car.
+@area.vezelay
+Vézelay and the basilica
+@area.vezelay.t
+The church of Mary Magdalene is almost a thousand years old and a Unesco World Heritage Site. The builders played with light: around 24 June, patches of sun fall exactly along the central aisle. Do go to a sung service by the brothers and sisters.
+@area.walk
+Walking
+@area.walk.t
+- To Vézelay along old pilgrim paths
+- Tour de Vézelay, 12 km: the town keeps coming back into view
+- Loop east of Vézelay, 10 km through the big forest
+- To Tharoiseau and back, 10 km
+- From Bazoches to Saint-Père, 12 km on Roman roads
+- Loop at the caves of Arcy-sur-Cure, 9 km
+
+There are laminated walking maps in the houses.
+@area.canoe
+Canoeing
+@area.canoe.t
+Each house has two canoes. You paddle off from behind the house, upstream roughly to the bridge. The water to Asquins is calm, apart from one small rapid.
+
+For longer trips, from the Malassis dam or on to Sermizelles, you move the canoes by car. You can also hire one nearby.
+@area.swim
+Swimming
+@area.swim.t
+A little way downstream the water comes up to your waist and you can swim. Lac du Crescent, fifteen minutes by car, has a small beach. Avallon has a swimming pool.
+@area.bike
+Cycling
+@area.bike.t
+Mountain bikes are ready for you. Two good rides on quiet roads: 26 km south-west and 43 km north-east of Vézelay.
+@area.eat
+Food
+@area.eat.t
+Go to the butcher round the corner, who makes a lot himself. Try jambon persillé, oeufs en meurette and crémant de Bourgogne. Avallon has a market on Saturday morning.
+@area.trips
+Day trips
+@area.trips.t
+- Noyers-sur-Serein: town walls and half-timbered houses
+- Fontenay: a medieval abbey in the woods
+- Tonnerre: a deep blue-green spring
+- Les Fontaines Salées: excavation within walking distance
+@area.travel
+Getting there
+@area.travel.t
+By car it is about 6.5 hours from the Dutch border south of Breda and 5 hours from Maastricht.
+
+By train, Rotterdam to Sermizelles takes 6 hours or a little more. For the last 12 kilometres you take the bus, a taxi or walk.
+@faq.title
+Questions guests ask
+@faq.more
+Is your question not here?
+@contact.title
+Ask Koert
+@contact.body
+Call or send a message. Tell him when you want to come and with how many people, so he can answer straight away.
+@contact.send
+Send message
+@contact.sent
+Your message has been sent. Koert will reply by email.
+@contact.failed
+Your message has been saved, but the email could not be sent. Call Koert if it is urgent.
+@contact.address
+Address of the houses
+@contact.map
+View on the map
+@terms.title
+Terms
+@terms.body
+## Booking
+Your request is not a booking yet. Koert approves or declines it. After approval you transfer {down_pct}% of the total. The booking is final once that has arrived.
+
+## Stay
+You rent from Saturday 15:00 to Saturday 10:00. A house sleeps {max_people} people at most. A dog is only possible if Koert agrees in advance.
+
+## Deposit
+The deposit is {borg}. In weeks when you are likely to use electric heating, {borg_heating} per week is added. Electricity for those heaters costs {kwh} per kWh.
+
+## Damage
+If something breaks, tell Koert right away.
+@terms.cancel.title
+Cancelling
+@terms.cancel
+- Up to 8 weeks before arrival: you get your down payment back.
+- Between 8 and 4 weeks before arrival: Koert keeps the down payment.
+- Less than 4 weeks before arrival: you pay the full rent, unless the week is rented to someone else.
+- If Koert cancels, you get everything back.
+@terms.cancel.pending
+Koert sends you the cancellation terms before you pay anything.
+@privacy.title
+Privacy
+@privacy.body
+When you send a request or message, we keep your name, email address, phone number and what you write. We need this to answer you and arrange your booking. We don't share it with others and we don't send advertising.
+
+Other platforms that list the houses only see which days are taken. They don't see who is coming.
+
+This site sets no tracking cookies and uses no third-party statistics. Want to see or delete your data? Email Koert at {email}.
+@footer.legal
+Terms
+@footer.privacy
+Privacy
+@404.title
+This page does not exist
+@404.body
+It may have moved when the site was renewed.
+@404.home
+Go to the front page
+@mail.requested.subject
+Your request for the {house} has arrived
+@mail.requested.body
+Dear {name},
+
+Your request for the {house} from {from} to {to} has arrived. The week is held for you for {hours} hours, and you will hear from me in that time. You don't have to pay anything yet.
+
+{quote}
+
+Follow your request here:
+{link}
+@mail.accepted.subject
+Approved: the {house} from {from}
+@mail.accepted.body
+Dear {name},
+
+You can come! Please transfer {down} to {iban} in the name of {holder} and add this reference: {ref}. Your booking is final once it has arrived. I will contact you about the rest of the amount and the deposit.
+
+{quote}
+
+Cancelling:
+{cancel}
+
+Your booking:
+{link}
+@mail.paid.subject
+Your booking of the {house} is final
+@mail.paid.body
+Dear {name},
+
+Your down payment has arrived. You are welcome at the {house} from {from} (after 15:00) to {to} (before 10:00).
+
+Everything for your stay is here:
+{link}
+@mail.declined.subject
+Your request for the {house}
+@mail.declined.body
+Dear {name},
+
+Unfortunately I can't rent you the {house} from {from} to {to}. Have a look at another week, or send me a message.
+@mail.cancelled.subject
+Your booking of the {house} has been cancelled
+@mail.cancelled.body
+Dear {name},
+
+Your booking of the {house} from {from} to {to} has been cancelled. If you have any questions, just reply to this email.
+@mail.sign
+Kind regards,
+Koert van der Velde
+{phone}

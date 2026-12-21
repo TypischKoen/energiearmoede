@@ -1,0 +1,515 @@
+@site.name
+Rue du Colombier 26 und 28
+@site.desc
+Zwei Ferienhäuser am Fluss Cure in Saint-Père, unterhalb von Vézelay in Burgund. Freie Wochen und Preise ansehen und bei Koert buchen.
+@nav.book
+Preise und Buchen
+@nav.area
+Umgebung
+@nav.faq
+Fragen
+@nav.contact
+Kontakt
+@nav.menu
+Menü
+@nav.skip
+Zum Inhalt
+@hero.title
+Zwei alte Häuser an der Cure, dahinter Vézelay auf dem Hügel
+@hero.sub
+Man hört den Fluss und sonst nicht viel. Nummer 26 und 28 stehen in Saint-Père, am Nordrand des Morvan.
+@hero.house
+Welches Haus?
+@hero.week
+Welche Woche?
+@hero.go
+Diese Woche ansehen
+@house.26.name
+Flusshaus
+@house.26.title
+Flusshaus: essen, lesen und schlafen über dem Wasser
+@house.26.short
+Ein altes Bauernhaus mit einer Scheune, die bis an den Fluss reicht. Man isst auf der Terrasse über dem Wasser und schläft unter den Balken, wenn man gern klettert.
+@house.26.body
+Hier lebte einst eine Bauernfamilie. Die alte Kornscheune, die Grange, gehört heute zum Haus und steht direkt am Wasser. Oben liegt ein großes Wohnzimmer mit Blick auf den Fluss, einem schweren Balkendach und einem Schlafboden mit Doppelbett.
+
+Auf der anderen Seite des Weges steht eine Wassermühle, die seit Menschengedenken stillsteht. Früher ließen die Bauern hier ihr Getreide mahlen.
+
+Es gibt zwei Küchen. In der ländlichen Küche vorne kocht man mit Gas, gleich neben dem Holzofen. Die Küche unten in der Scheune ist für den Sommer: zwei Schritte, und man sitzt mit dem Teller auf der Terrasse.
+
+Im kleinen Wohnzimmer steht eine große Schallplattensammlung, dazu ein Bücherregal und Spiele.
+@house.26.facts
+- Bis zu 7 Personen: 5 Einzelbetten und ein Doppelbett (190 x 140 cm) auf dem Schlafboden
+- Terrasse am Fluss
+- Zwei Küchen, Geschirrspüler, Kaffeemaschine und Waschmaschine
+- Holzöfen, Brennholz inklusive, und elektrische Heizkörper
+- Schnelles Glasfaserinternet, Fernseher mit Netflix und YouTube (eigenes Konto)
+- Zwei Kanus, eine Schwimmweste und Fahrräder
+@house.26.know
+- Der Schlafboden ist der schönste Platz, aber die Toilette ist unten. Das ist ein ganzes Stück.
+- Parken kann man im Vorgarten. Die Einfahrt ist gut 2,40 Meter breit, ein großes Auto steht besser draußen.
+- Das Haus hat Treppen und eignet sich nicht für Menschen mit eingeschränkter Mobilität.
+- Die alten Fliesen im kleinen Wohnzimmer liegen lose im Kalk. Bitte fegen, nicht saugen.
+@house.28.name
+Fischerhaus
+@house.28.title
+Fischerhaus: ein Hof zur Straße, ein Garten zum Fluss
+@house.28.short
+Vier Schlafzimmer, ein großer Hof für Auto und Tischtennisplatte und hinter dem Haus ein sonniger Garten, der sechzehn Meter bis ans Wasser reicht.
+@house.28.body
+Im Gewölbekeller sind noch die Becken, in denen die gefangenen Fische aus dem Fluss schwammen. Daher der Name.
+
+In der Wohnküche bleibt man gern sitzen, am langen Tisch beim Holzofen. Im Sommer trägt man das Tablett in den Garten. Er liegt in der Sonne, mit Blick auf Hügel, Wald und Wiesen gegenüber.
+
+Drinnen gibt es alte Bodenfliesen, kräftige Balken, Einbauschränke und einen alten Kamin. Die 'Gigajukebox' im Wohnzimmer enthält Tausende Stunden Musik.
+
+Im Hof stehen ein überdachter Picknicktisch, eine Schaukel und eine Tischtennisplatte.
+@house.28.facts
+- Bis zu 7 Personen in vier Schlafzimmern: 5 Einzelbetten und ein Doppelbett (200 x 160 cm)
+- 16 Meter tiefer Garten am Fluss, mit Grill
+- Wohnküche mit Geschirrspüler und Backofen, dazu eine Waschmaschine
+- Holzöfen, Brennholz inklusive, und elektrische Heizkörper
+- Schnelles Glasfaserinternet, Fernseher mit Chromecast
+- Zwei Kanus und zwei Mountainbikes
+@house.28.know
+- Bad und Toilette sind im Anbau bei der Treppe. Von der Küche geht man am einfachsten ein paar Meter außen herum.
+- Die Möbel sind alt und der Stil ist einfach. Wer es glatt und neu mag, ist hier falsch.
+- Das Haus hat Treppen und eignet sich nicht für Menschen mit eingeschränkter Mobilität.
+@house.facts
+Das gibt es
+@house.know
+Gut zu wissen
+@house.plan
+Grundriss
+@house.360
+Selbst umschauen in 360 Grad
+@house.360note
+Öffnet auf momento360.com
+@house.photos
+Fotos: {house}
+@house.other
+Auch ansehen: {house}
+@house.cta
+Freie Wochen und Preise
+@house.more
+{house} ansehen
+@cmp.title
+Welches Haus passt zu euch?
+@cmp.intro
+Der Preis ist gleich und sie stehen nebeneinander. Eine große Gruppe kann auch beide mieten.
+@cmp.out
+Draußen
+@cmp.out.26
+Terrasse direkt am Wasser
+@cmp.out.28
+Tiefer Garten am Fluss und ein Hof
+@cmp.car
+Auto
+@cmp.car.26
+Kleines Auto im Vorgarten
+@cmp.car.28
+Platz im eigenen Hof
+@cmp.sleep
+Schlafen
+@cmp.sleep.26
+Schlafzimmer und ein offener Schlafboden
+@cmp.sleep.28
+Vier getrennte Schlafzimmer
+@cmp.fun
+Drinnen
+@cmp.fun.26
+Schallplatten, Bücher und zwei Küchen
+@cmp.fun.28
+Jukebox, Bücher und ein langer Tisch
+@cmp.best
+Schön für
+@cmp.best.26
+Leser, Köche und alle, die den Fluss hören wollen
+@cmp.best.28
+Familien, die Platz zum Spielen suchen
+@river.title
+So fließt die Cure
+@river.intro
+Der Fluss fließt von Süden nach Norden an den Häusern vorbei. Das liegt am Weg.
+@river.1
+Lac du Crescent
+@river.1.t
+Badesee mit kleinem Strand, eine Viertelstunde mit dem Auto.
+@river.2
+Malassis
+@river.2.t
+Staudamm. Hier beginnt die Kanutour zurück zum Haus.
+@river.3
+Pierre-Perthuis
+@river.3.t
+Dorf hoch über dem Fluss, mit der Roche Percée.
+@river.4
+Saint-Père
+@river.4.t
+Hier stehen die Häuser. Vézelay liegt auf dem Hügel darüber.
+@river.5
+Asquins
+@river.5.t
+Ein ruhiges Stück zum Paddeln. Es gibt ein Café und einen Supermarkt.
+@river.6
+Sermizelles
+@river.6.t
+Bahnhof, 12 Kilometer von den Häusern.
+@river.7
+Arcy-sur-Cure
+@river.7.t
+Höhlen mit Mammutzeichnungen.
+@river.more
+Mehr über die Umgebung
+@reviews.title
+Was Gäste sagen
+@reviews.src
+Auszüge aus Google-Bewertungen, im niederländischen Original
+@reviews.all
+Alle Bewertungen auf Google lesen
+@koert.title
+Ihr mietet von Koert
+@koert.body
+„Vézelay finde ich einen wunderschönen Ort. Ich komme seit 30 Jahren hierher. Die Natur, die Geschichte und die Religion sind überwältigend.“
+
+Koert van der Velde hat aus den zwei Häusern Ferienhäuser gemacht und vermietet sie selbst. Er beantwortet eure Anfrage, und wenn während des Aufenthalts etwas ist, ruft ihr ihn an.
+@koert.cta
+Koert etwas fragen
+@book.title
+Preise und freie Wochen
+@book.intro
+Wählt eine Woche und tippt auf die Hausnummer. Der Gesamtpreis erscheint sofort. Eine Anfrage kostet nichts: Die Woche bleibt {hours} Stunden reserviert und Koert meldet sich.
+@book.legend.free
+Frei
+@book.legend.taken
+Belegt
+@book.taken
+{house}, {week}: belegt
+@book.pick
+{house}, {week}, {price}: wählen
+@book.none
+Zurzeit sind keine Wochen online. Schreibt Koert, dann schaut er, was möglich ist.
+@book.other
+Von Mitte Oktober bis Mitte April sind nach Absprache auch kürzere Aufenthalte oder andere Tage möglich.
+@book.ask
+Koert fragen
+@book.incl.title
+Was ist inklusive?
+@book.incl
+- Gas, Wasser, Strom, WLAN und Brennholz bei normalem Verbrauch
+- Kanus und Fahrräder
+- Zwei Erwachsene und zwei Kinder oder drei Erwachsene
+@book.excl.title
+Was kommt dazu?
+@book.excl
+- Reinigung: {cleaning}
+- Kurtaxe: {tax} pro Erwachsenem und Nacht
+- Weiterer Erwachsener: {extra_adult} pro Woche, weiteres Kind: {extra_child} pro Woche
+- Hund, nur nach Absprache: {dog} pro Woche
+- Wäsche, wenn ihr keine mitbringt: {sheets_single} pro Einzelbett, {sheets_double} für das Doppelbett, {kitchen} für Geschirrtücher, {towels} pro Person für Handtücher
+- Strom für elektrische Heizkörper: {kwh} pro kWh
+- Kaution: {borg}, in der Heizperiode {borg_heating} pro Woche zusätzlich
+@book.solo
+Du kommst allein? In den ruhigsten Wochen beträgt die Miete {solo_price} pro Woche.
+@form.title
+Eure Anfrage
+@form.house
+Haus
+@form.from
+Anreise
+@form.weeks
+Anzahl Wochen
+@form.adults
+Erwachsene
+@form.children
+Kinder
+@form.dog
+Wir möchten einen Hund mitbringen
+@form.linen
+Wäsche mieten (leer lassen, wenn ihr eigene mitbringt)
+@form.sheets_single
+Bettwäsche Einzelbett
+@form.sheets_double
+Bettwäsche Doppelbett
+@form.kitchen
+Paket Geschirrtücher
+@form.towels
+Handtücher pro Person
+@form.name
+Name
+@form.email
+E-Mail-Adresse
+@form.phone
+Telefon (freiwillig)
+@form.message
+Nachricht an Koert (freiwillig)
+@form.agree
+Ich habe die Bedingungen gelesen
+@form.terms
+Bedingungen lesen
+@form.send
+Diese Woche anfragen
+@form.note
+Jetzt ist noch nichts zu zahlen.
+@form.recalc
+Preis aktualisieren
+@form.times
+Anreise samstags ab 15.00 Uhr, Abreise samstags vor 10.00 Uhr.
+@quote.title
+Gesamtpreis
+@quote.total
+Gesamt
+@quote.down
+Anzahlung nach Zusage
+@quote.borg
+Kaution, wird erstattet
+@line.rent
+Miete, {n} Woche(n)
+@line.extra_adult
+Weitere Erwachsene ({n} x pro Woche)
+@line.extra_child
+Weitere Kinder ({n} x pro Woche)
+@line.dog
+Hund ({n} x pro Woche)
+@line.sheets_single
+Bettwäsche Einzelbett ({n} x)
+@line.sheets_double
+Bettwäsche Doppelbett ({n} x)
+@line.kitchen
+Geschirrtücher ({n} x)
+@line.towels
+Handtücher ({n} x)
+@line.cleaning
+Reinigung
+@line.tax
+Kurtaxe ({n} Übernachtungen)
+@err.house
+Wählt das Flusshaus oder das Fischerhaus.
+@err.date
+Wählt einen kommenden Samstag, für 1 bis 4 Wochen.
+@err.people
+In ein Haus passen höchstens 7 Personen, davon mindestens 1 Erwachsener.
+@err.noprice
+Für diesen Zeitraum gibt es noch keinen Preis. Wählt weniger Wochen oder fragt Koert.
+@err.taken
+Diese Woche wurde gerade belegt. Wählt eine andere Woche oder das andere Haus.
+@err.name
+Bitte einen Namen eingeben.
+@err.email
+Diese E-Mail-Adresse stimmt nicht. Bitte prüfen.
+@err.agree
+Bitte die Bedingungen lesen und das Kästchen ankreuzen.
+@err.message
+Bitte eine Nachricht schreiben.
+@err.rate
+Ihr habt gerade mehrere Nachrichten geschickt. Wartet eine Stunde oder ruft Koert an.
+@status.title
+Eure Buchung: {house}
+@status.requested
+Die Anfrage ist da. Koert antwortet innerhalb von {hours} Stunden. Bis dahin hält er die Woche frei und es ist nichts zu zahlen.
+@status.accepted
+Koert hat zugesagt. Nach der Anzahlung ist die Buchung fest.
+@status.paid
+Die Anzahlung ist da. Die Buchung ist fest. Hier steht alles für den Aufenthalt.
+@status.declined
+Diese Anfrage klappt leider nicht. Schaut gern nach einer anderen Woche.
+@status.expired
+Diese Anfrage ist abgelaufen. Die Woche ist nicht mehr reserviert. Meldet euch bei Koert, wenn ihr trotzdem kommen möchtet.
+@status.cancelled
+Diese Buchung wurde storniert.
+@status.pay
+Bitte {down} an {iban}, Kontoinhaber {holder}, überweisen. Verwendungszweck: {ref}.
+@status.keep
+Bitte diese Seite aufbewahren. Der Link steht auch in der E-Mail.
+@guide.title
+Für den Aufenthalt
+@guide.wifi
+WLAN
+@guide.key
+Schlüssel
+@guide.common
+## Einkaufen
+Der Vival in Vézelay ist montags bis samstags von 8.00 bis 13.00 und von 15.00 bis 20.00 Uhr geöffnet, sonntags bis 13.00 Uhr. Im Winter ist er montags geschlossen. Große Supermärkte gibt es in Avallon, dort ist auch jeden Samstagvormittag Markt.
+
+## Heizen
+Brennholz ist inklusive. Brennt mehr als ein Ofen gleichzeitig, berechnen wir 5 Euro pro zusätzlichem Korb. Asche und Holzkohle gehören in die rote Tonne, nicht in den Garten.
+
+## Müll
+Die Tonnen am späten Montagnachmittag an die Ecke der Gasse stellen. Rot ist Restmüll, Gelb ist Plastik, Papier und Dosen. Glas kommt in die Container hinter der Brücke.
+
+## Kanus
+Zuerst den Wasserstand auf Vigicrues bei Foissy-lès-Vézelay ansehen. Unter 33 cm berührt man den Grund, dann lieber nicht fahren.
+
+## Im Notfall
+Der Notruf ist 112. Das Krankenhaus in Avallon hat die Nummer +33 3 86 34 66 00. Nach einem Waldspaziergang bitte nach Zecken schauen.
+@guide.26
+## Ankunft
+Der Weg neben dem Haus ist nur zum Be- und Entladen. Der Schlüssel zum Gartentor hängt am Schlüsselbrett in der Küche. War der Strom aus, dauert es etwa fünf Stunden bis zum warmen Wasser.
+
+## Küchen
+Die blauen Teller und die Induktionstöpfe gehören in die Scheune, der Rest in die vordere Küche. Den großen Ofen unten in der Scheune nicht anzünden, wenn der Ofen darüber brennt: Sie teilen sich einen Schornstein.
+@guide.28
+## Ankunft
+Das Auto kann im Hof stehen. War der Strom aus, dauert es etwa fünf Stunden bis zum warmen Wasser. Der Zählerkasten hängt im Treppenhaus beim Bad.
+
+## Kanus und Wäsche
+Die Kanus liegen im Keller unter der Küche. Die Waschmaschine steht im Boilerraum. Das Wasser ist sehr kalkhaltig, bitte eine Entkalkertablette dazugeben.
+@area.title
+Rund um Saint-Père
+@area.intro
+Der Pilgerweg beginnt vor der Haustür. Für den Rest braucht man ein Rad, ein Kanu oder ein Auto.
+@area.vezelay
+Vézelay und die Basilika
+@area.vezelay.t
+Die Kirche der Maria Magdalena ist fast tausend Jahre alt und Unesco-Welterbe. Die Baumeister spielten mit dem Licht: Um den 24. Juni fallen Sonnenflecken genau auf den Mittelgang. Hört euch auch einen gesungenen Gottesdienst der Brüder und Schwestern an.
+@area.walk
+Wandern
+@area.walk.t
+- Nach Vézelay auf alten Pilgerwegen
+- Tour de Vézelay, 12 km: Das Städtchen taucht immer wieder auf
+- Runde östlich von Vézelay, 10 km durch den großen Wald
+- Nach Tharoiseau und zurück, 10 km
+- Von Bazoches nach Saint-Père, 12 km auf Römerstraßen
+- Runde bei den Höhlen von Arcy-sur-Cure, 9 km
+
+In den Häusern liegen laminierte Wanderkarten.
+@area.canoe
+Kanufahren
+@area.canoe.t
+Zu jedem Haus gehören zwei Kanus. Man paddelt direkt hinter dem Haus los, flussaufwärts etwa bis zur Brücke. Bis Asquins ist das Wasser ruhig, bis auf eine kleine Stromschnelle.
+
+Für längere Touren, ab dem Staudamm Malassis oder weiter bis Sermizelles, bringt man die Kanus mit dem Auto. In der Nähe kann man auch eines mieten.
+@area.swim
+Schwimmen
+@area.swim.t
+Ein kleines Stück flussabwärts reicht das Wasser bis zur Taille, dort kann man schwimmen. Am Lac du Crescent, eine Viertelstunde mit dem Auto, gibt es einen kleinen Strand. Avallon hat ein Schwimmbad.
+@area.bike
+Radfahren
+@area.bike.t
+Mountainbikes stehen bereit. Zwei schöne Touren auf ruhigen Straßen: 26 km südwestlich und 43 km nordöstlich von Vézelay.
+@area.eat
+Essen
+@area.eat.t
+Geht zum Metzger um die Ecke, er macht vieles selbst. Probiert Jambon persillé, Oeufs en meurette und Crémant de Bourgogne. Samstagvormittags ist Markt in Avallon.
+@area.trips
+Ausflüge
+@area.trips.t
+- Noyers-sur-Serein: Stadtmauern und Fachwerkhäuser
+- Fontenay: mittelalterliches Kloster im Wald
+- Tonnerre: eine tiefe, blaugrüne Quelle
+- Les Fontaines Salées: Ausgrabung, zu Fuß erreichbar
+@area.travel
+Anreise
+@area.travel.t
+Mit dem Auto dauert es ab der niederländischen Grenze bei Breda etwa 6,5 Stunden, ab Maastricht 5 Stunden.
+
+Mit dem Zug fährt man von Rotterdam nach Sermizelles in 6 Stunden oder etwas länger. Die letzten 12 Kilometer geht es mit Bus, Taxi oder zu Fuß.
+@faq.title
+Was Gäste fragen
+@faq.more
+Eure Frage ist nicht dabei?
+@contact.title
+Koert fragen
+@contact.body
+Ruft an oder schreibt eine Nachricht. Schreibt dazu, wann und mit wie vielen Personen ihr kommen möchtet, dann kann Koert gleich antworten.
+@contact.send
+Nachricht senden
+@contact.sent
+Die Nachricht wurde gesendet. Koert antwortet per E-Mail.
+@contact.failed
+Die Nachricht ist gespeichert, aber die E-Mail konnte nicht gesendet werden. Ruft Koert an, wenn es eilt.
+@contact.address
+Adresse der Häuser
+@contact.map
+Auf der Karte ansehen
+@terms.title
+Bedingungen
+@terms.body
+## Buchen
+Eine Anfrage ist noch keine Buchung. Koert sagt zu oder ab. Nach der Zusage überweist ihr {down_pct}% des Gesamtpreises. Sobald das Geld da ist, ist die Buchung fest.
+
+## Aufenthalt
+Die Miete läuft von Samstag 15.00 Uhr bis Samstag 10.00 Uhr. In einem Haus schlafen höchstens {max_people} Personen. Ein Hund ist nur möglich, wenn Koert vorher zustimmt.
+
+## Kaution
+Die Kaution beträgt {borg}. In Wochen, in denen wahrscheinlich elektrisch geheizt wird, kommen {borg_heating} pro Woche dazu. Der Strom dafür kostet {kwh} pro kWh.
+
+## Schäden
+Geht etwas kaputt, sagt Koert bitte sofort Bescheid.
+@terms.cancel.title
+Stornieren
+@terms.cancel
+- Bis 8 Wochen vor Anreise: Die Anzahlung wird erstattet.
+- Zwischen 8 und 4 Wochen vor Anreise: Koert behält die Anzahlung.
+- Weniger als 4 Wochen vor Anreise: Die ganze Miete ist fällig, außer die Woche wird noch vermietet.
+- Sagt Koert ab, wird alles erstattet.
+@terms.cancel.pending
+Koert schickt euch die Stornobedingungen, bevor ihr etwas bezahlt.
+@privacy.title
+Datenschutz
+@privacy.body
+Bei einer Anfrage oder Nachricht speichern wir Name, E-Mail-Adresse, Telefonnummer und den Text. Das brauchen wir, um zu antworten und die Buchung zu regeln. Wir geben nichts an andere weiter und verschicken keine Werbung.
+
+Andere Portale, auf denen die Häuser stehen, sehen nur, welche Tage belegt sind. Sie sehen nicht, wer kommt.
+
+Diese Website setzt keine Tracking-Cookies und nutzt keine Statistik von Dritten. Ihr möchtet eure Daten sehen oder löschen lassen? Schreibt Koert an {email}.
+@footer.legal
+Bedingungen
+@footer.privacy
+Datenschutz
+@404.title
+Diese Seite gibt es nicht
+@404.body
+Vielleicht ist sie beim Umbau der Website umgezogen.
+@404.home
+Zur Startseite
+@mail.requested.subject
+Die Anfrage ist da: {house}
+@mail.requested.body
+Guten Tag {name},
+
+die Anfrage ({house}, {from} bis {to}) ist angekommen. Die Woche bleibt {hours} Stunden reserviert, in dieser Zeit melde ich mich. Es ist noch nichts zu zahlen.
+
+{quote}
+
+Hier steht der aktuelle Stand:
+{link}
+@mail.accepted.subject
+Zusage: {house} ab {from}
+@mail.accepted.body
+Guten Tag {name},
+
+ihr könnt kommen! Bitte {down} an {iban}, Kontoinhaber {holder}, überweisen, Verwendungszweck: {ref}. Sobald das Geld da ist, ist die Buchung fest. Wegen des Restbetrags und der Kaution melde ich mich.
+
+{quote}
+
+Stornieren:
+{cancel}
+
+Die Buchung:
+{link}
+@mail.paid.subject
+Die Buchung ist fest: {house}
+@mail.paid.body
+Guten Tag {name},
+
+die Anzahlung ist da. Willkommen ({house}) vom {from} (ab 15.00 Uhr) bis {to} (vor 10.00 Uhr).
+
+Alles für den Aufenthalt steht hier:
+{link}
+@mail.declined.subject
+Eure Anfrage: {house}
+@mail.declined.body
+Guten Tag {name},
+
+leider kann ich das Haus ({house}) vom {from} bis {to} nicht vermieten. Vielleicht passt eine andere Woche, oder schreibt mir einfach.
+@mail.cancelled.subject
+Die Buchung wurde storniert: {house}
+@mail.cancelled.body
+Guten Tag {name},
+
+die Buchung ({house}, {from} bis {to}) wurde storniert. Bei Fragen einfach auf diese E-Mail antworten.
+@mail.sign
+Viele Grüße
+Koert van der Velde
+{phone}

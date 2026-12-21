@@ -1,0 +1,63 @@
+<?php
+declare(strict_types=1);
+
+function db(): PDO {
+    static $db = null;
+    if ($db) return $db;
+    $file = getenv('VEZELAY_DB') ?: ROOT . '/data/vezelay.sqlite';
+    $db = new PDO('sqlite:' . $file, null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
+    $db->exec('PRAGMA busy_timeout=8000; PRAGMA foreign_keys=ON;');
+    if (!$db->query("SELECT 1 FROM sqlite_master WHERE name='ready'")->fetch()) {
+        $db->exec('BEGIN IMMEDIATE');
+        if (!$db->query("SELECT 1 FROM sqlite_master WHERE name='ready'")->fetch()) { schema($db); seed($db); }
+        $db->exec('COMMIT');
+    }
+    return $db;
+}
+function q(string $sql, array $p = []): PDOStatement { $s = db()->prepare($sql); $s->execute($p); return $s; }
+function rows(string $sql, array $p = []): array { return q($sql, $p)->fetchAll(); }
+function row(string $sql, array $p = []): ?array { return q($sql, $p)->fetch() ?: null; }
+function val(string $sql, array $p = []): mixed { return q($sql, $p)->fetchColumn(); }
+function setting(string $k): string { $v = val('SELECT v FROM settings WHERE k=?', [$k]); return $v === false ? '' : (string)$v; }
+function set_setting(string $k, string $v): void { q('INSERT INTO settings(k,v) VALUES(?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v', [$k, $v]); }
+
+function schema(PDO $db): void {
+    $db->exec("
+    CREATE TABLE settings(k TEXT PRIMARY KEY, v TEXT NOT NULL);
+    CREATE TABLE texts(lang TEXT, k TEXT, v TEXT NOT NULL, PRIMARY KEY(lang,k));
+    CREATE TABLE prices(start TEXT PRIMARY KEY, cents INTEGER NOT NULL);
+    CREATE TABLE bookings(id INTEGER PRIMARY KEY, token TEXT UNIQUE NOT NULL, house TEXT NOT NULL, start TEXT NOT NULL, end TEXT NOT NULL,
+        adults INTEGER NOT NULL, children INTEGER NOT NULL, name TEXT NOT NULL, email TEXT NOT NULL, phone TEXT NOT NULL DEFAULT '', message TEXT NOT NULL DEFAULT '',
+        lang TEXT NOT NULL DEFAULT 'nl', status TEXT NOT NULL, source TEXT NOT NULL DEFAULT 'website', quote TEXT NOT NULL, total INTEGER NOT NULL, down INTEGER NOT NULL, borg INTEGER NOT NULL,
+        expires INTEGER, created INTEGER NOT NULL, note TEXT NOT NULL DEFAULT '');
+    CREATE INDEX b_range ON bookings(house,start,end);
+    CREATE TABLE channels(id INTEGER PRIMARY KEY, house TEXT NOT NULL, name TEXT NOT NULL, url TEXT NOT NULL DEFAULT '', token TEXT UNIQUE NOT NULL, last_try INTEGER, last_ok INTEGER, error TEXT NOT NULL DEFAULT '');
+    CREATE TABLE blocks(id INTEGER PRIMARY KEY, house TEXT NOT NULL, start TEXT NOT NULL, end TEXT NOT NULL, label TEXT NOT NULL DEFAULT '', uid TEXT NOT NULL DEFAULT '', channel_id INTEGER REFERENCES channels(id) ON DELETE CASCADE);
+    CREATE INDEX k_range ON blocks(house,start,end);
+    CREATE TABLE api_keys(id INTEGER PRIMARY KEY, name TEXT NOT NULL, hash TEXT UNIQUE NOT NULL, created INTEGER NOT NULL, used INTEGER);
+    CREATE TABLE faq(id INTEGER PRIMARY KEY, sort INTEGER NOT NULL, data TEXT NOT NULL);
+    CREATE TABLE reviews(id INTEGER PRIMARY KEY, sort INTEGER NOT NULL, name TEXT NOT NULL, date TEXT NOT NULL, body TEXT NOT NULL, visible INTEGER NOT NULL DEFAULT 1);
+    CREATE TABLE photos(id INTEGER PRIMARY KEY, house TEXT NOT NULL, file TEXT NOT NULL, w INTEGER NOT NULL, h INTEGER NOT NULL, sort INTEGER NOT NULL, alt TEXT NOT NULL DEFAULT '{}');
+    CREATE TABLE mails(id INTEGER PRIMARY KEY, rcpt TEXT NOT NULL, subject TEXT NOT NULL, body TEXT NOT NULL, ok INTEGER NOT NULL, ts INTEGER NOT NULL);
+    CREATE TABLE rate(k TEXT NOT NULL, ts INTEGER NOT NULL);
+    CREATE TABLE ready(x);");
+}
+
+function seed(PDO $db): void {
+    $s = require ROOT . '/seed/data.php';
+    $ins = fn(string $sql, array $p) => $db->prepare($sql)->execute($p);
+    foreach ($s['settings'] + ['secret' => bin2hex(random_bytes(32)), 'cron_key' => bin2hex(random_bytes(12))] as $k => $v) $ins('INSERT INTO settings VALUES(?,?)', [$k, (string)$v]);
+    foreach ($s['prices'] as $d => $eur) $ins('INSERT INTO prices VALUES(?,?)', [$d, $eur * 100]);
+    foreach ($s['reviews'] as $i => $r) $ins('INSERT INTO reviews(sort,name,date,body) VALUES(?,?,?,?)', [$i, ...$r]);
+    foreach ($s['photos'] as $i => $p) {
+        [$house, $file, $alt] = $p;
+        [$w, $h] = getimagesize(ROOT . "/public/assets/img/$file-1800.webp");
+        $ins('INSERT INTO photos(house,file,w,h,sort,alt) VALUES(?,?,?,?,?,?)', [$house, "assets/img/$file", $w, $h, $i, json_encode(array_combine(array_keys(LANGS), $alt), JSON_UNESCAPED_UNICODE)]);
+    }
+    $faq = [];
+    foreach (array_keys(LANGS) as $l) foreach (read_texts(ROOT . "/seed/faq.$l.txt") as $q => $a) $faq[$l][] = [$q, $a];
+    foreach ($faq['nl'] as $i => $_) {
+        $d = []; foreach (array_keys(LANGS) as $l) $d[$l] = ['q' => $faq[$l][$i][0], 'a' => $faq[$l][$i][1]];
+        $ins('INSERT INTO faq(sort,data) VALUES(?,?)', [$i, json_encode($d, JSON_UNESCAPED_UNICODE)]);
+    }
+}

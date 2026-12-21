@@ -1,0 +1,515 @@
+@site.name
+Rue du Colombier 26 en 28
+@site.desc
+Twee vakantiehuizen aan de rivier de Cure in Saint-Père, onder Vézelay in Bourgondië. Bekijk vrije weken en prijzen en boek bij Koert.
+@nav.book
+Prijzen en boeken
+@nav.area
+Omgeving
+@nav.faq
+Vragen
+@nav.contact
+Contact
+@nav.menu
+Menu
+@nav.skip
+Naar de inhoud
+@hero.title
+Twee oude huizen aan de Cure, met Vézelay op de heuvel erachter
+@hero.sub
+Je hoort de rivier, en verder niet veel. Nummer 26 en 28 staan in Saint-Père, in het noorden van de Morvan.
+@hero.house
+Welk huis?
+@hero.week
+Welke week?
+@hero.go
+Bekijk deze week
+@house.26.name
+Rivierhuis
+@house.26.title
+Rivierhuis: eten, lezen en slapen boven het water
+@house.26.short
+Een oude boerderij met een graanschuur die tot aan de rivier loopt. Je eet op het terras boven het water en slaapt, als je durft te klimmen, onder de balken.
+@house.26.body
+In dit huis woonde ooit een boerengezin. De grange, de oude graanschuur, is bij het huis getrokken en staat direct aan het water. Boven zit een grote woonkamer met uitzicht op de rivier, een zwaar balkendak en een slaapzolder met tweepersoonsbed.
+
+Aan de overkant van het pad staat een watermolen die al sinds mensenheugenis stilstaat. Vroeger kwamen boeren hier hun graan laten malen.
+
+Er zijn twee keukens. In de landelijke voorkeuken kook je op gas, met de houtkachel ernaast. De keuken beneden in de grange is er voor de zomer: twee stappen en je zit met je bord op het terras.
+
+In de kleine woonkamer staat een grote verzameling lp's, met een boekenkast en spelletjes erbij.
+@house.26.facts
+- Tot 7 personen: 5 eenpersoonsbedden en een tweepersoonsbed (190 x 140 cm) op de slaapzolder
+- Terras aan de rivier
+- Twee keukens, vaatwasser, koffiemachine en wasmachine
+- Houtkachels, hout inbegrepen, en elektrische kachels
+- Snel glasvezelinternet, tv met Netflix en YouTube (eigen account)
+- Twee kano's, zwemvest en fietsen
+@house.26.know
+- De slaapzolder is de mooiste plek, maar het toilet is beneden. Dat is een flink eind lopen.
+- Parkeren kan in de voortuin. De doorgang is ruim 2,40 meter, dus met een grote auto sta je beter buiten.
+- Het huis heeft trappen en is niet geschikt als je slecht ter been bent.
+- De vloer in de kleine woonkamer ligt al heel lang los in de kalk. Vegen dus, niet stofzuigen.
+@house.28.name
+Vissershuis
+@house.28.title
+Vissershuis: een erf aan de straat, een tuin aan de rivier
+@house.28.short
+Vier slaapkamers, een ruim erf voor de auto en de pingpongtafel, en achter het huis een zonnige tuin van zestien meter tot aan het water.
+@house.28.body
+In de gewelfkelder onder het huis zitten nog de bassins waarin de gevangen vis uit de rivier rondzwom. Vandaar de naam.
+
+De eetkeuken is de plek waar je blijft hangen, met een lange tafel en een houtkachel. In de zomer loop je met je dienblad naar de tuin. Die ligt op de zon en kijkt uit op de heuvels aan de overkant, met bos en weiland.
+
+Binnen vind je oude vloertegels, stevige balken, inbouwkasten en een oude schouw. In de woonkamer staat de 'gigajukebox' met duizenden uren muziek.
+
+Op het erf staat een picknicktafel onder een overkapping. Er hangt een schommel en er is een pingpongtafel.
+@house.28.facts
+- Tot 7 personen, vier slaapkamers: 5 eenpersoonsbedden en een tweepersoonsbed (200 x 160 cm)
+- Tuin van 16 meter diep aan de rivier, met barbecue
+- Eetkeuken met vaatwasser en oven, en een wasmachine
+- Houtkachels, hout inbegrepen, en elektrische kachels
+- Snel glasvezelinternet, tv met Chromecast
+- Twee kano's en twee mountainbikes
+@house.28.know
+- De badkamer en het toilet zitten in de uitbouw bij de trap. Vanuit de keuken loop je er het makkelijkst een paar meter buitenom naartoe.
+- De meubels zijn oud en de stijl is eenvoudig. Wie strak en nieuw zoekt, is hier niet goed.
+- Het huis heeft trappen en is niet geschikt als je slecht ter been bent.
+@house.facts
+Wat er is
+@house.know
+Goed om te weten
+@house.plan
+Plattegrond
+@house.360
+Kijk zelf rond in 360 graden
+@house.360note
+Opent op momento360.com
+@house.photos
+Foto's van het {house}
+@house.other
+Bekijk ook het {house}
+@house.cta
+Vrije weken en prijzen
+@house.more
+Bekijk het {house}
+@cmp.title
+Welk huis past bij jullie?
+@cmp.intro
+De prijs is gelijk en ze staan naast elkaar. Met een grote groep kun je ze ook samen huren.
+@cmp.out
+Buiten
+@cmp.out.26
+Terras pal aan het water
+@cmp.out.28
+Diepe tuin aan de rivier, plus een erf
+@cmp.car
+Auto
+@cmp.car.26
+Kleine auto in de voortuin
+@cmp.car.28
+Ruimte op eigen erf
+@cmp.sleep
+Slapen
+@cmp.sleep.26
+Slaapkamers en een open slaapzolder
+@cmp.sleep.28
+Vier aparte slaapkamers
+@cmp.fun
+Binnen
+@cmp.fun.26
+Lp's, boeken en twee keukens
+@cmp.fun.28
+Jukebox, boeken en een lange tafel
+@cmp.best
+Fijn voor
+@cmp.best.26
+Lezers, koks en wie de rivier wil horen
+@cmp.best.28
+Gezinnen die ruimte willen om te spelen
+@river.title
+Zo loopt de Cure
+@river.intro
+De rivier stroomt van het zuiden naar het noorden, langs de huizen. Dit kom je onderweg tegen.
+@river.1
+Lac du Crescent
+@river.1.t
+Zwemmeer met strandje, een kwartier rijden.
+@river.2
+Malassis
+@river.2.t
+Stuwdam. Hier begint de kanotocht terug naar huis.
+@river.3
+Pierre-Perthuis
+@river.3.t
+Dorpje hoog boven de rivier, met de Roche Percée.
+@river.4
+Saint-Père
+@river.4.t
+Hier staan de huizen. Vézelay ligt op de heuvel erboven.
+@river.5
+Asquins
+@river.5.t
+Een rustig stuk varen. Er is een café en een supermarkt.
+@river.6
+Sermizelles
+@river.6.t
+Treinstation, 12 kilometer van de huizen.
+@river.7
+Arcy-sur-Cure
+@river.7.t
+Grotten met mammoettekeningen.
+@river.more
+Meer over de omgeving
+@reviews.title
+Wat gasten erover zeggen
+@reviews.src
+Fragmenten uit reviews op Google
+@reviews.all
+Lees alle reviews op Google
+@koert.title
+Je huurt van Koert
+@koert.body
+"Vézelay vind ik een prachtige plek. Ik kom er al 30 jaar. De natuur, de geschiedenis en de religie zijn er overweldigend."
+
+Koert van der Velde maakte van de twee huizen vakantiehuizen en verhuurt ze zelf. Hij beantwoordt je aanvraag, en als er tijdens je verblijf iets is, bel je hem.
+@koert.cta
+Stel Koert een vraag
+@book.title
+Prijzen en vrije weken
+@book.intro
+Kies een week en tik op het huisnummer. Je ziet meteen de totaalprijs. Een aanvraag kost niets: de week blijft {hours} uur voor je vast en Koert laat weten of het doorgaat.
+@book.legend.free
+Vrij
+@book.legend.taken
+Bezet
+@book.taken
+{house}, {week}: bezet
+@book.pick
+{house}, {week}, {price}: kies
+@book.none
+Er staan nu geen weken online. Stuur Koert een bericht, dan kijkt hij wat er kan.
+@book.other
+Van half oktober tot half april kun je ook korter of op andere dagen komen. Dat gaat in overleg.
+@book.ask
+Overleg met Koert
+@book.incl.title
+Wat zit erin?
+@book.incl
+- Gas, water, elektra, wifi en hout bij normaal gebruik
+- Kano's en fietsen
+- Twee volwassenen en twee kinderen, of drie volwassenen
+@book.excl.title
+Wat komt erbij?
+@book.excl
+- Schoonmaak: {cleaning}
+- Toeristenbelasting: {tax} per volwassene per nacht
+- Extra volwassene: {extra_adult} per week, extra kind: {extra_child} per week
+- Hond, alleen in overleg: {dog} per week
+- Linnen, als je het niet zelf meeneemt: {sheets_single} per eenpersoonsbed, {sheets_double} voor het tweepersoonsbed, {kitchen} voor keukendoeken, {towels} per persoon voor handdoeken
+- Stroom voor elektrische kachels: {kwh} per kWh
+- Borg: {borg}, in de stookperiode {borg_heating} per week extra
+@book.solo
+Kom je alleen? In de rustigste weken betaal je {solo_price} huur per week.
+@form.title
+Je aanvraag
+@form.house
+Huis
+@form.from
+Aankomst
+@form.weeks
+Aantal weken
+@form.adults
+Volwassenen
+@form.children
+Kinderen
+@form.dog
+We willen een hond meenemen
+@form.linen
+Linnen huren (neem je het zelf mee, laat dit dan leeg)
+@form.sheets_single
+Lakens eenpersoonsbed
+@form.sheets_double
+Lakens tweepersoonsbed
+@form.kitchen
+Pakket keukendoeken
+@form.towels
+Handdoeken per persoon
+@form.name
+Naam
+@form.email
+E-mailadres
+@form.phone
+Telefoon (mag leeg)
+@form.message
+Bericht aan Koert (mag leeg)
+@form.agree
+Ik heb de voorwaarden gelezen
+@form.terms
+Lees de voorwaarden
+@form.send
+Vraag deze week aan
+@form.note
+Je betaalt nu nog niets.
+@form.recalc
+Prijs bijwerken
+@form.times
+Aankomst zaterdag vanaf 15.00 uur, vertrek zaterdag voor 10.00 uur.
+@quote.title
+Totaalprijs
+@quote.total
+Totaal
+@quote.down
+Aanbetaling na goedkeuring
+@quote.borg
+Borg, krijg je terug
+@line.rent
+Huur, {n} week/weken
+@line.extra_adult
+Extra volwassenen ({n} x per week)
+@line.extra_child
+Extra kinderen ({n} x per week)
+@line.dog
+Hond ({n} x per week)
+@line.sheets_single
+Lakens eenpersoonsbed ({n} x)
+@line.sheets_double
+Lakens tweepersoonsbed ({n} x)
+@line.kitchen
+Keukendoeken ({n} x)
+@line.towels
+Handdoeken ({n} x)
+@line.cleaning
+Schoonmaak
+@line.tax
+Toeristenbelasting ({n} overnachtingen)
+@err.house
+Kies het Rivierhuis of het Vissershuis.
+@err.date
+Kies een zaterdag die nog moet komen, voor 1 tot 4 weken.
+@err.people
+Er passen hoogstens 7 mensen in een huis, met minstens 1 volwassene.
+@err.noprice
+Voor deze periode staat nog geen prijs online. Kies minder weken of vraag het Koert.
+@err.taken
+Deze week is net bezet. Kies een andere week of het andere huis.
+@err.name
+Vul je naam in.
+@err.email
+Dit e-mailadres klopt niet. Controleer het even.
+@err.agree
+Lees de voorwaarden en vink het vakje aan.
+@err.message
+Schrijf een bericht.
+@err.rate
+Je hebt net al een paar berichten gestuurd. Wacht een uur of bel Koert.
+@status.title
+Je boeking van het {house}
+@status.requested
+Je aanvraag is binnen. Koert reageert binnen {hours} uur. Tot die tijd houdt hij de week voor je vast en hoef je niets te betalen.
+@status.accepted
+Koert heeft je aanvraag goedgekeurd. Maak de aanbetaling over, dan staat je boeking vast.
+@status.paid
+Je aanbetaling is binnen. De boeking staat vast. Hieronder vind je alles voor je verblijf.
+@status.declined
+Deze aanvraag kan helaas niet doorgaan. Kijk gerust naar een andere week.
+@status.expired
+Deze aanvraag is verlopen. De week wordt niet meer voor je vastgehouden. Neem contact op met Koert als je toch wilt komen.
+@status.cancelled
+Deze boeking is geannuleerd.
+@status.pay
+Maak {down} over naar {iban} op naam van {holder}. Zet erbij: {ref}.
+@status.keep
+Bewaar deze pagina. Je vindt de link ook in je mail.
+@guide.title
+Voor je verblijf
+@guide.wifi
+Wifi
+@guide.key
+Sleutel
+@guide.common
+## Boodschappen
+De Vival in Vézelay is open van maandag tot en met zaterdag van 8.00 tot 13.00 en van 15.00 tot 20.00 uur, op zondag tot 13.00 uur. In de winter is hij op maandag dicht. Grote supermarkten vind je in Avallon. Daar is elke zaterdagochtend markt.
+
+## Stoken
+Hout zit bij de prijs in. Stook je meer dan één kachel tegelijk, dan rekenen we 5 euro per extra mand. As en houtskool horen in de rode container, niet in de tuin.
+
+## Afval
+Zet de containers maandag aan het eind van de middag op de hoek van de steeg. Rood is restafval, geel is plastic, papier en blik. Glas breng je naar de glasbakken over de brug.
+
+## Kano's
+Kijk eerst naar de waterstand op Vigicrues bij Foissy-lès-Vézelay. Onder de 33 cm raak je de bodem en kun je beter niet gaan.
+
+## Als er iets is
+Het alarmnummer is 112. Het ziekenhuis in Avallon bereik je op 03 86 34 66 00. Controleer na een boswandeling of je teken hebt.
+@guide.26
+## Aankomst
+Op het pad naast het huis mag je alleen laden en lossen. De sleutel van het tuinhek hangt op het sleutelbord in de keuken. Was de stroom uit, dan duurt het ongeveer vijf uur voor er warm water is.
+
+## Keukens
+De blauwe borden en de inductiepannen horen in de grange, de rest in de voorkeuken. Steek de grote kachel beneden in de grange niet aan als de kachel erboven brandt: ze delen een kanaal.
+@guide.28
+## Aankomst
+Je auto kan op het erf. Was de stroom uit, dan duurt het ongeveer vijf uur voor er warm water is. De meterkast hangt in het trappenhuis bij de badkamer.
+
+## Kano's en was
+De kano's liggen in de kelder onder de keuken. De wasmachine staat in de ruimte van de boiler. Het water is hier kalkrijk, dus doe er een antikalktablet bij.
+@area.title
+Rond Saint-Père
+@area.intro
+Vanaf de voordeur loop je zo het pelgrimspad op. Voor de rest heb je een fiets, een kano of een auto nodig.
+@area.vezelay
+Vézelay en de basiliek
+@area.vezelay.t
+De kerk van Maria Magdalena is bijna duizend jaar oud en staat op de werelderfgoedlijst van Unesco. De bouwers speelden met het licht: rond 24 juni valt de zon in vlekken precies op het middenpad. Ga ook naar een gezongen dienst van de broeders en zusters.
+@area.walk
+Wandelen
+@area.walk.t
+- Naar Vézelay over oude pelgrimswegen
+- Tour de Vézelay, 12 km: het stadje duikt steeds weer op
+- Rondje ten oosten van Vézelay, 10 km door het grote bos
+- Naar Tharoiseau en terug, 10 km
+- Van Bazoches naar Saint-Père, 12 km over Romeinse wegen
+- Rondje bij de grotten van Arcy-sur-Cure, 9 km
+
+In de huizen liggen geplastificeerde wandelkaarten.
+@area.canoe
+Kanoën
+@area.canoe.t
+Bij elk huis liggen twee kano's. Je peddelt zo achter het huis weg, stroomopwaarts tot ongeveer de brug. Naar Asquins is het water rustig, op één kleine stroomversnelling na.
+
+Voor langere tochten, vanaf stuwdam Malassis of door naar Sermizelles, breng je de kano's met de auto. Je kunt er ook een huren bij de verhuur in de buurt.
+@area.swim
+Zwemmen
+@area.swim.t
+Een klein stukje stroomafwaarts komt het water tot je middel en kun je zwemmen. In het Lac du Crescent, een kwartier rijden, is een strandje. Avallon heeft een zwembad.
+@area.bike
+Fietsen
+@area.bike.t
+Er staan mountainbikes voor je klaar. Twee mooie ritten over stille asfaltweggetjes: 26 km ten zuidwesten en 43 km ten noordoosten van Vézelay.
+@area.eat
+Eten
+@area.eat.t
+Haal iets bij de slager om de hoek, hij maakt veel zelf. Probeer jambon persillé, oeufs en meurette en crémant de Bourgogne. Op zaterdagochtend is er markt in Avallon.
+@area.trips
+Dagje weg
+@area.trips.t
+- Noyers-sur-Serein: stadsmuren en vakwerkhuizen
+- Fontenay: middeleeuws klooster in het bos
+- Tonnerre: een diepe, blauwgroene bron
+- Les Fontaines Salées: opgraving op loopafstand
+@area.travel
+Hoe kom je er?
+@area.travel.t
+Met de auto is het vanaf de grens onder Breda ongeveer 6,5 uur en vanaf Maastricht 5 uur.
+
+Met de trein ben je in 6 uur of iets langer van Rotterdam in Sermizelles. De laatste 12 kilometer doe je met de bus, een taxi of te voet.
+@faq.title
+Vragen die gasten stellen
+@faq.more
+Staat je vraag er niet bij?
+@contact.title
+Vraag het Koert
+@contact.body
+Bel of stuur een bericht. Schrijf erbij wanneer je wilt komen en met hoeveel mensen, dan kan Koert meteen antwoord geven.
+@contact.send
+Verstuur bericht
+@contact.sent
+Je bericht is verstuurd. Koert antwoordt per mail.
+@contact.failed
+Je bericht is bewaard, maar de mail kon niet worden verstuurd. Bel Koert als het haast heeft.
+@contact.address
+Adres van de huizen
+@contact.map
+Bekijk op de kaart
+@terms.title
+Voorwaarden
+@terms.body
+## Boeken
+Je aanvraag is nog geen boeking. Koert keurt hem goed of wijst hem af. Na goedkeuring maak je {down_pct}% van het totaal over. Zodra dat binnen is, staat de boeking vast.
+
+## Verblijf
+Je huurt van zaterdag 15.00 uur tot zaterdag 10.00 uur. Er mogen hoogstens {max_people} mensen in een huis slapen. Een hond kan alleen als Koert dat vooraf goedvindt.
+
+## Borg
+De borg is {borg}. In weken waarin je waarschijnlijk elektrisch bijverwarmt, komt daar {borg_heating} per week bij. De stroom voor die kachels kost {kwh} per kWh.
+
+## Schade
+Gaat er iets kapot, meld het dan meteen aan Koert.
+@terms.cancel.title
+Annuleren
+@terms.cancel
+- Tot 8 weken voor aankomst: je krijgt je aanbetaling terug.
+- Tussen 8 en 4 weken voor aankomst: de aanbetaling blijft bij Koert.
+- Korter dan 4 weken voor aankomst: je betaalt de hele huur, tenzij de week alsnog wordt verhuurd.
+- Annuleert Koert, dan krijg je alles terug.
+@terms.cancel.pending
+Je krijgt de annuleringsvoorwaarden van Koert voordat je iets betaalt.
+@privacy.title
+Privacy
+@privacy.body
+Als je een aanvraag of bericht stuurt, bewaren we je naam, mailadres, telefoonnummer en wat je schrijft. Dat is nodig om je te antwoorden en je boeking te regelen. We geven het niet door aan anderen en sturen geen reclame.
+
+Platforms waar de huizen ook op staan, zien alleen welke dagen bezet zijn. Ze zien niet wie er komt.
+
+Deze site plaatst geen volgcookies en gebruikt geen statistieken van derden. Wil je je gegevens inzien of laten wissen? Mail Koert op {email}.
+@footer.legal
+Voorwaarden
+@footer.privacy
+Privacy
+@404.title
+Deze pagina bestaat niet
+@404.body
+Misschien is hij verhuisd toen de site werd vernieuwd.
+@404.home
+Naar de voorpagina
+@mail.requested.subject
+Je aanvraag voor het {house} is binnen
+@mail.requested.body
+Dag {name},
+
+Je aanvraag voor het {house} van {from} tot {to} is binnen. De week blijft {hours} uur voor je vast. Je hoort in die tijd of het doorgaat. Je hoeft nog niets te betalen.
+
+{quote}
+
+Volg je aanvraag hier:
+{link}
+@mail.accepted.subject
+Goedgekeurd: het {house} vanaf {from}
+@mail.accepted.body
+Dag {name},
+
+Je kunt komen! Maak {down} over naar {iban} op naam van {holder} en zet erbij: {ref}. Zodra het binnen is, staat je boeking vast. Over de rest van het bedrag en de borg hoor je van mij.
+
+{quote}
+
+Annuleren:
+{cancel}
+
+Je boeking:
+{link}
+@mail.paid.subject
+Je boeking van het {house} staat vast
+@mail.paid.body
+Dag {name},
+
+Je aanbetaling is binnen. Je bent welkom in het {house} van {from} (vanaf 15.00 uur) tot {to} (voor 10.00 uur).
+
+Alles voor je verblijf staat hier:
+{link}
+@mail.declined.subject
+Je aanvraag voor het {house}
+@mail.declined.body
+Dag {name},
+
+Het lukt helaas niet om je het {house} van {from} tot {to} te verhuren. Kijk gerust of een andere week past, of stuur me een bericht.
+@mail.cancelled.subject
+Je boeking van het {house} is geannuleerd
+@mail.cancelled.body
+Dag {name},
+
+Je boeking van het {house} van {from} tot {to} is geannuleerd. Heb je vragen, antwoord dan op deze mail.
+@mail.sign
+Groet,
+Koert van der Velde
+{phone}

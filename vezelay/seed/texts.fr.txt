@@ -1,0 +1,515 @@
+@site.name
+Rue du Colombier 26 et 28
+@site.desc
+Deux maisons de vacances au bord de la Cure à Saint-Père, au pied de Vézelay en Bourgogne. Semaines libres, prix et réservation auprès de Koert.
+@nav.book
+Prix et réservation
+@nav.area
+Alentours
+@nav.faq
+Questions
+@nav.contact
+Contact
+@nav.menu
+Menu
+@nav.skip
+Aller au contenu
+@hero.title
+Deux vieilles maisons au bord de la Cure, avec Vézelay sur la colline
+@hero.sub
+On entend la rivière, et pas grand-chose d’autre. Les numéros 26 et 28 sont à Saint-Père, au nord du Morvan.
+@hero.house
+Quelle maison ?
+@hero.week
+Quelle semaine ?
+@hero.go
+Voir cette semaine
+@house.26.name
+Maison de la Rivière
+@house.26.title
+Maison de la Rivière : manger, lire et dormir au-dessus de l’eau
+@house.26.short
+Une ancienne ferme dont la grange descend jusqu’à la rivière. On mange sur la terrasse au-dessus de l’eau et on dort sous les poutres, si l’on aime grimper.
+@house.26.body
+Une famille de paysans vivait ici autrefois. La grange fait maintenant partie de la maison et donne directement sur l’eau. À l’étage, un grand salon avec vue sur la rivière, une belle charpente et une mezzanine avec un lit double.
+
+De l’autre côté du chemin se trouve un moulin à eau, à l’arrêt depuis des temps immémoriaux. Les paysans y faisaient moudre leur grain.
+
+Il y a deux cuisines. Dans la cuisine de campagne, à l’avant, on cuisine au gaz à côté du poêle à bois. Celle du bas, dans la grange, est idéale en été : deux pas et vous êtes à table sur la terrasse.
+
+Le petit salon abrite une grande collection de vinyles, une bibliothèque et des jeux.
+@house.26.facts
+- Jusqu’à 7 personnes : 5 lits simples et un lit double (190 x 140 cm) en mezzanine
+- Terrasse au bord de la rivière
+- Deux cuisines, lave-vaisselle, cafetière et lave-linge
+- Poêles à bois, bois compris, et radiateurs électriques
+- Internet rapide par fibre, télévision avec Netflix et YouTube (votre compte)
+- Deux canoës, un gilet de sauvetage et des vélos
+@house.26.know
+- La mezzanine est le plus bel endroit, mais les toilettes sont en bas. Cela fait un bout de chemin.
+- On peut se garer dans le jardin de devant. Le passage fait un peu plus de 2,40 mètres : une grande voiture sera mieux dehors.
+- La maison a des escaliers et ne convient pas aux personnes à mobilité réduite.
+- Les vieux carreaux du petit salon sont posés à la chaux, sans être scellés. Merci de balayer, sans aspirateur.
+@house.28.name
+Maison du Pêcheur
+@house.28.title
+Maison du Pêcheur : une cour côté rue, un jardin côté rivière
+@house.28.short
+Quatre chambres, une grande cour pour la voiture et la table de ping-pong, et derrière la maison un jardin ensoleillé de seize mètres jusqu’à l’eau.
+@house.28.body
+La cave voûtée a gardé les bassins où nageaient les poissons pêchés dans la rivière. D’où le nom.
+
+C’est dans la cuisine que tout le monde se retrouve, autour de la longue table, près du poêle à bois. En été, on emporte son plateau au jardin. Il est au soleil et regarde les collines, les bois et les prés d’en face.
+
+À l’intérieur : des carrelages anciens, de solides poutres, des placards et une vieille cheminée. Le « gigajukebox » du salon contient des milliers d’heures de musique.
+
+Dans la cour, il y a une table de pique-nique couverte, une balançoire et une table de ping-pong.
+@house.28.facts
+- Jusqu’à 7 personnes dans quatre chambres : 5 lits simples et un lit double (200 x 160 cm)
+- Jardin de 16 mètres de profondeur au bord de la rivière, avec barbecue
+- Cuisine avec lave-vaisselle et four, et un lave-linge
+- Poêles à bois, bois compris, et radiateurs électriques
+- Internet rapide par fibre, télévision avec Chromecast
+- Deux canoës et deux VTT
+@house.28.know
+- La salle de bains et les toilettes sont dans l’annexe, près de l’escalier. Depuis la cuisine, le plus simple est de passer quelques mètres par l’extérieur.
+- Les meubles sont anciens et le style est simple. Si vous cherchez du neuf, ce n’est pas ici.
+- La maison a des escaliers et ne convient pas aux personnes à mobilité réduite.
+@house.facts
+Ce qu’il y a
+@house.know
+Bon à savoir
+@house.plan
+Plan
+@house.360
+Faites le tour en 360 degrés
+@house.360note
+S’ouvre sur momento360.com
+@house.photos
+Photos : {house}
+@house.other
+Voir aussi : {house}
+@house.cta
+Semaines libres et prix
+@house.more
+Voir la {house}
+@cmp.title
+Quelle maison vous convient ?
+@cmp.intro
+Le prix est le même et elles sont voisines. Un grand groupe peut louer les deux.
+@cmp.out
+Dehors
+@cmp.out.26
+Terrasse juste au bord de l’eau
+@cmp.out.28
+Grand jardin sur la rivière, et une cour
+@cmp.car
+Voiture
+@cmp.car.26
+Petite voiture dans le jardin de devant
+@cmp.car.28
+De la place dans la cour
+@cmp.sleep
+Dormir
+@cmp.sleep.26
+Des chambres et une mezzanine ouverte
+@cmp.sleep.28
+Quatre chambres séparées
+@cmp.fun
+Dedans
+@cmp.fun.26
+Vinyles, livres et deux cuisines
+@cmp.fun.28
+Jukebox, livres et une longue table
+@cmp.best
+Idéal pour
+@cmp.best.26
+Ceux qui lisent, cuisinent et veulent entendre la rivière
+@cmp.best.28
+Les familles qui veulent de la place pour jouer
+@river.title
+Le cours de la Cure
+@river.intro
+La rivière coule du sud au nord et passe devant les maisons. Voici ce qu’on trouve en chemin.
+@river.1
+Lac du Crescent
+@river.1.t
+Lac avec une petite plage, à un quart d’heure en voiture.
+@river.2
+Malassis
+@river.2.t
+Barrage. La descente en canoë vers la maison part d’ici.
+@river.3
+Pierre-Perthuis
+@river.3.t
+Village perché au-dessus de la rivière, avec la Roche Percée.
+@river.4
+Saint-Père
+@river.4.t
+Les maisons sont ici. Vézelay est sur la colline au-dessus.
+@river.5
+Asquins
+@river.5.t
+Un parcours calme en canoë. Il y a un café et un supermarché.
+@river.6
+Sermizelles
+@river.6.t
+Gare, à 12 kilomètres des maisons.
+@river.7
+Arcy-sur-Cure
+@river.7.t
+Grottes avec des dessins de mammouths.
+@river.more
+En savoir plus sur les alentours
+@reviews.title
+Ce qu’en disent les hôtes
+@reviews.src
+Extraits d’avis Google, en néerlandais
+@reviews.all
+Lire tous les avis sur Google
+@koert.title
+Vous louez à Koert
+@koert.body
+« Je trouve Vézelay magnifique. J’y viens depuis 30 ans. La nature, l’histoire et la religion y sont bouleversantes. »
+
+Koert van der Velde a fait de ces deux maisons des maisons de vacances et les loue lui-même. Il répond à votre demande et, s’il y a quelque chose pendant votre séjour, vous l’appelez.
+@koert.cta
+Poser une question à Koert
+@book.title
+Prix et semaines libres
+@book.intro
+Choisissez une semaine et touchez le numéro de la maison. Le prix total s’affiche aussitôt. La demande est gratuite : la semaine vous est réservée pendant {hours} heures, le temps que Koert vous réponde.
+@book.legend.free
+Libre
+@book.legend.taken
+Occupé
+@book.taken
+{house}, {week} : occupé
+@book.pick
+{house}, {week}, {price} : choisir
+@book.none
+Aucune semaine n’est en ligne pour le moment. Écrivez à Koert, il verra ce qui est possible.
+@book.other
+De mi-octobre à mi-avril, un séjour plus court ou d’autres jours sont possibles, à convenir ensemble.
+@book.ask
+Demander à Koert
+@book.incl.title
+Qu’est-ce qui est compris ?
+@book.incl
+- Gaz, eau, électricité, wifi et bois pour un usage normal
+- Canoës et vélos
+- Deux adultes et deux enfants, ou trois adultes
+@book.excl.title
+Qu’est-ce qui s’ajoute ?
+@book.excl
+- Ménage : {cleaning}
+- Taxe de séjour : {tax} par adulte et par nuit
+- Adulte supplémentaire : {extra_adult} par semaine, enfant supplémentaire : {extra_child} par semaine
+- Chien, seulement avec accord : {dog} par semaine
+- Linge, si vous n’apportez pas le vôtre : {sheets_single} par lit simple, {sheets_double} pour le lit double, {kitchen} pour les torchons, {towels} par personne pour les serviettes
+- Électricité des radiateurs : {kwh} par kWh
+- Caution : {borg}, plus {borg_heating} par semaine en période de chauffage
+@book.solo
+Vous venez seul ? Pendant les semaines les plus calmes, le loyer est de {solo_price} par semaine.
+@form.title
+Votre demande
+@form.house
+Maison
+@form.from
+Arrivée
+@form.weeks
+Nombre de semaines
+@form.adults
+Adultes
+@form.children
+Enfants
+@form.dog
+Nous aimerions venir avec un chien
+@form.linen
+Louer du linge (laissez vide si vous apportez le vôtre)
+@form.sheets_single
+Draps, lit simple
+@form.sheets_double
+Draps, lit double
+@form.kitchen
+Lot de torchons
+@form.towels
+Serviettes par personne
+@form.name
+Nom
+@form.email
+Adresse e-mail
+@form.phone
+Téléphone (facultatif)
+@form.message
+Message à Koert (facultatif)
+@form.agree
+J’ai lu les conditions
+@form.terms
+Lire les conditions
+@form.send
+Demander cette semaine
+@form.note
+Vous ne payez rien pour l’instant.
+@form.recalc
+Actualiser le prix
+@form.times
+Arrivée le samedi à partir de 15 h, départ le samedi avant 10 h.
+@quote.title
+Prix total
+@quote.total
+Total
+@quote.down
+Acompte après accord
+@quote.borg
+Caution, qui vous est rendue
+@line.rent
+Loyer, {n} semaine(s)
+@line.extra_adult
+Adultes supplémentaires ({n} x par semaine)
+@line.extra_child
+Enfants supplémentaires ({n} x par semaine)
+@line.dog
+Chien ({n} x par semaine)
+@line.sheets_single
+Draps, lit simple ({n} x)
+@line.sheets_double
+Draps, lit double ({n} x)
+@line.kitchen
+Torchons ({n} x)
+@line.towels
+Serviettes ({n} x)
+@line.cleaning
+Ménage
+@line.tax
+Taxe de séjour ({n} nuitées)
+@err.house
+Choisissez la Maison de la Rivière ou la Maison du Pêcheur.
+@err.date
+Choisissez un samedi à venir, pour 1 à 4 semaines.
+@err.people
+Une maison accueille 7 personnes au maximum, dont au moins 1 adulte.
+@err.noprice
+Il n’y a pas encore de prix pour cette période. Choisissez moins de semaines ou demandez à Koert.
+@err.taken
+Cette semaine vient d’être prise. Choisissez une autre semaine ou l’autre maison.
+@err.name
+Indiquez votre nom.
+@err.email
+Cette adresse e-mail n’est pas valide. Vérifiez-la.
+@err.agree
+Lisez les conditions et cochez la case.
+@err.message
+Écrivez un message.
+@err.rate
+Vous venez d’envoyer plusieurs messages. Attendez une heure ou appelez Koert.
+@status.title
+Votre réservation : {house}
+@status.requested
+Votre demande est arrivée. Koert répond dans les {hours} heures. D’ici là, il vous garde la semaine et vous ne payez rien.
+@status.accepted
+Koert a accepté votre demande. Versez l’acompte et votre réservation sera confirmée.
+@status.paid
+Votre acompte est arrivé. La réservation est confirmée. Vous trouverez ci-dessous tout ce qu’il faut pour votre séjour.
+@status.declined
+Cette demande n’est malheureusement pas possible. Regardez une autre semaine.
+@status.expired
+Cette demande a expiré. La semaine ne vous est plus réservée. Contactez Koert si vous souhaitez toujours venir.
+@status.cancelled
+Cette réservation est annulée.
+@status.pay
+Versez {down} sur le compte {iban} au nom de {holder}. Indiquez la référence {ref}.
+@status.keep
+Gardez cette page. Le lien est aussi dans votre e-mail.
+@guide.title
+Pour votre séjour
+@guide.wifi
+Wifi
+@guide.key
+Clé
+@guide.common
+## Courses
+Le Vival de Vézelay est ouvert du lundi au samedi de 8 h à 13 h et de 15 h à 20 h, et le dimanche jusqu’à 13 h. En hiver, il est fermé le lundi. Les grands supermarchés sont à Avallon, où il y a aussi un marché chaque samedi matin.
+
+## Chauffage
+Le bois est compris. Si vous utilisez plus d’un poêle à la fois, nous demandons 5 euros par panier supplémentaire. Les cendres et le charbon vont dans la poubelle rouge, pas dans le jardin.
+
+## Déchets
+Sortez les poubelles au coin de la ruelle le lundi en fin d’après-midi. Rouge : ordures ménagères. Jaune : plastique, papier et boîtes. Le verre va dans les conteneurs de l’autre côté du pont.
+
+## Canoës
+Regardez d’abord le niveau d’eau sur Vigicrues, à Foissy-lès-Vézelay. En dessous de 33 cm, on touche le fond : mieux vaut ne pas partir.
+
+## En cas de problème
+Le numéro d’urgence est le 112. L’hôpital d’Avallon est au 03 86 34 66 00. Après une balade en forêt, vérifiez que vous n’avez pas de tiques.
+@guide.26
+## Arrivée
+Le chemin à côté de la maison sert seulement à charger et décharger. La clé du portail est sur le tableau dans la cuisine. Si le courant était coupé, il faut environ cinq heures pour avoir de l’eau chaude.
+
+## Cuisines
+Les assiettes bleues et les casseroles à induction restent dans la grange, le reste dans la cuisine de devant. N’allumez pas le grand poêle du bas de la grange quand celui du dessus brûle : ils partagent le même conduit.
+@guide.28
+## Arrivée
+Vous pouvez garer la voiture dans la cour. Si le courant était coupé, il faut environ cinq heures pour avoir de l’eau chaude. Le compteur est dans la cage d’escalier, près de la salle de bains.
+
+## Canoës et lessive
+Les canoës sont dans la cave sous la cuisine. Le lave-linge est dans la pièce du chauffe-eau. L’eau est très calcaire, ajoutez une tablette anticalcaire.
+@area.title
+Autour de Saint-Père
+@area.intro
+Le chemin des pèlerins commence devant la porte. Pour le reste, il faut un vélo, un canoë ou une voiture.
+@area.vezelay
+Vézelay et la basilique
+@area.vezelay.t
+L’église Sainte-Marie-Madeleine a presque mille ans et figure au patrimoine mondial de l’Unesco. Ses bâtisseurs ont joué avec la lumière : vers le 24 juin, des taches de soleil tombent juste au milieu de l’allée centrale. Assistez aussi à un office chanté par les frères et les sœurs.
+@area.walk
+À pied
+@area.walk.t
+- Vers Vézelay par les anciens chemins de pèlerinage
+- Tour de Vézelay, 12 km : la ville réapparaît sans cesse
+- Boucle à l’est de Vézelay, 10 km dans la grande forêt
+- Aller-retour à Tharoiseau, 10 km
+- De Bazoches à Saint-Père, 12 km sur des voies romaines
+- Boucle des grottes d’Arcy-sur-Cure, 9 km
+
+Des cartes de randonnée plastifiées vous attendent dans les maisons.
+@area.canoe
+En canoë
+@area.canoe.t
+Chaque maison a deux canoës. On part juste derrière la maison, en remontant à peu près jusqu’au pont. Vers Asquins, l’eau est calme, sauf un petit rapide.
+
+Pour les longues descentes, depuis le barrage de Malassis ou jusqu’à Sermizelles, il faut transporter les canoës en voiture. On peut aussi en louer tout près.
+@area.swim
+Se baigner
+@area.swim.t
+Un peu en aval, l’eau arrive à la taille et on peut nager. Le lac du Crescent, à un quart d’heure en voiture, a une petite plage. Avallon a une piscine.
+@area.bike
+À vélo
+@area.bike.t
+Des VTT vous attendent. Deux belles sorties sur de petites routes tranquilles : 26 km au sud-ouest et 43 km au nord-est de Vézelay.
+@area.eat
+À table
+@area.eat.t
+Passez chez le boucher du coin, qui prépare beaucoup de choses lui-même. Goûtez le jambon persillé, les œufs en meurette et le crémant de Bourgogne. Il y a un marché à Avallon le samedi matin.
+@area.trips
+Excursions
+@area.trips.t
+- Noyers-sur-Serein : remparts et maisons à colombages
+- Fontenay : une abbaye médiévale dans les bois
+- Tonnerre : une source profonde, bleu-vert
+- Les Fontaines Salées : site de fouilles accessible à pied
+@area.travel
+Venir
+@area.travel.t
+En voiture, comptez environ 6 h 30 depuis la frontière néerlandaise au sud de Breda et 5 h depuis Maastricht.
+
+En train, le trajet de Rotterdam à Sermizelles prend 6 heures ou un peu plus. Les 12 derniers kilomètres se font en bus, en taxi ou à pied.
+@faq.title
+Les questions des hôtes
+@faq.more
+Vous ne trouvez pas votre question ?
+@contact.title
+Demandez à Koert
+@contact.body
+Appelez ou envoyez un message. Indiquez quand vous voulez venir et à combien, Koert pourra ainsi répondre tout de suite.
+@contact.send
+Envoyer le message
+@contact.sent
+Votre message est envoyé. Koert vous répondra par e-mail.
+@contact.failed
+Votre message est enregistré, mais l’e-mail n’a pas pu partir. Appelez Koert si c’est urgent.
+@contact.address
+Adresse des maisons
+@contact.map
+Voir sur la carte
+@terms.title
+Conditions
+@terms.body
+## Réserver
+Votre demande n’est pas encore une réservation. Koert l’accepte ou la refuse. Après son accord, vous versez {down_pct} % du total. La réservation est confirmée dès réception.
+
+## Séjour
+La location va du samedi 15 h au samedi 10 h. Une maison accueille {max_people} personnes au maximum. Un chien n’est possible qu’avec l’accord préalable de Koert.
+
+## Caution
+La caution est de {borg}. Les semaines où vous utiliserez sans doute le chauffage électrique, {borg_heating} par semaine s’ajoutent. L’électricité de ces radiateurs coûte {kwh} par kWh.
+
+## Dégâts
+Si quelque chose casse, dites-le tout de suite à Koert.
+@terms.cancel.title
+Annuler
+@terms.cancel
+- Jusqu’à 8 semaines avant l’arrivée : votre acompte vous est rendu.
+- Entre 8 et 4 semaines avant l’arrivée : Koert garde l’acompte.
+- Moins de 4 semaines avant l’arrivée : vous payez tout le loyer, sauf si la semaine est relouée.
+- Si Koert annule, tout vous est rendu.
+@terms.cancel.pending
+Koert vous envoie les conditions d’annulation avant tout paiement.
+@privacy.title
+Confidentialité
+@privacy.body
+Quand vous envoyez une demande ou un message, nous gardons votre nom, votre e-mail, votre téléphone et votre texte. C’est nécessaire pour vous répondre et gérer la réservation. Nous ne les transmettons à personne et n’envoyons pas de publicité.
+
+Les autres plateformes où figurent les maisons voient seulement quels jours sont pris. Elles ne voient pas qui vient.
+
+Ce site ne dépose aucun cookie de suivi et n’utilise pas de statistiques de tiers. Vous voulez consulter ou effacer vos données ? Écrivez à Koert : {email}.
+@footer.legal
+Conditions
+@footer.privacy
+Confidentialité
+@404.title
+Cette page n’existe pas
+@404.body
+Elle a peut-être changé d’adresse avec le nouveau site.
+@404.home
+Vers la page d’accueil
+@mail.requested.subject
+Votre demande est arrivée : {house}
+@mail.requested.body
+Bonjour {name},
+
+Votre demande ({house}, du {from} au {to}) est bien arrivée. La semaine vous est réservée pendant {hours} heures et je vous réponds dans ce délai. Vous n’avez encore rien à payer.
+
+{quote}
+
+Suivez votre demande ici :
+{link}
+@mail.accepted.subject
+Accepté : {house} à partir du {from}
+@mail.accepted.body
+Bonjour {name},
+
+Vous pouvez venir ! Versez {down} sur le compte {iban} au nom de {holder}, avec la référence {ref}. Votre réservation sera confirmée dès réception. Je vous contacterai pour le solde et la caution.
+
+{quote}
+
+Annuler :
+{cancel}
+
+Votre réservation :
+{link}
+@mail.paid.subject
+Votre réservation est confirmée : {house}
+@mail.paid.body
+Bonjour {name},
+
+Votre acompte est arrivé. Vous êtes les bienvenus ({house}) du {from} (à partir de 15 h) au {to} (avant 10 h).
+
+Tout pour votre séjour se trouve ici :
+{link}
+@mail.declined.subject
+Votre demande : {house}
+@mail.declined.body
+Bonjour {name},
+
+Je ne peux malheureusement pas vous louer la maison ({house}) du {from} au {to}. Regardez si une autre semaine vous convient, ou écrivez-moi.
+@mail.cancelled.subject
+Votre réservation est annulée : {house}
+@mail.cancelled.body
+Bonjour {name},
+
+Votre réservation ({house}, du {from} au {to}) est annulée. Pour toute question, répondez simplement à cet e-mail.
+@mail.sign
+Cordialement,
+Koert van der Velde
+{phone}

@@ -1,0 +1,95 @@
+<?php
+declare(strict_types=1);
+if (PHP_SAPI === 'cli-server') {
+    $f = __DIR__ . parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+    if (is_file($f) && !str_ends_with($f, '.php')) return false;
+    $_SERVER['SCRIPT_NAME'] = '/index.php';
+}
+require __DIR__ . '/../src/bootstrap.php';
+header('X-Content-Type-Options: nosniff');
+header('Referrer-Policy: strict-origin-when-cross-origin');
+header("Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'");
+set_exception_handler(function (Throwable $x) { error_log((string)$x); http_response_code(500); echo 'Er ging iets mis. Probeer het later opnieuw of bel Koert. / Something went wrong, please try again later.'; });
+
+$path = rawurldecode((string)parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH));
+if (base() !== '' && str_starts_with($path, base())) $path = substr($path, strlen(base()));
+$path = trim($path, '/'); $seg = $path === '' ? [] : explode('/', $path); $method = $_SERVER['REQUEST_METHOD'];
+if ($method === 'HEAD') $method = 'GET';
+
+function render(string $tpl, array $v = [], int $code = 200): never {
+    http_response_code($code); extract($v);
+    ob_start(); require ROOT . "/templates/$tpl.php"; $content = ob_get_clean();
+    require ROOT . '/templates/layout.php'; exit;
+}
+
+if ($path === 'robots.txt') { header('Content-Type: text/plain'); exit(setting('live') === '1' ? "User-agent: *\nDisallow: " . url('beheer') . "\nSitemap: " . abs_url('sitemap.xml') . "\n" : "User-agent: *\nDisallow: /\n"); }
+if ($path === 'sitemap.xml') {
+    header('Content-Type: application/xml'); echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
+    foreach (SLUGS as $l => $s) foreach ($s as $x) echo '<url><loc>' . e(abs_url("$l/$x")) . '</loc></url>';
+    exit('</urlset>');
+}
+if (($seg[0] ?? '') === 'api' && ($seg[1] ?? '') === 'v1') api($method, array_slice($seg, 2));
+if (($seg[0] ?? '') === 'ical' && preg_match('/^([a-f0-9]{32})\.ics$/', $seg[1] ?? '', $m) && ($c = row('SELECT * FROM channels WHERE token=?', [$m[1]]))) {
+    header('Content-Type: text/calendar; charset=utf-8'); header('Cache-Control: no-store'); exit(ical_export($c));
+}
+if (($seg[0] ?? '') === 'cron' && hash_equals(setting('cron_key'), $seg[1] ?? '')) { sync_all(120); expire_requests(); exit('ok'); }
+if (($seg[0] ?? '') === 'beheer') { require ROOT . '/src/admin.php'; exit; }
+
+// Oude adressen van de WordPress-site
+$old = ['rivierhuis' => ['nl', '26'], 'vissershuis' => ['nl', '28'], 'prijzen' => ['nl', 'book'], 'praktisch' => ['nl', 'faq'], '26info' => ['nl', '26'], '28info' => ['nl', '28'], 'e/riverhouse' => ['en', '26'], 'e/fisherhouse' => ['en', '28'], 'e/prices' => ['en', 'book'],
+    'd/flusshaus' => ['de', '26'], 'd/fischerhaus' => ['de', '28'], 'd/preise' => ['de', 'book'], 'f/maison-riviere' => ['fr', '26'], 'f/maison-pecheur' => ['fr', '28'], 'f/prix' => ['fr', 'book'], 'e' => ['en', 'home'], 'd' => ['de', 'home'], 'f' => ['fr', 'home']];
+if (isset($old[$path])) redirect(page_url($old[$path][1], $old[$path][0]), 301);
+if (in_array($path, ['omgeving', 'doen', 'zien', 'wandelen', 'fietsen', 'kanoen', 'zwemmen', 'eten', 'vezelay', 'markten', 'auto', 'ov', 'bereikbaarheid', 'vanalles', 'laagseizoen'], true)) redirect(page_url('area', 'nl'), 301);
+if (count($seg) === 2 && ($l = ['e' => 'en', 'd' => 'de', 'f' => 'fr'][$seg[0]] ?? null)) redirect(page_url('area', $l), 301);
+
+if (!$seg) {
+    $want = 'nl';
+    foreach (explode(',', $_SERVER['HTTP_ACCEPT_LANGUAGE'] ?? '') as $x) if (isset(LANGS[$k = strtolower(substr(trim($x), 0, 2))])) { $want = $k; break; }
+    header('Vary: Accept-Language'); redirect(page_url('home', $want), 302);
+}
+if (!isset(LANGS[$seg[0]])) render('404', ['page' => null, 'title' => t('404.title')], 404);
+lang($seg[0]);
+
+if (($seg[1] ?? '') === 'b' && ($b = row('SELECT * FROM bookings WHERE token=?', [$seg[2] ?? '']))) {
+    expire_requests(); $b = row('SELECT * FROM bookings WHERE id=?', [$b['id']]);
+    header('Cache-Control: no-store'); header('Referrer-Policy: no-referrer');
+    render('status', ['page' => null, 'b' => $b, 'title' => t('status.title', ['house' => house_name($b['house'])])]);
+}
+$page = count($seg) > 2 ? false : array_search($seg[1] ?? '', SLUGS[lang()], true);
+if ($page === false) render('404', ['page' => null, 'title' => t('404.title')], 404);
+$page = (string)$page;
+
+if ($page === 'book') {
+    $g = ($method === 'POST' ? $_POST : $_GET); $g = array_filter($g, 'is_scalar'); $err = null;
+    $house = (string)($g['house'] ?? ''); $from = (string)($g['from'] ?? ''); $wk = max(1, (int)($g['weeks'] ?? 1));
+    if ($method === 'POST' && !isset($g['recalc'])) {
+        if (($g['website'] ?? '') !== '') redirect(page_url('home')); // robot
+        if (empty($g['agree'])) $err = 'agree';
+        else {
+            if (isset(HOUSES[$house])) sync_all(300, $house);
+            $test = quote($house, $from, $wk, $g);
+            if (isset($test['error'])) $err = $test['error'];
+            elseif (!rate_ok('book', 6, 3600)) $err = 'rate';
+            else {
+                $r = create_booking($house, $from, $wk, ['lang' => lang()] + $g);
+                if (isset($r['booking'])) { mail_status($r['booking']); mail_owner($r['booking']); redirect(url(lang() . '/b/' . $r['booking']['token'])); }
+                $err = $r['error'];
+            }
+        }
+        if ($err) http_response_code(422);
+    }
+    $quote = $from !== '' ? quote($house, $from, $wk, $g) : null;
+    if ($quote && !$err) $err = $quote['error'] ?? (is_free($house, $from, $quote['end']) ? null : 'taken');
+    render('book', compact('page', 'g', 'err', 'house', 'from', 'wk', 'quote') + ['title' => t('book.title')], $method === 'POST' && $err ? 422 : 200);
+}
+if ($page === 'contact') {
+    $g = array_filter($_POST, 'is_scalar'); $err = $done = null;
+    if ($method === 'POST' && ($g['website'] ?? '') === '') {
+        $name = clean_line((string)($g['name'] ?? '')); $mail = clean_line((string)($g['email'] ?? '')); $msg = mb_substr(trim((string)($g['message'] ?? '')), 0, 4000);
+        $err = match (true) { $name === '' => 'name', !filter_var($mail, FILTER_VALIDATE_EMAIL) => 'email', $msg === '' => 'message', !rate_ok('contact', 5, 3600) => 'rate', default => null };
+        if (!$err) $done = send_mail(setting('email'), "Bericht van $name via vezelay.eu", "Van: $name <$mail>\n\n$msg", $mail) ? 'sent' : 'failed';
+    }
+    render('contact', compact('page', 'g', 'err', 'done') + ['title' => t('contact.title')], $err ? 422 : 200);
+}
+if (isset(HOUSES[$page])) render('house', ['page' => $page, 'h' => $page, 'title' => house_name($page)]);
+render($page, ['page' => $page, 'title' => $page === 'home' ? '' : t("$page.title")]);

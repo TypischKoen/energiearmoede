@@ -1,0 +1,28 @@
+# vezelay.eu
+
+Boekingssite voor het Rivierhuis (26) en het Vissershuis (28), in vier talen, met beheer. PHP 8.1 of hoger met `pdo_sqlite`, `curl`, `gd` (webp) en `mbstring`. Geen andere pakketten.
+
+## Uitproberen op je hosting
+1. Maak een back-up van de WordPress-site: bestanden en database.
+2. Zet de inhoud van deze map in een submap, bijvoorbeeld `public_html/nieuw`. Neem ook de verborgen `.htaccess`-bestanden mee.
+3. Zorg dat `data/` en `public/uploads/` schrijfbaar zijn.
+4. Open `/nieuw/beheer`. De code om een wachtwoord te kiezen staat in `data/instelcode.txt`.
+5. Zet bij Instellingen het adres van de site op `https://vezelay.eu/nieuw` en werk het lijstje "Nog doen" af.
+6. Controleer of `https://vezelay.eu/nieuw/data/vezelay.sqlite` een foutpagina geeft en geen bestand.
+7. Doe een proefboeking en kijk of de mails aankomen.
+
+## Live gaan
+Verplaats WordPress naar een map buiten `public_html`, zet deze bestanden in `public_html` en pas het adres aan naar `https://vezelay.eu`. Oude links naar de huizen, prijzen en omgeving sturen door. Vink daarna "Google mag de site vinden" aan.
+
+## Goed om te weten
+- **Back-up:** alles staat in `data/vezelay.sqlite` en `public/uploads/`. Bewaar daar regelmatig een kopie van.
+- **Wachtwoord kwijt:** maak een bestand `data/instelcode.txt` met een eigen lange code en open `/beheer`.
+- **Cronjob:** laat elke 15 minuten het adres uit Beheer > Koppelingen openen, of draai `php cron.php`.
+- **Koppelingen:** zie [API.md](API.md).
+
+## Lokaal
+```
+php -S localhost:8000 -t public public/index.php
+php tests/run.php
+```
+Lettertypes: Besley en Alegreya Sans, SIL Open Font License.
