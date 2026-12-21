@@ -1,12 +1,14 @@
 <?php
 declare(strict_types=1);
 
+/** Alleen gewone letters en geen komma: Namecheap weigert de mail anders ("Relaying not permitted"). */
+function mail_from(string $address): string { return "Koert van der Velde <$address>"; }
 function send_mail(string $to, string $subject, string $body, string $replyTo = ''): bool {
     $from = setting('email'); $subject = clean_line($subject, 200); $ok = false;
     if (filter_var($to, FILTER_VALIDATE_EMAIL) && filter_var($from, FILTER_VALIDATE_EMAIL) && !getenv('VEZELAY_NO_MAIL')) {
-        $h = ['From' => mb_encode_mimeheader('Vézelay, Koert van der Velde', 'UTF-8') . " <$from>", 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => '8bit'];
+        $h = ['From' => mail_from($from), 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => '8bit'];
         if (filter_var($replyTo, FILTER_VALIDATE_EMAIL)) $h['Reply-To'] = $replyTo;
-        $ok = @mail($to, mb_encode_mimeheader($subject, 'UTF-8'), $body, $h);
+        $ok = @mail($to, mb_encode_mimeheader($subject, 'UTF-8'), $body, $h, preg_match('/^[\w.+-]+@[\w.-]+$/', $from) ? "-f$from" : '');
     }
     q('INSERT INTO mails(rcpt,subject,body,ok,ts) VALUES(?,?,?,?,?)', [$to, $subject, $body, $ok ? 1 : 0, time()]);
     return $ok;

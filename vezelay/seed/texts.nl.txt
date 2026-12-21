@@ -264,7 +264,7 @@ Aanbetaling na goedkeuring
 @quote.borg
 Borg, krijg je terug
 @line.rent
-Huur, {n} week/weken
+Huur, {n} {n|week|weken}
 @line.extra_adult
 Extra volwassenen ({n} x per week)
 @line.extra_child

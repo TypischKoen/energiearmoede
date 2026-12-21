@@ -30,6 +30,8 @@ function t(string $k, array $p = [], ?string $l = null): string {
     $l ??= lang();
     $over[$l] ??= q('SELECT k,v FROM texts WHERE lang=?', [$l])->fetchAll(PDO::FETCH_KEY_PAIR);
     $s = $over[$l][$k] ?? default_texts($l)[$k] ?? default_texts('nl')[$k] ?? $k;
+    // {n|week|weken}: enkelvoud bij 1, anders meervoud
+    $s = preg_replace_callback('/\{(\w+)\|([^|{}]*)\|([^|{}]*)\}/', fn($m) => isset($p[$m[1]]) ? ((int)$p[$m[1]] === 1 ? $m[2] : $m[3]) : $m[0], $s);
     foreach ($p as $n => $v) $s = str_replace('{' . $n . '}', (string)$v, $s);
     return $s;
 }

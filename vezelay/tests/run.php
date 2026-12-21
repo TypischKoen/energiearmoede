@@ -43,5 +43,7 @@ ok('niet terug naar zelfde platform', substr_count(ical_export($A), 'BEGIN:VEVEN
 ok('lege agenda geeft vrij', [sync_channel($A, fn() => "BEGIN:VCALENDAR\r\nEND:VCALENDAR"), is_free('26', $w(2), $w(3))], [true, true]);
 ok('interne adressen geweigerd', [safe_url('http://127.0.0.1/'), safe_url('http://169.254.169.254/'), safe_url('file:///etc/passwd')], [null, null, null]);
 ok('html ontsnapt', rich("<script>x</script>"), '<p>&lt;script&gt;x&lt;/script&gt;</p>');
+ok('afzender zonder komma of accent', preg_match('/^[A-Za-z ]+ <info@vezelay\.eu>$/', mail_from('info@vezelay.eu')), 1);
+ok('week en weken', array_map(fn($x) => t('line.rent', ['n' => $x[1]], $x[0]), [['nl', 1], ['nl', 2], ['en', 1], ['en', 3], ['de', 1], ['de', 2], ['fr', 1], ['fr', 2]]), ['Huur, 1 week', 'Huur, 2 weken', 'Rent, 1 week', 'Rent, 3 weeks', 'Miete, 1 Woche', 'Miete, 2 Wochen', 'Loyer, 1 semaine', 'Loyer, 2 semaines']);
 $s = require __DIR__ . '/../seed/data.php'; ok('53 prijsweken', count($s['prices']), 53); ok('steekproef prijzen', [$s['prices']['2027-04-24'], $s['prices']['2027-07-17'], $s['prices']['2027-08-21'], $s['prices']['2027-10-30'], $s['prices']['2027-12-25'], $s['prices']['2028-01-01']], [695, 1145, 825, 545, 595, 565]);
 echo $bad ? "$bad van $n fout\n" : "Alle $n tests goed\n"; exit($bad ? 1 : 0);

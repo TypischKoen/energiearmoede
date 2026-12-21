@@ -264,7 +264,7 @@ Anzahlung nach Zusage
 @quote.borg
 Kaution, wird erstattet
 @line.rent
-Miete, {n} Woche(n)
+Miete, {n} {n|Woche|Wochen}
 @line.extra_adult
 Weitere Erwachsene ({n} x pro Woche)
 @line.extra_child

@@ -264,7 +264,7 @@ Acompte après accord
 @quote.borg
 Caution, qui vous est rendue
 @line.rent
-Loyer, {n} semaine(s)
+Loyer, {n} {n|semaine|semaines}
 @line.extra_adult
 Adultes supplémentaires ({n} x par semaine)
 @line.extra_child

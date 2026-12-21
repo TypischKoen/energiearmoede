@@ -264,7 +264,7 @@ Down payment after approval
 @quote.borg
 Deposit, which you get back
 @line.rent
-Rent, {n} week(s)
+Rent, {n} {n|week|weeks}
 @line.extra_adult
 Extra adults ({n} x per week)
 @line.extra_child
