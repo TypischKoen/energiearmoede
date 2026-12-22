@@ -58,7 +58,8 @@ function start_checkout(array $b): ?string {
         if (!drop_payment($s)) return null;
     }
     $l = $b['lang']; $u = abs_url("$l/b/{$b['token']}");
-    $make = fn() => ['mode' => 'payment', 'locale' => $l, 'customer_email' => $b['email'], 'client_reference_id' => booking_ref($b), 'allowed_payment_method_types' => stripe_methods(), 'adaptive_pricing' => ['enabled' => 'false'],
+    $make = fn() => ['ui_mode' => 'hosted_page', 'mode' => 'payment', 'submit_type' => 'auto', 'billing_address_collection' => 'auto', 'phone_number_collection' => ['enabled' => 'false'], 'automatic_tax' => ['enabled' => 'false'],
+        'allow_promotion_codes' => 'false', 'integration_identifier' => 'hosted_web_0001', 'origin_context' => 'web', 'customer_email' => $b['email'], 'client_reference_id' => booking_ref($b), 'allowed_payment_method_types' => stripe_methods(), 'adaptive_pricing' => ['enabled' => 'false'],
         'line_items' => [['quantity' => 1, 'price_data' => ['currency' => 'eur', 'unit_amount' => $n['cents'], 'product_data' => ['name' => house_name($b['house'], $l) . ', ' . fmt_date($b['start'], true, $l) . ' - ' . fmt_date($b['end'], true, $l)]]]],
         'payment_intent_data' => ['description' => 'Boeking ' . booking_ref($b)], 'success_url' => "$u?betaald=1", 'cancel_url' => "$u?betaald=0"];
     // Twee keer klikken geeft bij Stripe dezelfde betaalpagina, want de sleutel is dan gelijk
