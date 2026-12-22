@@ -991,25 +991,10 @@ J’accepte et je fais un virement
 Payer {amount}
 
 @pay.note
-Vous payez en toute sécurité par Stripe, avec iDEAL | Wero.
-
-@pay.note.bank
-Vous payez en toute sécurité par Stripe, au choix par iDEAL | Wero ou par virement.
-
-@pay.note.only
-Vous payez par virement via Stripe. Les coordonnées bancaires figurent sur la page suivante. Votre réservation est mise à jour automatiquement.
-
-@pay.transfer
-Votre virement n’est pas encore arrivé. Il faut en général un ou deux jours ouvrés. Vous recevrez un e-mail dès sa réception.
-
-@pay.show
-Voir où envoyer le virement
-
-@pay.other
-Payer autrement
+Le paiement en ligne se fait par iDEAL (banques néerlandaises) ou Bancontact (banques belges), en toute sécurité par Stripe. Votre banque est ailleurs ? Merci de payer par virement.
 
 @pay.bank
-Vous pouvez aussi faire un virement : {amount} sur le compte {iban} au nom de {holder}, avec la référence {ref}.
+Virement : {amount} sur le compte {iban} au nom de {holder}. Référence : {ref}.
 
 @pay.got
 Reçu : {amount}
@@ -1076,9 +1061,6 @@ Nous vous remboursons {amount} pour votre réservation ({house}, du {from} au {t
 {reason}
 
 Le montant arrive en général sur votre compte sous cinq à dix jours ouvrés.
-
-@refund.stripe
-Le remboursement passe par Stripe, notre service de paiement. Si Stripe vous demande votre numéro de compte par e-mail, indiquez-le dans les 45 jours.
 
 @refund.lines
 Caution | Électricité en plus ({kwh} kWh) | Bois en plus ({wood} x) | Autre : {why}

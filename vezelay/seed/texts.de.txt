@@ -991,25 +991,10 @@ Zustimmen, ich überweise selbst
 {amount} bezahlen
 
 @pay.note
-Die Zahlung läuft sicher über Stripe, mit iDEAL | Wero.
-
-@pay.note.bank
-Die Zahlung läuft sicher über Stripe. Dort wählt ihr zwischen iDEAL | Wero und Überweisung.
-
-@pay.note.only
-Ihr überweist das Geld über Stripe. Die Bankdaten stehen auf der nächsten Seite. Eure Buchung wird automatisch aktualisiert.
-
-@pay.transfer
-Die Überweisung ist noch nicht eingegangen. Das dauert meist ein bis zwei Werktage. Sobald das Geld da ist, kommt eine E-Mail.
-
-@pay.show
-Bankdaten für die Überweisung ansehen
-
-@pay.other
-Doch anders bezahlen
+Online bezahlen geht mit iDEAL (niederländische Banken) oder Bancontact (belgische Banken), sicher über Stripe. Habt ihr eine andere Bank? Dann überweist den Betrag bitte.
 
 @pay.bank
-Ihr könnt auch selbst überweisen: {amount} an {iban}, Kontoinhaber {holder}. Verwendungszweck: {ref}.
+Überweisung: {amount} an {iban}, Kontoinhaber {holder}. Verwendungszweck: {ref}.
 
 @pay.got
 Erhalten: {amount}
@@ -1076,9 +1061,6 @@ ihr bekommt {amount} für eure Buchung zurück ({house}, {from} bis {to}).
 {reason}
 
 Das Geld ist meist nach fünf bis zehn Werktagen auf dem Konto.
-
-@refund.stripe
-Das Geld kommt über Stripe, unseren Zahlungsdienst. Falls Stripe euch per E-Mail nach eurer Kontonummer fragt, tragt sie bitte innerhalb von 45 Tagen ein.
 
 @refund.lines
 Kaution | Zusätzlicher Strom ({kwh} kWh) | Zusätzliches Holz ({wood} x) | Sonstiges: {why}

@@ -991,25 +991,10 @@ Agree, I will transfer it myself
 Pay {amount}
 
 @pay.note
-You pay securely through Stripe, with iDEAL | Wero.
-
-@pay.note.bank
-You pay securely through Stripe, where you choose between iDEAL | Wero and a bank transfer.
-
-@pay.note.only
-You pay by bank transfer through Stripe. The next page shows where to send the money. Your booking is updated automatically.
-
-@pay.transfer
-Your bank transfer has not arrived yet. This usually takes one or two working days. You will get an email once the money is here.
-
-@pay.show
-See where to send the money
-
-@pay.other
-Pay another way
+Paying online works with iDEAL (Dutch banks) or Bancontact (Belgian banks), securely through Stripe. Do you bank elsewhere? Then please use a bank transfer.
 
 @pay.bank
-You can also transfer it yourself: {amount} to {iban} in the name of {holder}. Add this reference: {ref}.
+Bank transfer: {amount} to {iban} in the name of {holder}. Reference: {ref}.
 
 @pay.got
 Received: {amount}
@@ -1076,9 +1061,6 @@ You are getting {amount} back for your booking of the {house} ({from} to {to}).
 {reason}
 
 It usually arrives in your account within five to ten working days.
-
-@refund.stripe
-The money comes through Stripe, our payment service. If Stripe emails you to ask for your bank account number, please enter it within 45 days.
 
 @refund.lines
 Deposit | Extra electricity ({kwh} kWh) | Extra firewood ({wood} x) | Other: {why}

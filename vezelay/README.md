@@ -16,7 +16,7 @@ Verplaats WordPress naar een map buiten `public_html`, zet deze bestanden in `pu
 
 ## Goed om te weten
 - **Back-up:** alles staat in `data/vezelay.sqlite` en `public/uploads/`. Bewaar daar regelmatig een kopie van.
-- **Betalen:** Koert vult de geheime sleutel van Stripe in bij Beheer > Instellingen > Betalen. De site biedt alleen iDEAL | Wero, Wero en overmaken via Stripe aan, voor zover die in het account aan staan. Creditcard nooit. Zelf overmaken naar zijn rekening kan altijd. De site vraagt elke betaling zelf na bij Stripe. Het seintje op `/stripe` maakt dat alleen sneller en wordt vanzelf aangemeld zodra de site live staat.
+- **Betalen:** Koert vult de geheime sleutel van Stripe in bij Beheer > Instellingen > Betalen. De site biedt alleen iDEAL | Wero en Bancontact aan, voor zover die in het account aan staan. Duurdere betaalwijzen zoals creditcard nooit. Overmaken gaat naar zijn eigen rekening en klikt hij zelf aan. De site vraagt elke betaling zelf na bij Stripe. Het seintje op `/stripe` maakt dat alleen sneller en wordt vanzelf aangemeld zodra de site live staat.
 - **Contract:** de vaste tekst staat bij de teksten onder "Contract". Bij goedkeuren wordt een kopie bij de boeking bewaard, die daarna niet meer verandert.
 - **Niet betaald:** een goedgekeurde boeking vervalt vanzelf na 7 dagen zonder betaling (Instellingen > Betalen). Koert krijgt een dag eerder een mail om op zijn bank te kijken.
 - **Wachtwoord kwijt:** klik op "Wachtwoord vergeten?". Komt er geen mail, maak dan een bestand `data/instelcode.txt` met een eigen lange code en open `/beheer`.

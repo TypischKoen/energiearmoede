@@ -18,7 +18,7 @@ Gas, water, wifi, {kwh_free} kWh stroom per week, één grote mand hout per dag,
 
 Bij je aanvraag zie je het totaal voordat je iets verstuurt. Alleen extra stroom en hout staan er niet in, want die hangen af van je verbruik.
 @boek| Wanneer moet ik betalen?
-Pas als Koert je aanvraag heeft goedgekeurd. Je krijgt dan een contract en betaalt {down_pct}% aan. Dat kan met een overboeking. Creditcards nemen we niet aan. De rest, met de borg, betaal je uiterlijk {rest_weeks} weken voor aankomst. Je krijgt vooraf een herinnering.
+Pas als Koert je aanvraag heeft goedgekeurd. Je krijgt dan een contract en betaalt {down_pct}% aan. Dat kan met een overboeking, iDEAL of Bancontact. Creditcards nemen we niet aan. De rest, met de borg, betaal je uiterlijk {rest_weeks} weken voor aankomst. Je krijgt vooraf een herinnering.
 @boek| Hoe werkt de borg?
 De borg is {borg} en die krijg je terug. In de stookperiode komt er {borg_heating} per week bij, omdat je dan misschien elektrisch bijverwarmt. Extra stroom en hout trekken we ervan af.
 @boek| Kan ik annuleren?
