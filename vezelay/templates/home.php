@@ -16,18 +16,16 @@
   <div><?= rich(t('home.body')) ?><?= rich(t('home.facts')) ?><?php if ($low): ?><p><a href="<?= e(page_url('book')) ?>"><?= e(t('home.from', ['price' => money($low[0])])) ?></a></p><?php endif ?></div>
 </section>
 
-<section class="duo"><?php foreach (HOUSES as $h => $_): $h = (string)$h; $big = photos($h)[0] ?? null; ?>
-
-  <article>
-    <?php if ($big): ?><a class="big-im" href="<?= e(page_url($h)) ?>" tabindex="-1" aria-hidden="true"><?= img($big['file'], '', '(max-width:860px) 100vw, 50vw', false, (int)$big['w'], (int)$big['h']) ?></a><?php endif ?>
-    <div class="txt">
-      <h2><span class="nr"><?= $h ?></span> <?= e(house_name($h)) ?></h2>
-      <p><?= e(t("house.$h.short")) ?></p>
-      <a class="more" href="<?= e(page_url($h)) ?>"><?= e(t('house.more', ['house' => house_name($h)])) ?></a>
-    </div>
-  </article><?php endforeach ?>
-
+<?php foreach (HOUSES as $h => $_): $h = (string)$h; ?>
+<section class="hh h<?= $h ?>">
+  <?php foreach (array_slice(photos($h), 0, 2) as $i => $p): ?><a class="im<?= $i ?>" href="<?= e(page_url($h)) ?>" tabindex="-1" aria-hidden="true"><?= img($p['file'], '', $i ? '(max-width:860px) 60vw, 30vw' : '(max-width:860px) 100vw, 60vw', false, (int)$p['w'], (int)$p['h']) ?></a><?php endforeach ?>
+  <div class="txt">
+    <h2><span class="nr"><?= $h ?></span> <?= e(house_name($h)) ?></h2>
+    <p><?= e(t("house.$h.short")) ?></p>
+    <a class="more" href="<?= e(page_url($h)) ?>"><?= e(t('house.more', ['house' => house_name($h)])) ?></a>
+  </div>
 </section>
+<?php endforeach ?>
 
 <section class="wrap compare"><details id="vergelijk"><summary><h2><?= e(t('cmp.title')) ?></h2></summary>
   <div class="lead2"><p><?= e(t('cmp.intro')) ?></p><?php if ($low): ?><p class="pr"><?= e(t('cmp.both', price_vars() + ['low' => money($low[0]), 'high' => money($low[1])])) ?></p><?php endif ?></div>
@@ -47,13 +45,12 @@ $rv = array_map(fn($r) => $r + ['own' => lang() === 'nl' ? '' : (json_decode($r[
 </div></section>
 <?php endif ?>
 
+<?php require __DIR__ . '/river.php' ?>
+
 <section class="nave">
   <?= nave_pic('(max-width:860px) 100vw, 50vw') ?>
   <div><h2><?= e(t('home.vez.title')) ?></h2><?= rich(t('home.vez.t')) ?><a class="more" href="<?= e(page_url('vezelay')) ?>"><?= e(t('home.vez.cta')) ?></a></div>
 </section>
-
-<section class="wrap near"><h2><?= e(t('tip.title')) ?></h2><div class="tales tips"><?php $few = ['do', 'eat', 'canoe']; require __DIR__ . '/tips.php' ?></div>
-  <p><a class="more" href="<?= e(page_url('area')) ?>"><?= e(t('river.more')) ?></a> <a class="more" href="<?= e(page_url('stories')) ?>"><?= e(t('stories.title')) ?></a></p></section>
 
 <section class="how"><div class="wrap">
   <div><h2><?= e(t('home.how.title')) ?></h2>

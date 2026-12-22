@@ -12,6 +12,7 @@ $tour = ['26' => 'https://momento360.com/e/uc/37b3da78a28d4489b8c12bd9b66f1748',
 <section class="gallery" aria-label="<?= e(t('house.photos', ['house' => $n])) ?>">
   <?php foreach (array_slice($ph, 1) as $p): ?><a href="<?= e(url($p['file'] . '-1800.webp')) ?>" style="--r:<?= round($p['w'] / $p['h'], 3) ?>"><?= img($p['file'], $p['alt'], '(max-width:700px) 100vw, 50vw', false, (int)$p['w'], (int)$p['h']) ?><span aria-hidden="true"><?= e($p['alt']) ?></span></a><?php endforeach ?>
 </section>
+<?php if (count($ph) > 6): ?><p class="wrap allpics" hidden><button class="recalc" type="button"><?= e(t('house.all', ['n' => count($ph) - 1])) ?></button></p><?php endif ?>
 <section class="wrap rooms"><h2><?= e(t('house.rooms')) ?></h2><div><?= rich(t("house.$h.rooms")) ?></div></section>
 <div class="wrap two know">
   <section><h2><?= e(t('house.know')) ?></h2><?= rich(t("house.$h.know")) ?></section>

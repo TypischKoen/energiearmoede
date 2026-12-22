@@ -42,6 +42,8 @@ if (links.length && window.HTMLDialogElement) {
   const [prev, next, close] = d.querySelectorAll('button'); let i = 0;
   const show = n => { i = (n + links.length) % links.length; const im = links[i].querySelector('img'); d.querySelector('img').src = links[i].href; d.querySelector('img').alt = im.alt; d.querySelector('span').textContent = im.alt; };
   links.forEach((a, n) => a.addEventListener('click', e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); show(n); d.showModal(); }));
+  const all = document.querySelector('.allpics'); // eerst vijf, de rest als je erom vraagt
+  if (all) { const g = links[0].parentElement; g.classList.add('few'); all.hidden = false; all.firstElementChild.addEventListener('click', () => { g.classList.remove('few'); all.remove(); links[5].focus(); }); }
   prev.onclick = () => show(i - 1); next.onclick = () => show(i + 1); close.onclick = () => d.close();
   d.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1); });
 }
@@ -66,23 +68,31 @@ for (const s of document.querySelectorAll('.sun')) s.addEventListener('pointeren
   if (s.children.length < 2) s.append(Object.assign(new Image(1200, 1472), { src: s.dataset.light, alt: '' }));
 }, { once: true });
 
-// Bootje dat met je mee de rivier afzakt
-const boat = document.querySelector('.boat'), cells = [...document.querySelectorAll('.river li svg')];
-if (boat && cells.length) {
-  const sec = boat.closest('.river'), bez = (a, b, c, d, t) => (1 - t) ** 3 * a + 3 * (1 - t) ** 2 * t * b + 3 * (1 - t) * t * t * c + t ** 3 * d;
-  const at = q => { // plek op de getekende rivier, q loopt van 0 tot 7
-    const i = Math.min(cells.length - 1, Math.floor(q)), u = q - i, h = u < .5 ? 0 : 1, t = u * 2 - h;
-    const x = bez(0, 18, 32, 50, t) / 100 + h / 2, y = bez(30, h ? 56 : 4, h ? 56 : 4, 30, t) / 60, s = cells[i], r = s.getBoundingClientRect(), o = sec.getBoundingClientRect();
-    return getComputedStyle(s).transform === 'none' ? [r.left - o.left + x * r.width, r.top - o.top + y * r.height] : [r.left - o.left + (1 - y) * r.width, r.top - o.top + x * r.height];
+// Kano die met je mee de rivier afzakt. Wijs een plek aan en hij peddelt erheen
+const boat = document.querySelector('.boat');
+if (boat) {
+  const course = boat.parentElement, flows = [...course.querySelectorAll('.flow')], stops = [...course.querySelectorAll('li')], calm = matchMedia('(prefers-reduced-motion:reduce)');
+  let svg, path, len, down, marks, now = 0, aim = null, busy = false;
+  const setup = () => {
+    svg = flows.find(f => f.getBoundingClientRect().width > 0); path = svg.firstElementChild; len = path.getTotalLength(); down = svg.classList.contains('down');
+    const n = 280, line = Array.from({ length: n + 1 }, (_, i) => { const p = path.getPointAtLength(len * i / n); return down ? p.y : p.x; });
+    marks = stops.map((s, i) => Math.max(0, line.findIndex(v => v >= 100 + 200 * i - (s.matches('.here') ? 72 : 0))) / n); // bij de huizen legt hij naast het bordje aan
   };
-  let busy = false;
-  const move = () => {
-    busy = false; const o = cells[0].closest('ol').getBoundingClientRect(), H = innerHeight;
-    const p = Math.max(.01, Math.min(.985, (H * .85 - o.top) / (H * .6 + o.height))), q = p * cells.length, [x, y] = at(q), [a, b] = at(Math.min(cells.length - .01, q + .06));
-    boat.style.transform = `translate(${x}px,${y}px) rotate(${Math.atan2(b - y, a - x)}rad)`;
+  const put = () => {
+    const v = svg.viewBox.baseVal, r = svg.getBoundingClientRect(), o = course.getBoundingClientRect();
+    const [a, b] = [now, Math.min(1, now + .006)].map(q => { const p = path.getPointAtLength(q * len); return [r.left - o.left + p.x / v.width * r.width, r.top - o.top + p.y / v.height * r.height]; });
+    boat.style.transform = `translate(${a[0]}px,${a[1]}px) rotate(${Math.atan2(b[1] - a[1], b[0] - a[0])}rad)`;
   };
-  boat.hidden = false; move();
-  addEventListener('scroll', () => { if (!busy) { busy = true; requestAnimationFrame(move); } }, { passive: true }); addEventListener('resize', move);
+  const goal = () => {
+    if (aim !== null) return marks[aim];
+    const o = course.getBoundingClientRect(), H = innerHeight, p = down ? (H * .55 - o.top) / o.height : (H - o.top - o.height * .35) / (H * .85);
+    return Math.max(.035, Math.min(.965, p));
+  };
+  const step = () => { const d = goal() - now; busy = Math.abs(d) > .0006 && !calm.matches; now += busy ? d * .055 : d; boat.classList.toggle('go', busy && d > .004); put(); if (busy) requestAnimationFrame(step); };
+  const wake = () => { if (!busy) { busy = true; requestAnimationFrame(step); } };
+  boat.hidden = false; setup(); now = goal(); put();
+  stops.forEach((s, i) => { const a = s.querySelector('a'); for (const [e, on] of [['pointerenter', 1], ['pointerleave', 0]]) s.addEventListener(e, v => { if (v.pointerType === 'mouse') { aim = on ? i : null; wake(); } }); a.addEventListener('focus', () => { aim = i; wake(); }); a.addEventListener('blur', () => { aim = null; wake(); }); });
+  addEventListener('scroll', wake, { passive: true }); addEventListener('resize', () => { setup(); wake(); });
 }
 
 // De schatkaart: op de x klikken, of het goede woord typen

@@ -59,8 +59,6 @@ Koert antwortet | Er vermietet selbst und schaut, ob es passt.
 Rechenbeispiel
 @home.example.t
 Zwei Erwachsene, {week}
-@home.faq
-Was Gäste am häufigsten fragen
 @home.faq.all
 Alle Fragen und Antworten
 @season.title
@@ -151,6 +149,8 @@ Grundriss
 Selbst umschauen in 360 Grad
 @house.360note
 Öffnet auf momento360.com
+@house.all
+Alle {n} Fotos ansehen
 @house.photos
 Fotos: {house}
 @house.other
@@ -594,6 +594,8 @@ L7 | Die heilige Eugenia | 7. Pfeiler links, zum Seitenschiff hin | Sie lebte al
 L8 | Adam und Eva | 8. Pfeiler links, zum Seitenschiff hin | Die Schlange gibt Eva keinen Apfel, sondern eine Weintraube. Wir sind schließlich in Burgund.
  | Die vier Flüsse des Paradieses | Rechtes Seitenschiff, an der Wand | Vier nackte Figuren gießen Wasser aus. An welcher Halbsäule genau, konnten wir nicht herausfinden.
  | Ein Engel befreit Petrus | Links in der Kirche | Der Engel zieht Petrus an der Hand an den schlafenden Wachen vorbei. Die Quellen sind sich über die Stelle nicht einig. Findet ihr ihn, schreibt Koert.
+@vez.stones.open
+Was die Figuren zeigen
 @vez.stones.src
 Die Stellen stammen aus [dem Katalog der Universität Pittsburgh](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). In Reiseführern stehen manchmal andere Nummern, von 1 bis etwa 100. Sie kommen aus einem Buch des Kunsthistorikers Francis Salet von 1948. In der Kirche helfen sie euch nicht.
 @vez.practical
@@ -616,9 +618,6 @@ Kanufahren
 @area.canoe.t
 Zu jedem Haus gehören zwei Kanus. Ihr paddelt direkt hinter dem Haus los, flussaufwärts etwa bis zur Brücke, flussabwärts ein gutes Stück weiter. Bis Asquins, rund drei Kilometer, ist das Wasser ruhig, bis auf eine kleine Stromschnelle.
 
-Für eine lange Tour startet ihr am Staudamm von Malassis und paddelt nach Hause, oder ihr fahrt vom Haus weiter bis Sermizelles. Die Kanus bringt oder holt ihr dann mit dem Auto. Keine Lust auf Schleppen? Im Dorf gibt es zwei Verleiher, die euch hinbringen oder abholen.
-
-Schaut zuerst auf [den Wasserstand bei Foissy](https://www.vigicrues.gouv.fr/). Unter 33 cm setzt ihr auf. Nach viel Regen ist die Strömung stark.
 @area.swim
 Schwimmen
 @area.swim.t
@@ -637,9 +636,6 @@ Essen und Trinken
 @area.eat.t
 Ihr seid mitten im Frankreich des guten Essens. Probiert Jambon persillé, Oeufs en meurette, Boeuf bourguignon oder Coq au Vin. Die Fischtheke der großen Supermärkte in Avallon ist überraschend gut.
 
-Die Weinberge ziehen sich den Hügel hinauf. Fragt auch nach Crémant de Bourgogne, Champagner zum Freundschaftspreis. Im [Dorf](page:village) gibt es ein Café, eine kleine Brauerei, eine Pizzeria und seit Juli 2026 auch wieder einen Bäcker.
-
-Samstagvormittag ist großer Markt in Avallon. Auch schön: sonntagvormittags nach Ouroux-en-Morvan, für Produkte aus der Region.
 @area.trips
 Ausflüge
 @area.trips.t

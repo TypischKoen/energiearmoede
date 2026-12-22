@@ -59,8 +59,6 @@ Versez {down_pct} % d’acompte | La réservation est alors confirmée. Vous ré
 Exemple de prix
 @home.example.t
 Deux adultes, {week}
-@home.faq
-Ce que les hôtes demandent le plus
 @home.faq.all
 Toutes les questions et réponses
 @season.title
@@ -151,6 +149,8 @@ Plan
 Faites le tour en 360 degrés
 @house.360note
 S’ouvre sur momento360.com
+@house.all
+Voir les {n} photos
 @house.photos
 Photos : {house}
 @house.other
@@ -594,6 +594,8 @@ L7 | Sainte Eugénie | 7e pilier à gauche, côté bas-côté | Elle vivait comm
 L8 | Adam et Ève | 8e pilier à gauche, côté bas-côté | Le serpent ne donne pas une pomme à Ève, mais une grappe de raisin. On est en Bourgogne, après tout.
  | Les quatre fleuves du Paradis | Bas-côté droit, contre le mur | Quatre personnages nus versent de l’eau. Nous n’avons pas pu trouver à quelle demi-colonne exactement.
  | Un ange libère Pierre | À gauche dans l’église | L’ange tire Pierre par la main devant les gardes endormis. Les sources se contredisent sur l’endroit. Si vous le trouvez, écrivez à Koert.
+@vez.stones.open
+Ce que montrent les sculptures
 @vez.stones.src
 Les emplacements viennent du [catalogue de l’université de Pittsburgh](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). Les guides donnent parfois d’autres numéros, de 1 à 100 environ. Ils viennent d’un livre de l’historien de l’art Francis Salet, paru en 1948. Dans l’église, ils ne servent à rien.
 @vez.practical
@@ -616,9 +618,6 @@ Canoë
 @area.canoe.t
 Chaque maison a deux canoës. Vous partez de derrière la maison, vers l’amont à peu près jusqu’au pont, vers l’aval bien plus loin. Jusqu’à Asquins, environ trois kilomètres, l’eau est calme, à part un petit rapide.
 
-Pour une longue sortie, partez du barrage de Malassis et rentrez à la maison, ou continuez depuis la maison jusqu’à Sermizelles. Il faut alors déposer ou reprendre les canoës en voiture. Pas envie de porter ? Deux loueurs du village vous déposent ou viennent vous chercher.
-
-Regardez d’abord [le niveau de l’eau à Foissy](https://www.vigicrues.gouv.fr/). Sous 33 cm, on touche le fond. Après de fortes pluies, le courant est rapide.
 @area.swim
 Nager
 @area.swim.t
@@ -637,9 +636,6 @@ Manger et boire
 @area.eat.t
 Vous êtes au cœur de la France qui mange bien. Goûtez le jambon persillé, les œufs en meurette, le bœuf bourguignon ou le coq au vin. Le rayon poisson des grands supermarchés d’Avallon est étonnamment bon.
 
-Les vignes montent le long de la colline. Demandez aussi un crémant de Bourgogne, du champagne à prix d’ami. [Le village](page:village) a un café, une brasserie artisanale, une pizzeria et, depuis juillet 2026, de nouveau une boulangerie.
-
-Le samedi matin, c’est grand marché à Avallon. À voir aussi : Ouroux-en-Morvan le dimanche matin, pour les produits du coin.
 @area.trips
 Excursions
 @area.trips.t

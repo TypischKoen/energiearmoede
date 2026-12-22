@@ -10,7 +10,7 @@
     <?php for ($i = 9; $i >= 1; $i--): ?><div class="bay"><?php foreach (['L', 'R'] as $s): $n = $at[$s][$i] ?? []; ?><span class="who<?= $s ?>"><?= implode('<br>', array_map('e', $n)) ?></span><i class="pier<?= $s ?><?= $n ? ' on' : '' ?>"><?= $i ?></i><?php endforeach; if ($i === 5): ?><em><?= e(t('vez.plan.nave')) ?></em><?php endif ?></div>
     <?php endfor ?><div class="door"><?= e(t('vez.plan.door')) ?></div>
   </div>
-  <ul class="caps"><?php foreach ($caps as [$c, $n, $where, $x]): ?><li><h3><?= e($n) ?></h3><p class="where"><?= e($where) ?></p><p><?= e($x) ?></p></li><?php endforeach ?></ul>
+  <details class="fold"><summary><?= e(t('vez.stones.open')) ?></summary><ul class="caps"><?php foreach ($caps as [$c, $n, $where, $x]): ?><li><h3><?= e($n) ?></h3><p class="where"><?= e($where) ?></p><p><?= e($x) ?></p></li><?php endforeach ?></ul></details>
   <div class="srcs"><?= rich(t('vez.stones.src')) ?></div>
 </div></section>
 <section class="wrap split"><div class="prose"><h2><?= e(t('vez.mary')) ?></h2><?= rich(t('vez.mary.t')) ?></div><?= pic('luchtfoto', t('nav.vezelay'), '(max-width:860px) 100vw, 45vw') ?></section>

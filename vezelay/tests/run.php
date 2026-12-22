@@ -171,8 +171,8 @@ ok('oude adressen wijzen naar bestaande pagina\'s', [$gone, old_page('e/vezelay'
 // Voorpagina in vier talen
 $bad4 = []; foreach (array_keys(LANGS) as $l) { lang($l); $h = (function () { $page = 'home'; ob_start(); require ROOT . '/templates/home.php'; return ob_get_clean(); })();
     $x = new DOMDocument(); @$x->loadHTML('<?xml encoding="utf-8">' . $h); $xp = new DOMXPath($x); $c = fn($q) => $xp->query($q)->length;
-    $got = [$c('//*[@id="vergelijk"]//tbody/tr'), $c('//*[@id="vergelijk"]//tbody/tr/td'), $c('//section[@class="duo"]/article'), $c('//section[@class="duo"]//img'), $c('//div[contains(@class,"tips")]/a'), $c('//section')];
-    if ($got !== [9, 18, 2, 2, 3, 9]) $bad4[] = "$l " . json_encode($got);
+    $got = [$c('//*[@id="vergelijk"]//tbody/tr'), $c('//*[@id="vergelijk"]//tbody/tr/td'), $c('//section[contains(@class,"hh")]'), $c('//section[contains(@class,"hh")]//img'), $c('//section[contains(@class,"river")]//li//a'), $c('//section')];
+    if ($got !== [9, 18, 2, 4, 7, 10]) $bad4[] = "$l " . json_encode($got);
     if (preg_match('/\{\w+\}|>(cmp|home|house|season|river|tip|stories|reviews|hero|koert)\.[\w.]+</', $h, $m)) $bad4[] = "$l $m[0]"; if (!str_contains($h, e(t('cmp.toilet.28')))) $bad4[] = "$l toilet"; }
 lang('nl'); ok('voorpagina compleet in vier talen', $bad4, []);
 // Reviews: vertaald als het kan, anders het Nederlands met de juiste taalcode

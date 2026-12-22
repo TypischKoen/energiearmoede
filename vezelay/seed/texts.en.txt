@@ -59,8 +59,6 @@ Pay {down_pct}% down | Your booking is then final. You pay the rest {rest_weeks}
 Example
 @home.example.t
 Two adults, {week}
-@home.faq
-What guests ask most
 @home.faq.all
 All questions and answers
 @season.title
@@ -151,6 +149,8 @@ Floor plan
 Look around in 360 degrees
 @house.360note
 Opens on momento360.com
+@house.all
+See all {n} photos
 @house.photos
 Photos of the {house}
 @house.other
@@ -594,6 +594,8 @@ L7 | Saint Eugenia | 7th pier on the left, aisle side | She lived as a monk in a
 L8 | Adam and Eve | 8th pier on the left, aisle side | The serpent gives Eve not an apple but a bunch of grapes. This is Burgundy, after all.
  | The four rivers of Paradise | Right-hand aisle, against the wall | Four naked figures pour out water. We could not find out which half-column exactly.
  | An angel frees Peter | On the left of the church | The angel pulls Peter by the hand past the sleeping guards. The sources disagree on the spot. If you find him, email Koert.
+@vez.stones.open
+What the carvings show
 @vez.stones.src
 The locations come from [the University of Pittsburgh's catalogue of the carvings](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). Guidebooks sometimes use other numbers, from 1 to about 100. Those come from a 1948 book by the art historian Francis Salet. Inside the church they are no help.
 @vez.practical
@@ -616,9 +618,6 @@ Canoeing
 @area.canoe.t
 Each house comes with two canoes. You paddle off from behind the house, upstream to about the bridge, downstream a good deal further. To Asquins, some three kilometres, the water is calm, apart from one small rapid.
 
-For a long trip, start at the Malassis dam and paddle home, or carry on from the house to Sermizelles. You drop off or pick up the canoes by car. Don't fancy the hauling? Two rental companies in the village will drive you there or collect you.
-
-Check [the water level at Foissy](https://www.vigicrues.gouv.fr/) first. Below 33 cm you scrape the bottom. After heavy rain the current is strong.
 @area.swim
 Swimming
 @area.swim.t
@@ -637,9 +636,6 @@ Food and drink
 @area.eat.t
 You are in the heart of good-food France. Try jambon persillé, oeufs en meurette, boeuf bourguignon or coq au vin. The fish counter in the big supermarkets in Avallon is surprisingly good.
 
-The vineyards run up the hill. Ask for crémant de Bourgogne too, champagne at a friendly price. [The village](page:village) has a café, a craft brewery, a pizza place and, since July 2026, a bakery again.
-
-Avallon has its big market on Saturday morning. Also fun: Ouroux-en-Morvan on Sunday morning, for local produce.
 @area.trips
 Day trips
 @area.trips.t

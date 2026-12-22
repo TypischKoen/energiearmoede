@@ -59,8 +59,6 @@ Betaal {down_pct}% aan | Daarna staat je boeking vast. De rest betaal je {rest_w
 Rekenvoorbeeld
 @home.example.t
 Twee volwassenen, {week}
-@home.faq
-Wat gasten het vaakst willen weten
 @home.faq.all
 Alle vragen en antwoorden
 @season.title
@@ -151,6 +149,8 @@ Plattegrond
 Kijk zelf rond in 360 graden
 @house.360note
 Opent op momento360.com
+@house.all
+Bekijk alle {n} foto’s
 @house.photos
 Foto's van het {house}
 @house.other
@@ -594,6 +594,8 @@ L7 | De heilige Eugenia | 7e pijler links, kant van de zijbeuk | Ze leefde als m
 L8 | Adam en Eva | 8e pijler links, kant van de zijbeuk | De slang geeft Eva geen appel, maar een tros druiven. Je bent tenslotte in Bourgondië.
  | De vier rivieren van het Paradijs | Rechterzijbeuk, tegen de muur | Vier naakte figuren gieten water uit. Bij welke halve zuil precies, hebben we niet kunnen vinden.
  | Een engel bevrijdt Petrus | Links in de kerk | De engel trekt Petrus aan zijn hand langs de slapende wachters. De bronnen spreken elkaar tegen over de plek. Zie jij hem hangen, mail Koert dan.
+@vez.stones.open
+Wat er op de beelden te zien is
 @vez.stones.src
 De plekken komen uit [de beeldencatalogus van de universiteit van Pittsburgh](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). In reisgidsen kom je soms andere nummers tegen, van 1 tot ongeveer 100. Die komen uit een boek van kunsthistoricus Francis Salet uit 1948. In de kerk heb je daar niets aan.
 @vez.practical
@@ -616,9 +618,6 @@ Kanoën
 @area.canoe.t
 Bij elk huis horen twee kano's. Je peddelt zo achter het huis weg, stroomopwaarts tot ongeveer de brug, stroomafwaarts een eind verder. Naar Asquins, zo'n drie kilometer, is het water rustig, op één kleine stroomversnelling na.
 
-Voor een lange tocht begin je bij de stuwdam van Malassis en vaar je terug naar huis, of je gaat vanaf het huis door naar Sermizelles. Je brengt of haalt de kano's dan met de auto. Geen zin in gesjouw? In het dorp zitten twee verhuurders die je wegbrengen of ophalen.
-
-Kijk eerst naar [de waterstand bij Foissy](https://www.vigicrues.gouv.fr/). Onder de 33 cm raak je de bodem. Na veel regen stroomt het juist hard.
 @area.swim
 Zwemmen
 @area.swim.t
@@ -637,9 +636,6 @@ Eten en drinken
 @area.eat.t
 Je zit in het hart van Frankrijk-lekker-eten-land. Probeer jambon persillé, oeufs en meurette, boeuf bourguignon of coq au vin. De visafdeling van de grote supermarkten in Avallon is verrassend goed.
 
-De wijngaarden liggen tegen de heuvel aan. Vraag ook om crémant de Bourgogne, champagne voor een vriendenprijs. In [het dorp](page:village) vind je een café, een ambachtelijke brouwerij, een pizzaboer en sinds juli 2026 ook weer een bakker.
-
-Op zaterdagochtend is de grote markt in Avallon. Ook leuk: zondagochtend naar Ouroux-en-Morvan voor streekproducten.
 @area.trips
 Dagje weg
 @area.trips.t
