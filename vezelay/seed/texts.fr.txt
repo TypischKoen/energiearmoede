@@ -107,6 +107,7 @@ Hors saison, on s’installe près du poêle, on écoute un vinyle du meuble et 
 - Wifi par fibre, télé avec Netflix et YouTube (votre propre compte)
 - Deux canoës sit-on-top stables, un gilet et un bidon étanche
 - Vélos, pétanque et jeux
+- Lit parapluie et chaise haute
 @house.26.know
 - Les toilettes sont en bas. Depuis la mezzanine, en pleine nuit, c’est presque une randonnée.
 - Une petite voiture tient dans le jardin de devant, le passage fait un peu plus de 2,40 mètres. Avec une grande voiture, garez-vous près du petit pont, presque en face de la maison, ou à la mairie. Il y a aussi une borne de recharge.
@@ -174,15 +175,18 @@ Au premier étage de la grange, avec de vieilles poutres et une fenêtre sur la 
 Un lit double (190 x 140 cm) au-dessus du grand salon. Le plus bel endroit pour se réveiller.
 
 ## Le petit salon
-Des centaines de vinyles : le classique en bas, la pop et le jazz au-dessus. Des livres, des jeux et une télé avec Netflix et YouTube, avec votre propre compte.
+Des centaines de vinyles : le classique en bas, la pop et le jazz au-dessus. Des livres, des jeux et une télé avec Netflix et YouTube, avec votre propre compte. Il y a aussi un lit simple.
 
-## Les chambres
-Un lit double (160 cm de large) et trois lits simples.
+## La chambre
+Deux lits simples dans un même cadre, 160 cm de large en tout. Des lithographies de Chagall sont accrochées au mur.
+
+## Le palier
+Deux lits simples, au-dessus de la cuisine de campagne.
 
 ## La cave
 Canoës, vélos, meubles de jardin, pétanque, lave-linge et planche à repasser.
 @house.26.beds
-Un lit double (190 x 140 cm) sur la mezzanine, un autre lit double (160 cm de large) et trois lits simples
+Un lit double (190 x 140 cm) sur la mezzanine, deux lits simples dans un même cadre (160 cm de large en tout) et trois lits simples séparés
 @house.28.rooms
 ## La cuisine
 Longue table, poêle à bois, four, lave-vaisselle et machine à café à grains. Les portes ouvrent sur la cour.
@@ -229,7 +233,7 @@ De la place dans la cour
 @cmp.sleep
 Dormir
 @cmp.sleep.26
-Des chambres et une mezzanine ouverte
+Une chambre, une mezzanine ouverte, le palier et le petit salon
 @cmp.sleep.28
 Quatre chambres séparées
 @cmp.fun
@@ -637,7 +641,7 @@ Aller-retour à Tharoiseau | 10 km | Des carpes, des Celtes et un château sur l
 @area.kids
 Avec des enfants
 @area.kids.t
-La rivière bat tous les parcs d’attractions. Il y a des balançoires, des jeux, un ballon, une pétanque et des raquettes de badminton. La Maison du Pêcheur a aussi un lit parapluie, une chaise haute, une baignoire bébé et des jouets d’extérieur.
+La rivière bat tous les parcs d’attractions. Il y a des balançoires, des jeux, un ballon, une pétanque et des raquettes de badminton. Les deux maisons ont un lit parapluie et une chaise haute. La Maison du Pêcheur a aussi une baignoire bébé et des jouets d’extérieur.
 
 Ne laissez jamais de jeunes enfants seuls près de l’eau.
 @area.nature

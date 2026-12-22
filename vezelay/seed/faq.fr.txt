@@ -54,14 +54,14 @@ Oui, chaque maison a un lave-linge, une planche à repasser et de quoi faire sé
 @huis| Les maisons conviennent-elles aux personnes à mobilité réduite ?
 Non, malheureusement. Il y a des escaliers dans les deux maisons et autour. À la Maison de la Rivière, les toilettes sont en bas. À la Maison du Pêcheur, le plus simple depuis la cuisine est de passer par dehors sur quelques mètres.
 @bed| Quels lits y a-t-il ?
-- Maison de la Rivière : un lit double (190 x 140 cm) sur la mezzanine, un autre lit double (160 cm de large) et trois lits simples
+- Maison de la Rivière : un lit double (190 x 140 cm) sur la mezzanine, deux lits simples dans un même cadre (160 cm de large en tout) dans la chambre, deux lits simples sur le palier et un lit simple dans le petit salon
 - Maison du Pêcheur : un lit double (200 x 160 cm) et cinq lits simples, répartis dans quatre chambres
 @bed| Faut-il apporter des draps et des serviettes ?
 Oui, ou vous les louez avec votre demande. Les draps coûtent {sheets_single} par lit simple et {sheets_double} par lit double. Les serviettes sont à {towels} par personne, les torchons à {kitchen} le lot. Les couettes et les oreillers sont sur place.
 @bed| Que faut-il apporter d’autre ?
 Des chaussures d’eau, de bonnes chaussures de marche et une lampe de poche. La liste complète est sous [Pratique](page:practical#pack).
 @gezin| Est-ce bien avec des enfants ?
-Oui. Ils construisent des barrages dans la rivière, et il y a des balançoires, des jeux et un ballon. À la Maison du Pêcheur, vous trouvez aussi un lit pliant, une chaise haute, une petite baignoire et une table de ping-pong.
+Oui. Ils construisent des barrages dans la rivière, et il y a des balançoires, des jeux et un ballon. Les deux maisons ont un lit parapluie et une chaise haute. À la Maison du Pêcheur, vous trouvez aussi une petite baignoire et une table de ping-pong.
 @gezin| La rivière est-elle sûre pour les petits ?
 Pas s’ils sont seuls. Les deux maisons sont juste au bord de l’eau et le courant est fort après la pluie. Restez toujours avec eux.
 @gezin| Mon chien peut-il venir ?

@@ -54,14 +54,14 @@ Ja, jedes Haus hat eine Waschmaschine, ein Bügelbrett und einen Platz zum Trock
 @huis| Sind die Häuser für Menschen mit eingeschränkter Mobilität geeignet?
 Nein, leider nicht. In und um beide Häuser gibt es Treppen. Im Flusshaus ist die Toilette unten. Im Fischerhaus geht ihr von der Küche am einfachsten ein paar Meter außen herum.
 @bed| Welche Betten gibt es?
-- Flusshaus: ein Doppelbett (190 x 140 cm) auf dem Schlafboden, ein weiteres Doppelbett (160 cm breit) und drei Einzelbetten
+- Flusshaus: ein Doppelbett (190 x 140 cm) auf dem Schlafboden, zwei Einzelbetten in einem Rahmen (zusammen 160 cm breit) im Schlafzimmer, zwei Einzelbetten im Treppenflur und ein Einzelbett im kleinen Wohnzimmer
 - Fischerhaus: ein Doppelbett (200 x 160 cm) und fünf Einzelbetten, verteilt auf vier Zimmer
 @bed| Muss ich Bettwäsche und Handtücher mitbringen?
 Ja, oder ihr mietet sie mit der Anfrage. Bettwäsche kostet {sheets_single} pro Einzelbett und {sheets_double} pro Doppelbett. Handtücher kosten {towels} pro Person, Küchentücher {kitchen} pro Paket. Decken und Kissen sind da.
 @bed| Was nehme ich sonst noch mit?
 Wasserschuhe, feste Wanderschuhe und eine Taschenlampe. Die ganze Liste steht unter [Praktisches](page:practical#pack).
 @gezin| Ist es mit Kindern schön?
-Ja. Sie bauen Dämme im Fluss und es gibt Schaukeln, Spiele und einen Fußball. Im Fischerhaus findet ihr auch ein Reisebett, einen Hochstuhl, eine Babywanne und eine Tischtennisplatte.
+Ja. Sie bauen Dämme im Fluss und es gibt Schaukeln, Spiele und einen Fußball. Beide Häuser haben ein Reisebett und einen Hochstuhl. Im Fischerhaus findet ihr auch eine Babywanne und eine Tischtennisplatte.
 @gezin| Ist der Fluss für kleine Kinder sicher?
 Nicht, wenn sie allein sind. Beide Häuser liegen direkt am Wasser und nach Regen ist die Strömung stark. Bleibt also immer dabei.
 @gezin| Darf mein Hund mit?

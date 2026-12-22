@@ -54,14 +54,14 @@ Ja, elk huis heeft een wasmachine, een strijkplank en een plek om de was te drog
 @huis| Zijn de huizen geschikt voor iemand die slecht loopt?
 Nee, helaas niet. Er zijn trappen in en rond beide huizen. In het Rivierhuis is het toilet beneden. In het Vissershuis loop je er vanuit de keuken het makkelijkst een paar meter buitenom naartoe.
 @bed| Hoe zijn de bedden verdeeld?
-- Rivierhuis: een tweepersoonsbed (190 x 140 cm) op de slaapzolder, nog een tweepersoonsbed (160 cm breed) en drie eenpersoonsbedden
+- Rivierhuis: een tweepersoonsbed (190 x 140 cm) op de slaapzolder, twee eenpersoonsbedden in één frame (samen 160 cm breed) in de slaapkamer, twee eenpersoonsbedden op de overloop en een eenpersoonsbed in de kleine huiskamer
 - Vissershuis: een tweepersoonsbed (200 x 160 cm) en vijf eenpersoonsbedden, verdeeld over vier kamers
 @bed| Moet ik lakens en handdoeken meenemen?
 Ja, of je huurt ze bij je aanvraag. Lakens kosten {sheets_single} per eenpersoonsbed en {sheets_double} per tweepersoonsbed. Handdoeken zijn {towels} per persoon, keukendoeken {kitchen} per pakket. Dekbedden en kussens liggen er al.
 @bed| Wat neem ik verder mee?
 Waterschoenen, stevige wandelschoenen en een zaklamp. De hele lijst staat bij [Praktisch](page:practical#pack).
 @gezin| Is het leuk met kinderen?
-Ja. Ze bouwen dammen in de rivier en er zijn schommels, spelletjes en een voetbal. In het Vissershuis vind je ook een campingbedje, een kinderstoel, een badje en een pingpongtafel.
+Ja. Ze bouwen dammen in de rivier en er zijn schommels, spelletjes en een voetbal. Beide huizen hebben een campingbedje en een kinderstoel. In het Vissershuis vind je ook een badje en een pingpongtafel.
 @gezin| Is de rivier veilig voor kleine kinderen?
 Niet als ze alleen zijn. Beide huizen liggen direct aan het water en na regen stroomt het hard. Blijf er dus altijd bij.
 @gezin| Mag mijn hond mee?

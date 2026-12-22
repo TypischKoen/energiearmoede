@@ -107,6 +107,7 @@ Out of season you settle by the wood stove, put on an LP from the cabinet and ta
 - Fibre wifi, TV with Netflix and YouTube (your own account)
 - Two stable sit-on-top canoes, a life vest and a waterproof barrel
 - Bikes, boules and games
+- Travel cot and high chair
 @house.26.know
 - The toilet is downstairs. From the sleeping loft, that is almost a hike in the middle of the night.
 - A small car fits in the front garden, the entrance is just over 2.40 metres wide. With a big car, park by the little bridge diagonally opposite the house, or at the town hall, where there is also a charging point.
@@ -174,15 +175,18 @@ On the first floor of the barn, with old beams and a window on the river. There 
 A double bed (190 x 140 cm) on the open loft above the large living room. The best place in the house to wake up.
 
 ## The small living room
-Hundreds of LPs: classical at the bottom, pop and jazz above. Also books, games and a TV with Netflix and YouTube, using your own account.
+Hundreds of LPs: classical at the bottom, pop and jazz above. Also books, games and a TV with Netflix and YouTube, using your own account. There is a single bed here too.
 
-## The bedrooms
-A double bed (160 cm wide) and three single beds.
+## The bedroom
+Two single beds in one frame, 160 cm wide together. Chagall lithographs hang on the wall.
+
+## The landing
+Two single beds, above the country kitchen.
 
 ## The cellar
 Canoes, bikes, garden furniture, boules, the washing machine and an ironing board.
 @house.26.beds
-A double bed (190 x 140 cm) in the loft, another double bed (160 cm wide) and three single beds
+A double bed (190 x 140 cm) in the loft, two single beds in one frame (160 cm wide together) and three separate single beds
 @house.28.rooms
 ## The kitchen
 A long table, wood stove, oven, dishwasher and a bean-to-cup coffee machine. The doors open onto the courtyard.
@@ -229,7 +233,7 @@ Room in the courtyard
 @cmp.sleep
 Sleeping
 @cmp.sleep.26
-Bedrooms and an open sleeping loft
+One bedroom, an open sleeping loft, the landing and the small living room
 @cmp.sleep.28
 Four separate bedrooms
 @cmp.fun
@@ -637,7 +641,7 @@ To Tharoiseau and back | 10 km | Carp, Celts and a castle on the hill. | https:/
 @area.kids
 With children
 @area.kids.t
-The river beats any theme park. There are swings, games, a football, boules and badminton rackets. The Fisherhouse also has a travel cot, a high chair, a baby bath and outdoor toys.
+The river beats any theme park. There are swings, games, a football, boules and badminton rackets. Both houses have a travel cot and a high chair. The Fisherhouse also has a baby bath and outdoor toys.
 
 Never leave young children alone near the water.
 @area.nature

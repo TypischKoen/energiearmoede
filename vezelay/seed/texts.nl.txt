@@ -107,6 +107,7 @@ Buiten het seizoen kruip je bij de houtkachel, luister je naar lp's uit de kast 
 - Glasvezel met wifi, tv met (je eigen) Netflix en YouTube
 - Twee stabiele sit on top kano's, zwemvest en een waterdichte ton
 - Fietsen, jeu de boules en spelletjes
+- Campingbedje en kinderstoel
 @house.26.know
 - Het toilet is beneden. Vanaf de slaapzolder is dat midden in de nacht bijna een wandeling.
 - Een kleine auto past in de voortuin, de doorgang is ruim 2,40 meter. Met een grote auto sta je beter bij het bruggetje schuin tegenover het huis, of bij het gemeentehuis. Daar is ook een laadpaal.
@@ -174,15 +175,18 @@ Op de eerste verdieping van de schuur, met oude balken en een raam op de rivier.
 Een tweepersoonsbed (190 x 140 cm) op de vide boven de grote huiskamer. De mooiste plek om wakker te worden.
 
 ## De kleine huiskamer
-Honderden lp's: klassiek onderop, pop en jazz erboven. Ook boeken, spelletjes en een tv met Netflix en YouTube, met je eigen account.
+Honderden lp's: klassiek onderop, pop en jazz erboven. Ook boeken, spelletjes en een tv met Netflix en YouTube, met je eigen account. Er staat ook een eenpersoonsbed.
 
-## De slaapkamers
-Een tweepersoonsbed (160 cm breed) en drie eenpersoonsbedden.
+## De slaapkamer
+Twee eenpersoonsbedden in één frame, samen 160 cm breed. Aan de muur hangen litho's van Chagall.
+
+## De overloop
+Twee eenpersoonsbedden, boven de voorkeuken.
 
 ## De kelder
 Kano's, fietsen, tuinmeubels, jeu de boules, wasmachine en strijkplank.
 @house.26.beds
-Een tweepersoonsbed (190 x 140 cm) op de slaapzolder, nog een tweepersoonsbed (160 cm breed) en drie eenpersoonsbedden
+Een tweepersoonsbed (190 x 140 cm) op de slaapzolder, twee eenpersoonsbedden in één frame (samen 160 cm breed) en drie losse eenpersoonsbedden
 @house.28.rooms
 ## De eetkeuken
 Lange tafel, houtkachel, oven, vaatwasser en een koffieapparaat voor bonen. De deuren gaan open naar het erf.
@@ -229,7 +233,7 @@ Ruimte op eigen erf
 @cmp.sleep
 Slapen
 @cmp.sleep.26
-Slaapkamers en een open slaapzolder
+Eén slaapkamer, een open slaapzolder, de overloop en de kleine huiskamer
 @cmp.sleep.28
 Vier aparte slaapkamers
 @cmp.fun
@@ -637,7 +641,7 @@ Op en neer naar Tharoiseau | 10 km | Karpers, Kelten en een kasteel op de berg. 
 @area.kids
 Met kinderen
 @area.kids.t
-De rivier wint het van elk pretpark. Er zijn schommels, spelletjes, een voetbal, jeu de boules en badmintonrackets. In het Vissershuis vind je ook een campingbedje, een kinderstoel, een badje en speelgoed voor buiten.
+De rivier wint het van elk pretpark. Er zijn schommels, spelletjes, een voetbal, jeu de boules en badmintonrackets. Beide huizen hebben een campingbedje en een kinderstoel. In het Vissershuis vind je ook een badje en speelgoed voor buiten.
 
 Laat jonge kinderen nooit alleen bij het water.
 @area.nature

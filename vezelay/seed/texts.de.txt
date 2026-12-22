@@ -107,6 +107,7 @@ Außerhalb der Saison setzt ihr euch an den Holzofen, hört LPs aus dem Schrank 
 - Glasfaser-WLAN, Fernseher mit Netflix und YouTube (eigenes Konto)
 - Zwei stabile Sit-on-top-Kanus, Schwimmweste und wasserdichte Tonne
 - Fahrräder, Boule und Spiele
+- Reisebett und Hochstuhl
 @house.26.know
 - Die Toilette ist unten. Vom Schlafboden aus ist das mitten in der Nacht fast eine Wanderung.
 - Ein kleines Auto passt in den Vorgarten, die Einfahrt ist gut 2,40 Meter breit. Mit einem großen Auto parkt ihr besser an der kleinen Brücke schräg gegenüber vom Haus oder am Rathaus. Dort gibt es auch eine Ladesäule.
@@ -174,15 +175,18 @@ Im ersten Stock der Scheune, mit alten Balken und einem Fenster zum Fluss. Dazu 
 Ein Doppelbett (190 x 140 cm) auf der offenen Empore über dem großen Wohnzimmer. Der schönste Platz zum Aufwachen.
 
 ## Das kleine Wohnzimmer
-Hunderte LPs: unten Klassik, darüber Pop und Jazz. Dazu Bücher, Spiele und ein Fernseher mit Netflix und YouTube, mit eigenem Konto.
+Hunderte LPs: unten Klassik, darüber Pop und Jazz. Dazu Bücher, Spiele und ein Fernseher mit Netflix und YouTube, mit eigenem Konto. Hier steht auch ein Einzelbett.
 
-## Die Schlafzimmer
-Ein Doppelbett (160 cm breit) und drei Einzelbetten.
+## Das Schlafzimmer
+Zwei Einzelbetten in einem Rahmen, zusammen 160 cm breit. An der Wand hängen Lithografien von Chagall.
+
+## Der Treppenflur
+Zwei Einzelbetten, über der Landküche.
 
 ## Der Keller
 Kanus, Fahrräder, Gartenmöbel, Boule, Waschmaschine und Bügelbrett.
 @house.26.beds
-Ein Doppelbett (190 x 140 cm) auf dem Schlafboden, ein weiteres Doppelbett (160 cm breit) und drei Einzelbetten
+Ein Doppelbett (190 x 140 cm) auf dem Schlafboden, zwei Einzelbetten in einem Rahmen (zusammen 160 cm breit) und drei einzelne Einzelbetten
 @house.28.rooms
 ## Die Wohnküche
 Langer Tisch, Holzofen, Backofen, Spülmaschine und eine Kaffeemaschine für Bohnen. Die Türen gehen zum Hof auf.
@@ -229,7 +233,7 @@ Platz im eigenen Hof
 @cmp.sleep
 Schlafen
 @cmp.sleep.26
-Schlafzimmer und ein offener Schlafboden
+Ein Schlafzimmer, ein offener Schlafboden, der Treppenflur und das kleine Wohnzimmer
 @cmp.sleep.28
 Vier getrennte Schlafzimmer
 @cmp.fun
@@ -637,7 +641,7 @@ Nach Tharoiseau und zurück | 10 km | Karpfen, Kelten und ein Schloss auf dem Be
 @area.kids
 Mit Kindern
 @area.kids.t
-Der Fluss schlägt jeden Freizeitpark. Es gibt Schaukeln, Spiele, einen Fußball, Boule und Badmintonschläger. Im Fischerhaus findet ihr auch ein Reisebett, einen Hochstuhl, eine Babywanne und Spielzeug für draußen.
+Der Fluss schlägt jeden Freizeitpark. Es gibt Schaukeln, Spiele, einen Fußball, Boule und Badmintonschläger. Beide Häuser haben ein Reisebett und einen Hochstuhl. Im Fischerhaus findet ihr auch eine Babywanne und Spielzeug für draußen.
 
 Lasst kleine Kinder nie allein am Wasser.
 @area.nature
