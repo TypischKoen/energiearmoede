@@ -1041,6 +1041,43 @@ Everything has been paid, thank you. You are welcome at the {house} from {from} 
 The key details, the wifi and everything about the house are here:
 {link}
 
+@mail.arrive.subject
+Nearly time: your stay at the {house}
+
+@mail.arrive.body
+Dear {name},
+
+You are welcome at the {house} on {from}, from 15:00. You leave on {to} before 10:00.
+
+Where to find the key, the code, the wifi and everything about the house is here:
+{link}
+
+Keep that page ready on your phone. Bring sheets and towels if you haven't rented them. And buy enough groceries on Saturday, because little is open on Sunday.
+
+Any trouble on the way? Call me on {phone}.
+
+Have a good journey!
+
+@mail.during.subject
+During your stay at the {house}
+
+@mail.during.body
+
+@mail.after.subject
+Thank you for staying at the {house}
+
+@mail.after.body
+Dear {name},
+
+Thank you for coming. I hope you had a good time by the Cure.
+
+You will get your deposit back once I have settled the electricity and firewood.
+
+Would you like to write something about your stay on Google? It helps new guests a lot:
+https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M
+
+Was something broken, or could something be better? Just reply to this email and let me know.
+
 @mail.rest.subject
 The remaining payment for the {house}
 

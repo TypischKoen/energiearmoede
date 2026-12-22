@@ -1041,6 +1041,43 @@ Alles is betaald, dank je wel. Je bent welkom in het {house} van {from} (vanaf 1
 De sleutelinformatie, de wifi en alles over het huis staan hier:
 {link}
 
+@mail.arrive.subject
+Bijna zover: je verblijf in het {house}
+
+@mail.arrive.body
+Dag {name},
+
+Op {from} ben je welkom in het {house}, vanaf 15.00 uur. Je vertrekt op {to} voor 10.00 uur.
+
+Waar de sleutel ligt, de code, de wifi en alles over het huis lees je hier:
+{link}
+
+Zet die pagina alvast op je telefoon klaar. Neem lakens en handdoeken mee als je ze niet hebt gehuurd. En haal op zaterdag genoeg boodschappen in huis, want op zondag is er weinig open.
+
+Is er onderweg iets? Bel me op {phone}.
+
+Goede reis!
+
+@mail.during.subject
+Tijdens je verblijf in het {house}
+
+@mail.during.body
+
+@mail.after.subject
+Bedankt voor je verblijf in het {house}
+
+@mail.after.body
+Dag {name},
+
+Bedankt dat je er was. Ik hoop dat je het fijn hebt gehad aan de Cure.
+
+De borg krijg je terug nadat ik de stroom en het hout heb verrekend.
+
+Wil je iets over je verblijf schrijven op Google? Daar hebben nieuwe gasten veel aan:
+https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M
+
+Was er iets stuk of kan er iets beter? Beantwoord dan deze mail, dan weet ik het.
+
 @mail.rest.subject
 Het restbedrag voor het {house}
 

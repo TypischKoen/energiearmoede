@@ -1041,6 +1041,43 @@ alles ist bezahlt, vielen Dank. Willkommen ({house}) vom {from} (ab 15.00 Uhr) b
 Schlüssel, WLAN und alles zum Haus stehen hier:
 {link}
 
+@mail.arrive.subject
+Bald ist es so weit: euer Aufenthalt ({house})
+
+@mail.arrive.body
+Guten Tag {name},
+
+am {from} seid ihr ab 15.00 Uhr willkommen ({house}). Die Abreise ist am {to} vor 10.00 Uhr.
+
+Wo der Schlüssel liegt, der Code, das WLAN und alles zum Haus stehen hier:
+{link}
+
+Haltet die Seite auf dem Handy bereit. Bringt Bettwäsche und Handtücher mit, wenn ihr sie nicht gemietet habt. Und kauft am Samstag genug ein, denn am Sonntag hat wenig offen.
+
+Ist unterwegs etwas? Ruft mich an: {phone}.
+
+Gute Reise!
+
+@mail.during.subject
+Während eures Aufenthalts ({house})
+
+@mail.during.body
+
+@mail.after.subject
+Danke für euren Aufenthalt ({house})
+
+@mail.after.body
+Guten Tag {name},
+
+danke, dass ihr da wart. Ich hoffe, ihr hattet eine schöne Zeit an der Cure.
+
+Die Kaution bekommt ihr zurück, sobald ich Strom und Holz abgerechnet habe.
+
+Möchtet ihr auf Google etwas über euren Aufenthalt schreiben? Das hilft neuen Gästen sehr:
+https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M
+
+War etwas kaputt oder könnte etwas besser sein? Antwortet einfach auf diese Mail.
+
 @mail.rest.subject
 Der Restbetrag für eure Buchung ({house})
 

@@ -1041,6 +1041,43 @@ Tout est payé, merci. Vous êtes les bienvenus ({house}) du {from} (à partir d
 La clé, le wifi et tout ce qui concerne la maison se trouvent ici :
 {link}
 
+@mail.arrive.subject
+Votre séjour approche ({house})
+
+@mail.arrive.body
+Bonjour {name},
+
+Vous êtes les bienvenus ({house}) le {from}, à partir de 15 h. Le départ est le {to}, avant 10 h.
+
+L’endroit où se trouve la clé, le code, le wifi et tout ce qui concerne la maison sont ici :
+{link}
+
+Gardez cette page à portée de main sur votre téléphone. Apportez draps et serviettes si vous ne les avez pas loués. Et faites assez de courses le samedi, car peu de magasins ouvrent le dimanche.
+
+Un souci en route ? Appelez-moi au {phone}.
+
+Bon voyage !
+
+@mail.during.subject
+Pendant votre séjour ({house})
+
+@mail.during.body
+
+@mail.after.subject
+Merci pour votre séjour ({house})
+
+@mail.after.body
+Bonjour {name},
+
+Merci d’être venus. J’espère que vous avez passé un bon moment au bord de la Cure.
+
+La caution vous sera rendue dès que j’aurai fait le compte de l’électricité et du bois.
+
+Voulez-vous écrire quelques mots sur votre séjour sur Google ? Cela aide beaucoup les nouveaux hôtes :
+https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M
+
+Quelque chose était cassé, ou pourrait être mieux ? Répondez simplement à ce mail.
+
 @mail.rest.subject
 Le solde de votre séjour ({house})
 

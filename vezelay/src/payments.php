@@ -172,6 +172,8 @@ function tick(): void {
     sync_all(840); expire_requests();
     try { check_payments(); if (setting('stripe_key') !== '') { if (setting('stripe_day') !== today()) refresh_methods(); if (setting('live') === '1') ensure_hook(); } } catch (RuntimeException $x) { error_log((string)$x); }
     cancel_unpaid();
+    if (!mail_time()) return;
+    stay_mails();
     foreach (rows("SELECT * FROM bookings WHERE status='paid' AND reminded<2 AND end>?", [today()]) as $b) {
         $n = next_payment($b); if (!$n) continue; $rest = rest_date($b);
         if ((int)$b['reminded'] === 0 && today() >= add_days($rest, -7) && today() <= $rest && q('UPDATE bookings SET reminded=1 WHERE id=? AND reminded=0', [$b['id']])->rowCount()) mail_guest($b, 'rest');
