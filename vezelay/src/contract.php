@@ -44,3 +44,9 @@ function sign_contract(int $id, string $name): void {
     if (q("UPDATE bookings SET signed=?,signed_name=? WHERE id=? AND signed IS NULL AND status='accepted'", [time(), $name, $id])->rowCount())
         mail_owner("Contract akkoord: $name", "$name is akkoord met het contract. Zodra het geld binnen is, hoor je dat ook.\n\n" . abs_url("beheer/boeking/$id"));
 }
+/** Een SIRET heeft 14 cijfers en een controlegetal (Luhn). */
+function siret_ok(string $n): bool {
+    if (!preg_match('/^\d{14}$/', $n)) return false;
+    $sum = 0; foreach (str_split($n) as $i => $d) $sum += $i % 2 ? (int)$d : array_sum(str_split((string)($d * 2)));
+    return $sum % 10 === 0;
+}

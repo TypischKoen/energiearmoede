@@ -38,7 +38,7 @@ $desc = ['26' => 'house.26.short', '28' => 'house.28.short', 'vezelay' => 'vez.i
 <main id="main"><?= $content ?></main>
 <footer class="foot"><div class="wrap">
   <p class="addr">26 &amp; 28, Rue du Colombier<br>89450 Saint-Père<br>France</p>
-  <p>Koert van der Velde<br><a href="tel:<?= e(preg_replace('/[^+\d]/', '', setting('phone'))) ?>"><?= e(setting('phone')) ?></a><br><a href="mailto:<?= e(setting('email')) ?>"><?= e(setting('email')) ?></a></p>
+  <p>Koert van der Velde<br><a href="tel:<?= e(preg_replace('/[^+\d]/', '', setting('phone'))) ?>"><?= e(setting('phone')) ?></a><br><a href="mailto:<?= e(setting('email')) ?>"><?= e(setting('email')) ?></a><?php if (setting('siret') !== ''): ?><br>SIRET <?= e(preg_replace('/^(\d{3})(\d{3})(\d{3})(\d{5})$/', '$1 $2 $3 $4', setting('siret'))) ?><?php endif ?></p>
   <p><a href="<?= e(page_url('book')) ?>"><?= e(t('nav.book')) ?></a><br><a href="<?= e(page_url('faq')) ?>"><?= e(t('nav.faq')) ?></a><br><a href="<?= e(page_url('practical')) ?>"><?= e(t('nav.practical')) ?></a></p>
   <p><a href="<?= e(page_url('terms')) ?>"><?= e(t('footer.legal')) ?></a><br><a href="<?= e(page_url('privacy')) ?>"><?= e(t('footer.privacy')) ?></a></p>
 </div></footer>
