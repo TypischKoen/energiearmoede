@@ -44,7 +44,7 @@
 
 <section class="seasons wrap">
   <h2><?= e(t('season.title')) ?></h2>
-  <div><?php foreach (['spring' => ['lente', [3, 4, 5]], 'summer' => ['zomer', [6, 7, 8]], 'autumn' => ['herfst', [9, 10, 11]], 'winter' => ['winter', [12, 1, 2]]] as $k => [$f, $m]): $r = price_range($m); ?>
+  <div tabindex="0" role="group" aria-label="<?= e(t('season.title')) ?>"><?php foreach (['spring' => ['lente', [3, 4, 5]], 'summer' => ['zomer', [6, 7, 8]], 'autumn' => ['herfst', [9, 10, 11]], 'winter' => ['winter', [12, 1, 2]]] as $k => [$f, $m]): $r = price_range($m); ?>
     <article class="s-<?= $k ?>"><?= pic($f, '', '(max-width:860px) 75vw, 25vw') ?><h3><?= e(t("season.$k")) ?></h3><p><?= e(t("season.$k.t")) ?></p>
     <?php if ($r): ?><p class="pr"><?= e(t($r[0] === $r[1] ? 'season.price1' : 'season.price', ['low' => money($r[0]), 'high' => money($r[1])])) ?></p><?php endif ?></article><?php endforeach ?></div>
 </section>
@@ -68,7 +68,7 @@
   <div class="faq"><?php $qs = faq_items(); foreach ([['boek', 1], ['boek', 7], ['bed', 1], ['gezin', 2], ['water', 0], ['reis', 2]] as [$c, $i]): if (!isset($qs[$c][$i])) continue; ?><details><summary><?= e($qs[$c][$i]['q']) ?></summary><div><?= rich($qs[$c][$i]['a']) ?></div></details><?php endforeach ?></div>
 </section>
 
-<section class="wrap"><h2><?= e(t('tip.title')) ?></h2><div class="tales tips"><?php require __DIR__ . '/tips.php' ?></div></section>
+<section class="wrap"><h2><?= e(t('tip.title')) ?></h2><div class="tales tips"><?php $few = ['do', 'village', 'eat', 'canoe']; require __DIR__ . '/tips.php' ?></div><p class="all"><a class="more" href="<?= e(page_url('area')) ?>"><?= e(t('river.more')) ?></a></p></section>
 
 <section class="wrap"><h2><?= e(t('stories.title')) ?></h2><div class="tales"><?php require __DIR__ . '/tales.php' ?></div></section>
 

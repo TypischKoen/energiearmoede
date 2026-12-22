@@ -10,7 +10,7 @@ $tour = ['26' => 'https://momento360.com/e/uc/37b3da78a28d4489b8c12bd9b66f1748',
     <?php if ($low): ?><p class="pr"><?= e(t('house.from', ['price' => money($low[0])])) ?></p><?php endif ?><a class="btn" href="<?= e(page_url('book')) ?>"><?= e(t('house.cta')) ?></a></aside>
 </div>
 <section class="gallery" aria-label="<?= e(t('house.photos', ['house' => $n])) ?>">
-  <?php foreach (array_slice($ph, 1) as $p): ?><a href="<?= e(url($p['file'] . '-1800.webp')) ?>" style="--r:<?= round($p['w'] / $p['h'], 3) ?>"><?= img($p['file'], $p['alt'], '(max-width:700px) 100vw, 50vw', false, (int)$p['w'], (int)$p['h']) ?><span><?= e($p['alt']) ?></span></a><?php endforeach ?>
+  <?php foreach (array_slice($ph, 1) as $p): ?><a href="<?= e(url($p['file'] . '-1800.webp')) ?>" style="--r:<?= round($p['w'] / $p['h'], 3) ?>"><?= img($p['file'], $p['alt'], '(max-width:700px) 100vw, 50vw', false, (int)$p['w'], (int)$p['h']) ?><span aria-hidden="true"><?= e($p['alt']) ?></span></a><?php endforeach ?>
 </section>
 <section class="wrap rooms"><h2><?= e(t('house.rooms')) ?></h2><div><?= rich(t("house.$h.rooms")) ?></div></section>
 <div class="wrap two know">
@@ -19,3 +19,4 @@ $tour = ['26' => 'https://momento360.com/e/uc/37b3da78a28d4489b8c12bd9b66f1748',
     <p><a class="more" href="<?= $tour ?>" rel="noopener"><?= e(t('house.360')) ?></a><br><small><?= e(t('house.360note')) ?></small></p></section>
 </div>
 <a class="other" href="<?= e(page_url($o)) ?>"><?php if ($op) echo img($op['file'], '', '100vw', false, (int)$op['w'], (int)$op['h']) ?><span class="wrap"><?= e(t('house.other', ['house' => house_name($o)])) ?></span></a>
+<?php if ($low): ?><p class="stick"><span><?= e(t('house.stick', ['price' => money($low[0])])) ?></span><a class="btn" href="<?= e(page_url('book')) ?>"><?= e(t('nav.book')) ?></a></p><?php endif ?>

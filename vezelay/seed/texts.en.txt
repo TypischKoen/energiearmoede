@@ -214,6 +214,9 @@ Five single beds and a double bed (200 x 160 cm), spread over four rooms
 Sleeping
 @house.from
 From {price} a week, plus cleaning and tourist tax
+
+@house.stick
+From {price} per week
 @cmp.title
 Which house suits you?
 @cmp.intro
@@ -332,8 +335,8 @@ Ask Koert a question
 Prices and free weeks
 @book.intro
 Choose a week and tap the house number. You see the total price straight away. The week is held for you for {hours} hours while Koert lets you know whether it can go ahead.
-@book.legend.free
-Free
+@book.jump
+Go to month
 @book.legend.taken
 Taken
 @book.taken
@@ -383,7 +386,10 @@ Children
 @form.dog
 We would like to bring a dog
 @form.linen
-Rent linen (leave empty if you bring your own)
+Rent linen
+
+@form.linen.t
+If you bring your own, you can skip this.
 @form.sheets_single
 Sheets, single bed
 @form.sheets_double

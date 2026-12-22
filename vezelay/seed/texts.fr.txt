@@ -214,6 +214,9 @@ Cinq lits simples et un lit double (200 x 160 cm), répartis dans quatre chambre
 Dormir
 @house.from
 À partir de {price} par semaine, plus ménage et taxe de séjour
+
+@house.stick
+À partir de {price} par semaine
 @cmp.title
 Quelle maison vous convient ?
 @cmp.intro
@@ -332,8 +335,8 @@ Poser une question à Koert
 Prix et semaines libres
 @book.intro
 Choisissez une semaine et touchez le numéro de la maison. Le prix total s’affiche aussitôt. La semaine vous est réservée pendant {hours} heures, le temps que Koert vous dise si c’est possible.
-@book.legend.free
-Libre
+@book.jump
+Aller au mois
 @book.legend.taken
 Occupé
 @book.taken
@@ -383,7 +386,10 @@ Enfants
 @form.dog
 Nous aimerions venir avec un chien
 @form.linen
-Louer du linge (laissez vide si vous apportez le vôtre)
+Louer du linge
+
+@form.linen.t
+Si vous apportez le vôtre, passez cette étape.
 @form.sheets_single
 Draps, lit simple
 @form.sheets_double

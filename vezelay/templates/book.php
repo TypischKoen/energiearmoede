@@ -2,13 +2,14 @@
 $f = fn(string $k, $d = '') => e((string)($g[$k] ?? $d)); $num = function (string $k, int $min, int $max, int $d) use ($f, $g) { ?>
   <label><?= e(t("form.$k")) ?><input type="number" inputmode="numeric" name="<?= $k ?>" min="<?= $min ?>" max="<?= $max ?>" value="<?= $f($k, $d) ?>"></label><?php }; ?>
 <section class="wrap book-top"><h1><?= e(t('book.title')) ?></h1><p class="lead"><?= e(t('book.intro', $v)) ?></p>
-<p class="legend"><span><?= plate('26') ?> <?= e(t('book.legend.free')) ?></span><span><?= plate('26', 'off') ?> <?= e(t('book.legend.taken')) ?></span></p></section>
+<p class="legend"><?php foreach (HOUSES as $h => $_): ?><span><?= plate((string)$h) ?> <?= e(house_name((string)$h)) ?></span><?php endforeach ?><span><?= plate('26', 'off') ?> <?= e(t('book.legend.taken')) ?></span></p>
+<?php if (count($by) > 3): ?><nav class="jump" aria-label="<?= e(t('book.jump')) ?>"><?php foreach ($by as $m => $_): ?><a href="#m<?= $m ?>"><?= e(MONTHS_SHORT[lang()][(int)substr($m, 5) - 1] . (count($by) > 12 && substr($m, 5) === substr((string)array_key_first($by), 5) && $m !== array_key_first($by) ? ' ' . substr($m, 0, 4) : '')) ?></a><?php endforeach ?></nav><?php endif ?></section>
 <?php if (!$ws): ?><p class="wrap"><?= e(t('book.none')) ?></p><?php endif ?>
 <section class="year">
 <?php foreach ($by as $m => $list): ?>
-  <div class="month"><h2><?= e(month_name("$m-01")) ?> <small><?= substr($m, 0, 4) ?></small></h2><ul>
+  <div class="month" id="m<?= $m ?>"><h2><?= e(month_name("$m-01")) ?> <small><?= substr($m, 0, 4) ?></small></h2><ul>
   <?php foreach ($list as $w): $wl = week_label($w['start'], $w['end']); ?><li><span class="d"><?= e($wl) ?></span><span class="p"><?= e(money((int)$w['cents'])) ?></span>
-    <?php foreach ($w['free'] as $h => $ok): $h = (string)$h; $on = $h === $house && $w['start'] >= $from && $from !== '' && $w['start'] < add_days(valid_date($from) ? $from : '2000-01-01', 7 * min(4, $wk)); $p = ['house' => house_name($h), 'week' => $wl, 'price' => money((int)$w['cents'])];
+    <?php foreach ($w['free'] as $h => $ok): $h = (string)$h; $on = $h === $house && $w['start'] >= $from && $from !== '' && $w['start'] < add_days(valid_date($from) ? $from : '2000-01-01', 7 * min(4, $wk)); $p = ['house' => "$h " . house_name($h), 'week' => $wl, 'price' => money((int)$w['cents'])];
       if ($ok): ?><a class="plate<?= $on ? ' on' : '' ?>" href="<?= e(page_url('book') . "?house=$h&from={$w['start']}#aanvraag") ?>" aria-label="<?= e(t('book.pick', $p)) ?>"<?= $on ? ' aria-current="true"' : '' ?>><?= $h ?></a><?php else: ?><span class="plate off" role="img" aria-label="<?= e(t('book.taken', $p)) ?>"><?= $h ?></span><?php endif; endforeach ?></li><?php endforeach ?>
   </ul></div>
 <?php endforeach ?>
@@ -27,7 +28,7 @@ $f = fn(string $k, $d = '') => e((string)($g[$k] ?? $d)); $num = function (strin
         <?php $num('adults', 1, 7, 2); $num('children', 0, 6, 0) ?>
       </div>
       <p class="hint"><?= e(t('form.times')) ?></p>
-      <fieldset><legend><?= e(t('form.linen')) ?></legend><div class="grid"><?php $num('sheets_single', 0, 5, 0); $num('sheets_double', 0, 2, 0); $num('kitchen', 0, 5, 0); $num('towels', 0, 7, 0) ?></div></fieldset>
+      <details class="linen"<?php foreach (['sheets_single', 'sheets_double', 'kitchen', 'towels'] as $k) if ((int)($g[$k] ?? 0)) { echo ' open'; break; } ?>><summary><?= e(t('form.linen')) ?></summary><p class="hint"><?= e(t('form.linen.t')) ?></p><div class="grid"><?php $num('sheets_single', 0, 5, 0); $num('sheets_double', 0, 2, 0); $num('kitchen', 0, 5, 0); $num('towels', 0, 7, 0) ?></div></details>
       <label class="check"><input type="checkbox" name="dog" value="1"<?= empty($g['dog']) ? '' : ' checked' ?>> <?= e(t('form.dog')) ?></label>
       <div class="grid wide">
         <label><?= e(t('form.name')) ?><input name="name" autocomplete="name" required maxlength="120" value="<?= $f('name') ?>"></label>

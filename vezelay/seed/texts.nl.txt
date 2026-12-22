@@ -214,6 +214,9 @@ Vijf eenpersoonsbedden en een tweepersoonsbed (200 x 160 cm), verdeeld over vier
 Slapen
 @house.from
 Per week vanaf {price}, plus schoonmaak en toeristenbelasting
+
+@house.stick
+Vanaf {price} per week
 @cmp.title
 Welk huis past bij jullie?
 @cmp.intro
@@ -332,8 +335,8 @@ Stel Koert een vraag
 Prijzen en vrije weken
 @book.intro
 Kies een week en tik op het huisnummer. Je ziet meteen de totaalprijs. De week blijft {hours} uur voor je vast en Koert laat weten of het kan doorgaan.
-@book.legend.free
-Vrij
+@book.jump
+Naar maand
 @book.legend.taken
 Bezet
 @book.taken
@@ -383,7 +386,10 @@ Kinderen
 @form.dog
 We willen een hond meenemen
 @form.linen
-Linnen huren (neem je het zelf mee, laat dit dan leeg)
+Linnen huren
+
+@form.linen.t
+Neem je het zelf mee, dan kun je dit overslaan.
 @form.sheets_single
 Lakens eenpersoonsbed
 @form.sheets_double

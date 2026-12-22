@@ -214,6 +214,9 @@ Fünf Einzelbetten und ein Doppelbett (200 x 160 cm), verteilt auf vier Zimmer
 Schlafen
 @house.from
 Ab {price} pro Woche, plus Reinigung und Kurtaxe
+
+@house.stick
+Ab {price} pro Woche
 @cmp.title
 Welches Haus passt zu euch?
 @cmp.intro
@@ -332,8 +335,8 @@ Koert etwas fragen
 Preise und freie Wochen
 @book.intro
 Wählt eine Woche und tippt auf die Hausnummer. Der Gesamtpreis erscheint sofort. Die Woche bleibt {hours} Stunden für euch reserviert, und Koert meldet sich, ob es klappt.
-@book.legend.free
-Frei
+@book.jump
+Zum Monat
 @book.legend.taken
 Belegt
 @book.taken
@@ -383,7 +386,10 @@ Kinder
 @form.dog
 Wir möchten einen Hund mitbringen
 @form.linen
-Wäsche mieten (leer lassen, wenn ihr eigene mitbringt)
+Bettwäsche und Handtücher mieten
+
+@form.linen.t
+Bringt ihr sie selbst mit, könnt ihr das überspringen.
 @form.sheets_single
 Bettwäsche Einzelbett
 @form.sheets_double
