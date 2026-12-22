@@ -13,5 +13,5 @@
   <ul class="caps"><?php foreach ($caps as [$c, $n, $where, $x]): ?><li><h3><?= e($n) ?></h3><p class="where"><?= e($where) ?></p><p><?= e($x) ?></p></li><?php endforeach ?></ul>
   <div class="srcs"><?= rich(t('vez.stones.src')) ?></div>
 </div></section>
-<section class="wrap split"><div class="prose"><h2><?= e(t('vez.mary')) ?></h2><?= rich(t('vez.mary.t')) ?></div><?= pic('lente', t('nav.vezelay'), '(max-width:860px) 100vw, 45vw') ?></section>
+<section class="wrap split"><div class="prose"><h2><?= e(t('vez.mary')) ?></h2><?= rich(t('vez.mary.t')) ?></div><?= pic('luchtfoto', t('nav.vezelay'), '(max-width:860px) 100vw, 45vw') ?></section>
 <section class="wrap split rev"><?= pic('pad', '', '(max-width:860px) 100vw, 45vw') ?><div class="prose"><h2><?= e(t('vez.quiet')) ?></h2><?= rich(t('vez.quiet.t')) ?><p><a class="more" href="<?= e(page_url('area')) ?>#walk"><?= e(t('area.walk')) ?></a></p></div></section>

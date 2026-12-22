@@ -10,5 +10,5 @@
   <ul><?php foreach (table_rows(t('area.trips.list'), 4) as [$n, $d, $x, $u]): ?><li><h3><?php if (str_starts_with($u, 'https://')): ?><a href="<?= e($u) ?>" rel="noopener"><?= e($n) ?></a><?php else: echo e($n); endif ?></h3><span><?= e($d) ?></span><p><?= e($x) ?></p></li><?php endforeach ?></ul>
 </section>
 <div class="wide"><?= pic('schelp', '', '100vw') ?></div>
-<div class="wrap areas"><?php foreach (['canoe' => 'kano', 'swim' => 'zomer', 'bike' => 'koolzaad', 'eat' => 'wijngaard', 'kids' => 'brug', 'nature' => 'bospad'] as $k => $f): ?>
+<div class="wrap areas"><?php foreach (['canoe' => 'kano', 'swim' => 'zomer', 'bike' => 'koolzaad', 'eat' => 'wijngaard', 'kids' => 'kinderen-kano', 'nature' => 'bospad'] as $k => $f): ?>
   <section id="<?= $k ?>"><?= pic($f, '', '(max-width:860px) 100vw, 55vw') ?><div><h2><?= e(t("area.$k")) ?></h2><?= rich(t("area.$k.t")) ?></div></section><?php endforeach ?></div>
