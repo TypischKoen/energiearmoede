@@ -1,0 +1,1859 @@
+@site.name
+Rue du Colombier 26 and 28
+@site.desc
+Two holiday houses on the river Cure in Saint-Père, below Vézelay in Burgundy. See free weeks and prices and book with Koert.
+@nav.book
+Prices and booking
+@nav.area
+Surroundings
+@nav.faq
+Questions
+@nav.contact
+Contact
+@nav.menu
+Menu
+@nav.skip
+Skip to content
+@nav.vezelay
+Vézelay
+@nav.practical
+Practical
+@hero.title
+Two old holiday houses on the river
+@hero.sub
+Saint-Père, at the foot of Vézelay, in the heart of Burgundy
+@hero.house
+Which house?
+@hero.week
+Which week?
+@hero.go
+See this week
+@home.intro
+You put a chair in the Cure and your feet in the water. Above you, on the hill, is Vézelay with its thousand-year-old church. Not much more needs to happen in a day.
+@home.body
+Two houses stand side by side on the Rue du Colombier, both with their backs to the river. A farming family lived in one, a fishing family in the other. They kept their catch from the Cure swimming in basins in the cellar.
+
+Come with seven, with two, or on your own. Old pilgrim paths take you straight into the countryside.
+@home.facts
+- Up to 7 people per house
+- Two canoes and bikes with each house
+- Wood stoves and electric heaters
+- Coffee machine, dishwasher, washing machine and fibre internet
+@home.from
+A week starts at {price}.
+@home.vez.title
+A church that works with the sun
+@home.vez.t
+The builders of the basilica played with light. Around 24 June, patches of sun fall exactly along the middle of the nave, like stepping stones to the choir. You don't have to believe in anything to enjoy that.
+@home.vez.cta
+Read about Vézelay
+@home.how.title
+How to book
+@home.how
+Choose your week | You see which weeks are free for each house and what they cost.
+Send a request | It is free. The week is held for you for {hours} hours.
+Koert replies | He rents the houses out himself and checks if it works.
+Pay {down_pct}% down | Your booking is then final. You pay the rest {rest_weeks} weeks before arrival.
+
+@home.example
+Example
+@home.example.t
+Two adults, {week}
+@home.faq.all
+All questions and answers
+@season.title
+Which season suits you?
+@season.price
+{low} to {high} a week
+@season.price1
+{low} a week
+@season.spring
+Spring
+@season.spring.t
+Yellow rapeseed below the hill and the first breakfasts outside. The paths are still quiet.
+@season.summer
+Summer
+@season.summer.t
+Building dams, paddling, then carrying your tray out to the garden. This is the busiest time, so book early.
+@season.autumn
+Autumn
+@season.autumn.t
+Mist over the water and colour in the woods. Walk by day, light the stove at night.
+@season.winter
+Winter
+@season.winter.t
+In the evening you close the shutters and put a log on the fire. You often have the church of Vézelay to yourself.
+@house.26.name
+Riverhouse
+@house.26.title
+Eat, read and sleep above the water
+@house.26.short
+A farmhouse with a barn that reaches down to the river. You eat on the terrace by the water. Leave the window open at night (there are hardly any mosquitoes here) and you sleep with the river murmuring below.
+@house.26.body
+From the terrace you look out over the Cure, which has been flowing past here for millions of years. The house is big enough for seven, but it works just as well for two, or for one.
+
+The grange, the old grain barn, was joined to the house and has two beautiful, large rooms. Across the path is a watermill that nobody alive has seen turning. Farmers used to come and go here to have their grain milled.
+
+Out of season you settle by the wood stove, put on an LP from the cabinet and take a book from the shelf.
+@house.26.facts
+- Up to 7 people
+- Terrace above the river
+- Two kitchens, dishwasher and coffee machine
+- Washing machine, clothes line, ironing board
+- Wood stoves, firewood included (fair use)
+- Electric heaters in the cold months
+- Fibre wifi, TV with Netflix and YouTube (your own account)
+- Two stable sit-on-top canoes, a life vest and a waterproof barrel
+- Bikes, boules and games
+- Travel cot and high chair
+@house.26.know
+- The toilet is downstairs. From the sleeping loft, that is almost a hike in the middle of the night.
+- A small car fits in the front garden, the entrance is just over 2.40 metres wide. With a big car, park by the little bridge diagonally opposite the house, or at the town hall, where there is also a charging point.
+- There are stairs. If you have trouble walking, this house won't suit you.
+- The floor tiles in the small living room have been lying loose in the lime for centuries. So please sweep, don't vacuum.
+@house.28.name
+Fisherhouse
+@house.28.title
+A courtyard on the street, a garden on the river
+@house.28.short
+Four bedrooms, a large courtyard for the car and the table tennis table, and behind the house a sunny garden running sixteen metres down to the water.
+@house.28.body
+The vaulted cellar still has the basins where the catch was kept alive. That is where the name comes from.
+
+The kitchen is where you end up staying, at the long table by the wood stove. In summer you carry your tray out to the garden. It gets the sun and looks out on the hills across the river, with woods and pasture.
+
+The house has old floor tiles, solid beams, built-in cupboards and a fireplace. The furniture is old too, and it fits.
+@house.28.facts
+- Up to 7 people, four bedrooms
+- Riverside garden with barbecue
+- Private courtyard with parking
+- Kitchen with oven, dishwasher and coffee machine
+- Washing machine, drying rack, ironing board
+- Wood stoves, firewood included
+- Electric heater in every room
+- Fibre wifi, TV with Chromecast
+- Two canoes and two mountain bikes
+- Travel cot, high chair and baby bath
+@house.28.know
+- The bathroom and toilet are in the extension by the stairs. From the kitchen, the easiest way is a few metres around the outside.
+- The style is simple and the furniture is old. If you want sleek and new, this is not your house.
+- There are stairs. If you have trouble walking, this house won't suit you.
+- The stove in the living room is a challenge when it hasn't been lit for a while. Start small, with a lot of flame and little wood.
+@house.facts
+What you get
+@house.know
+Good to know
+@house.plan
+Floor plan
+@house.360
+Look around in 360 degrees
+@house.360note
+Opens on momento360.com
+@house.all
+See all {n} photos
+@house.photos
+Photos of the {house}
+@house.other
+See the {house} too
+@house.cta
+Free weeks and prices
+@house.more
+See the {house}
+@house.rooms
+Room by room
+@house.26.rooms
+## The country kitchen
+For proper cooking, on gas. There is room for everyone at the table, and the wood stove is right beside it.
+
+## The kitchen in the barn
+For summer. Two steps and you are on the terrace with your plate. It has an induction hob and a dishwasher.
+
+## The large living room
+On the first floor of the barn, with old beams and a window on the river. There is a wood stove and a table full of walking maps.
+
+## The sleeping loft
+A double bed (190 x 140 cm) on the open loft above the large living room. The best place in the house to wake up.
+
+## The small living room
+Hundreds of LPs: classical at the bottom, pop and jazz above. Also books, games and a TV with Netflix and YouTube, using your own account. There is a single bed here too.
+
+## The bedroom
+Two single beds in one frame, 160 cm wide together. Chagall lithographs hang on the wall.
+
+## The landing
+Two single beds, above the country kitchen.
+
+## The cellar
+Canoes, bikes, garden furniture, boules, the washing machine and an ironing board.
+@house.26.beds
+A double bed (190 x 140 cm) in the loft, two single beds in one frame (160 cm wide together) and three separate single beds
+@house.28.rooms
+## The kitchen
+A long table, wood stove, oven, dishwasher and a bean-to-cup coffee machine. The doors open onto the courtyard.
+
+## The living room
+An old fireplace, a wood stove and the 'giga jukebox' with thousands of hours of music. Books and games too.
+
+## The back room
+The TV is here, hidden behind the doors of an old built-in cupboard. It has Chromecast, so you watch Netflix with your own account.
+
+## The bedrooms
+Four rooms upstairs, with five single beds and one double (200 x 160 cm).
+
+## The garden
+Sixteen metres deep, with garden furniture and a barbecue. At the end you step straight into the river.
+
+## The courtyard
+Room for the car, a swing, a table tennis table and a picnic table under a roof. So you can eat outside in the rain.
+
+## The cellar
+Canoes, outdoor toys and the old fish basins.
+@house.28.beds
+Five single beds and a double bed (200 x 160 cm), spread over four rooms
+@house.sleep
+Sleeping
+@house.from
+From {price} a week, plus cleaning and tourist tax
+
+@house.stick
+From {price} per week
+@cmp.title
+Which house suits you?
+@cmp.intro
+The price is the same and they are next door to each other. With a large group you can rent both.
+@cmp.both
+Up to {max_people} people per house, {low} to {high} per week
+@cmp.out
+Outside
+@cmp.out.26
+Terrace right on the water
+@cmp.out.28
+Deep riverside garden and a spacious courtyard
+@cmp.car
+Car
+@cmp.car.26
+Small car in the front garden
+@cmp.car.28
+Room in the courtyard
+@cmp.sleep
+Sleeping
+@cmp.sleep.26
+One bedroom, an open sleeping loft, the landing and the small living room
+@cmp.sleep.28
+Four separate bedrooms
+@cmp.fun
+Music and reading
+@cmp.fun.26
+Hundreds of LPs and a bookcase
+@cmp.fun.28
+Digital jukebox and books
+@cmp.best
+Good for
+@cmp.best.26
+Readers, cooks and anyone who wants to hear the river
+@cmp.best.28
+Families who want space to play
+@cmp.beds
+Beds
+@cmp.beds.26
+2 double, 3 single
+@cmp.beds.28
+1 double, 5 single
+@cmp.kitchen
+Kitchen
+@cmp.kitchen.26
+Two kitchens: one induction, one gas
+@cmp.kitchen.28
+One kitchen with induction
+@cmp.toilet
+Toilet
+@cmp.toilet.26
+Downstairs
+@cmp.toilet.28
+In the extension by the stairs
+@cmp.kids
+For children
+@cmp.kids.26
+River, canoes, games, cot, high chair
+@cmp.kids.28
+Also a swing and ping-pong table
+@river.title
+How the Cure runs
+@river.intro
+The river flows from south to north, past the houses. This is what you find along the way.
+@river.1
+Lac du Crescent
+@river.1.t
+Lake with a small beach, fifteen minutes by car.
+@river.2
+Malassis
+@river.2.t
+Dam. The canoe trip back to the house starts here.
+@river.3
+Pierre-Perthuis
+@river.3.t
+Village high above the river, with the Roche Percée.
+@river.4
+Saint-Père
+@river.4.t
+The houses are here. Vézelay is on the hill above.
+@river.5
+Asquins
+@river.5.t
+A calm stretch to paddle. There is a café and a supermarket.
+@river.6
+Sermizelles
+@river.6.t
+Railway station, 12 kilometres from the houses.
+@river.7
+Arcy-sur-Cure
+@river.7.t
+Caves with drawings of mammoths.
+@river.more
+More about the surroundings
+@reviews.title
+What guests say
+@reviews.src
+Excerpts from Google reviews, in the original Dutch
+@reviews.src.tr
+Excerpts from Google reviews, translated from Dutch
+@reviews.all
+Read all reviews on Google
+@koert.title
+You rent from Koert
+@koert.body
+"I think Vézelay is a wonderful place. I have been coming here for 30 years. The nature, the history and the religion are overwhelming."
+
+Koert van der Velde turned both houses into holiday homes and rents them out himself, so there is no agency in between. If something comes up during your stay, you just call him.
+@koert.cta
+Ask Koert a question
+@book.title
+Prices and free weeks
+@book.intro
+Choose a week and tap the house number. You see the total price straight away. The week is held for you for {hours} hours while Koert lets you know whether it can go ahead.
+@book.jump
+Go to month
+@book.legend.taken
+Taken
+@book.taken
+{house}, {week}: taken
+@book.pick
+{house}, {week}, {price}: choose
+@book.none
+There are no weeks online at the moment. Send Koert a message and he will see what is possible.
+@book.other
+From mid-October to mid-April you can also come for a shorter stay or on other days, by arrangement.
+@book.ask
+Ask Koert
+@book.incl.title
+What is included?
+@book.incl
+- Gas, water, wifi and {kwh_free} kWh of electricity per week
+- One large basket of firewood per day
+- Canoes and bicycles
+- Two adults and two children, or three adults
+
+@book.excl.title
+What comes on top?
+@book.excl
+- Cleaning: {cleaning}
+- Tourist tax: {tax} per adult per night
+- Extra adult: {extra_adult} per week, extra child: {extra_child} per week
+- Dog, by arrangement only: {dog} per week
+- Linen, if you don't bring your own: {sheets_single} per single bed, {sheets_double} per double bed, {kitchen} for kitchen towels, {towels} per person for bath towels
+- Electricity above {kwh_free} kWh per week, for example for electric heaters or a car: {kwh} per kWh
+- Extra basket of firewood: {wood}
+- Deposit: {borg}, plus {borg_heating} per week in the heating season
+
+@book.solo
+Coming alone? In the quietest weeks the rent is {solo_price} per week.
+@form.title
+Your request
+@form.house
+House
+@form.from
+Arrival
+@form.weeks
+Number of weeks
+@form.adults
+Adults
+@form.children
+Children
+@form.dog
+We would like to bring a dog
+@form.linen
+Rent linen
+
+@form.linen.t
+If you bring your own, you can skip this.
+@form.sheets_single
+Sheets, single bed
+@form.sheets_double
+Sheets, double bed
+@form.kitchen
+Kitchen towel set
+@form.towels
+Bath towels per person
+@form.name
+Name
+@form.email
+Email address
+@form.phone
+Phone (optional)
+@form.message
+Message to Koert (optional)
+@form.agree
+I have read the terms
+@form.terms
+Read the terms
+@form.send
+Request this week
+@form.note
+You pay nothing yet.
+@form.recalc
+Update price
+@form.times
+Arrival on Saturday from 15:00, departure on Saturday before 10:00.
+@quote.title
+Total price
+@quote.total
+Total
+@quote.down
+Down payment after approval
+@quote.borg
+Deposit, which you get back
+@line.rent
+Rent, {n} {n|week|weeks}
+@line.extra_adult
+Extra adults ({n} x per week)
+@line.extra_child
+Extra children ({n} x per week)
+@line.dog
+Dog ({n} x per week)
+@line.sheets_single
+Sheets, single bed ({n} x)
+@line.sheets_double
+Sheets, double bed ({n} x)
+@line.kitchen
+Kitchen towels ({n} x)
+@line.towels
+Bath towels ({n} x)
+@line.cleaning
+Cleaning
+@line.tax
+Tourist tax ({n} nights)
+@err.house
+Choose the Riverhouse or the Fisherhouse.
+@err.date
+Choose a Saturday in the future, for 1 to 4 weeks.
+@err.people
+A house sleeps 7 at most, with at least 1 adult.
+@err.noprice
+There is no price online for this period yet. Choose fewer weeks or ask Koert.
+@err.taken
+This week has just been taken. Choose another week or the other house.
+@err.name
+Enter your name.
+@err.email
+This email address is not valid. Please check it.
+@err.agree
+Read the terms and tick the box.
+@err.message
+Write a message.
+@err.rate
+You have just sent several messages. Wait an hour or call Koert.
+@status.title
+Your booking of the {house}
+@status.requested
+Your request has arrived. Koert replies within {hours} hours. Until then he holds the week for you and you don't pay anything.
+@status.accepted
+Koert has approved your request. Read the contract, agree and pay. Your booking is then final. Please do so by {paydate}. Otherwise your booking lapses and the week becomes available again.
+
+@status.paid
+Your booking is final. Below is everything you need for your stay.
+
+@status.declined
+Unfortunately this request can't go ahead. Have a look at another week.
+@status.expired
+This request has expired. The week is no longer held for you. Contact Koert if you would still like to come.
+@status.cancelled
+This booking has been cancelled.
+@status.nights
+{n} more {n|night|nights} and you will be here.
+
+@status.keep
+Keep this page. The link is also in your email.
+@guide.title
+For your stay
+@guide.wifi
+Wifi
+@guide.key
+Key
+@guide.wifi.how
+Network: {name}
+Password: {pass}
+
+@guide.key.how
+The key is in a key safe, so nobody has to wait for you.
+
+The code is {code}. Only take the keys labelled {number}. Please put them back when you leave.
+
+@guide.key.photo
+Photo of the key safe
+
+@guide.common
+## Groceries
+The Vival in Vézelay is open Monday to Saturday from 8:00 to 13:00 and from 15:00 to 20:00, and on Sunday until 13:00. In winter it is closed on Mondays. The large supermarkets are in Avallon, which also has a market every Saturday morning.
+
+## Heating
+One large basket of firewood per day is included. After that we charge {wood} per basket. Please keep count. Ash and charcoal go in the red bin, not in the garden.
+
+## Waste
+Put the bins on the corner of the lane late on Monday afternoon. Red is general waste, yellow is plastic, paper and cans. Take glass to the bottle banks across the bridge.
+
+## Canoes
+Check the water level on Vigicrues first, at Foissy-lès-Vézelay. Below 33 cm you will hit the bottom, so better not go.
+
+## If something happens
+The emergency number is 112. The hospital in Avallon is on +33 3 86 34 66 00. Check for ticks after a walk in the woods.
+
+@guide.26
+## Arrival
+The lane beside the house is for loading and unloading only. The key to the garden gate is on the key board in the kitchen. If the power was off, hot water takes about five hours.
+
+## Kitchens
+The blue plates and the induction pans belong in the barn, the rest in the country kitchen. Don't light the big stove downstairs in the barn while the one above is burning: they share a flue.
+@guide.28
+## Arrival
+You can park in the courtyard. If the power was off, hot water takes about five hours. The fuse box is in the stairwell by the bathroom.
+
+## Canoes and laundry
+The canoes are in the cellar under the kitchen. The washing machine is in the boiler room. The water here is very hard, so add an anti-limescale tablet.
+@vez.title
+Vézelay and the basilica
+@vez.intro
+A medieval pilgrim town on a hill, with a church built as a complete universe. From Saint-Père you simply walk up.
+@vez.light
+Light as the message
+@vez.light.t
+The basilica of Mary Magdalene is almost a thousand years old. It is not the largest in France, but it is one of the cleverest. The builders placed it so that sunlight takes part in the story.
+
+Around 24 June, the birthday of John the Baptist, the sun falls in patches exactly along the middle of the nave. They are the stepping stones on which the faithful could cross the Jordan to the promised land.
+
+Come around midday in summer, when the sun is high. Or come in winter, when the low light reaches the carvings on top of the columns.
+@vez.visit
+Going to see it
+@vez.visit.t
+- The church is open every day from 7:00 to 20:00, on Mondays from 8:00
+- Brothers and sisters sing there daily. Tuesday to Friday at 7:00, 12:15 and 18:00, Saturday at 8:00, 12:15 and 18:00
+- On Sunday, mass is at 11:00 and vespers at 18:00. On Monday there is only a mass at 12:15
+- Outside summer you often have the crypt to yourself
+
+Times do change. Check [the basilica's website](https://www.basiliquedevezelay.org/les-horaires/) first.
+@vez.stones
+Eleven carvings to look for
+@vez.stones.t
+Most pilgrims could not read. To them this church was a kind of medieval religious Disney, with comic strips in stone. You find them high up on the piers, so bring binoculars.
+
+How the plan works: walk into the church from the entrance hall and face the choir. Count the free-standing piers, left and right separately. The first one after the doors is number 1. Nothing is written on the piers themselves, so you really do have to count.
+@vez.mary
+How Mary Magdalene climbed the hill
+@vez.mary.t
+Nobody has known for nine hundred years how the bones of Mary Magdalene got to Vézelay. When they became a craze in the eleventh century, the abbot set his monks to work inventing a believable story.
+
+It turned into an adventure novel. The monk Bodilo secretly digs up the body at night in the south of France and drags it north. Just before the end, in Saint-Père of all places, it won't move forwards or backwards. Only when the monks come down the hill with song and prayer does Mary let herself be carried up.
+
+People loved it. Pilgrims, kings and popes came by. Bernard of Clairvaux called for the second crusade here, and for the third the kings of England and France gathered here together.
+
+After two centuries came the bad news: in the south they said they had found the real body. The pope agreed and the party was over. The church stayed.
+@vez.quiet
+A week to yourself
+@vez.quiet.t
+Some guests come to write, to think or simply to be quiet. Walks tend to end up at the church. Just outside Vézelay, on the slope towards Asquins, is the medieval chapel of the Franciscans. The crusaders once gathered at the cross beside it.
+
+And then there is King Arthur. Some say his Avalon was not in England but near here, at Avallon. Nobody can prove it, but it is a good excuse for a quest. There is a book with the clues in the house.
+@vez.plan.choir
+Choir
+@vez.plan.nave
+Nave
+@vez.plan.door
+You come in here
+@vez.plan.left
+Left
+@vez.plan.right
+Right
+@vez.capitals
+R1 | The mystical combat | 1st pier on the right, entrance side | Men fighting a monster. Probably a scene from the Apocalypse, but nobody is sure.
+R1 | Ganymede | 1st pier on the right, aisle side | Zeus, as an eagle, carries off a boy. A Greek myth in the middle of a church.
+R2 | Lust and Despair | 2nd pier on the right, aisle side | Snakes bite a naked woman. Beside her a demon with burning hair stabs himself.
+R4 | The mystic mill | 4th pier on the right, entrance side | Moses pours grain into a mill and Paul catches the flour. That is how the Old Testament becomes the New. If you only have time for one, make it this one.
+R4 | The death of Lazarus | 4th pier on the right, aisle side | The beggar and the rich man both die. Look under the rich man's bed: snakes are crawling over his money bags.
+R5 | Saint Martin and the tree | 5th pier on the right, far side | The pagans let their sacred tree fall on Martin. He makes the sign of the cross and it falls the other way.
+L4 | David and Goliath | 4th pier on the left, nave side | David is small and Goliath topples backwards. The left side, with the sling, was remade later.
+L7 | Saint Eugenia | 7th pier on the left, aisle side | She lived as a monk in a monastery. Before the judge she opens her robe to prove she is a woman.
+L8 | Adam and Eve | 8th pier on the left, aisle side | The serpent gives Eve not an apple but a bunch of grapes. This is Burgundy, after all.
+ | The four rivers of Paradise | Right-hand aisle, against the wall | Four naked figures pour out water. We could not find out which half-column exactly.
+ | An angel frees Peter | On the left of the church | The angel pulls Peter by the hand past the sleeping guards. The sources disagree on the spot. If you find him, email Koert.
+@vez.stones.open
+What the carvings show
+@vez.stones.src
+The locations come from [the University of Pittsburgh's catalogue of the carvings](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). Guidebooks sometimes use other numbers, from 1 to about 100. Those come from a 1948 book by the art historian Francis Salet. Inside the church they are no help.
+@vez.practical
+Good to know
+@vez.practical.t
+- Guided tour of the church: April to June on Sundays at 14:30, in July and August every day at 14:30. That was the 2026 schedule
+- Parking in Vézelay is paid from 9:00 to 20:00: €2.50 for the first hour, a day from €7. From 21 December to 31 January it is free
+- You can walk from the houses. It is prettier, and free
+- Don't walk around during a service. Sit down and listen
+@area.title
+Around Saint-Père
+@area.intro
+The pilgrim path starts at the front door. For the rest you need a canoe, a bike or a car.
+@area.walk
+Walking
+@area.walk.t
+Koert mapped out these routes himself. In the houses you will also find laminated maps with every little path in the area. Or just follow your nose, that works too.
+@area.canoe
+Canoeing
+@area.canoe.t
+Each house comes with two canoes. You paddle off from behind the house, upstream to about the bridge, downstream a good deal further. To Asquins, some three kilometres, the water is calm, apart from one small rapid.
+
+@area.swim
+Swimming
+@area.swim.t
+You can always splash about behind the house. A little way downstream the water comes up to your waist and you can really swim. A quarter of an hour's drive away is the Lac du Crescent, with a small beach by the dam. Avallon has a swimming pool.
+
+Building dams is great fun, but do take them down afterwards. Leaves pile up behind them, and some neighbours are strict about it.
+@area.bike
+Cycling
+@area.bike.t
+There are mountain bikes ready for you, so you can ride the walking paths too. There are also two good rides on quiet tarmac roads:
+
+- [43 km south-west of Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [26 km north-east of Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
+@area.eat
+Food and drink
+@area.eat.t
+You are in the heart of good-food France. Try jambon persillé, oeufs en meurette, boeuf bourguignon or coq au vin. The fish counter in the big supermarkets in Avallon is surprisingly good.
+
+@area.trips
+Day trips
+@area.trips.t
+Distances are by road, from Vézelay. On these lanes, fifteen minutes more or less is quite normal.
+@area.route
+Route
+@area.walks
+To Vézelay | short | A few ways up. You can make them as long as you like. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
+To Les Fontaines Salées | 8 km | Along the river to the Roman excavation. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+From Sermizelles to Saint-Père | 12 km | Along old pilgrim paths, starting at the train station. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
+Loop at Arcy-sur-Cure | 9 km | Past the mammoth cave and the cave of Père Leleu, the hermit with the snakes. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
+East of Vézelay | 10 km | Through the big forest, past the 'gnome houses'. | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD
+Tour de Vézelay | 12 km | The town on the hill keeps popping up. | https://drive.google.com/open?id=1R_Q3JcF3e90klW60_HZ-242l-kBIjD5d
+From Bazoches to Saint-Père | 12 km | Back home over Roman roads. | https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf
+To Tharoiseau and back | 10 km | Carp, Celts and a castle on the hill. | https://drive.google.com/open?id=1VtfuLSJf0qAZ3i_F2_Y8xBuhEkPA6vop
+@area.kids
+With children
+@area.kids.t
+The river beats any theme park. There are swings, games, a football, boules and badminton rackets. Both houses have a travel cot and a high chair. The Fisherhouse also has a baby bath and outdoor toys.
+
+Never leave young children alone near the water.
+@area.nature
+Things to look for
+@area.nature.t
+There are fossils in the riverbed and on the hills. Farmers throw them to the side of the path with the other stones from their land. The Cure has trout, but you need a permit to fish. Do look up from your rod now and then: that was a kingfisher.
+@area.trips.list
+Les Fontaines Salées | on foot | Salt springs and the remains of Roman baths, close to Saint-Père. Open roughly April to October. |
+Pierre-Perthuis | nearby | A small village high above the river, with an old bridge and the Roche Percée. |
+Bazoches | 14 km | The castle of Vauban, who built fortresses for Louis XIV. |
+Avallon | 15 km | Old town on a rock, with a market, shops and a swimming pool. |
+Caves of Arcy-sur-Cure | 19 km | Mammoths almost 30,000 years old. Open from April to mid-November, with a guide only. Book ahead. | https://www.grottes-arcy.net/
+Noyers-sur-Serein | 40 km | Town walls and half-timbered houses. |
+Chablis | 48 km | Home of the white wine. Many growers offer tastings. |
+Fontenay Abbey | 60 km | An abbey in the woods that looks as if the monks have just stepped out. | https://www.abbayedefontenay.com/
+Guédelon | 62 km | Here they are building a castle with medieval tools. Open from April to early November. Check the website for days and prices. | https://www.guedelon.fr/
+Tonnerre | further away | A deep blue-green spring where the Celts already came. |
+@prac.title
+Practical
+@prac.intro
+How to get here, where to buy bread and what to pack.
+@prac.car
+By car
+@prac.car.t
+It is about 6.5 hours from the Dutch border at Breda and about 5 hours from Maastricht. Koert put [his routes, with tips for fuel, lunch and sleeping](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT), on a map.
+
+At the Fisherhouse you park in the courtyard. At the Riverhouse a small car fits in the front garden. Opposite the town hall is a car park with a charging point.
+@prac.train
+By train
+@prac.train.t
+From Rotterdam to Sermizelles-Vézelay station takes just over 6 hours. Then there are 12 kilometres left:
+
+- Bus 505 runs a few times a day. At weekends you have to [book ahead](https://www.viamobigo.fr/)
+- Taxi: +33 3 86 32 36 63
+- On foot along the pilgrim path, if you travel light
+
+You can rent a car in Auxerre.
+@prac.pack
+What to bring
+@prac.pack.t
+- Sheets, duvet covers, pillowcases, towels and tea towels. Or rent them when you book
+- Your own Netflix login
+- Sturdy shoes, water shoes and a torch
+- In winter: warm socks and kindling
+
+Duvets and pillows are there. You will usually find toilet paper, coffee, tea and spices too. Guests leave them for each other. The system relies on people of good will, and luckily that is most of them.
+@prac.shop
+Shopping
+@prac.shop.t
+- Vival in Vézelay: Monday to Saturday 8:00 to 13:00 and 15:00 to 20:00, Sunday 8:00 to 13:00. Closed on Mondays in winter
+- Bakery in Vézelay: 7:30 to 19:00, closed on Wednesday
+- Supermarket in Asquins: Monday, Thursday, Friday and Saturday 8:00 to 13:00 and 17:00 to 20:00, Sunday from 10:00
+- Big supermarkets in Avallon: Monday to Saturday from 8:30. On Sunday morning there is usually one open
+- Post office in Vézelay: Monday to Friday 9:00 to 12:00 and 14:00 to 15:30, Saturday 8:45 to 11:45
+
+French opening hours are a guideline, so call or look online if it matters. And get enough in on Saturday to last through Sunday.
+@prac.heat
+Heating in the cold months
+@prac.heat.t
+There is wood ready for the stoves. One large basket per day is included in the price. If you burn more, an extra basket costs {wood}.
+
+The electric heaters are handy for warming up a room quickly. Leaving them all on all day gets expensive. One heater uses about 2 kilowatts, so count on around {kwh2} per hour per heater.
+
+@prac.health
+Ill or bitten
+@prac.health.t
+- Emergency number: 112
+- Doctor, dentist and pharmacy: the maison de santé on the edge of Vézelay
+- Hospital in Avallon: +33 3 86 34 66 00
+- Ticks: check yourself within 24 hours of a walk in the woods. The pharmacy sells tick removers
+- You rarely see snakes. Still, watch your step in long grass
+@prac.house
+In and around the house
+@prac.house.t
+- Leave the doors open after a shower, to prevent mould
+- Water the plants when it is dry
+- Put the LPs back where they belong and don't take books home
+- Fix your flat tyre. There is a repair kit, and the next guest wants to cycle too
+- Something broken? Call Koert
+
+Once everything has been paid you get a full guide with details on the key, wifi and rubbish.
+
+@prac.faq
+Another question?
+@prac.faq.cta
+See all questions and answers
+@prac.market
+Markets
+@prac.market.t
+- Tuesday: Quarré-les-Tombes
+- Wednesday: Vézelay, May to October on the Place du Champ de Foire, 8:00 to 13:00
+- Thursday: Avallon, Lormes, Saulieu
+- Friday: Corbigny
+- Saturday: Avallon and Saulieu. The one in Avallon is the biggest nearby
+- Sunday: Ouroux-en-Morvan with regional produce, Quarré-les-Tombes
+
+They are nearly always mornings only. Come before eleven, while there is still bread.
+@prac.waste
+Rubbish
+@prac.waste.t
+- Red lid: general waste
+- Yellow lid: plastic, paper and tins
+- Glass: in the bottle bank across the bridge
+- Ash and charcoal: cold, in the red bin, never in the garden
+
+The lorry comes every other week, very early on Tuesday. Put the bins out on the corner of the lane late on Monday afternoon. The dates are in the house. Only put the red one out when it is full, because it may only be emptied fifteen times a year.
+@faq.title
+Questions and answers
+@faq.more
+Is your question not here?
+@faq.intro
+Search for a word or pick a topic.
+@faq.search
+Search the questions
+@faq.none
+Nothing about that yet. Ask Koert and you will know for sure.
+@faq.cat.boek
+Booking and paying
+@faq.cat.komst
+Arriving and leaving
+@faq.cat.huis
+The houses
+@faq.cat.bed
+Beds and linen
+@faq.cat.gezin
+Children and dogs
+@faq.cat.warm
+Heating and winter
+@faq.cat.water
+River and canoes
+@faq.cat.reis
+Transport and shops
+@contact.title
+Ask Koert
+@contact.body
+Call or send a message. Tell him when you want to come and with how many people, so he can answer straight away.
+@contact.send
+Send message
+@contact.sent
+Your message has been sent. Koert will reply by email.
+@contact.failed
+Your message has been saved, but the email could not be sent. Call Koert if it is urgent.
+@contact.address
+Address of the houses
+@contact.map
+View on the map
+@terms.title
+Terms
+@terms.body
+## Booking
+Your request is not a booking yet. Koert approves or declines it. After approval you receive a contract. You agree and pay {down_pct}% down. The booking is final once that has arrived. If nothing arrives within {pay_days} days, the booking lapses. You pay the rest at least {rest_weeks} weeks before arrival. If you book later than that, you pay everything at once.
+
+## Stay
+You rent from Saturday 15:00 to Saturday 10:00, unless your contract states other days. A house sleeps {max_people} people at most. A dog is only possible if Koert agrees in advance.
+
+## Deposit
+The deposit is {borg}. In weeks when you are likely to use electric heating, {borg_heating} per week is added. The price includes {kwh_free} kWh of electricity per week; after that it costs {kwh} per kWh. One basket of firewood per day is included, an extra basket costs {wood}. We settle this with the deposit.
+
+## Damage
+If something breaks, tell Koert right away.
+
+@terms.cancel.title
+Cancelling
+@terms.cancel
+- Up to four months before arrival: you get your down payment back, minus 100 euros.
+- Up to six weeks before arrival: the down payment is kept.
+- Less than six weeks before arrival: cancelling costs the full amount, minus the deposit, the tourist tax and the cleaning.
+- Less than three days before arrival: the cleaning costs are kept as well.
+
+@privacy.title
+Privacy
+@privacy.body
+When you send a request or message, we keep your name, email address, phone number and what you write. We need this to answer you and arrange your booking. We don't send advertising.
+
+If you pay online, the payment goes through Stripe. Stripe receives your email address and the amount. We never see your bank details. We share nothing else with others.
+
+Other platforms that list the houses only see which days are taken. They don't see who is coming.
+
+This site sets no tracking cookies and uses no third-party statistics. Want to see or delete your data? Email Koert at {email}.
+
+@footer.legal
+Terms
+@footer.privacy
+Privacy
+@404.title
+This page does not exist
+@404.body
+It may have moved when the site was renewed.
+@404.home
+Go to the front page
+@mail.requested.subject
+Your request for the {house} has arrived
+@mail.requested.head
+How nice that you want to come!
+
+@mail.requested.body
+Dear {name},
+
+Your request for the {house} from {from} to {to} has arrived. The week is held for you for {hours} hours, and you will hear from me in that time. You don't have to pay anything yet.
+
+{quote}
+
+Follow your request here:
+{link}
+@mail.accepted.subject
+Your contract for the {house} from {from}
+
+@mail.accepted.head
+Yes, you can come!
+
+@mail.accepted.body
+Dear {name},
+
+Good news: the week is yours. Your contract is below. Please read it and then open your booking page, where you can agree and pay. Your booking is final once the money has arrived. Please pay by {paydate}. If nothing has arrived by then, your booking lapses and the week becomes available again.
+
+Agree and pay:
+{link}
+
+{contract}
+
+@mail.paid.subject
+Your booking of the {house} is final
+@mail.paid.head
+It’s settled: you’re off to the Cure!
+
+@mail.paid.body
+Dear {name},
+
+Your down payment of {got} has arrived. You are welcome at the {house} from {from} (after 15:00) to {to} (before 10:00).
+
+There is {left} still to pay. Please do so by {restdate}. You will get a reminder. After that you receive the key details and the wifi.
+
+Your booking and contract:
+{link}
+
+@mail.declined.subject
+Your request for the {house}
+@mail.declined.head
+Not this time, sorry
+
+@mail.declined.body
+Dear {name},
+
+Unfortunately I can't rent you the {house} from {from} to {to}. Have a look at another week, or send me a message.
+@mail.cancelled.subject
+Your booking of the {house} has been cancelled
+@mail.cancelled.head
+Your booking is cancelled
+
+@mail.cancelled.body
+Dear {name},
+
+Your booking of the {house} from {from} to {to} has been cancelled. If you have any questions, just reply to this email.
+@mail.unpaid.subject
+Your booking of the {house} has lapsed
+@mail.unpaid.head
+Your booking has lapsed
+
+@mail.unpaid.body
+Dear {name},
+
+We have not received a payment for the {house} from {from} to {to}. Your booking has therefore lapsed and the week is available again. You don't have to pay anything.
+
+Did you transfer the money after all, or would you still like to come? Please reply to this email soon.
+
+@mail.btn
+Open your booking page
+
+@mail.btn.review
+Write a review
+
+@mail.sleeps
+{n} {n|sleep|sleeps} to go
+
+@mail.in
+Arrival
+
+@mail.in.time
+from 15:00
+
+@mail.out
+Departure
+
+@mail.out.time
+before 10:00
+
+@mail.photo
+Photo of Saint-Père and the houses on the Cure
+
+@mail.fun.title
+To look forward to
+
+@mail.fun.paid
+Paddling on the Cure | Two canoes are waiting. You get in right behind the house. | area
+The basilica of Vézelay | Almost a thousand years old, and built to play with the sun. | vezelay
+A day out | Castles, caves with mammoths and a glass of Chablis. | area
+
+@mail.fun.complete
+Out of the front door, onto the pilgrim path | Walks that Koert mapped out himself. | area
+Building dams | The river beats any theme park. | area
+Where do you buy bread? | The baker, the markets and what to pack. | practical
+
+@mail.sign
+Kind regards,
+Koert van der Velde
+{phone}
+
+@contract.title
+Booking confirmation
+
+@contract.body
+{city}, {date}
+
+Dear {name},
+
+Thank you for renting the {house}. This confirms your booking from {from} to {to} for {people}.
+
+{extra}
+
+The address of the {house} is {number}, rue du Colombier in Saint-Père. All practical information is on your own booking page: {link}
+
+You will receive the code of the key safe and everything you need to know about the house by email once everything has been paid. On the day of arrival the house is ready for you from 15:00. On the day of departure, please have the house accessible to the cleaners from 10:00.
+
+## Costs
+{costs}
+
+Total: {total}
+
+## Payment
+{plan}
+
+## Cancellation
+{cancel}
+
+It may be wise to take out cancellation insurance.
+
+## Your stay
+Use of the bicycles and canoes is at your own risk. Pets are not allowed unless agreed otherwise. Please bring your own bed linen and towels, unless you rent them above. Beds: {beds}. There are both single and double duvets.
+
+If the house is left very dirty, extra cleaning costs may be deducted from the deposit. Please report any damage; it will be settled reasonably with the deposit.
+
+Electricity for heating or for charging a car is settled with the deposit afterwards: {kwh_free} kWh per week free, then {kwh} per kWh. Firewood: 1 large basket per day, then {wood} per basket; please keep count yourself. After your stay the (rest of the) deposit is refunded.
+
+Wishing you a pleasant stay,
+
+{holder}
+{address}
+{phone}
+{email}
+
+@contract.plan.split
+To confirm this agreement, please pay {down_pct}% of the total, rounded to {down}, on your booking page or by transfer to account {iban} in the name of {holder}. Please pay the remaining {rest} at least {rest_weeks} weeks before arrival, so by {restdate}. For transfers, always state: {ref}.
+
+@contract.plan.full
+Your stay starts within {rest_weeks} weeks. To confirm this agreement, please pay the full amount of {total} on your booking page or by transfer to account {iban} in the name of {holder}. For transfers, state: {ref}.
+
+@contract.people
+{a} {a|adult|adults}
+
+@contract.children
+and {c} {c|child|children}
+
+@contract.rent
+Rent including electricity ({kwh_day} kWh per day), gas, water and firewood
+
+@contract.borg
+Deposit for electric heating and possible damage
+
+@contract.agree
+I have read the contract and I agree
+
+@contract.name
+Your name, as a signature
+
+@contract.print
+Save or print
+
+@contract.signed
+{name} agreed on {date}.
+
+@contract.show
+View the contract
+
+@line.rent_nights
+Rent, {n} {n|night|nights}
+
+@quote.grand
+Together, with deposit
+
+@pay.title
+Payment
+
+@pay.down
+Down payment: {amount}
+
+@pay.rest
+Still to pay: {amount}, by {date}
+
+@pay.sign_pay
+Agree and pay {amount}
+
+@pay.sign_bank
+I agree to the contract
+
+@pay.button
+Pay {amount}
+
+@pay.note
+Do you have a Dutch or Belgian bank account? Then you can also pay online by {methods}, securely through Stripe.
+
+@pay.bank
+Please transfer {amount} to {iban} in the name of {holder}. Reference: {ref}.
+
+@pay.got
+Received: {amount}
+
+@pay.done
+Everything has been paid.
+
+@pay.wait
+Your payment is still being processed. You will get an email once it has arrived.
+
+@pay.fail
+The payment did not go through. Nothing has been charged. Try again or transfer the amount yourself.
+
+@err.sign
+Enter your name and tick the box to agree.
+
+@guide.later
+The key details and wifi will appear here once everything has been paid.
+
+@mail.complete.subject
+{eigen|All paid: the|The} {house} is ready for you
+
+@mail.complete.head
+All sorted. Now just count the days.
+
+@mail.complete.body
+Dear {name},
+
+{eigen|Everything has been paid, thank you. |}You are welcome at the {house} from {from} (after 15:00) to {to} (before 10:00).
+
+The key details, the wifi and everything about the house are here:
+{link}
+
+@mail.arrive.subject
+Nearly time: your stay at the {house}
+
+@mail.arrive.head
+Time to pack!
+
+@mail.arrive.body
+Dear {name},
+
+You are welcome at the {house} on {from}, from 15:00. You leave on {to} before 10:00.
+
+Where to find the key, the code, the wifi and everything about the house is here:
+{link}
+
+Keep that page ready on your phone. Bring sheets and towels if you haven't rented them. And buy enough groceries on Saturday, because little is open on Sunday.
+
+Any trouble on the way? Call me on {phone}.
+
+Have a good journey!
+
+@mail.after.subject
+Thank you for staying at the {house}
+
+@mail.after.head
+Thank you for coming
+
+@mail.after.body
+Dear {name},
+
+I hope you had a good time by the Cure.
+
+{eigen|You will get your deposit back once I have settled the electricity and firewood.|}
+
+Would you like to write something about your stay on Google? It helps new guests a lot:
+https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M
+
+Was something broken, or could something be better? Just reply to this email and let me know.
+
+@mail.rest.subject
+The remaining payment for the {house}
+
+@mail.rest.head
+Your stay is getting closer
+
+@mail.rest.body
+Dear {name},
+
+Your stay at the {house} from {from} is getting closer. There is {left} still to pay. Please do so by {restdate}.
+
+Pay here:
+{link}
+
+Once everything has been paid, you receive the key details and the wifi.
+
+@mail.late.subject
+There is still an amount open for the {house}
+
+@mail.late.head
+There is still an amount open
+
+@mail.late.body
+Dear {name},
+
+I have not seen the last payment for the {house} from {from} yet. It is {left}. Could you pay it as soon as possible?
+
+Pay now:
+{link}
+
+If you have just paid, you don't need to do anything. If there is a problem, please call me.
+
+@mail.refund.subject
+You are getting {amount} back
+
+@mail.refund.head
+You will get {amount} back
+
+@mail.refund.body
+Dear {name},
+
+You are getting {amount} back for your booking of the {house} ({from} to {to}).
+
+{reason}
+
+It usually arrives in your account within five to ten working days.
+
+@refund.lines
+Deposit | Extra electricity ({kwh} kWh) | Extra firewood ({wood} x) | Other: {why}
+
+@refund.cancel
+This amount follows from the cancellation terms in your contract.
+
+@story.1.subject
+How the centuries flowed past Saint-Père
+
+@story.1.head
+How the centuries flowed past Saint-Père
+
+@story.1.body
+Dear {name},
+
+{mail|In about six weeks you will be here. Until then I'll send you a story now and again about the place you are coming to. This is the first one.|}
+
+People were already living along the banks of the Cure in prehistoric times. It was the age of mammoths and bison, some 30,000 years ago. In winter they lived in the mouths of the caves at Arcy, some way downstream, and roamed the river fishing and hunting. In the warm summers they probably lived in huts by the water. Handy for drinking, fishing and the washing.
+
+And so it went on for thousands of years. Until the day somebody near what is now Saint-Père tried to wash their dirty hands or feet in a pool that welled up from a hole in the meadow. It tingled on the skin and it tasted strange. They probably filled a pouch with it and took it home.
+
+By now we have reached 3000 BC, and it was the start of an ever busier use of the salt springs. In those days everything of value was given a religious meaning, so the spring was seen as a miracle. And really it is one: the water welling up from the ground, the bubbles, the taste and above all, as people discovered, its healing power.
+
+The water of Saint-Père became famous all over the region and beyond. In time the Celts built a small temple here for the goddess of the spring, who was probably Sula. Sick pilgrims came to Saint-Père to drink the water and wash in it, and to walk the round of Sula at full moon: a circle of stones around the main spring, which you can still see today.
+
+foto: nb-baden | The baths of Les Fontaines Salées
+
+## Baths, a villa and a convent
+
+Between the year nought and 300 the Romans turned Sula's temple into a bathhouse, dedicated to their goddess Minerva. Around that time or a little later a rich magistrate settled in what is now Saint-Père. The place was named after him: Vezeliacus. He built a villa and, as was usual then, guest quarters, houses for the servants, a bakery and at least one farm, so that the estate could look after itself. The Riverhouse and the Fisherhouse quite likely stand on the land of that estate. Perhaps fishermen who belonged to the villa lived on this spot with their families.
+
+foto: nb-villa | This is how the villa may have looked
+
+In 858 Girart and Berthe of Vienne founded a convent on what had become their estate, probably to bring Christianity to the region. At first things turned out differently. Instead of a triumphal march through pagan country, the nuns were driven out within a few decades by the Vikings, who came plundering through the region. The survivors fled up the hill, and there, at the highest point, monks founded a new monastery. They called it Vézelay.
+
+foto: nb-ruine | The ruin of the old church in Saint-Père
+
+The villa, the convent and the church of what later came to be called Saint-Père were destroyed. The ruin of the church is still there. New buildings rose from the rubble, including a church meant to compete with the one in Vézelay. But in one way everything in Saint-Père always stayed the same: the water flowed through the village, and it still does today.
+
+You can see the baths for yourself when you are here. They are now called Les Fontaines Salées, and they are close to the village.
+
+@story.2.subject
+When presidents still came to Saint-Père for lunch
+
+@story.2.head
+When presidents still came to Saint-Père for lunch
+
+@story.2.body
+Dear {name},
+
+Saint-Père is a village with a few streets, a church and a river. You wouldn't guess that presidents once came here for lunch by helicopter.
+
+But they did. For decades one of the most famous restaurants in France stood here: L'Espérance, which means Hope, run by Marc Meneau. In the evening you could see the lights glowing in its gardens from the house. Behind the walls the rich and powerful of France and the rest of the world came and went. Expensive cars, film stars, captains of industry, and now and then a dictator.
+
+## The grocer's boy
+
+Meneau did not come from a grand family. He was a boy from the village. His father made harnesses and his mother ran a little shop with a café. Together with his wife Françoise he turned that shop into a restaurant. The first Michelin star came in the 1970s, the third in the 1980s. It doesn't go any higher.
+
+He cooked with what grew here, from his own vegetable garden. His most famous bite was the cromesqui: a crisp fried cube with liquid foie gras inside. You had to put it in your mouth whole, and only then bite. Anyone who forgot ended up wearing it. He also helped bring the vineyards around Vézelay back to life. So when you drink a glass of white Vézelay here, you are drinking to him a little as well.
+
+In 1988 the French president Mitterrand and the German chancellor Kohl had lunch there together. The singer Serge Gainsbourg liked it so much that he stayed for months at the end of his life.
+
+foto: nb-meneau | Marc Meneau | https://youtu.be/Ui2XER9VFRM
+
+## A boiled egg for 85 euros
+
+In France the chef of a top restaurant is a kind of film star, and Meneau rather enjoyed that. An oeuf dur, a boiled egg with mayonnaise, cost 85 euros there. The French don't mind spending a good part of their income on food. Tell them that eating well is the same as making love, and they will happily talk about it all evening.
+
+But stars are expensive to keep. One went, came back, and went again. The money ran out, and in 2015 it was over. The gates and shutters closed and the gardens grew wild. Marc Meneau died in December 2020, aged 77. His funeral was in the basilica of Vézelay, on top of the hill he had looked up at all his life.
+
+## Still, it is called Hope
+
+The story isn't finished. In 2024 one of the founders of Guédelon, the castle being built near here with medieval tools, bought the derelict L'Espérance together with others. The plan is to turn it into a hotel with a restaurant again, as a tribute to Meneau. Walk past when you are here and see how far they have got.
+
+Marc Meneau on video:
+https://youtu.be/Ui2XER9VFRM
+
+Saint-Père from the air:
+https://youtu.be/XC_MX1HybF4
+
+In the second film you can see L'Espérance after 42 seconds. The roofs of our houses go by at 1 minute 5 and at 1 minute 39.
+
+@story.3.subject
+Is King Arthur buried near Saint-Père?
+
+@story.3.head
+Did King Arthur die near Saint-Père?
+
+@story.3.body
+Dear {name},
+
+{mail|About two weeks to go. |}Time for a riddle you can look into yourself once you are here.
+
+The legendary King Arthur led a life so spectacular, heroic and noble that people are still writing about it today. If we go back to the oldest sources, scraps of reality may loom up out of the mist of fantasy, perhaps passed on by word of mouth since the sixth century.
+
+foto: nb-ridders | King Arthur and his knights
+
+In his history of the kings of Britain, from 1136, Geoffrey of Monmouth describes how Arthur marched through Gaul, now France, six centuries earlier. Place names such as Autun come by. And he sings the praises of Avallon, or the isle of Avallon to be precise. A paradise. That is where Arthur vanished from the face of the earth.
+
+The English have always put that place in their own country. For them Avalon is a sort of mythical spot near Glastonbury. But why would Geoffrey not simply have named Glastonbury, one of the most important Christian places in England? Because he meant Avallon near Vézelay, some Arthur hunters think. And that is an interesting theory to look into while you are staying by the river.
+
+## Many questions
+
+The wounded Arthur is said to have been taken to the Avallon region and cared for by women at a spa. Was that Les Fontaines Salées, close to Saint-Père? Did he also visit the town of Avallon, where Roman roads crossed? Did he have his sword made by the smiths around here? Did his chain mail come from the Roman camp of Cora? And was he buried in the chapel of John the Baptist, just outside Saint-Père? The heap of stones on the left as you walk upstream out of the village is what remains of it.
+
+The strangest theories, to explain even stranger myths and legends. And no answers at all. Perhaps that is just as well, because a mystery is at its best without answers. What more could anyone looking for the Holy Grail want? Er, a treasure map perhaps? Oh, go on then.
+
+## The treasure map
+
+foto: nb-schatkaart | The Isle of Avallon, with everything you can go looking for
+
+If you find the Grail, do let me know.
+
+@story.4.subject
+Why the firewood of Paris floated past your house
+
+@story.4.head
+Why you had to throw your firewood into the river
+
+@story.4.body
+Dear {name},
+
+The Cure flows right past the Riverhouse and the Fisherhouse. It carries between 6 and 30 m³ of water a second on average, depending on the season. The Cure runs into the Yonne, the Yonne into the Seine, and the Seine flows through Paris.
+
+When the forests around that great city ran out at the end of the Middle Ages, people had to find other ways of getting firewood to Paris. No wood meant no heating and no hot food, so without it life in Paris would have become impossible.
+
+foto: nb-parijs | Paris, where all the wood was going
+
+The Morvan, the region that starts here, was and is one very big forest. Someone must have worked out that a tree trunk in Saint-Père, or even further upstream, is really only a few metres of hauling away from Paris. So why not just throw the wood into the Cure and fish it out again in Paris?
+
+And so the woodcutters of the Morvan began throwing their wood into the river on a huge scale. In autumn an endless stream of trunks came past Saint-Père. A little further downstream, near Vermenton, they were bound into enormous rafts, up to 75 metres long. From there it was another two weeks of drifting to Paris. It went on like that for almost 400 years. Three quarters of the stoves and cookers in Paris burned wood from the Morvan.
+
+foto: nb-vlot | At work on a timber raft
+
+In 1854 somebody thought they had another good idea. A dam was built across the Cure, which created the Lac des Settons, a good-sized lake an hour's drive upstream (and a lovely place for a swim in summer, by the way, from its quiet little beaches). To speed up big loads of wood, all you would have to do was open the sluices for a moment. But these tsunamis of water and wood never delivered what people had hoped.
+
+Besides, canals and railways were being built at almost the same time, so the wood could go to Paris by boat and train. Then coal arrived to heat the stoves, and the Morvan no longer mattered to Paris. From then on nobody threw their wood into the Cure any more.
+
+## Over Vézelay in a hot-air balloon
+
+At the end of a fine day you often see hot-air balloons drifting over, full of people who wave cheerfully when they are low enough. Sometimes they film the view from up there and put it on YouTube.
+
+foto: nb-ballon | Hot-air balloons over Vézelay and the river
+
+Fly along over Vézelay:
+https://youtu.be/P2fiyh_iO9g
+
+A brass quintet in a balloon:
+https://youtu.be/W8dXpE5QUPk
+
+@story.5.subject
+How Mary Magdalene ended up in Vézelay
+
+@story.5.head
+How Mary Magdalene climbed the hill of Vézelay
+
+@story.5.body
+Dear {name},
+
+For 900 years nobody has known how or when the bones and locks of hair of Mary Magdalene ended up in Vézelay. They have been here for more than a thousand years. When relics became all the rage in the eleventh century, the abbot set his most learned monks to work on inventing a believable story about where they came from.
+
+One of them made up a monk from Vézelay who had travelled to Jerusalem to fetch them, but nobody would have believed that. Another idea was that Mary Magdalene had come to France herself, in a little boat without sails, so guided not by a chance wind but by God. The version in which Jesus' friend travelled to Vézelay in person, while the rest of her party went on to Glastonbury, only caught on in England. The monks of Vézelay found it too far-fetched.
+
+In the end they settled on the version in which Mary Magdalene had spent thirty years meditating naked in a cave at Sainte-Baume, in the south of France. Her bones were buried there, and a monk from Vézelay had dug them up to save them from the advancing Saracens.
+
+The journey of this monk, Badilo, reads like an adventure novel. First he secretly digs up the body at night. Then, on the way, in the pouring rain, he has to chop it into pieces because it turns out to be too heavy. And then, close to Vézelay, in Saint-Père, it won't move forwards or backwards. The bones had become so heavy that the monks had to come down the hill to lighten Mary Magdalene with song and prayer. In the end she willingly let herself be carried up.
+
+People lapped up Badilo's story, and the pope recognised Vézelay as the only owner of Mary Magdalene's holy bones. A flood of miracle stories followed. People were healed near her, and for those who called on her even death was not inevitable. But above all Mary did well as the saint of sinners: of thieves, prisoners and prostitutes. However bad your conscience was, Mary, once a fallen woman herself, understood.
+
+Millions walked to Vézelay. Kings and popes came too. It looked as if the good times would never end, but after two centuries there was bad news: in Sainte-Baume they claimed to have found Mary's real body.
+
+foto: nb-relieken | The relics of Mary Magdalene in the crypt of the church in Vézelay
+
+## The party is over
+
+The story the monks of Vézelay had made up about Magdalene's bones now turned against them. At first they did what many people do with bad news: they ignored it. The new church had only just been finished, and was almost collapsing under all the sculpture that had been brought together in it. That was something new for most pilgrims, who hardly ever set foot in a stone house and had never seen a carving. Holy Disneyland.
+
+As long as the crowds kept coming, the monks could go on living in luxury. Prostitution earned them a tidy sum in hush money as well. But no income was ever enough to satisfy the greedy pig the monastery had become. The townspeople lived almost as its serfs, and their hatred boiled over so badly that during one of the uprisings they beat the fleeing abbot to death in the church.
+
+When, to make matters worse, the pope also went along with the story from Sainte-Baume, it was all over for Vézelay. The party came to an abrupt end. The stream of pilgrims turned towards Sainte-Baume, and Vézelay's glory days were gone for good.
+
+foto: nb-baume | Mary Magdalene with the competition, in Sainte-Baume
+
+@story.off.link
+Prefer no stories? Turn them off here
+
+@story.off.title
+Stories about the area
+
+@story.off.text
+Around your stay I send you a story about Saint-Père and Vézelay now and again.
+
+@story.off.btn
+Stop sending stories
+
+@story.off.done
+You won't get any more stories. Emails about your booking will still arrive.
+
+@footer.what
+Two holiday houses below Vézelay, in Burgundy
+
+@seo.name
+Holiday Houses Vézelay
+
+@seo.home.title
+Holiday house in Vézelay, Burgundy, right on the river
+
+@seo.home.desc
+Two holiday houses for 7 on the river Cure in Saint-Père, below Vézelay. Canoes, bikes and wood stoves included. Book direct with the owner.
+
+@seo.26.title
+Riverside holiday house near Vézelay | Riverhouse, sleeps 7
+
+@seo.26.desc
+Old farmhouse with a terrace above the Cure in Saint-Père, below Vézelay. Sleeps 7, wood stoves, canoes, bikes and wifi. See photos and prices.
+
+@seo.28.title
+Holiday house with river garden, Vézelay | Fisherhouse
+
+@seo.28.desc
+Fisherman's house with four bedrooms, a courtyard and a sunny garden on the Cure. Sleeps 7, in Saint-Père near Vézelay. See photos and free weeks.
+
+@seo.book.title
+Prices and free weeks | Holiday house Vézelay
+
+@seo.book.desc
+See which weeks are free and what they cost. Book direct with the owner and pay by bank transfer, iDEAL or Bancontact.
+
+@seo.area.title
+Walking, canoeing and cycling around Vézelay and the Morvan
+
+@seo.area.desc
+Walks from the front door, canoeing and swimming in the Cure, cycling, markets and day trips around Vézelay and the Morvan. Tips from the owner.
+
+@seo.vezelay.title
+Vézelay Abbey: the light, the carvings and visiting tips
+
+@seo.vezelay.desc
+What to see in Vézelay Abbey, the church of Mary Magdalene: the path of light around 24 June, the finest capitals and tips for your visit.
+
+@seo.practical.title
+Getting to Vézelay by car or train, and practical tips
+
+@seo.practical.desc
+How to get to Saint-Père near Vézelay by car or train, where to shop, market days and what to bring to the holiday house.
+
+@seo.faq.title
+Questions and answers | Holiday house Vézelay
+
+@seo.faq.desc
+Answers about booking, beds, dogs, the river and the journey to our holiday houses in Saint-Père near Vézelay.
+
+@seo.contact.title
+Contact the owner | Holiday house Vézelay
+
+@seo.contact.desc
+A question about the holiday houses in Saint-Père near Vézelay? Call or email Koert van der Velde, the owner.
+
+@seo.stories.title
+Stories about Vézelay, Saint-Père and the Morvan
+
+@seo.stories.desc
+How Mary Magdalene ended up in Vézelay, why Paris burned wood from the Cure and whether King Arthur is buried here. By Koert van der Velde.
+
+@seo.story1.title
+History of Saint-Père and Les Fontaines Salées
+
+@seo.story1.desc
+From mammoth hunters to Roman baths and Vikings: how the centuries flowed past Saint-Père, near Vézelay in Burgundy.
+
+@seo.story2.title
+Marc Meneau and L'Espérance in Saint-Père, near Vézelay
+
+@seo.story2.desc
+How a boy from the village won three Michelin stars, drew presidents to Saint-Père and lost it all again. The story of chef Marc Meneau.
+
+@seo.story3.title
+King Arthur and Avallon: is he buried near Vézelay?
+
+@seo.story3.desc
+Was the isle of Avalon really Avallon in Burgundy? Looking for King Arthur around Vézelay, with a treasure map.
+
+@seo.story4.title
+Timber rafting on the Cure: how the Morvan heated Paris
+
+@seo.story4.desc
+For almost 400 years firewood from the Morvan floated down the Cure to Paris. The story of the timber rafts and the Lac des Settons.
+
+@seo.story5.title
+Where is Mary Magdalene buried? The story of Vézelay
+
+@seo.story5.desc
+Is Mary Magdalene in Vézelay, in the south of France or in Ephesus? About her bones, a clever abbot, a monk with a body and millions of pilgrims.
+
+@stories.title
+Stories from the area
+
+@stories.intro
+Koert writes for his guests about the place where the houses stand. You can read them here too, even if you haven't booked yet.
+
+@stories.by
+Written by Koert van der Velde
+
+@stories.stay
+Sleep where it happened?
+
+@stories.stay.t
+Our two holiday houses stand on the Cure in Saint-Père, below Vézelay. Each house sleeps up to 7.
+
+@stories.more
+Read on
+
+@tip.title
+Tips for your stay
+
+@tip.more
+More tips
+
+@tip.canoe.head
+Canoeing on the Cure
+
+@tip.canoe.intro
+No need to rent a canoe or drive anywhere. You get in behind the house.
+
+@tip.canoe.body
+## The short trip: to Asquins
+This is the one to start with. It is about three kilometres downstream and the water is calm, apart from one small rapid. Asquins has a café and a supermarket. If you just want a quick paddle, go upstream to about the bridge and let yourself drift back.
+
+## The long trips
+- From the Malassis dam back to the house. On the way you pass Pierre-Perthuis, the little village high above the river
+- From the house to Sermizelles, where the train station is too
+
+You drop off or pick up the canoes yourself by car. Don't fancy the hauling? Two rental companies in the village will drive you there or collect you.
+
+## Is there enough water?
+Before you go, look up the Foissy-lès-Vézelay station on [Vigicrues](https://www.vigicrues.gouv.fr/). Below 33 cm you keep scraping the bottom and do more walking than paddling. After heavy rain it is the other way round: the current is strong and you had better wait. Not sure? Call Koert.
+
+## What is there?
+Each house has two canoes, included in the price. Wear a life jacket, even if you swim well, and bring water shoes. Leave your phone at home or pack it watertight.
+
+## With children
+Start with the stretch behind the house and let them get used to it. Never take children out when the current is strong. More ideas under [Vézelay with children](page:kids).
+
+@seo.tip-canoe.title
+Canoeing on the Cure near Vézelay: routes and water
+
+@seo.tip-canoe.desc
+Canoeing on the Cure from Saint-Père: an easy trip to Asquins, a long one from Malassis, and how to tell whether there is enough water.
+
+@tip.kids.head
+Vézelay with children
+
+@tip.kids.intro
+The river beats any theme park. And for rainy days there are mammoths.
+
+@tip.kids.body
+## At the house
+On the first day most children get no further than the river. They build dams, look for fossils in the riverbed and refuse to come out. Do take the dam down afterwards, because leaves pile up behind it.
+
+Both houses have games, a travel cot and a high chair. The [Fisherhouse](page:28) also has a swing, a table tennis table, a baby bath and outdoor toys.
+
+## When it is hot
+A little way downstream the water comes up to your waist and you can swim. For a small beach, drive a quarter of an hour to the Lac du Crescent. You can go [canoeing](page:canoe) straight from behind the house.
+
+## When it rains
+- [The caves of Arcy-sur-Cure](https://www.grottes-arcy.net/), 19 km. Mammoths were drawn on the walls here almost 30,000 years ago. Open from April to mid-November, with a guide only, so book ahead
+- The swimming pool in Avallon, 15 km
+
+## A full day out
+- [Guédelon](https://www.guedelon.fr/), 62 km. They are building a castle here with medieval tools. Open from April to early November, but not every day
+- Bazoches, 14 km, with Vauban's castle
+- Treetop climbing or dinosaurs in the forest, see [things to do](page:do)
+
+For children who can manage ten kilometres there is a [forest walk past the 'gnome houses'](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
+
+## Being honest about the river
+Both houses are right on the water and the current is strong after rain. Never leave young children alone there. The houses also have stairs. If you have a crawler or an escape artist, [call Koert](page:contact) before you book.
+
+@seo.tip-kids.title
+Vézelay with children: river, castle and caves
+
+@seo.tip-kids.desc
+What to do with children around Vézelay? Building dams, canoeing, swimming, a castle under construction and caves with mammoths.
+
+@tip.walk.head
+Walking from Saint-Père
+
+@tip.walk.intro
+Eight walks, from the climb to the church to 12 kilometres on Roman roads. Koert mapped them himself.
+
+@tip.walk.body
+## Which one?
+- First day, still tired from the journey: walk up to Vézelay
+- With a picnic by the water: to Les Fontaines Salées
+- For the views: the Tour de Vézelay, where the little town keeps popping up again
+- Without a car: start at Sermizelles station and walk to the house
+- If you want to see something odd: the forest with the 'gnome houses'
+
+For the walk from Bazoches you need someone to drop you off.
+
+## Before you go
+Wear sturdy shoes, because the paths are slippery after rain. Take water, as there is little along the way. Check yourself for ticks after walking in the forest. Autumn and winter are hunting season in France: wear something bright and turn back if you see signs saying 'chasse en cours'.
+
+## Maps
+You can open the routes below on your phone. There is no signal in parts of the forest, so open them before you leave. The houses also have laminated maps with all the little paths nearby.
+
+Want to keep going? Read about [the pilgrim road](page:pilgrim). You can bring your dog too, see [with your dog](page:dog).
+
+@seo.tip-walk.title
+Walks around Vézelay: eight routes from Saint-Père
+
+@seo.tip-walk.desc
+Eight walks around Vézelay and Saint-Père, from short to 12 kilometres, with maps. Along the Cure, through the forest and on old pilgrim roads.
+
+@tip.pilgrim.head
+On the pilgrim road at Vézelay
+
+@tip.pilgrim.intro
+People have been leaving here for Santiago for almost a thousand years. You can also just walk along for a day.
+
+@tip.pilgrim.body
+## Why Vézelay?
+In the Middle Ages so many pilgrims came for Mary Magdalene that Vézelay became one of the four great starting points in France for the journey to Santiago de Compostela. The other three are Paris, Le Puy and Arles. The route is called the Via Lemovicensis, after Limoges, which it passes through. How Mary Magdalene ended up here is [another story](page:stories).
+
+## Walk along for a day
+You don't have to go to Spain. Saint-Père lies at the foot of the hill and the pilgrim path runs close by the houses.
+
+- [From Sermizelles to Saint-Père](https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY), 12 km on old pilgrim roads. You can start at the train station
+- [Up to Vézelay](https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA), short and steep, as it should be
+- [From Bazoches to Saint-Père](https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf), 12 km on Roman roads
+
+There are more routes under [walking](page:walk).
+
+## Walking to Santiago?
+Then our houses are probably not what you need for a single night. From mid-April to mid-October we rent by the week. In Vézelay itself there are hostels for pilgrims.
+
+What does work well: a week with family or friends who come to see you off or pick you up. Or a few days outside the season, to rest or prepare. [Ask Koert](page:contact).
+
+## In the church
+You set off from the basilica of Mary Magdalene. What to look for inside is on the [Vézelay](page:vezelay) page.
+
+@seo.tip-pilgrim.title
+Vézelay and the Way of St James to Santiago
+
+@seo.tip-pilgrim.desc
+Vézelay is one of the four historic starting points in France of the road to Santiago. What you can walk from Saint-Père, even with only a day.
+
+@tip.dog.head
+To Burgundy with your dog
+
+@tip.dog.intro
+Forest, river and paths from the front door. Your dog is welcome, but ask first.
+
+@tip.dog.body
+## Can your dog come?
+Yes, by arrangement. Tick the dog box in [your request](page:book) and tell us what kind of dog it is. Koert will see if it is possible. A dog costs {dog} per week. If you are bringing two, mention that as well.
+
+## Which house suits best?
+The [Fisherhouse](page:28) has a courtyard and a garden running sixteen metres down to the river. The [Riverhouse](page:26) has a front garden and a terrace above the water. Both are right on the river and have stairs. If your dog likes to escape, ask Koert about fences first.
+
+## Walking
+You step out of the door and you are on your way. You can do all the [walks from Saint-Père](page:walk) with your dog, though we can't promise every sight will let dogs in. In France, from 15 April to 30 June, dogs must be on a lead in the forest as soon as you leave the paths, because of the young animals. In the hunting season it is best to keep your dog close everywhere.
+
+## Before you leave
+- An EU pet passport, a microchip and a valid rabies vaccination. After a first vaccination you have to wait 21 days, so start early. Coming from Great Britain you need an animal health certificate instead of the passport
+- Something against ticks, because there are ticks here
+- Your dog's own bed and an old towel, for after the river
+
+## In the water
+Most dogs are in the Cure within five minutes. After heavy rain the current is strong, so keep your dog on the bank then.
+
+@seo.tip-dog.title
+Dog-friendly holiday house in Burgundy, near Vézelay
+
+@seo.tip-dog.desc
+Taking your dog to Burgundy? In our houses near Vézelay you can, by arrangement. What it costs, what to sort out first and where to walk.
+
+@story.5.web
+## The crusades
+
+Before it came to that, there were the crusades. The second was launched from Vézelay in 1146, with great fanfare, by Bernard of Clairvaux, the popular mystic and founder of monasteries. In a fiery speech he argued that Jesus, God and Mary wanted it: that you should sign up to go to Palestine. It was such a success that, according to old sources, the region was left without men for a generation, because for most of the foot soldiers there was no return journey. In 1190 even the kings of England and France stood side by side in Vézelay, ready for the third. That one failed too. It did nothing to harm the fame of Vézelay.
+
+And when the pilgrims stayed away after all? The crypt where Magdalene's bones lay had always been firmly closed to ordinary people. They could shiver along through small peepholes under the choir. By opening the crypt the monks hoped to turn the tide.
+
+## The value of fraud
+
+Of course Mary Magdalene, if she existed, never set foot in France. In the early Middle Ages people longed to bring the main characters from the life of Christ closer. They did so with stories about them having been nearby, and by spreading their holy remains across the new Christian world. The result was a kind of sacred map, and a feeling of closeness.
+
+The relics of Mary Magdalene really worked. Faith makes them special, but so do their history and their age. She stood for forgiveness out of understanding: I was like that too. Today she is more the saint of love. Perhaps she was the beloved of Jesus, and that makes her the ultimate go-between.
+
+She also suited the Celtic background of the new Christians. In 858 Peter and Paul were the patron saints of Vézelay, but that meant little to people. Mary Magdalene did. The Celts had many goddesses, of fertility, earth and water, of springs and caves.
+
+## Where is Mary Magdalene buried?
+
+Nobody knows. Three places claim her:
+
+- Vézelay, in Burgundy. A reliquary in the crypt of the basilica holds what is said to be left of her. You can simply go and see it
+- Saint-Maximin-la-Sainte-Baume, in Provence. Her tomb is said to have been found there in 1279. Nearby is the cave of Sainte-Baume, where legend has it that she lived for thirty years
+- Ephesus, in what is now Turkey. That is where she was buried according to the Eastern Orthodox tradition. Her remains are said to have been taken to Constantinople around 900
+
+@tip.market.head
+Markets and shops around Vézelay
+
+@tip.market.intro
+Which town has a market on which day, when the Vival is open and where to find bread on a Sunday.
+
+@tip.market.body
+## Markets by day
+
+{market}
+
+## Shops and opening hours
+
+{shop}
+
+Saint-Père itself has had a bakery again since July 2026. Read more about [the village](page:village).
+
+## What to buy
+At the market, look out for jambon persillé, ham with parsley in jelly. In Avallon the fish counters of the big supermarkets are surprisingly good. And when it comes to wine, ask for crémant de Bourgogne, champagne at a friendly price.
+
+## Getting there
+From our houses in Saint-Père you can walk to the market in Vézelay, which saves you the parking fee. Avallon is 15 kilometres by car. More useful things are under [Practical](page:practical).
+
+@seo.tip-market.title
+Markets and supermarkets near Vézelay, with opening hours
+
+@seo.tip-market.desc
+Market in Vézelay on Wednesday, in Avallon on Saturday. All market days nearby, and opening hours of the Vival, the bakery and the supermarkets.
+
+@tip.do.head
+Things to do around Vézelay
+
+@tip.do.intro
+Treetop climbing, rafting, dinosaurs and a Picasso. And if you dare, up into the air.
+
+@tip.do.body
+## Climbing in the trees
+In an old oak forest near Avallon you will find the [Parc Aventure des Châtelaines](https://www.abloisirs.com/activites/parc-aventure-chatelaines/). There are courses from the age of three and it keeps you busy for about two and a half hours. Expect to pay 16 to 25 euros per person. In July and August you can start throughout the day, in spring and autumn only in the afternoon. Book ahead.
+
+## Rafting and other wild things
+The club that runs the climbing park is based in our own village, on Rue du Gravier. They also go [rafting on the Chalaux](https://www.abloisirs.com/activites/rafting-bourgogne/), a small river that is a lot wilder than the Cure. The minimum age is twelve, you have to be able to swim and it costs about 58 euros. They do [paintball, mountain biking and more](https://www.abloisirs.com/activites-dans-lyonne/) as well.
+
+Something calmer? Take the canoes that come with the house and read about [canoeing on the Cure](page:canoe).
+
+## Over the basilica in a balloon
+From April to the end of October [balloons take off near Vézelay](https://www.franceballoons.com/en/to-book/balloon-ride-from-vezelay/), early in the morning or at the end of the day. It isn't cheap: roughly 200 to 250 euros for an adult. Children have to be able to see over the edge of the basket, so from about 1.20 or 1.30 metres. If there is too much wind it is called off.
+
+## Dinosaurs in the forest
+In Chamoux more than ninety life-size dinosaurs and other prehistoric beasts stand among the trees, at [Cardo Land](https://www.tourisme-yonne.com/patrimoine/cardo-land-parc-prehistorique). It is open every day in July and August; outside those months, check first. Children pay about 12 euros, adults almost 20.
+
+## On a pony or a horse
+In Lucy-sur-Cure, some 20 kilometres away, the [Écurie du Désir](https://www.ecuriedudesir.fr/) offers riding and pony outings. Call first.
+
+## A Picasso when it rains
+You wouldn't expect it in such a small town, but Vézelay has modern art by Picasso, Miró and Kandinsky, among others. The [Musée Zervos](https://www.grandsite-vezelay.com/points-interet/musee-departemental-dart-moderne-collection-zervos/) is in the house where the writer Romain Rolland lived. Open from early April to early November, closed on Tuesdays except in July and August.
+
+## Singing in the church
+At the end of August there are the [Rencontres musicales](https://www.lacitedelavoix.net/), four days of choirs and voices in the basilica and the small churches around it. In 2027 they run from 19 to 22 August.
+
+## Fishing
+There are trout in the Cure. You need a French fishing licence, which you can buy by the day, week or year at [cartedepeche.fr](https://www.cartedepeche.fr/). The site also tells you when the season is open.
+
+## Free and around the corner
+[Walking](page:walk), building dams, [the market](page:market), or a beer at [the village brewery](page:village). There are more ideas for the little ones under [Vézelay with children](page:kids).
+
+We looked up prices and times in December 2026. Check the website of the club or museum before you go.
+
+@seo.tip-do.title
+Things to do around Vézelay: treetops, rafting, balloons
+
+@seo.tip-do.desc
+Treetop climbing near Avallon, rafting, a balloon over the basilica, dinosaurs and Picasso. Ideas around Vézelay, with ages and prices.
+
+@tip.village.head
+Saint-Père, the village
+
+@tip.village.intro
+About three hundred people, and still a bakery, a café, a brewery and pizza in the middle of the night.
+
+@tip.village.body
+## The baker is back
+For almost five years Saint-Père had no bakery. The council bought and restored the building, the villagers set up an association, and in July 2026 the door opened again. At the oven stands Adam Jibril, who worked in bakeries in Paris before. [Some 160 customers come in a day](https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/on-a-depasse-les-previsions-les-plus-optimistes-adam-refugie-soudanais-devenu-boulanger-fait-revivre-ce-village-de-l-yonne-3462983.html), in a village of three hundred people. Go in the morning, and not on a Monday.
+
+## Beer from here
+On Rue du Gravier is the [Brasserie de Vézelay](https://brasseriedevezelay.fr/visiter-la-brasserie/), with a bar and a small shop. You can taste three beers for 3 euros. For 7 euros a brewer shows you round and you taste afterwards. You need to ask in advance. They are usually open Tuesday to Saturday from noon.
+
+## Pizza, even at three in the morning
+At [La Dent Creuse](https://restaurantvezelay.fr/ladentcreuse/), on Rue de la Mairie, they make pizzas to take away. When the shop is closed, a machine in the village serves pizza day and night. Handy if you arrive late after a long drive.
+
+## The café
+The village café is on the Grande Rue. The singer Serge Gainsbourg liked to come here, in the days when he stayed with [Marc Meneau](page:stories). Have a coffee outside and you will know what is going on in the village.
+
+## Have a wander
+- Notre-Dame, the village's Gothic church
+- The ruin of the old church
+- The bridge over the Cure, which your children won't want to leave
+- L'Espérance, once one of the best restaurants in France
+
+Feel like eating out? Here are [our restaurants](page:eat). What happened here over the centuries is in [the stories](page:stories). For the market and the big supermarket, see [markets and shops](page:market), and [other things to do](page:do) have their own page.
+
+We looked up the opening hours in December 2026. In a village these change now and then, so call if you are making a special trip.
+
+@seo.tip-village.title
+Saint-Père-sous-Vézelay: bakery, café, brewery and pizza
+
+@seo.tip-village.desc
+What is there in Saint-Père, the village below Vézelay? A bakery that came back, a café, its own brewery and pizza, day and night.
+
+@tip.eat.head
+Restaurants around Vézelay
+
+@tip.eat.intro
+Six places we would go to ourselves. Three on the hill, three in the villages around it.
+
+@tip.eat.body
+## In Vézelay
+**[Le Cheval Blanc](https://www.lechevalblancvezelay.fr/)** is at the bottom of the town, on the Place du Champ de Foire. It is the smartest of the lot, with French dishes that follow the seasons. There is a lunch menu for about 34 euros. You can only book by phone: +33 3 86 33 22 12. Usually closed on Wednesday and Thursday.
+
+**[Le Basilic](https://www.lebasilicvezelay.fr/)** is on the same square. The menu is short, changes every season and is meant for sharing. Phone +33 3 86 33 36 33.
+
+**[Auberge de la Coquille](https://www.bourgogne-tourisme.com/restaurants/auberge-de-la-coquille)** is on Rue Saint-Pierre, the street that climbs to the basilica. Handy for lunch when you are going that way anyway. Phone +33 3 86 33 35 57.
+
+## In the villages
+**Les Hirondelles** is the village café of Asquins, the next village along the river. At lunchtime you get a simple, filling meal. You can also get there by [canoe](page:canoe). Closed on Mondays. Phone +33 3 86 33 24 22.
+
+**Restaurant de la Cure** in Blannay is about ten minutes by car, on the road north from Vézelay. The chef cooks like at home, only better. Open in the daytime only and closed on Saturdays. Phone +33 9 81 89 20 31.
+
+**[Le Relais Vauban](https://tourisme.parcdumorvan.org/sit/le-relais-vauban)** is in Bazoches, 14 kilometres away, below Vauban's castle. They go well together: first the castle, then the table. A set menu is about 24 euros. Usually open Thursday to Sunday, and closed for part of the winter. Phone +33 3 45 50 32 51.
+
+## Before you get in the car
+
+- Always call first. Country restaurants close for a day or a month without much warning
+- Lunch is from twelve to two, and then it really is over
+- Fewer places are open on Monday, Tuesday and Wednesday, so plan your evening out for the weekend
+
+## Or simply at home
+With something from [the market](page:market) and a local bottle, your own terrace by the river is a good place too. Don't feel like cooking? [The village](page:village) has pizza day and night.
+
+We looked up prices and times in December 2026.
+
+@seo.tip-eat.title
+Restaurants in and around Vézelay: six of our own tips
+
+@seo.tip-eat.desc
+Where do you eat well in Vézelay and the villages around it? Six restaurants recommended by the owner, from village café to a proper long dinner.
+
+@sky.set
+Today the sun sets in Saint-Père at {set}.
+
+@sky.dark
+It is dark in Saint-Père now. The sun comes up tomorrow at {rise}.
+
+@sky.early
+Everyone in Saint-Père is still asleep. The sun comes up at {rise}.
+
+@sky.light
+Around a quarter to two these days, a path of sunlight runs through the basilica.
+
+@sky.mary
+It is the feast of Mary Magdalene, and they celebrate it up on the hill.
+
+@sky.stars
+There are shooting stars tonight. Behind the house it is dark enough.
+
+@sky.turn
+The shortest day is behind us, from now on there is a little more light every day.
+
+@sky.full
+And the moon is full.
+
+@sky.map
+Treasure map

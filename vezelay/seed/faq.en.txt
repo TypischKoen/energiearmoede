@@ -1,0 +1,88 @@
+@boek| How do I book?
+Choose a week and a house under [Prices and booking](page:book) and send your request. That costs nothing. Koert replies within {hours} hours. If he approves it, you transfer {down_pct}% of the total and your booking is final.
+@boek| What does a week cost?
+Rent is between {low} and {high} a week, depending on the season. Both houses cost the same. Cleaning ({cleaning}) and tourist tax ({tax} per adult per night) come on top.
+
+For two people in the cheapest week the total is {example}.
+@boek| What is included in the price?
+Gas, water, wifi, {kwh_free} kWh of electricity per week, one large basket of firewood per day, the canoes and the bicycles. The price is for two adults with two children, or for three adults.
+@boek| What comes on top?
+- Cleaning: {cleaning}
+- Tourist tax: {tax} per adult per night
+- Extra adult: {extra_adult} per week
+- Extra child: {extra_child} per week
+- Dog, by arrangement: {dog} per week
+- Linen, if you rent it
+- Electricity above {kwh_free} kWh per week: {kwh} per kWh
+- Extra basket of firewood: {wood}
+
+You see the total before you send your request. Only extra electricity and firewood are not in it, because that depends on how much you use.
+@boek| When do I pay?
+Only once Koert has approved your request. You then receive a contract and pay {down_pct}% down. You can pay by bank transfer, iDEAL or Bancontact. We don't accept credit cards. You pay the rest, with the deposit, at least {rest_weeks} weeks before arrival. You will get a reminder.
+@boek| How does the deposit work?
+The deposit is {borg} and you get it back. In the heating season {borg_heating} per week is added, because you may be using the electric heaters. We deduct extra electricity and firewood from it.
+@boek| Can I cancel?
+You can withdraw a request that has not been approved yet for free. After that:
+
+{cancel}
+
+Cancellation insurance may be a good idea. See also the [terms](page:terms).
+@boek| Can I stay for less than a week?
+From mid-April to mid-October you rent by the week, Saturday to Saturday. Outside that period you can arrange other days. [Ask Koert](page:contact).
+@boek| Can we rent both houses at the same time?
+Yes, they are next door to each other. Together they sleep fourteen. Send a request for each house and say in your message that you belong together.
+@boek| I am coming alone. Do I pay less?
+In the quietest weeks you do: the rent is then {solo_price} a week. Enter 1 adult in your request and you will see it straight away.
+@komst| What time can I arrive and when do I have to leave?
+You arrive on Saturday from 15:00 and leave on Saturday before 10:00. That leaves time for cleaning.
+@komst| How do I get the key?
+You pick it up yourself, nobody has to wait for you. Where and how is on your booking page once everything has been paid.
+@komst| What do I do when I leave?
+Leave the house tidy and check that there is some coffee and toilet paper for the next guests. Outside the season you also turn off the heaters, close the shutters and switch off the power. The guide takes you through it step by step.
+@komst| Who do I call if something is wrong?
+Koert. You can reach him by phone day and night. In an emergency, call 112.
+@huis| What is the difference between the two houses?
+The [Riverhouse](page:26) has a terrace right above the water, two kitchens and an open sleeping loft. The [Fisherhouse](page:28) has four separate bedrooms, a garden on the river and its own courtyard for the car. [Compare them side by side](page:home#vergelijk).
+@huis| How many people can stay?
+Up to {max_people} per house.
+@huis| Is there wifi and a TV?
+Yes, both. The houses have fibre. You can watch Netflix and YouTube on the TV with your own account.
+@huis| What is in the kitchen?
+Both houses have a dishwasher, a coffee machine and plenty of pans and plates. In the Riverhouse you cook on gas, and on induction in the summer kitchen. The Fisherhouse has an electric hob and an oven.
+@huis| Can I do laundry?
+Yes, each house has a washing machine, an ironing board and somewhere to dry your clothes. The water is hard, so bring anti-limescale tablets.
+@huis| Are the houses suitable for people with reduced mobility?
+No, unfortunately not. There are stairs in and around both houses. In the Riverhouse the toilet is downstairs. In the Fisherhouse the easiest way to it from the kitchen is a few metres outside.
+@bed| What beds are there?
+- Riverhouse: a double bed (190 x 140 cm) in the sleeping loft, two single beds in one frame (160 cm wide together) in the bedroom, two single beds on the landing and a single bed in the small living room
+- Fisherhouse: a double bed (200 x 160 cm) and five single beds, across four rooms
+@bed| Do I need to bring sheets and towels?
+Yes, or you rent them with your request. Sheets cost {sheets_single} per single bed and {sheets_double} per double bed. Towels are {towels} per person, kitchen towels {kitchen} per set. Duvets and pillows are already there.
+@bed| What else should I bring?
+Water shoes, sturdy walking shoes and a torch. The full list is under [Practical](page:practical#pack).
+@gezin| Is it fun with children?
+Yes. They build dams in the river, and there are swings, games and a football. Both houses have a travel cot and a high chair. The Fisherhouse also has a baby bath and a ping-pong table.
+@gezin| Is the river safe for small children?
+Not on their own. Both houses are right on the water, and after rain it runs fast. So always stay with them.
+@gezin| Can I bring my dog?
+Only by arrangement. Tick the box in your request and Koert will see if it is possible. A dog costs {dog} per week.
+@warm| Is it warm in winter?
+Yes, if you keep the fire going. Both houses have wood stoves and electric heaters. They are old houses, so don't expect the warmth of a new-build flat.
+@warm| What does heating cost?
+One large basket of firewood per day is included. After that you pay {wood} per basket. An electric heater costs about {kwh2} an hour.
+@water| Can I swim in the river?
+You can always play and splash about. A little way downstream the water comes up to your waist and you can swim. For a small beach, the Lac du Crescent is a fifteen-minute drive.
+@water| Are there canoes, and can I always go out?
+Each house has two canoes, free to use. You can't always go out. Below 33 cm you hit the bottom, and after heavy rain the river runs fast. Check [the water level](https://www.vigicrues.gouv.fr/) at Foissy-lès-Vézelay first.
+@water| Can I fish?
+Yes, with a French fishing permit. There are trout in the Cure, among other fish.
+@reis| How long is the drive?
+From the Dutch border at Breda about 6.5 hours, from Maastricht around 5 hours. Tips for the road are under [Practical](page:practical#car).
+@reis| Where do I park?
+At the Fisherhouse, in the courtyard. At the Riverhouse a small car fits in the front garden; the gateway is just over 2.40 metres wide. Otherwise there is space by the little bridge or opposite the town hall, where there is also a charging point.
+@reis| Can I come without a car?
+Yes. Take the train to Sermizelles and cover the last 12 kilometres by bus, by taxi or on foot. [Here is how](page:practical#train).
+@reis| Where do I buy groceries?
+For everyday things in Vézelay, for a full trolley in Avallon, 15 kilometres away. Opening hours are under [Practical](page:practical#shop).
+@reis| Can I walk to the church of Vézelay?
+Yes, from the front door. It saves you the parking fee too. What to look for inside is on [the page about Vézelay](page:vezelay).

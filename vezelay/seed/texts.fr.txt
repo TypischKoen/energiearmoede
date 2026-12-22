@@ -1,0 +1,1859 @@
+@site.name
+Rue du Colombier 26 et 28
+@site.desc
+Deux maisons de vacances au bord de la Cure à Saint-Père, au pied de Vézelay en Bourgogne. Semaines libres, prix et réservation auprès de Koert.
+@nav.book
+Prix et réservation
+@nav.area
+Alentours
+@nav.faq
+Questions
+@nav.contact
+Contact
+@nav.menu
+Menu
+@nav.skip
+Aller au contenu
+@nav.vezelay
+Vézelay
+@nav.practical
+Pratique
+@hero.title
+Deux gîtes anciens au bord de la rivière
+@hero.sub
+Saint-Père, au pied de Vézelay, au cœur de la Bourgogne
+@hero.house
+Quelle maison ?
+@hero.week
+Quelle semaine ?
+@hero.go
+Voir cette semaine
+@home.intro
+Vous posez une chaise dans la Cure et les pieds dans l’eau. Au-dessus de vous, sur la colline, Vézelay et son église millénaire. Une journée n’a pas besoin de beaucoup plus.
+@home.body
+Rue du Colombier, deux maisons se tiennent côte à côte, toutes deux dos à la rivière. Dans l’une vivait une famille de paysans, dans l’autre une famille de pêcheurs, qui gardait le poisson de la Cure vivant dans des bassins à la cave.
+
+Venez à sept, à deux ou seul. De vieux chemins de pèlerins mènent droit dans la nature.
+@home.facts
+- Jusqu’à 7 personnes par maison
+- Deux canoës et des vélos par maison
+- Poêles à bois et radiateurs électriques
+- Machine à café, lave-vaisselle, lave-linge et fibre
+@home.from
+La semaine commence à {price}.
+@home.vez.title
+Une église qui joue avec le soleil
+@home.vez.t
+Les bâtisseurs de la basilique ont joué avec la lumière. Vers le 24 juin, des taches de soleil tombent exactement dans l’axe de la nef, comme des pierres de gué vers le chœur. Pas besoin de croire à quoi que ce soit pour en profiter.
+@home.vez.cta
+En savoir plus sur Vézelay
+@home.how.title
+Comment réserver
+@home.how
+Choisissez votre semaine | Vous voyez pour chaque maison les semaines libres et leur prix.
+Envoyez une demande | C’est gratuit. La semaine vous est réservée pendant {hours} heures.
+Koert répond | Il loue lui-même et vérifie que tout convient.
+Versez {down_pct} % d’acompte | La réservation est alors confirmée. Vous réglez le reste {rest_weeks} semaines avant l’arrivée.
+
+@home.example
+Exemple de prix
+@home.example.t
+Deux adultes, {week}
+@home.faq.all
+Toutes les questions et réponses
+@season.title
+Quelle saison vous ressemble ?
+@season.price
+{low} à {high} par semaine
+@season.price1
+{low} par semaine
+@season.spring
+Printemps
+@season.spring.t
+Le colza sous la colline et les premiers petits déjeuners dehors. Les chemins sont encore calmes.
+@season.summer
+Été
+@season.summer.t
+Construire des barrages, pagayer, puis emporter son plateau au jardin. C’est la période la plus demandée, réservez tôt.
+@season.autumn
+Automne
+@season.autumn.t
+De la brume sur l’eau et des couleurs dans les bois. On marche le jour, on allume le poêle le soir.
+@season.winter
+Hiver
+@season.winter.t
+Le soir, on ferme les volets et on remet une bûche dans le poêle. L’église de Vézelay est souvent à vous seuls.
+@house.26.name
+Maison de la Rivière
+@house.26.title
+Manger, lire et dormir au-dessus de l’eau
+@house.26.short
+Une ferme dont la grange descend jusqu’à la rivière. On mange sur la terrasse au bord de l’eau. Laissez la fenêtre ouverte la nuit (il n’y a presque pas de moustiques ici) et vous dormez avec le murmure de la rivière en dessous.
+@house.26.body
+De la terrasse, vous regardez la Cure, qui passe ici depuis des millions d’années. La maison est assez grande pour sept, mais on y est tout aussi bien à deux ou seul.
+
+La grange a été rattachée à la maison et compte deux belles et grandes pièces. De l’autre côté du chemin se trouve un moulin arrêté de mémoire d’homme. Autrefois, les paysans allaient et venaient ici pour faire moudre leur grain.
+
+Hors saison, on s’installe près du poêle, on écoute un vinyle du meuble et on prend un livre sur l’étagère.
+@house.26.facts
+- Jusqu’à 7 personnes
+- Terrasse au-dessus de la rivière
+- Deux cuisines, lave-vaisselle et machine à café
+- Lave-linge, corde à linge, planche à repasser
+- Poêles à bois, bois compris (usage raisonnable)
+- Radiateurs électriques pendant les mois froids
+- Wifi par fibre, télé avec Netflix et YouTube (votre propre compte)
+- Deux canoës sit-on-top stables, un gilet et un bidon étanche
+- Vélos, pétanque et jeux
+- Lit parapluie et chaise haute
+@house.26.know
+- Les toilettes sont en bas. Depuis la mezzanine, en pleine nuit, c’est presque une randonnée.
+- Une petite voiture tient dans le jardin de devant, le passage fait un peu plus de 2,40 mètres. Avec une grande voiture, garez-vous près du petit pont, presque en face de la maison, ou à la mairie. Il y a aussi une borne de recharge.
+- Il y a des escaliers. Si vous marchez difficilement, cette maison ne convient pas.
+- Les carreaux du petit salon sont posés sans joint dans la chaux depuis des siècles. Merci de balayer et de ne pas passer l’aspirateur.
+@house.28.name
+Maison du Pêcheur
+@house.28.title
+Une cour côté rue, un jardin côté rivière
+@house.28.short
+Quatre chambres, une grande cour pour la voiture et la table de ping-pong, et derrière la maison un jardin ensoleillé de seize mètres jusqu’à l’eau.
+@house.28.body
+Dans la cave voûtée se trouvent encore les bassins où nageait le poisson pêché. D’où le nom.
+
+La cuisine est l’endroit où l’on s’attarde, à la longue table près du poêle. L’été, on emporte son plateau au jardin. Il est en plein soleil et regarde les collines d’en face, avec bois et prairies.
+
+La maison a de vieux carrelages, de solides poutres, des placards muraux et une cheminée. Les meubles sont vieux aussi, et cela va bien ensemble.
+@house.28.facts
+- Jusqu’à 7 personnes, quatre chambres
+- Jardin au bord de la rivière avec barbecue
+- Cour privée avec place de parking
+- Cuisine avec four, lave-vaisselle et machine à café
+- Lave-linge, étendoir, planche à repasser
+- Poêles à bois, bois compris
+- Radiateur électrique dans chaque pièce
+- Wifi par fibre, télé avec Chromecast
+- Deux canoës et deux VTT
+- Lit parapluie, chaise haute et baignoire bébé
+@house.28.know
+- La salle de bains et les toilettes sont dans l’annexe près de l’escalier. Depuis la cuisine, le plus simple est de passer quelques mètres par l’extérieur.
+- Le style est simple et les meubles sont vieux. Si vous cherchez du neuf et du lisse, ce n’est pas ici.
+- Il y a des escaliers. Si vous marchez difficilement, cette maison ne convient pas.
+- Le poêle du salon est un défi quand il est resté longtemps éteint. Commencez doucement, avec beaucoup de feu et peu de bois.
+@house.facts
+Ce qu’il y a
+@house.know
+Bon à savoir
+@house.plan
+Plan
+@house.360
+Faites le tour en 360 degrés
+@house.360note
+S’ouvre sur momento360.com
+@house.all
+Voir les {n} photos
+@house.photos
+Photos : {house}
+@house.other
+Voir aussi : {house}
+@house.cta
+Semaines libres et prix
+@house.more
+Voir la {house}
+@house.rooms
+Pièce par pièce
+@house.26.rooms
+## La cuisine de campagne
+Pour cuisiner vraiment, au gaz. Tout le monde tient à table et le poêle à bois est juste à côté.
+
+## La cuisine de la grange
+Pour l’été. Deux pas et vous voilà sur la terrasse avec votre assiette. Avec plaque à induction et lave-vaisselle.
+
+## Le grand salon
+Au premier étage de la grange, avec de vieilles poutres et une fenêtre sur la rivière. Un poêle à bois et une table couverte de cartes de randonnée.
+
+## La mezzanine
+Un lit double (190 x 140 cm) au-dessus du grand salon. Le plus bel endroit pour se réveiller.
+
+## Le petit salon
+Des centaines de vinyles : le classique en bas, la pop et le jazz au-dessus. Des livres, des jeux et une télé avec Netflix et YouTube, avec votre propre compte. Il y a aussi un lit simple.
+
+## La chambre
+Deux lits simples dans un même cadre, 160 cm de large en tout. Des lithographies de Chagall sont accrochées au mur.
+
+## Le palier
+Deux lits simples, au-dessus de la cuisine de campagne.
+
+## La cave
+Canoës, vélos, meubles de jardin, pétanque, lave-linge et planche à repasser.
+@house.26.beds
+Un lit double (190 x 140 cm) sur la mezzanine, deux lits simples dans un même cadre (160 cm de large en tout) et trois lits simples séparés
+@house.28.rooms
+## La cuisine
+Longue table, poêle à bois, four, lave-vaisselle et machine à café à grains. Les portes ouvrent sur la cour.
+
+## Le salon
+Une vieille cheminée, un poêle à bois et le « giga juke-box » avec des milliers d’heures de musique. Des livres et des jeux aussi.
+
+## La pièce du fond
+La télé est ici, cachée derrière les portes d’un vieux placard. Avec Chromecast, donc Netflix avec votre propre compte.
+
+## Les chambres
+Quatre chambres à l’étage, avec cinq lits simples et un lit double (200 x 160 cm).
+
+## Le jardin
+Seize mètres de profondeur, avec des meubles de jardin et un barbecue. Au bout, on entre directement dans la rivière.
+
+## La cour
+De la place pour la voiture, une balançoire, une table de ping-pong et une table de pique-nique sous un abri. On peut donc manger dehors sous la pluie.
+
+## La cave
+Canoës, jouets d’extérieur et les anciens bassins à poissons.
+@house.28.beds
+Cinq lits simples et un lit double (200 x 160 cm), répartis dans quatre chambres
+@house.sleep
+Dormir
+@house.from
+À partir de {price} par semaine, plus ménage et taxe de séjour
+
+@house.stick
+À partir de {price} par semaine
+@cmp.title
+Quelle maison vous convient ?
+@cmp.intro
+Le prix est le même et elles sont voisines. Un grand groupe peut louer les deux.
+@cmp.both
+Jusqu’à {max_people} personnes par maison, {low} à {high} par semaine
+@cmp.out
+Dehors
+@cmp.out.26
+Terrasse juste au bord de l’eau
+@cmp.out.28
+Grand jardin sur la rivière, et une vaste cour
+@cmp.car
+Voiture
+@cmp.car.26
+Petite voiture dans le jardin de devant
+@cmp.car.28
+De la place dans la cour
+@cmp.sleep
+Dormir
+@cmp.sleep.26
+Une chambre, une mezzanine ouverte, le palier et le petit salon
+@cmp.sleep.28
+Quatre chambres séparées
+@cmp.fun
+Musique et lecture
+@cmp.fun.26
+Des centaines de vinyles et une bibliothèque
+@cmp.fun.28
+Un juke-box numérique et des livres
+@cmp.best
+Idéal pour
+@cmp.best.26
+Les lecteurs, les cuisiniers et ceux qui veulent entendre la rivière
+@cmp.best.28
+Les familles qui veulent de la place pour jouer
+@cmp.beds
+Lits
+@cmp.beds.26
+2 doubles, 3 simples
+@cmp.beds.28
+1 double, 5 simples
+@cmp.kitchen
+Cuisine
+@cmp.kitchen.26
+Deux cuisines : à l’induction et au gaz
+@cmp.kitchen.28
+Une cuisine à l’induction
+@cmp.toilet
+Toilettes
+@cmp.toilet.26
+En bas
+@cmp.toilet.28
+Dans l’annexe près de l’escalier
+@cmp.kids
+Pour les enfants
+@cmp.kids.26
+Rivière, canoës, jeux, lit bébé, chaise haute
+@cmp.kids.28
+Aussi une balançoire et une table de ping-pong
+@river.title
+Le cours de la Cure
+@river.intro
+La rivière coule du sud au nord et passe devant les maisons. Voici ce qu’on trouve en chemin.
+@river.1
+Lac du Crescent
+@river.1.t
+Lac avec une petite plage, à un quart d’heure en voiture.
+@river.2
+Malassis
+@river.2.t
+Barrage. La descente en canoë vers la maison part d’ici.
+@river.3
+Pierre-Perthuis
+@river.3.t
+Village perché au-dessus de la rivière, avec la Roche Percée.
+@river.4
+Saint-Père
+@river.4.t
+Les maisons sont ici. Vézelay est sur la colline au-dessus.
+@river.5
+Asquins
+@river.5.t
+Un parcours calme en canoë. Il y a un café et un supermarché.
+@river.6
+Sermizelles
+@river.6.t
+Gare, à 12 kilomètres des maisons.
+@river.7
+Arcy-sur-Cure
+@river.7.t
+Grottes avec des dessins de mammouths.
+@river.more
+En savoir plus sur les alentours
+@reviews.title
+Ce qu’en disent les hôtes
+@reviews.src
+Extraits d’avis Google, en néerlandais
+@reviews.src.tr
+Extraits d’avis Google, traduits du néerlandais
+@reviews.all
+Lire tous les avis sur Google
+@koert.title
+Vous louez à Koert
+@koert.body
+« Vézelay est pour moi un endroit magnifique. J’y viens depuis 30 ans. La nature, l’histoire et la religion y sont bouleversantes. »
+
+Koert van der Velde a fait des deux maisons des maisons de vacances et les loue lui-même. Il n’y a donc pas d’agence entre vous. S’il se passe quelque chose pendant votre séjour, vous l’appelez, tout simplement.
+@koert.cta
+Poser une question à Koert
+@book.title
+Prix et semaines libres
+@book.intro
+Choisissez une semaine et touchez le numéro de la maison. Le prix total s’affiche aussitôt. La semaine vous est réservée pendant {hours} heures, le temps que Koert vous dise si c’est possible.
+@book.jump
+Aller au mois
+@book.legend.taken
+Occupé
+@book.taken
+{house}, {week} : occupé
+@book.pick
+{house}, {week}, {price} : choisir
+@book.none
+Aucune semaine n’est en ligne pour le moment. Écrivez à Koert, il verra ce qui est possible.
+@book.other
+De mi-octobre à mi-avril, un séjour plus court ou d’autres jours sont possibles, à convenir ensemble.
+@book.ask
+Demander à Koert
+@book.incl.title
+Qu’est-ce qui est compris ?
+@book.incl
+- Gaz, eau, wifi et {kwh_free} kWh d’électricité par semaine
+- Un grand panier de bois par jour
+- Canoës et vélos
+- Deux adultes et deux enfants, ou trois adultes
+
+@book.excl.title
+Qu’est-ce qui s’ajoute ?
+@book.excl
+- Ménage : {cleaning}
+- Taxe de séjour : {tax} par adulte et par nuit
+- Adulte supplémentaire : {extra_adult} par semaine, enfant supplémentaire : {extra_child} par semaine
+- Chien, seulement avec accord : {dog} par semaine
+- Linge, si vous n’apportez pas le vôtre : {sheets_single} par lit simple, {sheets_double} par lit double, {kitchen} pour les torchons, {towels} par personne pour les serviettes
+- Électricité au-delà de {kwh_free} kWh par semaine, par exemple pour les radiateurs ou une voiture : {kwh} par kWh
+- Panier de bois supplémentaire : {wood}
+- Caution : {borg}, plus {borg_heating} par semaine en période de chauffage
+
+@book.solo
+Vous venez seul ? Pendant les semaines les plus calmes, le loyer est de {solo_price} par semaine.
+@form.title
+Votre demande
+@form.house
+Maison
+@form.from
+Arrivée
+@form.weeks
+Nombre de semaines
+@form.adults
+Adultes
+@form.children
+Enfants
+@form.dog
+Nous aimerions venir avec un chien
+@form.linen
+Louer du linge
+
+@form.linen.t
+Si vous apportez le vôtre, passez cette étape.
+@form.sheets_single
+Draps, lit simple
+@form.sheets_double
+Draps, lit double
+@form.kitchen
+Lot de torchons
+@form.towels
+Serviettes par personne
+@form.name
+Nom
+@form.email
+Adresse e-mail
+@form.phone
+Téléphone (facultatif)
+@form.message
+Message à Koert (facultatif)
+@form.agree
+J’ai lu les conditions
+@form.terms
+Lire les conditions
+@form.send
+Demander cette semaine
+@form.note
+Vous ne payez rien pour l’instant.
+@form.recalc
+Actualiser le prix
+@form.times
+Arrivée le samedi à partir de 15 h, départ le samedi avant 10 h.
+@quote.title
+Prix total
+@quote.total
+Total
+@quote.down
+Acompte après accord
+@quote.borg
+Caution, qui vous est rendue
+@line.rent
+Loyer, {n} {n|semaine|semaines}
+@line.extra_adult
+Adultes supplémentaires ({n} x par semaine)
+@line.extra_child
+Enfants supplémentaires ({n} x par semaine)
+@line.dog
+Chien ({n} x par semaine)
+@line.sheets_single
+Draps, lit simple ({n} x)
+@line.sheets_double
+Draps, lit double ({n} x)
+@line.kitchen
+Torchons ({n} x)
+@line.towels
+Serviettes ({n} x)
+@line.cleaning
+Ménage
+@line.tax
+Taxe de séjour ({n} nuitées)
+@err.house
+Choisissez la Maison de la Rivière ou la Maison du Pêcheur.
+@err.date
+Choisissez un samedi à venir, pour 1 à 4 semaines.
+@err.people
+Une maison accueille 7 personnes au maximum, dont au moins 1 adulte.
+@err.noprice
+Il n’y a pas encore de prix pour cette période. Choisissez moins de semaines ou demandez à Koert.
+@err.taken
+Cette semaine vient d’être prise. Choisissez une autre semaine ou l’autre maison.
+@err.name
+Indiquez votre nom.
+@err.email
+Cette adresse e-mail n’est pas valide. Vérifiez-la.
+@err.agree
+Lisez les conditions et cochez la case.
+@err.message
+Écrivez un message.
+@err.rate
+Vous venez d’envoyer plusieurs messages. Attendez une heure ou appelez Koert.
+@status.title
+Votre réservation : {house}
+@status.requested
+Votre demande est arrivée. Koert répond dans les {hours} heures. D’ici là, il vous garde la semaine et vous ne payez rien.
+@status.accepted
+Koert a accepté votre demande. Lisez le contrat, donnez votre accord et payez. Votre réservation sera alors confirmée. Faites-le au plus tard le {paydate}, sinon votre réservation sera annulée et la semaine de nouveau libre.
+
+@status.paid
+Votre réservation est confirmée. Vous trouverez ci-dessous tout ce qu’il faut pour votre séjour.
+
+@status.declined
+Cette demande n’est malheureusement pas possible. Regardez une autre semaine.
+@status.expired
+Cette demande a expiré. La semaine ne vous est plus réservée. Contactez Koert si vous souhaitez toujours venir.
+@status.cancelled
+Cette réservation est annulée.
+@status.nights
+Encore {n} {n|nuit|nuits} et vous y êtes.
+
+@status.keep
+Gardez cette page. Le lien est aussi dans votre e-mail.
+@guide.title
+Pour votre séjour
+@guide.wifi
+Wifi
+@guide.key
+Clé
+@guide.wifi.how
+Réseau : {name}
+Mot de passe : {pass}
+
+@guide.key.how
+La clé est dans une boîte à clés, personne n’a besoin de vous attendre.
+
+Le code est {code}. Prenez seulement les clés marquées {number}. Remettez-les en place en partant.
+
+@guide.key.photo
+Photo de la boîte à clés
+
+@guide.common
+## Courses
+Le Vival de Vézelay est ouvert du lundi au samedi de 8 h à 13 h et de 15 h à 20 h, et le dimanche jusqu’à 13 h. En hiver, il est fermé le lundi. Les grands supermarchés sont à Avallon, où il y a aussi un marché chaque samedi matin.
+
+## Chauffage
+Un grand panier de bois par jour est compris. Au-delà, nous demandons {wood} par panier. Merci de les compter. Les cendres et le charbon vont dans la poubelle rouge, pas dans le jardin.
+
+## Déchets
+Sortez les poubelles au coin de la ruelle le lundi en fin d’après-midi. Rouge : ordures ménagères. Jaune : plastique, papier et boîtes. Le verre va dans les conteneurs de l’autre côté du pont.
+
+## Canoës
+Regardez d’abord le niveau d’eau sur Vigicrues, à Foissy-lès-Vézelay. En dessous de 33 cm, on touche le fond : mieux vaut ne pas partir.
+
+## En cas de problème
+Le numéro d’urgence est le 112. L’hôpital d’Avallon est au 03 86 34 66 00. Après une balade en forêt, vérifiez que vous n’avez pas de tiques.
+
+@guide.26
+## Arrivée
+Le chemin à côté de la maison sert seulement à charger et décharger. La clé du portail est sur le tableau dans la cuisine. Si le courant était coupé, il faut environ cinq heures pour avoir de l’eau chaude.
+
+## Cuisines
+Les assiettes bleues et les casseroles à induction restent dans la grange, le reste dans la cuisine de campagne. N’allumez pas le grand poêle du bas de la grange quand celui du dessus brûle : ils partagent le même conduit.
+@guide.28
+## Arrivée
+Vous pouvez garer la voiture dans la cour. Si le courant était coupé, il faut environ cinq heures pour avoir de l’eau chaude. Le compteur est dans la cage d’escalier, près de la salle de bains.
+
+## Canoës et lessive
+Les canoës sont dans la cave sous la cuisine. Le lave-linge est dans la pièce du chauffe-eau. L’eau est très calcaire, ajoutez une tablette anticalcaire.
+@vez.title
+Vézelay et la basilique
+@vez.intro
+Une petite ville de pèlerins médiévale sur une colline, avec une église construite comme un univers entier. Depuis Saint-Père, on y monte à pied.
+@vez.light
+La lumière comme message
+@vez.light.t
+La basilique Sainte-Marie-Madeleine a presque mille ans. Ce n’est pas la plus grande de France, mais c’est l’une des plus ingénieuses. Les bâtisseurs l’ont placée pour que le soleil participe au récit.
+
+Vers le 24 juin, jour de la naissance de Jean-Baptiste, le soleil tombe en taches exactement dans l’axe de la nef. Ce sont les pierres de gué sur lesquelles le croyant pouvait traverser le Jourdain vers la terre promise.
+
+Venez l’été vers midi, quand le soleil est haut. Ou justement l’hiver, quand la lumière basse touche les sculptures en haut des colonnes.
+@vez.visit
+Aller voir
+@vez.visit.t
+- L’église est ouverte tous les jours de 7 h à 20 h, le lundi à partir de 8 h
+- Des frères et des sœurs y chantent chaque jour. Du mardi au vendredi à 7 h, 12 h 15 et 18 h, le samedi à 8 h, 12 h 15 et 18 h
+- Le dimanche, la messe est à 11 h et les vêpres à 18 h. Le lundi, il n’y a qu’une messe à 12 h 15
+- Hors été, la crypte est souvent à vous seuls
+
+Les horaires changent parfois. Vérifiez sur [le site de la basilique](https://www.basiliquedevezelay.org/les-horaires/).
+@vez.stones
+Onze sculptures à chercher
+@vez.stones.t
+La plupart des pèlerins ne savaient pas lire. Pour eux, cette église était une sorte de Disney religieux du Moyen Âge, avec des bandes dessinées en pierre. Elles sont tout en haut des piliers, prenez donc des jumelles.
+
+Comment lire le plan : entrez dans l’église par le narthex et regardez vers le chœur. Comptez les piliers isolés, à gauche et à droite séparément. Le premier après les portes est le numéro 1. Rien n’est écrit sur les piliers, il faut donc vraiment compter.
+@vez.mary
+Comment Marie-Madeleine a gravi la colline
+@vez.mary.t
+Comment les os de Marie-Madeleine sont arrivés à Vézelay, personne ne le sait depuis neuf cents ans. Quand l’engouement est né au onzième siècle, l’abbé a chargé ses moines d’inventer une histoire crédible.
+
+Cela a donné un roman d’aventures. Le moine Badilon déterre le corps en secret, de nuit, dans le sud de la France et le traîne vers le nord. Juste avant l’arrivée, à Saint-Père justement, impossible d’avancer ou de reculer. Ce n’est que lorsque les moines descendent la colline en chantant et en priant que Marie se laisse porter là-haut.
+
+L’histoire a fait un tabac. Pèlerins, rois et papes sont passés. Bernard de Clairvaux a appelé ici à la deuxième croisade, et pour la troisième, les rois d’Angleterre et de France s’y sont retrouvés.
+
+Deux siècles plus tard, mauvaise nouvelle : dans le sud, on disait avoir trouvé le vrai corps. Le pape a suivi et la fête était finie. L’église, elle, est restée.
+@vez.quiet
+Une semaine pour soi
+@vez.quiet.t
+Certains viennent pour écrire, réfléchir ou simplement se taire. Les promenades finissent d’elles-mêmes à l’église. Juste à la sortie de Vézelay, sur la pente vers Asquins, se trouve la chapelle médiévale des franciscains. Près de la croix voisine se rassemblaient autrefois les croisés.
+
+Et puis il y a le roi Arthur. Selon certains, son Avalon n’était pas en Angleterre mais tout près d’ici, à Avallon. Personne ne peut le prouver, mais c’est une bonne raison de partir en quête. Un livre avec les indices vous attend dans la maison.
+@vez.plan.choir
+Chœur
+@vez.plan.nave
+Nef
+@vez.plan.door
+Vous entrez ici
+@vez.plan.left
+Gauche
+@vez.plan.right
+Droite
+@vez.capitals
+R1 | Le combat mystique | 1er pilier à droite, côté entrée | Des hommes combattent un monstre. Sans doute une scène de l’Apocalypse, mais personne n’en est sûr.
+R1 | Ganymède | 1er pilier à droite, côté bas-côté | Zeus, en aigle, enlève un garçon. Un mythe grec au milieu d’une église.
+R2 | La Luxure et le Désespoir | 2e pilier à droite, côté bas-côté | Des serpents mordent une femme nue. À côté, un démon aux cheveux en feu se transperce.
+R4 | Le moulin mystique | 4e pilier à droite, côté entrée | Moïse verse le grain dans un moulin et Paul recueille la farine. Ainsi l’Ancien Testament devient le Nouveau. Si vous n’avez le temps que pour une sculpture, choisissez celle-ci.
+R4 | La mort de Lazare | 4e pilier à droite, côté bas-côté | Le mendiant et le riche meurent tous les deux. Regardez sous le lit du riche : des serpents rampent sur ses sacs d’argent.
+R5 | Saint Martin et l’arbre | 5e pilier à droite, face arrière | Les païens font tomber leur arbre sacré sur Martin. Il fait un signe de croix et l’arbre tombe de l’autre côté.
+L4 | David et Goliath | 4e pilier à gauche, côté nef | David est petit et Goliath bascule en arrière. Le côté gauche, avec la fronde, a été refait plus tard.
+L7 | Sainte Eugénie | 7e pilier à gauche, côté bas-côté | Elle vivait comme moine dans un monastère. Devant le juge, elle ouvre sa robe pour prouver qu’elle est une femme.
+L8 | Adam et Ève | 8e pilier à gauche, côté bas-côté | Le serpent ne donne pas une pomme à Ève, mais une grappe de raisin. On est en Bourgogne, après tout.
+ | Les quatre fleuves du Paradis | Bas-côté droit, contre le mur | Quatre personnages nus versent de l’eau. Nous n’avons pas pu trouver à quelle demi-colonne exactement.
+ | Un ange libère Pierre | À gauche dans l’église | L’ange tire Pierre par la main devant les gardes endormis. Les sources se contredisent sur l’endroit. Si vous le trouvez, écrivez à Koert.
+@vez.stones.open
+Ce que montrent les sculptures
+@vez.stones.src
+Les emplacements viennent du [catalogue de l’université de Pittsburgh](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). Les guides donnent parfois d’autres numéros, de 1 à 100 environ. Ils viennent d’un livre de l’historien de l’art Francis Salet, paru en 1948. Dans l’église, ils ne servent à rien.
+@vez.practical
+Bon à savoir
+@vez.practical.t
+- Visite guidée de l’église : d’avril à juin le dimanche à 14 h 30, en juillet et août tous les jours à 14 h 30. C’était le programme de 2026
+- Le stationnement à Vézelay est payant de 9 h à 20 h : 2,50 € la première heure, à partir de 7 € la journée. Il est gratuit du 21 décembre au 31 janvier
+- Depuis les maisons, on peut y aller à pied. C’est plus beau, et gratuit
+- Pendant un office, on ne circule pas. Asseyez-vous et écoutez
+@area.title
+Autour de Saint-Père
+@area.intro
+Le chemin des pèlerins commence devant la porte. Pour le reste, il faut un canoë, un vélo ou une voiture.
+@area.walk
+Marcher
+@area.walk.t
+Koert a tracé ces itinéraires lui-même. Dans les maisons, vous trouverez aussi des cartes plastifiées avec tous les petits chemins du coin. Ou marchez au hasard, c’est bien aussi.
+@area.canoe
+Canoë
+@area.canoe.t
+Chaque maison a deux canoës. Vous partez de derrière la maison, vers l’amont à peu près jusqu’au pont, vers l’aval bien plus loin. Jusqu’à Asquins, environ trois kilomètres, l’eau est calme, à part un petit rapide.
+
+@area.swim
+Nager
+@area.swim.t
+Barboter derrière la maison, c’est toujours possible. Un peu en aval, l’eau arrive à la taille et on peut vraiment nager. À un quart d’heure de route se trouve le lac du Crescent, avec une petite plage près du barrage. Avallon a une piscine.
+
+Construire des barrages est très amusant, mais défaites-les ensuite. Les feuilles s’y accumulent, et certains voisins y sont très attentifs.
+@area.bike
+Vélo
+@area.bike.t
+Des VTT vous attendent, vous pouvez donc aussi rouler sur les sentiers. Il y a en plus deux belles boucles sur de petites routes tranquilles :
+
+- [43 km au sud-ouest de Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [26 km au nord-est de Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
+@area.eat
+Manger et boire
+@area.eat.t
+Vous êtes au cœur de la France qui mange bien. Goûtez le jambon persillé, les œufs en meurette, le bœuf bourguignon ou le coq au vin. Le rayon poisson des grands supermarchés d’Avallon est étonnamment bon.
+
+@area.trips
+Excursions
+@area.trips.t
+Les distances sont par la route, depuis Vézelay. Sur ces petites routes, un quart d’heure de plus ou de moins est tout à fait normal.
+@area.route
+Itinéraire
+@area.walks
+Vers Vézelay | court | Plusieurs façons de monter. On peut allonger à l’infini. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
+Vers Les Fontaines Salées | 8 km | Le long de la rivière jusqu’aux fouilles romaines. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+De Sermizelles à Saint-Père | 12 km | Par de vieux chemins de pèlerins, depuis la gare. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
+Boucle à Arcy-sur-Cure | 9 km | Par la grotte aux mammouths et celle du père Leleu, l’ermite aux serpents. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
+À l’est de Vézelay | 10 km | Par la grande forêt, en passant devant les « maisons de lutins ». | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD
+Tour de Vézelay | 12 km | La petite ville sur la colline réapparaît sans cesse. | https://drive.google.com/open?id=1R_Q3JcF3e90klW60_HZ-242l-kBIjD5d
+De Bazoches à Saint-Père | 12 km | Retour à la maison par des voies romaines. | https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf
+Aller-retour à Tharoiseau | 10 km | Des carpes, des Celtes et un château sur la hauteur. | https://drive.google.com/open?id=1VtfuLSJf0qAZ3i_F2_Y8xBuhEkPA6vop
+@area.kids
+Avec des enfants
+@area.kids.t
+La rivière bat tous les parcs d’attractions. Il y a des balançoires, des jeux, un ballon, une pétanque et des raquettes de badminton. Les deux maisons ont un lit parapluie et une chaise haute. La Maison du Pêcheur a aussi une baignoire bébé et des jouets d’extérieur.
+
+Ne laissez jamais de jeunes enfants seuls près de l’eau.
+@area.nature
+Ouvrir l’œil
+@area.nature.t
+Il y a des fossiles dans le lit de la rivière et sur les collines. Les paysans les jettent au bord du chemin avec les pierres de leurs champs. La Cure a des truites, mais il faut un permis pour pêcher. Levez parfois les yeux de votre canne : voilà un martin-pêcheur.
+@area.trips.list
+Les Fontaines Salées | à pied | Sources salées et vestiges de thermes romains, tout près de Saint-Père. Ouvert à peu près d’avril à octobre. |
+Pierre-Perthuis | tout près | Un hameau perché au-dessus de la rivière, avec un vieux pont et la Roche Percée. |
+Bazoches | 14 km | Le château de Vauban, l’ingénieur militaire de Louis XIV. |
+Avallon | 15 km | Une vieille ville sur son rocher, avec marché, commerces et piscine. |
+Grottes d’Arcy-sur-Cure | 19 km | Des mammouths vieux de presque 30 000 ans. Ouvertes d’avril à mi-novembre, visite guidée uniquement. Réservez. | https://www.grottes-arcy.net/
+Noyers-sur-Serein | 40 km | Remparts et maisons à colombages. |
+Chablis | 48 km | Le pays du vin blanc. Beaucoup de vignerons proposent des dégustations. |
+Abbaye de Fontenay | 60 km | Une abbaye dans les bois, comme si les moines venaient de sortir. | https://www.abbayedefontenay.com/
+Guédelon | 62 km | On y construit un château fort avec des outils du Moyen Âge. Ouvert d’avril à début novembre. Jours et tarifs sur le site. | https://www.guedelon.fr/
+Tonnerre | plus loin | Une source profonde, bleu-vert, où venaient déjà les Celtes. |
+@prac.title
+Pratique
+@prac.intro
+Comment venir, où acheter du pain et quoi mettre dans le sac.
+@prac.car
+En voiture
+@prac.car.t
+Comptez environ 6 h 30 depuis la frontière néerlandaise à Breda et 5 heures depuis Maastricht. Koert a mis [ses itinéraires, avec des conseils pour l’essence, le déjeuner et la nuit](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT), sur une carte.
+
+À la Maison du Pêcheur, on se gare dans la cour. À la Maison de la Rivière, une petite voiture tient dans le jardin de devant. En face de la mairie, il y a un parking avec une borne de recharge.
+@prac.train
+En train
+@prac.train.t
+De Rotterdam à la gare de Sermizelles-Vézelay, il faut un peu plus de 6 heures. Restent 12 kilomètres :
+
+- Le bus 505 passe quelques fois par jour. Le week-end, il faut [réserver](https://www.viamobigo.fr/)
+- Taxi : 03 86 32 36 63
+- À pied par le chemin des pèlerins, si vous voyagez léger
+
+On peut louer une voiture à Auxerre.
+@prac.pack
+Que faut-il apporter ?
+@prac.pack.t
+- Draps, housses de couette, taies, serviettes et torchons. Ou louez-les en réservant
+- Vos identifiants Netflix
+- De bonnes chaussures, des chaussures d’eau et une lampe de poche
+- En hiver : des chaussettes chaudes et du petit bois
+
+Les couettes et les oreillers sont là. On trouve souvent aussi du papier toilette, du café, du thé et des épices, que les hôtes se laissent entre eux. Le système compte sur les gens de bonne volonté, et heureusement, la plupart le sont.
+@prac.shop
+Courses
+@prac.shop.t
+- Vival à Vézelay : du lundi au samedi de 8 h à 13 h et de 15 h à 20 h, le dimanche de 8 h à 13 h. Fermé le lundi en hiver
+- Boulangerie à Vézelay : de 7 h 30 à 19 h, fermée le mercredi
+- Supermarché à Asquins : lundi, jeudi, vendredi et samedi de 8 h à 13 h et de 17 h à 20 h, le dimanche à partir de 10 h
+- Grands supermarchés à Avallon : du lundi au samedi à partir de 8 h 30. Le dimanche matin, l’un d’eux est généralement ouvert
+- Poste de Vézelay : du lundi au vendredi de 9 h à 12 h et de 14 h à 15 h 30, le samedi de 8 h 45 à 11 h 45
+
+Les horaires sont donnés à titre indicatif : appelez ou vérifiez en ligne si c’est important. Et faites assez de courses le samedi pour tenir le dimanche.
+@prac.heat
+Se chauffer pendant les mois froids
+@prac.heat.t
+Du bois est prêt pour les poêles. Un grand panier par jour est compris dans le prix. Au-delà, un panier supplémentaire coûte {wood}.
+
+Les radiateurs électriques sont pratiques pour chauffer vite une pièce. Tout laisser allumé toute la journée finit par coûter cher. Un radiateur consomme environ 2 kilowatts, comptez donc à peu près {kwh2} par heure et par radiateur.
+
+@prac.health
+Malade ou piqué
+@prac.health.t
+- Urgences : 112
+- Médecin, dentiste et pharmacie : la maison de santé à l’entrée de Vézelay
+- Hôpital d’Avallon : 03 86 34 66 00
+- Tiques : vérifiez dans les 24 heures après une promenade en forêt. La pharmacie vend des tire-tiques
+- On voit rarement des serpents. Regardez quand même où vous marchez dans les hautes herbes
+@prac.house
+Dans la maison et autour
+@prac.house.t
+- Laissez les portes ouvertes après la douche, contre la moisissure
+- Arrosez les plantes quand il fait sec
+- Rangez les vinyles à leur place et n’emportez pas de livres
+- Réparez votre pneu crevé. Il y a des rustines, et le prochain hôte veut rouler aussi
+- Quelque chose est cassé ? Appelez Koert
+
+Quand tout est payé, vous recevez un guide complet avec la clé, le wifi et les déchets.
+
+@prac.faq
+Une autre question ?
+@prac.faq.cta
+Voir toutes les questions et réponses
+@prac.market
+Marchés
+@prac.market.t
+- Mardi : Quarré-les-Tombes
+- Mercredi : Vézelay, de mai à octobre sur la place du Champ de Foire, de 8 h à 13 h
+- Jeudi : Avallon, Lormes, Saulieu
+- Vendredi : Corbigny
+- Samedi : Avallon et Saulieu. Celui d’Avallon est le plus grand des environs
+- Dimanche : Ouroux-en-Morvan avec des produits du terroir, Quarré-les-Tombes
+
+Ils ont presque toujours lieu le matin seulement. Venez avant onze heures, tant qu’il reste du pain.
+@prac.waste
+Déchets
+@prac.waste.t
+- Couvercle rouge : ordures ménagères
+- Couvercle jaune : plastique, papier et boîtes
+- Verre : au conteneur de l’autre côté du pont
+- Cendres et charbon : froids, dans le bac rouge, jamais dans le jardin
+
+Le camion passe une semaine sur deux, très tôt le mardi. Sortez les bacs le lundi en fin d’après-midi au coin de la ruelle. Les dates sont dans la maison. Ne sortez le rouge que s’il est plein, car il ne peut être vidé que quinze fois par an.
+@faq.title
+Questions et réponses
+@faq.more
+Vous ne trouvez pas votre question ?
+@faq.intro
+Cherchez un mot ou choisissez un sujet.
+@faq.search
+Chercher dans les questions
+@faq.none
+Rien à ce sujet pour l’instant. Demandez à Koert, il vous le dira.
+@faq.cat.boek
+Réserver et payer
+@faq.cat.komst
+Arrivée et départ
+@faq.cat.huis
+Les maisons
+@faq.cat.bed
+Lits et linge
+@faq.cat.gezin
+Enfants et chiens
+@faq.cat.warm
+Chauffage et hiver
+@faq.cat.water
+Rivière et canoës
+@faq.cat.reis
+Transports et courses
+@contact.title
+Demandez à Koert
+@contact.body
+Appelez ou envoyez un message. Indiquez quand vous voulez venir et à combien, Koert pourra ainsi répondre tout de suite.
+@contact.send
+Envoyer le message
+@contact.sent
+Votre message est envoyé. Koert vous répondra par e-mail.
+@contact.failed
+Votre message est enregistré, mais l’e-mail n’a pas pu partir. Appelez Koert si c’est urgent.
+@contact.address
+Adresse des maisons
+@contact.map
+Voir sur la carte
+@terms.title
+Conditions
+@terms.body
+## Réserver
+Votre demande n’est pas encore une réservation. Koert l’accepte ou la refuse. Après son accord, vous recevez un contrat. Vous l’acceptez et versez {down_pct} % d’acompte. La réservation est confirmée dès réception. Sans paiement reçu sous {pay_days} jours, elle est annulée. Vous réglez le reste au plus tard {rest_weeks} semaines avant l’arrivée. Si vous réservez plus tard, vous payez tout en une fois.
+
+## Séjour
+La location va du samedi 15 h au samedi 10 h, sauf si votre contrat indique d’autres jours. Une maison accueille {max_people} personnes au maximum. Un chien n’est possible qu’avec l’accord préalable de Koert.
+
+## Caution
+La caution est de {borg}. Les semaines où vous utiliserez sans doute le chauffage électrique, {borg_heating} par semaine s’ajoutent. Le prix comprend {kwh_free} kWh d’électricité par semaine, puis {kwh} par kWh. Un panier de bois par jour est compris, un panier supplémentaire coûte {wood}. Nous réglons cela avec la caution.
+
+## Dégâts
+Si quelque chose casse, dites-le tout de suite à Koert.
+
+@terms.cancel.title
+Annuler
+@terms.cancel
+- Jusqu’à quatre mois avant l’arrivée : votre acompte vous est rendu, moins 100 euros.
+- Jusqu’à six semaines avant l’arrivée : l’acompte est retenu.
+- Moins de six semaines avant l’arrivée : l’annulation coûte la totalité, moins la caution, la taxe de séjour et le ménage.
+- Moins de trois jours avant l’arrivée : les frais de ménage sont retenus aussi.
+
+@privacy.title
+Confidentialité
+@privacy.body
+Quand vous envoyez une demande ou un message, nous gardons votre nom, votre e-mail, votre téléphone et votre texte. C’est nécessaire pour vous répondre et gérer la réservation. Nous n’envoyons pas de publicité.
+
+Si vous payez en ligne, le paiement passe par Stripe. Stripe reçoit votre e-mail et le montant. Nous ne voyons jamais vos données bancaires. Nous ne transmettons rien d’autre.
+
+Les autres plateformes où figurent les maisons voient seulement quels jours sont pris. Elles ne voient pas qui vient.
+
+Ce site ne dépose aucun cookie de suivi et n’utilise pas de statistiques de tiers. Vous voulez consulter ou effacer vos données ? Écrivez à Koert : {email}.
+
+@footer.legal
+Conditions
+@footer.privacy
+Confidentialité
+@404.title
+Cette page n’existe pas
+@404.body
+Elle a peut-être changé d’adresse avec le nouveau site.
+@404.home
+Vers la page d’accueil
+@mail.requested.subject
+Votre demande est arrivée : {house}
+@mail.requested.head
+Quelle bonne idée !
+
+@mail.requested.body
+Bonjour {name},
+
+Votre demande ({house}, du {from} au {to}) est bien arrivée. La semaine vous est réservée pendant {hours} heures et je vous réponds dans ce délai. Vous n’avez encore rien à payer.
+
+{quote}
+
+Suivez votre demande ici :
+{link}
+@mail.accepted.subject
+Votre contrat ({house}) à partir du {from}
+
+@mail.accepted.head
+C’est oui, vous pouvez venir !
+
+@mail.accepted.body
+Bonjour {name},
+
+Bonne nouvelle : la semaine est à vous. Votre contrat se trouve ci-dessous. Lisez-le, puis ouvrez votre page de réservation pour donner votre accord et payer. Votre réservation sera confirmée dès réception du paiement. Payez au plus tard le {paydate}. Sans paiement à cette date, votre réservation sera annulée et la semaine de nouveau libre.
+
+Accepter et payer :
+{link}
+
+{contract}
+
+@mail.paid.subject
+Votre réservation est confirmée : {house}
+@mail.paid.head
+C’est confirmé : direction la Cure !
+
+@mail.paid.body
+Bonjour {name},
+
+Votre acompte de {got} est arrivé. Vous êtes les bienvenus ({house}) du {from} (à partir de 15 h) au {to} (avant 10 h).
+
+Il reste {left} à payer, au plus tard le {restdate}. Vous recevrez un rappel. Vous aurez ensuite les informations sur la clé et le wifi.
+
+Votre réservation et votre contrat :
+{link}
+
+@mail.declined.subject
+Votre demande : {house}
+@mail.declined.head
+Cette fois, ce n’est pas possible
+
+@mail.declined.body
+Bonjour {name},
+
+Je ne peux malheureusement pas vous louer la maison ({house}) du {from} au {to}. Regardez si une autre semaine vous convient, ou écrivez-moi.
+@mail.cancelled.subject
+Votre réservation est annulée : {house}
+@mail.cancelled.head
+Votre réservation est annulée
+
+@mail.cancelled.body
+Bonjour {name},
+
+Votre réservation ({house}, du {from} au {to}) est annulée. Pour toute question, répondez simplement à cet e-mail.
+@mail.unpaid.subject
+Votre réservation est annulée, faute de paiement : {house}
+@mail.unpaid.head
+Votre réservation a expiré
+
+@mail.unpaid.body
+Bonjour {name},
+
+Nous n’avons pas reçu de paiement pour votre réservation ({house}, du {from} au {to}). Elle est donc annulée et la semaine est de nouveau libre. Vous n’avez rien à payer.
+
+Vous avez tout de même fait un virement, ou vous souhaitez encore venir ? Répondez vite à cet e-mail.
+
+@mail.btn
+Ouvrir votre page de réservation
+
+@mail.btn.review
+Écrire un avis
+
+@mail.sleeps
+Plus que {n} {n|dodo|dodos}
+
+@mail.in
+Arrivée
+
+@mail.in.time
+à partir de 15 h
+
+@mail.out
+Départ
+
+@mail.out.time
+avant 10 h
+
+@mail.photo
+Photo de Saint-Père et des maisons au bord de la Cure
+
+@mail.fun.title
+De quoi se réjouir d’avance
+
+@mail.fun.paid
+Pagayer sur la Cure | Deux canoës vous attendent. Vous embarquez juste derrière la maison. | area
+La basilique de Vézelay | Presque mille ans, et construite pour jouer avec le soleil. | vezelay
+Une journée dehors | Des châteaux, des grottes à mammouths et un verre de chablis. | area
+
+@mail.fun.complete
+De la porte au chemin des pèlerins | Des itinéraires tracés par Koert lui-même. | area
+Construire des barrages | La rivière bat tous les parcs d’attractions. | area
+Où acheter du pain ? | La boulangerie, les marchés et ce qu’il faut emporter. | practical
+
+@mail.sign
+Cordialement,
+Koert van der Velde
+{phone}
+
+@contract.title
+Confirmation de réservation
+
+@contract.body
+{city}, le {date}
+
+Bonjour {name},
+
+Merci de votre réservation ({house}). Nous vous confirmons votre séjour du {from} au {to} pour {people}.
+
+{extra}
+
+L’adresse est : {number}, rue du Colombier à Saint-Père ({house}). Toutes les informations pratiques se trouvent sur votre page de réservation : {link}
+
+Vous recevrez le code de la boîte à clés et toutes les informations sur la maison par e-mail dès que tout sera payé. Le jour de l’arrivée, la maison est à votre disposition à partir de 15 h. Le jour du départ, merci de laisser l’accès aux personnes chargées du ménage à partir de 10 h.
+
+## Coûts
+{costs}
+
+Total : {total}
+
+## Paiement
+{plan}
+
+## Annulation
+{cancel}
+
+Il peut être prudent de souscrire une assurance annulation.
+
+## Séjour
+L’utilisation des vélos et des canoës se fait à vos risques. Les animaux ne sont pas admis, sauf accord contraire. Merci d’apporter vos draps et votre linge, sauf si vous les louez ci-dessus. Lits : {beds}. Il y a des couettes pour une et pour deux personnes.
+
+Une maison laissée très sale peut entraîner des frais de ménage supplémentaires, retenus sur la caution. Merci de signaler tout dégât, qui sera réglé raisonnablement avec la caution.
+
+L’électricité pour le chauffage ou la recharge d’une voiture est réglée ensuite avec la caution : {kwh_free} kWh par semaine compris, puis {kwh} par kWh. Bois : 1 grand panier par jour, puis {wood} par panier, à compter vous-même. Après le séjour, (le reste de) la caution vous est rendu.
+
+Nous vous souhaitons un agréable séjour,
+
+{holder}
+{address}
+{phone}
+{email}
+
+@contract.plan.split
+Pour confirmer cet accord, merci de payer {down_pct} % du total, arrondi à {down}, sur votre page de réservation ou par virement sur le compte {iban}, au nom de {holder}. Merci de régler le solde de {rest} au plus tard {rest_weeks} semaines avant l’arrivée, soit le {restdate}. Pour un virement, indiquez toujours : {ref}.
+
+@contract.plan.full
+Votre séjour commence dans moins de {rest_weeks} semaines. Pour confirmer cet accord, merci de payer la totalité, soit {total}, sur votre page de réservation ou par virement sur le compte {iban}, au nom de {holder}. Pour un virement, indiquez : {ref}.
+
+@contract.people
+{a} {a|adulte|adultes}
+
+@contract.children
+et {c} {c|enfant|enfants}
+
+@contract.rent
+Loyer, y compris l’électricité ({kwh_day} kWh par jour), le gaz, l’eau et le bois
+
+@contract.borg
+Caution pour le chauffage électrique et les dégâts éventuels
+
+@contract.agree
+J’ai lu le contrat et je suis d’accord
+
+@contract.name
+Votre nom, en guise de signature
+
+@contract.print
+Enregistrer ou imprimer
+
+@contract.signed
+Accord donné par {name} le {date}.
+
+@contract.show
+Voir le contrat
+
+@line.rent_nights
+Loyer, {n} {n|nuit|nuits}
+
+@quote.grand
+Ensemble, avec la caution
+
+@pay.title
+Paiement
+
+@pay.down
+Acompte : {amount}
+
+@pay.rest
+Reste à payer : {amount}, au plus tard le {date}
+
+@pay.sign_pay
+J’accepte et je paie {amount}
+
+@pay.sign_bank
+J’accepte le contrat
+
+@pay.button
+Payer {amount}
+
+@pay.note
+Vous avez un compte dans une banque néerlandaise ou belge ? Vous pouvez aussi payer en ligne par {methods}, en toute sécurité via Stripe.
+
+@pay.bank
+Par virement : {amount} sur le compte {iban} au nom de {holder}. Référence : {ref}.
+
+@pay.got
+Reçu : {amount}
+
+@pay.done
+Tout est payé.
+
+@pay.wait
+Votre paiement est en cours de traitement. Vous recevrez un e-mail dès qu’il sera arrivé.
+
+@pay.fail
+Le paiement n’a pas abouti. Rien n’a été débité. Réessayez ou faites un virement.
+
+@err.sign
+Indiquez votre nom et cochez la case pour accepter.
+
+@guide.later
+Les informations sur la clé et le wifi apparaîtront ici dès que tout sera payé.
+
+@mail.complete.subject
+{eigen|Tout est payé|Votre réservation} ({house})
+
+@mail.complete.head
+Tout est réglé. Il ne reste qu’à compter les jours.
+
+@mail.complete.body
+Bonjour {name},
+
+{eigen|Tout est payé, merci. |}Vous êtes les bienvenus ({house}) du {from} (à partir de 15 h) au {to} (avant 10 h).
+
+La clé, le wifi et tout ce qui concerne la maison se trouvent ici :
+{link}
+
+@mail.arrive.subject
+Votre séjour approche ({house})
+
+@mail.arrive.head
+À vos valises !
+
+@mail.arrive.body
+Bonjour {name},
+
+Vous êtes les bienvenus ({house}) le {from}, à partir de 15 h. Le départ est le {to}, avant 10 h.
+
+L’endroit où se trouve la clé, le code, le wifi et tout ce qui concerne la maison sont ici :
+{link}
+
+Gardez cette page à portée de main sur votre téléphone. Apportez draps et serviettes si vous ne les avez pas loués. Et faites assez de courses le samedi, car peu de magasins ouvrent le dimanche.
+
+Un souci en route ? Appelez-moi au {phone}.
+
+Bon voyage !
+
+@mail.after.subject
+Merci pour votre séjour ({house})
+
+@mail.after.head
+Merci d’être venus
+
+@mail.after.body
+Bonjour {name},
+
+J’espère que vous avez passé un bon moment au bord de la Cure.
+
+{eigen|La caution vous sera rendue dès que j’aurai fait le compte de l’électricité et du bois.|}
+
+Voulez-vous écrire quelques mots sur votre séjour sur Google ? Cela aide beaucoup les nouveaux hôtes :
+https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M
+
+Quelque chose était cassé, ou pourrait être mieux ? Répondez simplement à ce mail.
+
+@mail.rest.subject
+Le solde de votre séjour ({house})
+
+@mail.rest.head
+Votre séjour approche
+
+@mail.rest.body
+Bonjour {name},
+
+Votre séjour ({house}) à partir du {from} approche. Il reste {left} à payer, au plus tard le {restdate}.
+
+Payer :
+{link}
+
+Dès que tout est payé, vous recevez les informations sur la clé et le wifi.
+
+@mail.late.subject
+Il reste un montant à payer ({house})
+
+@mail.late.head
+Il reste un montant à payer
+
+@mail.late.body
+Bonjour {name},
+
+Je n’ai pas encore reçu le dernier paiement pour votre séjour ({house}) à partir du {from}. Il s’agit de {left}. Pouvez-vous le régler dès que possible ?
+
+Payer maintenant :
+{link}
+
+Si vous venez de payer, vous n’avez rien à faire. En cas de problème, appelez-moi.
+
+@mail.refund.subject
+{amount} vous sont remboursés
+
+@mail.refund.head
+{amount} vous sont remboursés
+
+@mail.refund.body
+Bonjour {name},
+
+Nous vous remboursons {amount} pour votre réservation ({house}, du {from} au {to}).
+
+{reason}
+
+Le montant arrive en général sur votre compte sous cinq à dix jours ouvrés.
+
+@refund.lines
+Caution | Électricité en plus ({kwh} kWh) | Bois en plus ({wood} x) | Autre : {why}
+
+@refund.cancel
+Ce montant découle des conditions d’annulation de votre contrat.
+
+@story.1.subject
+Comment les siècles ont coulé à Saint-Père
+
+@story.1.head
+Comment les siècles ont coulé à Saint-Père
+
+@story.1.body
+Bonjour {name},
+
+{mail|Dans six semaines environ, vous serez ici. D’ici là, je vous enverrai de temps en temps une histoire sur l’endroit où vous allez séjourner. Voici la première.|}
+
+Dès la préhistoire, des gens vivaient sur les rives de la Cure. C’était le temps des mammouths et des bisons, il y a environ 30 000 ans. L’hiver, ils habitaient l’entrée des grottes d’Arcy, un peu en aval, et parcouraient la rivière en pêchant et en chassant. Pendant les étés chauds, ils vivaient sans doute dans des huttes au bord de l’eau. Pratique pour boire, pêcher et faire la lessive.
+
+Et cela a duré des milliers d’années. Jusqu’au jour où quelqu’un, près de l’actuel Saint-Père, a voulu laver ses mains ou ses pieds sales dans une flaque qui sortait d’un trou dans le pré. L’eau picotait la peau et avait un drôle de goût. Il en a sans doute rempli sa gourde pour la rapporter chez lui.
+
+Nous voici vers 3000 avant Jésus-Christ, et on s’est mis à utiliser de plus en plus ces sources d’eau salée. Comme on donnait alors un sens religieux à tout ce qui avait de la valeur, la source passait pour un miracle. Et c’en est un, au fond : cette eau qui jaillit du sol, les bulles, le goût et surtout, comme on l’a découvert, son pouvoir de guérison.
+
+L’eau de Saint-Père est devenue célèbre dans toute la région et au-delà. Avec le temps, les Celtes y ont bâti un petit temple dédié à la déesse de la source, probablement Sula. Des pèlerins malades venaient à Saint-Père boire l’eau et s’y laver, et faire à la pleine lune la ronde de Sula : un cercle de pierres autour de la source principale, que l’on voit encore aujourd’hui.
+
+foto: nb-baden | Les thermes des Fontaines Salées
+
+## Des thermes, une villa et un couvent
+
+Entre l’an zéro et l’an 300, les Romains ont transformé le temple de Sula en thermes, dédiés à leur déesse Minerve. À cette époque ou un peu plus tard, un riche magistrat s’est installé dans l’actuel Saint-Père. L’endroit a pris son nom : Vezeliacus. Il y a construit une villa et, comme c’était l’usage, des logements pour les invités, des maisons pour les domestiques, une boulangerie et au moins une ferme, pour que le domaine vive de ses propres ressources. La Maison de la Rivière et la Maison du Pêcheur se trouvent sans doute sur les terres de ce domaine. Peut-être des pêcheurs attachés à la villa vivaient-ils ici avec leurs familles.
+
+foto: nb-villa | La villa ressemblait peut-être à ceci
+
+En 858, Girart et Berthe de Vienne ont fondé un couvent de femmes sur ce qui était devenu leur domaine, sans doute pour christianiser la région. Les choses ont d’abord tourné autrement. Au lieu d’une marche triomphale en terre païenne, les religieuses ont été chassées au bout de quelques décennies par les Normands, qui pillaient la région. Les survivantes ont fui sur la colline, et des moines y ont fondé, au point le plus haut, un nouveau monastère. Ils l’ont appelé Vézelay.
+
+foto: nb-ruine | Les ruines de l’ancienne église de Saint-Père
+
+La villa, le couvent et l’église de ce qui allait s’appeler Saint-Père ont été détruits. Les ruines de l’église sont toujours là. Sur les décombres se sont élevés de nouveaux bâtiments, dont une église censée rivaliser avec celle de Vézelay. Mais à Saint-Père, une chose n’a jamais changé : l’eau traversait le village, et elle le traverse encore aujourd’hui.
+
+Vous pourrez voir les thermes vous-mêmes. Ils s’appellent maintenant Les Fontaines Salées et se trouvent tout près du village.
+
+@story.2.subject
+Quand les présidents venaient déjeuner à Saint-Père
+
+@story.2.head
+Quand les présidents venaient déjeuner à Saint-Père
+
+@story.2.body
+Bonjour {name},
+
+Saint-Père est un village avec quelques rues, une église et une rivière. On n’imaginerait pas que des présidents y venaient déjeuner en hélicoptère.
+
+Et pourtant. Pendant des décennies, l’un des restaurants les plus célèbres de France se trouvait ici : L’Espérance, de Marc Meneau. Le soir, depuis la maison, on voyait briller les lumières dans les jardins. Derrière les murs, c’était un va-et-vient permanent des riches et des puissants de France et du reste du monde. Des voitures de luxe, des vedettes de cinéma, des grands patrons et, de temps en temps, un dictateur.
+
+## Le fils de l’épicière
+
+Meneau ne venait pas d’une grande famille. C’était un enfant du village. Son père était bourrelier, sa mère tenait une petite épicerie avec un café. De cette épicerie, il a fait un restaurant avec sa femme Françoise. La première étoile Michelin est arrivée dans les années 1970, la troisième dans les années 1980. On ne peut pas monter plus haut.
+
+Il cuisinait ce qui poussait ici, dans son propre potager. Sa bouchée la plus célèbre était le cromesquis : un cube frit et croustillant, rempli de foie gras liquide. Il fallait le mettre entier dans la bouche, et ne croquer qu’ensuite. Gare à la chemise de ceux qui l’oubliaient. Il a aussi aidé à faire renaître les vignes autour de Vézelay. Si vous buvez ici un verre de vézelay blanc, vous buvez donc un peu à sa santé.
+
+En 1988, le président Mitterrand et le chancelier allemand Kohl y ont déjeuné ensemble. Serge Gainsbourg s’y plaisait tant qu’il y est resté des mois, à la fin de sa vie.
+
+foto: nb-meneau | Marc Meneau | https://youtu.be/Ui2XER9VFRM
+
+## Un œuf dur à 85 euros
+
+En France, le chef d’un grand restaurant est une sorte de vedette de cinéma, et Meneau ne s’en plaignait pas. Un œuf dur mayonnaise coûtait chez lui 85 euros. Les Français dépensent volontiers une bonne part de leurs revenus pour bien manger. Dites que bien manger, c’est comme faire l’amour, et la conversation est lancée pour la soirée.
+
+Mais les étoiles coûtent cher. L’une est partie, revenue, puis repartie. L’argent a manqué et, en 2015, le rideau est tombé. Les portes et les volets se sont fermés, les jardins sont retournés à l’état sauvage. Marc Meneau est mort en décembre 2020, à 77 ans. Ses obsèques ont eu lieu à la basilique de Vézelay, en haut de la colline qu’il avait eue sous les yeux toute sa vie.
+
+## Et pourtant, elle s’appelle L’Espérance
+
+L’histoire n’est pas finie. En 2024, l’une des fondatrices de Guédelon, le château que l’on construit dans la région avec des outils du Moyen Âge, a racheté avec d’autres L’Espérance à l’abandon. Le projet est d’en refaire un hôtel avec un restaurant, en hommage à Meneau. Passez devant pendant votre séjour, vous verrez où ils en sont.
+
+Marc Meneau en vidéo :
+https://youtu.be/Ui2XER9VFRM
+
+Saint-Père vu du ciel :
+https://youtu.be/XC_MX1HybF4
+
+Dans le deuxième film, on voit L’Espérance au bout de 42 secondes. Les toits de nos maisons passent à 1 minute 5 et à 1 minute 39.
+
+@story.3.subject
+Le roi Arthur repose-t-il près de Saint-Père ?
+
+@story.3.head
+Le roi Arthur est-il mort près de Saint-Père ?
+
+@story.3.body
+Bonjour {name},
+
+{mail|Plus que deux semaines environ. |}C’est le moment d’une énigme sur laquelle vous pourrez enquêter ici.
+
+Le légendaire roi Arthur a mené une vie si spectaculaire, héroïque et noble qu’on n’a toujours pas fini d’en écrire l’histoire. Si l’on revient aux sources les plus anciennes, des bribes de réalité surgissent peut-être de la brume de l’imagination, transmises de bouche à oreille depuis le VIe siècle.
+
+foto: nb-ridders | Le roi Arthur et ses chevaliers
+
+Dans son histoire des rois de Bretagne, écrite en 1136, Geoffroy de Monmouth raconte comment Arthur, six siècles plus tôt, traverse la Gaule, la France d’aujourd’hui. On y croise des noms comme Autun. Et on y entend l’éloge d’Avallon, ou plus précisément de l’île d’Avallon. Un lieu paradisiaque. C’est là qu’Arthur a disparu de la surface de la terre.
+
+Les Anglais ont toujours situé ce lieu chez eux. Pour eux, Avalon est un endroit mythique près de Glastonbury. Mais pourquoi Geoffroy n’aurait-il pas simplement nommé Glastonbury, l’un des hauts lieux chrétiens d’Angleterre ? Parce qu’il parlait d’Avallon, près de Vézelay, pensent certains chercheurs. Voilà une théorie intéressante à vérifier pendant un séjour au bord de la rivière.
+
+## Beaucoup de questions
+
+Blessé, Arthur aurait été amené dans la région d’Avallon et soigné par des femmes dans une station thermale. Était-ce Les Fontaines Salées, tout près de Saint-Père ? Est-il aussi passé dans la ville d’Avallon, où se croisaient des voies romaines ? A-t-il fait forger son épée par les forgerons du coin ? Sa cotte de mailles venait-elle du camp romain de Cora ? Et a-t-il été enterré dans la chapelle Saint-Jean-Baptiste, juste à la sortie de Saint-Père ? Le tas de pierres à gauche, quand on quitte le village vers l’amont, en est un vestige.
+
+Les théories les plus étranges, pour expliquer des mythes et des légendes plus étranges encore. Et pas la moindre réponse. C’est peut-être mieux ainsi, car un mystère n’est jamais aussi beau que sans réponse. Que peut souhaiter de plus celui qui cherche le Saint Graal ? Euh, une carte au trésor peut-être ? Bon, d’accord.
+
+## La carte au trésor
+
+foto: nb-schatkaart | L’île d’Avallon, avec tout ce que vous pouvez y chercher
+
+Si vous trouvez le Graal, prévenez-moi.
+
+@story.4.subject
+Pourquoi le bois de Paris passait devant votre maison
+
+@story.4.head
+Pourquoi il fallait jeter le bois de chauffage à la rivière
+
+@story.4.body
+Bonjour {name},
+
+La Cure coule juste devant la Maison de la Rivière et la Maison du Pêcheur. Selon la saison, son débit moyen va de 6 à 30 m³ d’eau par seconde. La Cure se jette dans l’Yonne, l’Yonne dans la Seine, et la Seine traverse Paris.
+
+À la fin du Moyen Âge, les forêts autour de la capitale s’épuisaient et il a fallu trouver d’autres moyens d’y faire venir du bois de chauffage. Sans bois, pas de chauffage ni de repas chaud : sans bois, la vie à Paris serait devenue impossible.
+
+foto: nb-parijs | Paris, où partait tout ce bois
+
+Le Morvan, la région qui commence ici, était et reste une immense forêt. Quelqu’un a dû se dire qu’un tronc d’arbre à Saint-Père, ou même plus en amont, n’était au fond qu’à quelques mètres de Paris : juste de quoi le traîner jusqu’à l’eau. Alors pourquoi ne pas jeter le bois dans la Cure et le repêcher à Paris ?
+
+C’est ainsi que les bûcherons du Morvan se sont mis à jeter leur bois en masse dans la rivière. En automne, des troncs passaient sans fin devant Saint-Père. Un peu plus en aval, près de Vermenton, on les assemblait en énormes trains de bois, longs de 75 mètres. De là, il restait deux semaines de dérive jusqu’à Paris. Cela a duré près de 400 ans. Les trois quarts des poêles et des fourneaux parisiens brûlaient du bois du Morvan.
+
+foto: nb-vlot | Au travail sur un train de bois
+
+En 1854, quelqu’un a cru avoir encore une bonne idée. On a construit un barrage sur la Cure, ce qui a créé le lac des Settons, un beau lac à une heure de voiture en amont (où il fait d’ailleurs bon se baigner l’été, depuis ses petites plages tranquilles). Pour donner de l’élan à de grandes quantités de bois, il suffirait d’ouvrir un instant les vannes. Mais ces tsunamis d’eau et de bois n’ont pas donné ce qu’on en espérait.
+
+De plus, on construisait presque au même moment des canaux et des voies ferrées, et le bois pouvait partir pour Paris en bateau et en train. Puis le charbon est arrivé dans les poêles, et le Morvan a perdu son importance pour Paris. Depuis, plus personne ne jette son bois dans la Cure.
+
+## En montgolfière au-dessus de Vézelay
+
+À la fin d’une belle journée, on voit souvent passer des montgolfières, avec des gens qui saluent joyeusement quand ils volent assez bas. Parfois, ils filment la vue d’en haut et la mettent sur YouTube.
+
+foto: nb-ballon | Des montgolfières au-dessus de Vézelay et de la rivière
+
+Survoler Vézelay :
+https://youtu.be/P2fiyh_iO9g
+
+Des cuivres en montgolfière :
+https://youtu.be/W8dXpE5QUPk
+
+@story.5.subject
+Comment Marie Madeleine est arrivée à Vézelay
+
+@story.5.head
+Comment Marie Madeleine a gravi la colline de Vézelay
+
+@story.5.body
+Bonjour {name},
+
+Comment et quand les os et les mèches de cheveux de Marie Madeleine sont-ils arrivés à Vézelay ? Depuis 900 ans, personne ne le sait. Ils y sont depuis plus de mille ans. Au XIe siècle, quand tout le monde s’est pris de passion pour les reliques, l’abbé a demandé à ses moines lettrés d’inventer une origine crédible.
+
+L’un d’eux a imaginé qu’un moine de Vézelay était parti les chercher à Jérusalem, mais c’était trop invraisemblable. Une autre idée était que Marie Madeleine était venue elle-même en France, sur une petite barque sans voiles, donc guidée non par le hasard du vent mais par Dieu. La version où l’amie de Jésus se rendait en personne à Vézelay, tandis que ses compagnons continuaient vers Glastonbury, n’a pris qu’en Angleterre. Les moines de Vézelay la trouvaient trop irréaliste.
+
+Ils ont fini par s’en tenir à ceci : Marie Madeleine avait médité nue pendant trente ans dans une grotte de la Sainte-Baume, dans le sud de la France, ses os y avaient été enterrés, et un moine de Vézelay les avait déterrés pour les sauver des Sarrasins qui avançaient.
+
+Le voyage du moine Badilon se lit comme un roman d’aventures. D’abord, il déterre le corps en secret, la nuit. Puis, en route, sous une pluie battante, il doit le découper parce qu’il est trop lourd. Et tout près de Vézelay, à Saint-Père, impossible d’avancer ou de reculer. Les os étaient devenus si lourds que les moines ont dû descendre de la colline pour alléger Marie Madeleine par le chant et la prière. De bonne grâce, elle s’est enfin laissé porter jusqu’en haut.
+
+L’histoire de Badilon est passée comme une lettre à la poste, et le pape a reconnu Vézelay comme seul propriétaire des saints os de Marie Madeleine. Les récits de miracles se sont multipliés. On guérissait près d’elle, et pour qui l’invoquait, même la mort n’était plus une fatalité. Mais Marie avait surtout du succès comme sainte des pécheurs : des voleurs, des prisonniers et des prostituées. Si lourde que soit votre conscience, Marie, elle-même jadis femme déchue, comprenait.
+
+Des millions de gens ont marché jusqu’à Vézelay. Des rois et des papes sont venus aussi. On croyait que cela ne finirait jamais, mais au bout de deux siècles est arrivée une mauvaise nouvelle : à la Sainte-Baume, on affirmait avoir trouvé le vrai corps de Marie.
+
+foto: nb-relieken | Les reliques de Marie Madeleine dans la crypte de l’église de Vézelay
+
+## La fête est finie
+
+L’histoire inventée par les moines de Vézelay s’est alors retournée contre eux. Au début, ils ont fait comme beaucoup de gens devant une mauvaise nouvelle : ils l’ont ignorée. La nouvelle église venait d’être achevée et croulait presque sous les sculptures qu’on y avait rassemblées. C’était du jamais vu pour la plupart des pèlerins, qui n’entraient guère dans des maisons en pierre et n’avaient jamais vu de sculpture. Un Disneyland pieux.
+
+Tant que les foules continuaient à venir, les moines pouvaient mener leur vie de luxe. La prostitution leur rapportait aussi une jolie somme pour prix de leur silence. Mais aucun revenu ne suffisait à rassasier le cochon vorace qu’était devenu le monastère. Les habitants y vivaient presque en serfs, et leur haine a tant bouillonné que, lors d’un des soulèvements, ils ont tué dans l’église l’abbé qui s’enfuyait.
+
+Quand, pour comble de malheur, le pape a cru lui aussi à l’histoire de la Sainte-Baume, c’en était fini de Vézelay. La fête s’est arrêtée net. Le flot des pèlerins s’est détourné vers la Sainte-Baume, et les grandes heures de Vézelay étaient passées pour toujours.
+
+foto: nb-baume | Marie Madeleine chez la concurrence, à la Sainte-Baume
+
+@story.off.link
+Vous préférez ne pas recevoir ces histoires ? C’est ici
+
+@story.off.title
+Histoires de la région
+
+@story.off.text
+Autour de votre séjour, je vous envoie de temps en temps une histoire sur Saint-Père et Vézelay.
+
+@story.off.btn
+Ne plus recevoir d’histoires
+
+@story.off.done
+Vous ne recevrez plus d’histoires. Les mails sur votre réservation continueront d’arriver.
+
+@footer.what
+Deux gîtes au pied de Vézelay, en Bourgogne
+
+@seo.name
+Gîtes à Vézelay
+
+@seo.home.title
+Gîte à Vézelay au bord de la rivière, en Bourgogne
+
+@seo.home.desc
+Location de vacances au pied de Vézelay : deux gîtes pour 7 personnes au bord de la Cure. Canoës, vélos et poêle à bois. Réservez en direct.
+
+@seo.26.title
+Gîte au bord de la rivière près de Vézelay, 7 personnes
+
+@seo.26.desc
+Ancienne ferme avec terrasse au-dessus de la Cure à Saint-Père, au pied de Vézelay. 7 personnes, poêles à bois, canoës, vélos et wifi. Photos et prix.
+
+@seo.28.title
+Gîte avec jardin au bord de l’eau, Vézelay | 4 chambres
+
+@seo.28.desc
+Maison de pêcheur avec quatre chambres, cour et jardin ensoleillé au bord de la Cure. 7 personnes, à Saint-Père près de Vézelay. Photos et semaines libres.
+
+@seo.book.title
+Prix et semaines libres | Gîte à Vézelay
+
+@seo.book.desc
+Voyez les semaines libres et leur prix. Réservez en direct avec le propriétaire et payez par virement, iDEAL ou Bancontact.
+
+@seo.area.title
+Randonnée, canoë et vélo autour de Vézelay et du Morvan
+
+@seo.area.desc
+Randonnées au départ de la maison, canoë et baignade dans la Cure, vélo, marchés et sorties autour de Vézelay et dans le Morvan. Conseils du propriétaire.
+
+@seo.vezelay.title
+Basilique de Vézelay : lumière, chapiteaux et visite
+
+@seo.vezelay.desc
+Que voir dans la basilique Sainte-Marie-Madeleine de Vézelay : le chemin de lumière autour du 24 juin, les plus beaux chapiteaux et des conseils de visite.
+
+@seo.practical.title
+Venir à Vézelay en voiture ou en train, infos pratiques
+
+@seo.practical.desc
+Comment venir à Saint-Père près de Vézelay, en voiture ou en train. Courses, marchés et ce qu’il faut apporter au gîte.
+
+@seo.faq.title
+Questions et réponses | Gîte à Vézelay
+
+@seo.faq.desc
+Réponses sur la réservation, les lits, les chiens, la rivière et le voyage vers nos gîtes à Saint-Père, près de Vézelay.
+
+@seo.contact.title
+Contacter le propriétaire | Gîte à Vézelay
+
+@seo.contact.desc
+Une question sur les gîtes de Saint-Père, près de Vézelay ? Appelez Koert van der Velde, le propriétaire, ou écrivez-lui.
+
+@seo.stories.title
+Histoires de Vézelay, de Saint-Père et du Morvan
+
+@seo.stories.desc
+Comment Marie Madeleine est arrivée à Vézelay, pourquoi Paris brûlait le bois de la Cure et si le roi Arthur repose ici. Par Koert van der Velde.
+
+@seo.story1.title
+Histoire de Saint-Père et des Fontaines Salées
+
+@seo.story1.desc
+Des chasseurs de mammouths aux thermes romains et aux Normands : comment les siècles ont coulé à Saint-Père, près de Vézelay.
+
+@seo.story2.title
+Marc Meneau et L’Espérance à Saint-Père, près de Vézelay
+
+@seo.story2.desc
+Comment un enfant du village a obtenu trois étoiles Michelin, attiré les présidents à Saint-Père, puis tout perdu. L’histoire de Marc Meneau.
+
+@seo.story3.title
+Le roi Arthur et Avallon : repose-t-il près de Vézelay ?
+
+@seo.story3.desc
+L’île d’Avalon était-elle Avallon, en Bourgogne ? Sur les traces du roi Arthur autour de Vézelay, avec une carte au trésor.
+
+@seo.story4.title
+Flottage du bois sur la Cure : le Morvan chauffait Paris
+
+@seo.story4.desc
+Pendant près de 400 ans, le bois du Morvan a descendu la Cure jusqu’à Paris. L’histoire des trains de bois et du lac des Settons.
+
+@seo.story5.title
+Où est enterrée Marie Madeleine ? L’histoire de Vézelay
+
+@seo.story5.desc
+Marie Madeleine repose-t-elle à Vézelay, en Provence ou à Éphèse ? Ses os, un abbé malin, un moine avec un corps et des millions de pèlerins.
+
+@stories.title
+Histoires de la région
+
+@stories.intro
+Koert écrit pour ses hôtes sur l’endroit où se trouvent les maisons. Vous pouvez aussi les lire ici, même sans avoir réservé.
+
+@stories.by
+Écrit par Koert van der Velde
+
+@stories.stay
+Dormir là où tout s’est passé ?
+
+@stories.stay.t
+Nos deux gîtes se trouvent au bord de la Cure à Saint-Père, au pied de Vézelay. Chaque maison accueille jusqu’à 7 personnes.
+
+@stories.more
+À lire aussi
+
+@tip.title
+Conseils pour votre séjour
+
+@tip.more
+Autres conseils
+
+@tip.canoe.head
+Canoë sur la Cure
+
+@tip.canoe.intro
+Pas besoin de louer un canoë ni de prendre la voiture. Vous embarquez derrière la maison.
+
+@tip.canoe.body
+## La petite sortie : jusqu’à Asquins
+C’est par là qu’il faut commencer. Il y a environ trois kilomètres vers l’aval et l’eau est calme, à part un petit rapide. À Asquins, vous trouverez un café et un supermarché. Si vous voulez juste pagayer un peu, remontez à peu près jusqu’au pont et laissez-vous redescendre.
+
+## Les longues sorties
+- Du barrage de Malassis jusqu’à la maison. En chemin, vous passez à Pierre-Perthuis, le petit village perché au-dessus de la rivière
+- De la maison à Sermizelles, où se trouve aussi la gare
+
+Vous déposez ou reprenez les canoës vous-mêmes en voiture. Pas envie de porter ? Deux loueurs du village vous déposent ou viennent vous chercher.
+
+## Y a-t-il assez d’eau ?
+Avant de partir, regardez la station de Foissy-lès-Vézelay sur [Vigicrues](https://www.vigicrues.gouv.fr/). Sous 33 cm, on touche sans cesse le fond et on marche plus qu’on ne pagaie. Après de fortes pluies, c’est l’inverse : le courant est rapide et il vaut mieux attendre. Un doute ? Appelez Koert.
+
+## Qu’y a-t-il sur place ?
+Chaque maison a deux canoës, compris dans le prix. Mettez un gilet, même si vous nagez bien, et prenez des chaussures pour l’eau. Laissez le téléphone à la maison ou emballez-le au sec.
+
+## Avec des enfants
+Commencez par le bout de rivière derrière la maison, le temps qu’ils s’habituent. N’emmenez jamais d’enfants sur l’eau quand le courant est fort. D’autres idées dans [Vézelay avec des enfants](page:kids).
+
+@seo.tip-canoe.title
+Canoë sur la Cure près de Vézelay : parcours et conseils
+
+@seo.tip-canoe.desc
+Faire du canoë sur la Cure depuis Saint-Père : une sortie calme vers Asquins, une longue depuis Malassis, et comment savoir s’il y a assez d’eau.
+
+@tip.kids.head
+Vézelay avec des enfants
+
+@tip.kids.intro
+La rivière bat tous les parcs d’attractions. Et quand il pleut, il y a les mammouths.
+
+@tip.kids.body
+## À la maison
+Le premier jour, la plupart des enfants ne vont pas plus loin que la rivière. Ils construisent des barrages, cherchent des fossiles et ne veulent plus en sortir. Pensez à défaire le barrage ensuite, car les feuilles s’accumulent derrière.
+
+Les deux maisons ont des jeux, un lit parapluie et une chaise haute. À la [Maison du Pêcheur](page:28), il y a aussi une balançoire, une table de ping-pong, une baignoire pour bébé et des jouets d’extérieur.
+
+## Quand il fait chaud
+Un peu en aval, l’eau arrive à la taille et on peut nager. Pour une petite plage, comptez un quart d’heure de route jusqu’au lac du Crescent. Le [canoë](page:canoe), lui, part de derrière la maison.
+
+## Quand il pleut
+- [Les grottes d’Arcy-sur-Cure](https://www.grottes-arcy.net/), 19 km. Des mammouths y ont été dessinés il y a près de 30 000 ans. Ouvert d’avril à mi-novembre, uniquement avec un guide, donc réservez
+- La piscine d’Avallon, 15 km
+
+## Une journée entière
+- [Guédelon](https://www.guedelon.fr/), 62 km. On y construit un château avec des outils du Moyen Âge. Ouvert d’avril à début novembre, mais pas tous les jours
+- Bazoches, 14 km, avec le château de Vauban
+- L’accrobranche ou les dinosaures dans la forêt, voir [que faire](page:do)
+
+Pour les enfants capables de marcher dix kilomètres, il y a une [balade en forêt le long des « maisons de lutins »](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
+
+## La rivière, franchement
+Les deux maisons sont au bord de l’eau et le courant est fort après la pluie. Ne laissez jamais de jeunes enfants seuls. Il y a aussi des escaliers dans les maisons. Si le vôtre rampe partout ou s’échappe facilement, [appelez Koert](page:contact) avant de réserver.
+
+@seo.tip-kids.title
+Vézelay avec des enfants : rivière, château et grottes
+
+@seo.tip-kids.desc
+Que faire avec des enfants autour de Vézelay ? Construire des barrages, canoë, baignade, un château en chantier et des grottes à mammouths.
+
+@tip.walk.head
+Randonnées au départ de Saint-Père
+
+@tip.walk.intro
+Huit randonnées, de la montée à l’église aux 12 kilomètres sur des voies romaines. Koert les a tracées lui-même.
+
+@tip.walk.body
+## Laquelle choisir ?
+- Le premier jour, encore fatigués de la route : montez à Vézelay
+- Avec un pique-nique au bord de l’eau : Les Fontaines Salées
+- Pour la vue : le Tour de Vézelay, où le village réapparaît sans cesse
+- Sans voiture : partez de la gare de Sermizelles et marchez jusqu’à la maison
+- Pour voir quelque chose d’étrange : la forêt aux « maisons de lutins »
+
+Pour la randonnée depuis Bazoches, il faut que quelqu’un vous dépose.
+
+## Avant de partir
+Mettez de bonnes chaussures, car les chemins glissent après la pluie. Prenez de l’eau, il y a peu de choses en route. Cherchez les tiques après une marche en forêt. L’automne et l’hiver, c’est la saison de la chasse : portez une couleur vive et faites demi-tour si vous voyez un panneau « chasse en cours ».
+
+## Cartes
+Les parcours ci-dessous s’ouvrent sur votre téléphone. En forêt, le réseau ne passe pas partout, alors ouvrez-les avant de partir. Dans les maisons, il y a aussi des cartes plastifiées avec tous les petits chemins du coin.
+
+Envie d’aller plus loin ? Lisez la page sur [le chemin des pèlerins](page:pilgrim). Votre chien peut venir aussi, voyez [avec un chien](page:dog).
+
+@seo.tip-walk.title
+Randonnées autour de Vézelay : huit parcours à pied
+
+@seo.tip-walk.desc
+Huit randonnées autour de Vézelay et de Saint-Père, jusqu’à 12 kilomètres, avec carte. Le long de la Cure, en forêt et sur d’anciens chemins de pèlerins.
+
+@tip.pilgrim.head
+Sur le chemin des pèlerins à Vézelay
+
+@tip.pilgrim.intro
+Depuis près de mille ans, on part d’ici pour Saint-Jacques. Vous pouvez aussi marcher juste une journée.
+
+@tip.pilgrim.body
+## Pourquoi Vézelay ?
+Au Moyen Âge, tant de pèlerins venaient pour Marie Madeleine que Vézelay est devenu l’un des quatre grands points de départ en France vers Saint-Jacques-de-Compostelle. Les trois autres sont Paris, Le Puy et Arles. Le chemin s’appelle la Via Lemovicensis, d’après Limoges, qu’il traverse. Comment Marie Madeleine est arrivée ici, c’est [une autre histoire](page:stories).
+
+## Marcher une journée
+Pas besoin d’aller jusqu’en Espagne. Saint-Père est au pied de la colline et le chemin des pèlerins passe tout près des maisons.
+
+- [De Sermizelles à Saint-Père](https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY), 12 km sur d’anciens chemins de pèlerins. On peut partir de la gare
+- [La montée à Vézelay](https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA), courte et raide, comme il se doit
+- [De Bazoches à Saint-Père](https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf), 12 km sur des voies romaines
+
+D’autres parcours sont sur la page [randonnées](page:walk).
+
+## Vous marchez jusqu’à Saint-Jacques ?
+Alors nos maisons ne sont sans doute pas ce qu’il vous faut pour une seule nuit. De mi-avril à mi-octobre, nous louons à la semaine. À Vézelay même, il y a des hébergements pour pèlerins.
+
+Ce qui marche bien : une semaine avec la famille ou les amis venus vous dire au revoir ou vous chercher. Ou quelques jours hors saison, pour vous reposer ou vous préparer. [Demandez à Koert](page:contact).
+
+## Dans l’église
+On part de la basilique Sainte-Marie-Madeleine. Ce qu’il faut y regarder est sur la page [Vézelay](page:vezelay).
+
+@seo.tip-pilgrim.title
+Vézelay et le chemin de Saint-Jacques-de-Compostelle
+
+@seo.tip-pilgrim.desc
+Vézelay est l’un des quatre points de départ historiques du chemin de Saint-Jacques en France. Ce qu’on peut marcher depuis Saint-Père, même en un jour.
+
+@tip.dog.head
+En Bourgogne avec son chien
+
+@tip.dog.intro
+La forêt, la rivière et les chemins dès la porte. Votre chien est le bienvenu, mais demandez d’abord.
+
+@tip.dog.body
+## Peut-il venir ?
+Oui, sur demande. Cochez la case chien dans [votre demande](page:book) et dites-nous de quel chien il s’agit. Koert regarde alors si c’est possible. Un chien coûte {dog} par semaine. Si vous en amenez deux, dites-le aussi.
+
+## Quelle maison choisir ?
+La [Maison du Pêcheur](page:28) a une cour et un jardin de seize mètres jusqu’à la rivière. La [Maison de la Rivière](page:26) a un jardin devant et une terrasse au-dessus de l’eau. Les deux sont au bord de la rivière et ont des escaliers. Si votre chien aime s’échapper, demandez d’abord à Koert ce qu’il en est des clôtures.
+
+## Se promener
+Vous passez la porte et vous y êtes. Toutes les [randonnées au départ de Saint-Père](page:walk) se font avec un chien, mais nous ne savons pas s’il peut entrer dans chaque site. En France, du 15 avril au 30 juin, un chien doit être en laisse en forêt dès que l’on quitte les allées, à cause des jeunes animaux. En période de chasse, gardez-le partout près de vous.
+
+## Avant de partir
+- Si vous venez de l’étranger : un passeport européen, une puce et un vaccin contre la rage en cours de validité. Après une première vaccination, il faut attendre 21 jours
+- Un produit contre les tiques, car il y en a ici
+- Son panier et une vieille serviette, pour après la rivière
+
+## Dans l’eau
+La plupart des chiens sont dans la Cure au bout de cinq minutes. Après de fortes pluies, le courant est rapide, alors gardez-le sur la rive.
+
+@seo.tip-dog.title
+Gîte avec chien en Bourgogne, près de Vézelay
+
+@seo.tip-dog.desc
+Partir en Bourgogne avec son chien ? C’est possible dans nos gîtes près de Vézelay, sur demande. Le prix, ce qu’il faut prévoir et où marcher.
+
+@story.5.web
+## Les croisades
+
+Avant d’en arriver là, il y a eu les croisades. La deuxième a été lancée en 1146 à Vézelay, en grande pompe, par Bernard de Clairvaux, mystique populaire et fondateur de monastères. Dans un discours enflammé, il expliquait que Jésus, Dieu et Marie le voulaient : il fallait s’engager pour la Palestine. Le succès fut tel que, selon d’anciennes sources, la région resta sans hommes pendant une génération, car la plupart des fantassins n’avaient pas de voyage de retour. En 1190, même les rois d’Angleterre et de France se retrouvèrent côte à côte à Vézelay, prêts pour la troisième. Elle échoua aussi. La gloire de Vézelay n’en souffrit pas.
+
+Et quand les pèlerins ont fini par ne plus venir ? La crypte où reposaient les os de Marie Madeleine était toujours restée fermée aux gens ordinaires. Ils pouvaient frissonner en regardant par de petites ouvertures sous le chœur. En ouvrant la crypte, les moines espéraient renverser la situation.
+
+## La valeur de la fraude
+
+Bien sûr, Marie Madeleine, si elle a existé, n’est jamais venue en France. Au début du Moyen Âge, on voulait rapprocher de soi les personnages de la vie du Christ. On le faisait en racontant qu’ils étaient passés tout près, et en répandant leurs saints restes dans le nouveau monde chrétien. Il en est sorti une sorte de carte sacrée et un sentiment de proximité.
+
+Les reliques de Marie Madeleine agissaient vraiment. La foi les rend particulières, mais aussi leur histoire et leur âge. Elle représentait le pardon par la compréhension : moi aussi, j’étais comme ça. Aujourd’hui, elle est plutôt la sainte de l’amour. Elle était peut-être l’aimée de Jésus, ce qui fait d’elle la médiatrice idéale.
+
+Elle convenait bien aussi au fond celtique des nouveaux chrétiens. En 858, Pierre et Paul étaient les saints patrons de Vézelay, mais cela ne disait pas grand-chose aux gens. Marie Madeleine, si. Les Celtes avaient beaucoup de déesses, de la fécondité, de la terre et de l’eau, des sources et des grottes.
+
+## Où est enterrée Marie Madeleine ?
+
+Personne ne le sait. Trois lieux la revendiquent :
+
+- Vézelay, en Bourgogne. Dans la crypte de la basilique, un reliquaire contient ce qui resterait d’elle. Vous pouvez simplement aller le voir
+- Saint-Maximin-la-Sainte-Baume, en Provence. Son tombeau y aurait été découvert en 1279. Tout près se trouve la grotte de la Sainte-Baume, où elle aurait vécu trente ans selon la légende
+- Éphèse, dans l’actuelle Turquie. C’est là qu’elle repose selon la tradition orthodoxe. Ses restes auraient été transportés à Constantinople vers 900
+
+@tip.market.head
+Marchés et commerces autour de Vézelay
+
+@tip.market.intro
+Quel jour a lieu quel marché, quand le Vival est ouvert et où trouver du pain le dimanche.
+
+@tip.market.body
+## Les marchés jour par jour
+
+{market}
+
+## Commerces et horaires
+
+{shop}
+
+Saint-Père a de nouveau sa boulangerie depuis juillet 2026. En savoir plus sur [le village](page:village).
+
+## Qu’acheter ?
+Au marché, cherchez le jambon persillé. À Avallon, le rayon poisson des grands supermarchés est étonnamment bon. Et côté vin, demandez du crémant de Bourgogne, du champagne à prix d’ami.
+
+## Comment y aller ?
+Depuis nos maisons à Saint-Père, vous pouvez aller à pied au marché de Vézelay, ce qui évite de payer le parking. Avallon est à 15 kilomètres en voiture. D’autres infos utiles sont sur la page [Pratique](page:practical).
+
+@seo.tip-market.title
+Marchés et supermarchés près de Vézelay, avec horaires
+
+@seo.tip-market.desc
+Marché à Vézelay le mercredi, à Avallon le samedi. Tous les jours de marché des environs, et les horaires du Vival, de la boulangerie et des supermarchés.
+
+@tip.do.head
+Que faire autour de Vézelay ?
+
+@tip.do.intro
+Grimper dans les arbres, faire du rafting, voir des dinosaures et un Picasso. Et pour les courageux, prendre l’air.
+
+@tip.do.body
+## Grimper dans les arbres
+Dans une vieille forêt de chênes près d’Avallon se trouve le [Parc Aventure des Châtelaines](https://www.abloisirs.com/activites/parc-aventure-chatelaines/). Il y a des parcours dès trois ans, pour environ deux heures et demie d’accrobranche. Comptez de 16 à 25 euros par personne. En juillet et août, on peut partir tout au long de la journée ; au printemps et en automne, seulement l’après-midi. Réservez.
+
+## Rafting et autres sensations
+Le club qui gère le parc est installé dans notre village, rue du Gravier. Il propose aussi du [rafting sur le Chalaux](https://www.abloisirs.com/activites/rafting-bourgogne/), une petite rivière bien plus agitée que la Cure. C’est à partir de douze ans, il faut savoir nager et cela coûte environ 58 euros. On y trouve aussi [paintball, VTT et bien d’autres choses](https://www.abloisirs.com/activites-dans-lyonne/).
+
+Plus tranquille ? Prenez les canoës de la maison et lisez la page [canoë sur la Cure](page:canoe).
+
+## La basilique vue d’un ballon
+D’avril à fin octobre, [des montgolfières décollent près de Vézelay](https://www.franceballoons.com/en/to-book/balloon-ride-from-vezelay/), tôt le matin ou en fin de journée. Ce n’est pas donné : environ 200 à 250 euros pour un adulte. Les enfants doivent pouvoir voir par-dessus la nacelle, donc à partir de 1,20 m ou 1,30 m environ. S’il y a trop de vent, le vol est annulé.
+
+## Des dinosaures dans la forêt
+À Chamoux, plus de quatre-vingt-dix dinosaures et autres bêtes préhistoriques grandeur nature vous attendent entre les arbres, à [Cardo Land](https://www.tourisme-yonne.com/patrimoine/cardo-land-parc-prehistorique). C’est ouvert tous les jours en juillet et août ; le reste de l’année, vérifiez avant. Les enfants paient environ 12 euros, les adultes presque 20.
+
+## À poney ou à cheval
+À Lucy-sur-Cure, à une vingtaine de kilomètres, l’[Écurie du Désir](https://www.ecuriedudesir.fr/) propose de l’équitation et des balades à poney. Appelez avant.
+
+## Un Picasso quand il pleut
+On ne s’y attend pas dans une si petite ville, mais Vézelay abrite de l’art moderne : Picasso, Miró, Kandinsky et d’autres. Le [musée Zervos](https://www.grandsite-vezelay.com/points-interet/musee-departemental-dart-moderne-collection-zervos/) occupe la maison où vivait l’écrivain Romain Rolland. Ouvert de début avril à début novembre, fermé le mardi, sauf en juillet et août.
+
+## Des voix dans l’église
+Fin août ont lieu les [Rencontres musicales](https://www.lacitedelavoix.net/), quatre jours de chœurs et de voix dans la basilique et les petites églises alentour. En 2027, c’est du 19 au 22 août.
+
+## Pêcher
+Il y a des truites dans la Cure. Il faut une carte de pêche, à la journée, à la semaine ou à l’année, sur [cartedepeche.fr](https://www.cartedepeche.fr/). Le site indique aussi les dates d’ouverture.
+
+## Gratuit et tout près
+[Marcher](page:walk), construire des barrages, faire [le marché](page:market) ou boire une bière à [la brasserie du village](page:village). Pour les petits, d’autres idées dans [Vézelay avec des enfants](page:kids).
+
+Nous avons relevé les prix et les horaires en décembre 2026. Avant de partir, regardez le site du club ou du musée.
+
+@seo.tip-do.title
+Que faire autour de Vézelay : accrobranche, rafting, ballon
+
+@seo.tip-do.desc
+Accrobranche près d’Avallon, rafting, montgolfière au-dessus de la basilique, dinosaures et Picasso. Des idées autour de Vézelay, avec âges et prix.
+
+@tip.village.head
+Saint-Père, le village
+
+@tip.village.intro
+Environ trois cents habitants, et pourtant une boulangerie, un café, une brasserie et de la pizza en pleine nuit.
+
+@tip.village.body
+## Le boulanger est revenu
+Pendant près de cinq ans, Saint-Père n’a plus eu de boulangerie. La commune a racheté et rénové les lieux, les habitants ont créé une association et, en juillet 2026, la porte s’est rouverte. Au fournil, Adam Jibril, passé par des boulangeries parisiennes. [Environ 160 clients viennent chaque jour](https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/on-a-depasse-les-previsions-les-plus-optimistes-adam-refugie-soudanais-devenu-boulanger-fait-revivre-ce-village-de-l-yonne-3462983.html), dans un village de trois cents habitants. Allez-y le matin, et pas le lundi.
+
+## La bière d’ici
+Rue du Gravier, la [Brasserie de Vézelay](https://brasseriedevezelay.fr/visiter-la-brasserie/) a un bar et une petite boutique. On y goûte trois bières pour 3 euros. Pour 7 euros, un brasseur vous fait visiter, puis on déguste. Il faut demander à l’avance. C’est ouvert en général du mardi au samedi, à partir de midi.
+
+## De la pizza, même à trois heures du matin
+À [La Dent Creuse](https://restaurantvezelay.fr/ladentcreuse/), rue de la Mairie, on fait des pizzas à emporter. Quand la boutique est fermée, un distributeur dans le village en sert jour et nuit. Pratique si vous arrivez tard après une longue route.
+
+## Le café
+Le café du village est dans la Grande Rue. Serge Gainsbourg aimait y venir, à l’époque où il logeait chez [Marc Meneau](page:stories). Un café en terrasse, et vous saurez ce qui se passe au village.
+
+## Faire un tour
+- Notre-Dame, l’église gothique du village
+- Les ruines de l’ancienne église
+- Le pont sur la Cure, que vos enfants ne voudront plus quitter
+- L’Espérance, autrefois l’un des meilleurs restaurants de France
+
+Envie d’aller au restaurant ? Voici [nos adresses](page:eat). Ce qui s’est passé ici au fil des siècles est dans [les histoires](page:stories). Pour le marché et le grand supermarché, voyez [marchés et commerces](page:market) ; [les autres activités](page:do) ont leur propre page.
+
+Nous avons relevé les horaires en décembre 2026. Dans un village, cela change parfois, alors appelez si vous venez exprès.
+
+@seo.tip-village.title
+Saint-Père-sous-Vézelay : boulangerie, café, bière, pizza
+
+@seo.tip-village.desc
+Que trouve-t-on à Saint-Père, au pied de Vézelay ? Une boulangerie qui revit, un café, une brasserie artisanale et de la pizza jour et nuit.
+
+@tip.eat.head
+Où manger autour de Vézelay ?
+
+@tip.eat.intro
+Six adresses où nous irions nous-mêmes. Trois sur la colline, trois dans les villages voisins.
+
+@tip.eat.body
+## À Vézelay
+**[Le Cheval Blanc](https://www.lechevalblancvezelay.fr/)** est en bas de la ville, place du Champ de Foire. C’est le plus chic du lot, avec une cuisine française qui suit les saisons. Le midi, il y a un menu à environ 34 euros. On réserve uniquement par téléphone : 03 86 33 22 12. En général fermé le mercredi et le jeudi.
+
+**[Le Basilic](https://www.lebasilicvezelay.fr/)** est sur la même place. La carte est courte, change à chaque saison et se partage. Téléphone : 03 86 33 36 33.
+
+**[L’Auberge de la Coquille](https://www.bourgogne-tourisme.com/restaurants/auberge-de-la-coquille)** est rue Saint-Pierre, la rue qui monte vers la basilique. Pratique pour déjeuner si vous passez par là. Téléphone : 03 86 33 35 57.
+
+## Dans les villages
+**Les Hirondelles**, c’est le café d’Asquins, le village suivant au bord de la rivière. Le midi, on y mange simplement et copieusement. On peut aussi y aller en [canoë](page:canoe). Fermé le lundi. Téléphone : 03 86 33 24 22.
+
+**Le Restaurant de la Cure**, à Blannay, est à une dizaine de minutes en voiture, sur la route qui part de Vézelay vers le nord. On y mange comme à la maison, en mieux. Ouvert en journée seulement, fermé le samedi. Téléphone : 09 81 89 20 31.
+
+**[Le Relais Vauban](https://tourisme.parcdumorvan.org/sit/le-relais-vauban)** est à Bazoches, à 14 kilomètres, au pied du château de Vauban. Les deux vont bien ensemble : d’abord le château, puis à table. Comptez environ 24 euros pour un menu. En général ouvert du jeudi au dimanche, et fermé une partie de l’hiver. Téléphone : 03 45 50 32 51.
+
+## Avant de prendre la voiture
+
+- Appelez toujours. À la campagne, un restaurant peut fermer un jour ou un mois sans prévenir
+- Le déjeuner, c’est de midi à deux heures, et après c’est vraiment fini
+- Le lundi, le mardi et le mercredi, moins d’adresses sont ouvertes : gardez plutôt le week-end pour sortir
+
+## Ou tout simplement à la maison
+Avec quelques produits du [marché](page:market) et une bouteille du coin, on est bien aussi sur sa terrasse au bord de l’eau. Pas envie de cuisiner ? Au [village](page:village), il y a de la pizza jour et nuit.
+
+Nous avons relevé les prix et les horaires en décembre 2026.
+
+@seo.tip-eat.title
+Restaurants à Vézelay et alentours : nos six adresses
+
+@seo.tip-eat.desc
+Où bien manger à Vézelay et dans les villages voisins ? Six restaurants conseillés par le propriétaire, du café de village à la bonne table.
+
+@sky.set
+Aujourd’hui, le soleil se couche à {set} à Saint-Père.
+
+@sky.dark
+Il fait nuit à Saint-Père. Demain, le soleil se lève à {rise}.
+
+@sky.early
+À Saint-Père, tout le monde dort encore. Le soleil se lève à {rise}.
+
+@sky.light
+Ces jours-ci, vers deux heures moins le quart, un chemin de lumière traverse la basilique.
+
+@sky.mary
+C’est la fête de Marie-Madeleine, et on la célèbre là-haut sur la colline.
+
+@sky.stars
+Cette nuit, il y a des étoiles filantes. Derrière la maison, il fait assez noir.
+
+@sky.turn
+Le jour le plus court est passé, la lumière revient un peu chaque jour.
+
+@sky.full
+Et c’est la pleine lune.
+
+@sky.map
+Carte au trésor

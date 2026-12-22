@@ -1,0 +1,1859 @@
+@site.name
+Rue du Colombier 26 en 28
+@site.desc
+Twee vakantiehuizen aan de rivier de Cure in Saint-Père, onder Vézelay in Bourgondië. Bekijk vrije weken en prijzen en boek bij Koert.
+@nav.book
+Prijzen en boeken
+@nav.area
+Omgeving
+@nav.faq
+Vragen
+@nav.contact
+Contact
+@nav.menu
+Menu
+@nav.skip
+Naar de inhoud
+@nav.vezelay
+Vézelay
+@nav.practical
+Praktisch
+@hero.title
+Twee oude vakantiehuizen aan de rivier
+@hero.sub
+Saint-Père, aan de voet van Vézelay, in het hart van Bourgondië
+@hero.house
+Welk huis?
+@hero.week
+Welke week?
+@hero.go
+Bekijk deze week
+@home.intro
+Je zet een stoel in de Cure en steekt je voeten in het water. Boven je, op de heuvel, ligt Vézelay met zijn duizend jaar oude kerk. Meer hoeft er op een dag eigenlijk niet te gebeuren.
+@home.body
+Aan de Rue du Colombier staan twee huizen naast elkaar, allebei met hun achterkant aan de rivier. In het ene woonde een boerengezin, in het andere een vissersfamilie, die de vis uit de Cure liet zwemmen in de bassins in de kelder.
+
+Kom met z'n zevenen, met z'n tweeën of alleen. Over oude pelgrimswegen loop je zo de natuur in.
+@home.facts
+- Tot 7 personen per huis
+- Per huis twee kano's en fietsen
+- Houtkachels en elektrische kachels
+- Koffiemachine, vaatwasser, wasmachine en glasvezel
+@home.from
+Een week huren kan vanaf {price}.
+@home.vez.title
+Een kerk die met de zon meedoet
+@home.vez.t
+De bouwers van de basiliek speelden met licht. Rond 24 juni vallen er zonnevlekken precies op het middenpad, als stapstenen naar het koor. Je hoeft niets te geloven om daar van te genieten.
+@home.vez.cta
+Lees over Vézelay
+@home.how.title
+Zo boek je
+@home.how
+Kies je week | Je ziet per huis welke weken vrij zijn en wat ze kosten.
+Stuur een aanvraag | Dat is gratis. De week blijft {hours} uur voor je vast.
+Koert reageert | Hij verhuurt zelf en kijkt of het past.
+Betaal {down_pct}% aan | Daarna staat je boeking vast. De rest betaal je {rest_weeks} weken voor aankomst.
+
+@home.example
+Rekenvoorbeeld
+@home.example.t
+Twee volwassenen, {week}
+@home.faq.all
+Alle vragen en antwoorden
+@season.title
+Welk seizoen past bij je?
+@season.price
+{low} tot {high} per week
+@season.price1
+{low} per week
+@season.spring
+Lente
+@season.spring.t
+Koolzaad onder de heuvel en de eerste ontbijten buiten. De paden zijn nog stil.
+@season.summer
+Zomer
+@season.summer.t
+Dammen bouwen, varen, en daarna met je dienblad naar de tuin. Dit is de drukste tijd, dus boek vroeg.
+@season.autumn
+Herfst
+@season.autumn.t
+Mist boven het water en kleur in de bossen. Overdag wandelen, 's avonds de kachel aan.
+@season.winter
+Winter
+@season.winter.t
+'s Avonds luiken dicht, hout in de kachel. De kerk van Vézelay heb je vaak voor jou alleen.
+@house.26.name
+Rivierhuis
+@house.26.title
+Eten, lezen en slapen boven het water
+@house.26.short
+Een boerenhuis met een graanschuur die tot aan de rivier loopt. Je eet op het terras bij het water en slaapt, als je het raam open laat (er zijn hier bijna geen muggen), met het kabbelende water beneden je.
+@house.26.body
+Vanaf het terras kijk je op de Cure, die hier al miljoenen jaren langs stroomt. Het huis is groot genoeg voor zeven mensen, maar ook met z'n tweeën of alleen is het er prima leven.
+
+De grange, de oude graanschuur, is bij het huis getrokken en heeft twee mooie, grote ruimtes. Aan de overkant van het pad ligt een watermolen die al sinds mensenheugenis stilstaat. Vroeger was het hier een komen en gaan van boeren die er hun graan lieten malen.
+
+Buiten het seizoen kruip je bij de houtkachel, luister je naar lp's uit de kast en pak je eens een boek van de plank.
+@house.26.facts
+- Tot 7 personen
+- Terras boven de rivier
+- Twee keukens, vaatwasser en koffieapparaat
+- Wasmachine, waslijn, strijkplank
+- Houtkachels, hout inbegrepen (fair use)
+- Elektrische kachels in de koude maanden
+- Glasvezel met wifi, tv met (je eigen) Netflix en YouTube
+- Twee stabiele sit-on-top-kano's, zwemvest en een waterdichte ton
+- Fietsen, jeu de boules en spelletjes
+- Campingbedje en kinderstoel
+@house.26.know
+- Het toilet is beneden. Vanaf de slaapzolder is dat midden in de nacht bijna een wandeling.
+- Een kleine auto past in de voortuin, de doorgang is ruim 2,40 meter. Met een grote auto sta je beter bij het bruggetje schuin tegenover het huis, of bij het gemeentehuis. Daar is ook een laadpaal.
+- Er zijn trappen. Loop je slecht, dan is dit huis niet handig.
+- De vloer van de kleine huiskamer ligt al eeuwen los in de kalk. Vegen dus, niet stofzuigen.
+@house.28.name
+Vissershuis
+@house.28.title
+Een erf aan de straat, een tuin aan de rivier
+@house.28.short
+Vier slaapkamers, een ruim erf voor de auto en de pingpongtafel, en achter het huis een zonnige tuin van zestien meter tot aan het water.
+@house.28.body
+In de gewelfkelder zitten nog de bassins waarin de gevangen vis rondzwom. Vandaar de naam.
+
+De eetkeuken is de plek waar je blijft hangen, aan de lange tafel bij de houtkachel. In de zomer loop je met je dienblad naar de tuin. Die ligt op de zon en kijkt uit op de heuvels aan de overkant, met bos en weiland.
+
+Het huis heeft oude vloertegels, stevige balken, inbouwkasten en een schouw. De meubels zijn ook oud, en dat past.
+@house.28.facts
+- Tot 7 personen, vier slaapkamers
+- Tuin aan de rivier met barbecue
+- Eigen erf met parkeerplek
+- Eetkeuken met oven, vaatwasser en koffieapparaat
+- Wasmachine, droogrek, strijkplank
+- Houtkachels, hout inbegrepen
+- Elektrische kachel in elke kamer
+- Glasvezel met wifi, tv met Chromecast
+- Twee kano's en twee mountainbikes
+- Campingbedje, kinderstoel en badje
+@house.28.know
+- De badkamer en het toilet zitten in de uitbouw bij de trap. Vanuit de keuken loop je er het makkelijkst een paar meter buitenom naartoe.
+- De stijl is eenvoudig en de meubels zijn oud. Zoek je strak en nieuw, dan ben je hier niet goed.
+- Er zijn trappen. Loop je slecht, dan is dit huis niet handig.
+- De kachel in de huiskamer is een uitdaging als hij lang uit is geweest. Begin klein, met veel vuur en weinig hout.
+@house.facts
+Wat er is
+@house.know
+Goed om te weten
+@house.plan
+Plattegrond
+@house.360
+Kijk zelf rond in 360 graden
+@house.360note
+Opent op momento360.com
+@house.all
+Bekijk alle {n} foto’s
+@house.photos
+Foto's van het {house}
+@house.other
+Bekijk ook het {house}
+@house.cta
+Vrije weken en prijzen
+@house.more
+Bekijk het {house}
+@house.rooms
+Kamer voor kamer
+@house.26.rooms
+## De landelijke voorkeuken
+Hier kook je uitgebreid, op gas. Er is plek om met z'n allen te eten en de houtkachel staat ernaast.
+
+## De keuken in de grange
+Voor de zomer. Twee stappen en je zit met je bord op het terras. Met inductieplaat en vaatwasser.
+
+## De grote huiskamer
+Op de eerste verdieping van de schuur, met oude balken en een raam op de rivier. Een houtkachel en een tafel vol wandelkaarten.
+
+## De slaapzolder
+Een tweepersoonsbed (190 x 140 cm) op de vide boven de grote huiskamer. De mooiste plek om wakker te worden.
+
+## De kleine huiskamer
+Honderden lp's: klassiek onderop, pop en jazz erboven. Ook boeken, spelletjes en een tv met Netflix en YouTube, met je eigen account. Er staat ook een eenpersoonsbed.
+
+## De slaapkamer
+Twee eenpersoonsbedden in één frame, samen 160 cm breed. Aan de muur hangen litho's van Chagall.
+
+## De overloop
+Twee eenpersoonsbedden, boven de voorkeuken.
+
+## De kelder
+Kano's, fietsen, tuinmeubels, jeu de boules, wasmachine en strijkplank.
+@house.26.beds
+Een tweepersoonsbed (190 x 140 cm) op de slaapzolder, twee eenpersoonsbedden in één frame (samen 160 cm breed) en drie losse eenpersoonsbedden
+@house.28.rooms
+## De eetkeuken
+Lange tafel, houtkachel, oven, vaatwasser en een koffieapparaat voor bonen. De deuren gaan open naar het erf.
+
+## De huiskamer
+Een oude schouw, een houtkachel en de 'gigajukebox' met duizenden uren muziek. Ook boeken en spelletjes.
+
+## De achterkamer
+Hier staat de tv, verstopt achter de deuren van een oude inbouwkast. Met Chromecast, dus Netflix kijk je met je eigen account.
+
+## De slaapkamers
+Vier kamers boven, met vijf eenpersoonsbedden en een tweepersoonsbed (200 x 160 cm).
+
+## De tuin
+Zestien meter diep, met tuinmeubels en een barbecue. Aan het eind stap je zo de rivier in.
+
+## Het erf
+Ruimte voor de auto, een schommel, een pingpongtafel en een picknicktafel onder een afdak. Eten in de regen kan dus ook.
+
+## De kelder
+Kano's, buitenspeelgoed en de oude visbassins.
+@house.28.beds
+Vijf eenpersoonsbedden en een tweepersoonsbed (200 x 160 cm), verdeeld over vier kamers
+@house.sleep
+Slapen
+@house.from
+Per week vanaf {price}, plus schoonmaak en toeristenbelasting
+
+@house.stick
+Vanaf {price} per week
+@cmp.title
+Welk huis past bij jullie?
+@cmp.intro
+De prijs is gelijk en ze staan naast elkaar. Met een grote groep kun je ze ook samen huren.
+@cmp.both
+Tot {max_people} personen per huis, {low} tot {high} per week
+@cmp.out
+Buiten
+@cmp.out.26
+Terras pal aan het water
+@cmp.out.28
+Diepe tuin aan de rivier, plus een ruim erf
+@cmp.car
+Auto
+@cmp.car.26
+Kleine auto in de voortuin
+@cmp.car.28
+Ruimte op eigen erf
+@cmp.sleep
+Slapen
+@cmp.sleep.26
+Eén slaapkamer, een open slaapzolder, de overloop en de kleine huiskamer
+@cmp.sleep.28
+Vier aparte slaapkamers
+@cmp.fun
+Muziek en lezen
+@cmp.fun.26
+Honderden lp's en een boekenkast
+@cmp.fun.28
+Digitale jukebox en boeken
+@cmp.best
+Fijn voor
+@cmp.best.26
+Lezers, koks en wie de rivier wil horen
+@cmp.best.28
+Gezinnen die ruimte willen om te spelen
+@cmp.beds
+Bedden
+@cmp.beds.26
+2 tweepersoons, 3 eenpersoons
+@cmp.beds.28
+1 tweepersoons, 5 eenpersoons
+@cmp.kitchen
+Keuken
+@cmp.kitchen.26
+Twee keukens: op inductie en op gas
+@cmp.kitchen.28
+Eén keuken met inductie
+@cmp.toilet
+Toilet
+@cmp.toilet.26
+Beneden
+@cmp.toilet.28
+In de uitbouw bij de trap
+@cmp.kids
+Voor kinderen
+@cmp.kids.26
+Rivier, kano's, spelletjes, bedje, kinderstoel
+@cmp.kids.28
+Ook een schommel en pingpongtafel
+@river.title
+Zo loopt de Cure
+@river.intro
+De rivier stroomt van het zuiden naar het noorden, langs de huizen. Dit kom je onderweg tegen.
+@river.1
+Lac du Crescent
+@river.1.t
+Zwemmeer met strandje, een kwartier rijden.
+@river.2
+Malassis
+@river.2.t
+Stuwdam. Hier begint de kanotocht terug naar huis.
+@river.3
+Pierre-Perthuis
+@river.3.t
+Dorpje hoog boven de rivier, met de Roche Percée.
+@river.4
+Saint-Père
+@river.4.t
+Hier staan de huizen. Vézelay ligt op de heuvel erboven.
+@river.5
+Asquins
+@river.5.t
+Een rustig stuk varen. Er is een café en een supermarkt.
+@river.6
+Sermizelles
+@river.6.t
+Treinstation, 12 kilometer van de huizen.
+@river.7
+Arcy-sur-Cure
+@river.7.t
+Grotten met mammoettekeningen.
+@river.more
+Meer over de omgeving
+@reviews.title
+Wat gasten erover zeggen
+@reviews.src
+Fragmenten uit reviews op Google
+@reviews.src.tr
+Fragmenten uit reviews op Google, vertaald uit het Nederlands
+@reviews.all
+Lees alle reviews op Google
+@koert.title
+Je huurt van Koert
+@koert.body
+"Vézelay vind ik een prachtige plek. Ik kom er al 30 jaar. De natuur, de geschiedenis en de religie zijn er overweldigend."
+
+Koert van der Velde maakte van de twee huizen vakantiehuizen en verhuurt ze zelf. Er zit dus geen bureau tussen. Is er tijdens je verblijf iets, dan bel je hem gewoon.
+@koert.cta
+Stel Koert een vraag
+@book.title
+Prijzen en vrije weken
+@book.intro
+Kies een week en tik op het huisnummer. Je ziet meteen de totaalprijs. De week blijft {hours} uur voor je vast en Koert laat weten of het kan doorgaan.
+@book.jump
+Naar maand
+@book.legend.taken
+Bezet
+@book.taken
+{house}, {week}: bezet
+@book.pick
+{house}, {week}, {price}: kies
+@book.none
+Er staan nu geen weken online. Stuur Koert een bericht, dan kijkt hij wat er kan.
+@book.other
+Van half oktober tot half april kun je ook korter of op andere dagen komen. Dat gaat in overleg.
+@book.ask
+Overleg met Koert
+@book.incl.title
+Wat zit erin?
+@book.incl
+- Gas, water, wifi en {kwh_free} kWh stroom per week
+- Eén grote mand hout per dag
+- Kano's en fietsen
+- Twee volwassenen en twee kinderen, of drie volwassenen
+
+@book.excl.title
+Wat komt erbij?
+@book.excl
+- Schoonmaak: {cleaning}
+- Toeristenbelasting: {tax} per volwassene per nacht
+- Extra volwassene: {extra_adult} per week, extra kind: {extra_child} per week
+- Hond, alleen in overleg: {dog} per week
+- Linnen, als je het niet zelf meeneemt: {sheets_single} per eenpersoonsbed, {sheets_double} per tweepersoonsbed, {kitchen} voor keukendoeken, {towels} per persoon voor handdoeken
+- Meer stroom dan {kwh_free} kWh per week, bijvoorbeeld door elektrische kachels of een auto: {kwh} per kWh
+- Extra mand hout: {wood}
+- Borg: {borg}, in de stookperiode {borg_heating} per week extra
+
+@book.solo
+Kom je alleen? In de rustigste weken betaal je {solo_price} huur per week.
+@form.title
+Je aanvraag
+@form.house
+Huis
+@form.from
+Aankomst
+@form.weeks
+Aantal weken
+@form.adults
+Volwassenen
+@form.children
+Kinderen
+@form.dog
+We willen een hond meenemen
+@form.linen
+Linnen huren
+
+@form.linen.t
+Neem je het zelf mee, dan kun je dit overslaan.
+@form.sheets_single
+Lakens eenpersoonsbed
+@form.sheets_double
+Lakens tweepersoonsbed
+@form.kitchen
+Pakket keukendoeken
+@form.towels
+Handdoeken per persoon
+@form.name
+Naam
+@form.email
+E-mailadres
+@form.phone
+Telefoon (mag leeg)
+@form.message
+Bericht aan Koert (mag leeg)
+@form.agree
+Ik heb de voorwaarden gelezen
+@form.terms
+Lees de voorwaarden
+@form.send
+Vraag deze week aan
+@form.note
+Je betaalt nu nog niets.
+@form.recalc
+Prijs bijwerken
+@form.times
+Aankomst zaterdag vanaf 15.00 uur, vertrek zaterdag voor 10.00 uur.
+@quote.title
+Totaalprijs
+@quote.total
+Totaal
+@quote.down
+Aanbetaling na goedkeuring
+@quote.borg
+Borg, krijg je terug
+@line.rent
+Huur, {n} {n|week|weken}
+@line.extra_adult
+Extra volwassenen ({n} x per week)
+@line.extra_child
+Extra kinderen ({n} x per week)
+@line.dog
+Hond ({n} x per week)
+@line.sheets_single
+Lakens eenpersoonsbed ({n} x)
+@line.sheets_double
+Lakens tweepersoonsbed ({n} x)
+@line.kitchen
+Keukendoeken ({n} x)
+@line.towels
+Handdoeken ({n} x)
+@line.cleaning
+Schoonmaak
+@line.tax
+Toeristenbelasting ({n} overnachtingen)
+@err.house
+Kies het Rivierhuis of het Vissershuis.
+@err.date
+Kies een zaterdag die nog moet komen, voor 1 tot 4 weken.
+@err.people
+Er passen hoogstens 7 mensen in een huis, met minstens 1 volwassene.
+@err.noprice
+Voor deze periode staat nog geen prijs online. Kies minder weken of vraag het Koert.
+@err.taken
+Deze week is net bezet. Kies een andere week of het andere huis.
+@err.name
+Vul je naam in.
+@err.email
+Dit e-mailadres klopt niet. Controleer het even.
+@err.agree
+Lees de voorwaarden en vink het vakje aan.
+@err.message
+Schrijf een bericht.
+@err.rate
+Je hebt net al een paar berichten gestuurd. Wacht een uur of bel Koert.
+@status.title
+Je boeking van het {house}
+@status.requested
+Je aanvraag is binnen. Koert reageert binnen {hours} uur. Tot die tijd houdt hij de week voor je vast en hoef je niets te betalen.
+@status.accepted
+Koert heeft je aanvraag goedgekeurd. Lees het contract, ga akkoord en betaal. Daarna staat je boeking vast. Doe dat uiterlijk {paydate}, anders vervalt je boeking en komt de week weer vrij.
+
+@status.paid
+Je boeking staat vast. Hieronder vind je alles voor je verblijf.
+
+@status.declined
+Deze aanvraag kan helaas niet doorgaan. Kijk gerust naar een andere week.
+@status.expired
+Deze aanvraag is verlopen. De week wordt niet meer voor je vastgehouden. Neem contact op met Koert als je toch wilt komen.
+@status.cancelled
+Deze boeking is geannuleerd.
+@status.nights
+Nog {n} {n|nachtje|nachtjes} slapen, dan zit je hier.
+
+@status.keep
+Bewaar deze pagina. Je vindt de link ook in je mail.
+@guide.title
+Voor je verblijf
+@guide.wifi
+Wifi
+@guide.key
+Sleutel
+@guide.wifi.how
+Netwerk: {name}
+Wachtwoord: {pass}
+
+@guide.key.how
+De sleutel ligt in een sleutelkluisje, er hoeft niemand op je te wachten.
+
+De code is {code}. Pak alleen de sleutels met {number} op het label. Hang ze bij vertrek weer terug.
+
+@guide.key.photo
+Foto van het sleutelkluisje
+
+@guide.common
+## Boodschappen
+De Vival in Vézelay is open van maandag tot en met zaterdag van 8.00 tot 13.00 en van 15.00 tot 20.00 uur, op zondag tot 13.00 uur. In de winter is hij op maandag dicht. Grote supermarkten vind je in Avallon. Daar is elke zaterdagochtend markt.
+
+## Stoken
+Eén grote mand hout per dag zit bij de prijs in. Daarna rekenen we {wood} per mand. Hou het zelf even bij. As en houtskool horen in de rode container, niet in de tuin.
+
+## Afval
+Zet de containers maandag aan het eind van de middag op de hoek van de steeg. Rood is restafval, geel is plastic, papier en blik. Glas breng je naar de glasbakken over de brug.
+
+## Kano's
+Kijk eerst naar de waterstand op Vigicrues bij Foissy-lès-Vézelay. Onder de 33 cm raak je de bodem en kun je beter niet gaan.
+
+## Als er iets is
+Het alarmnummer is 112. Het ziekenhuis in Avallon bereik je op 03 86 34 66 00. Controleer na een boswandeling of je teken hebt.
+
+@guide.26
+## Aankomst
+Op het pad naast het huis mag je alleen laden en lossen. De sleutel van het tuinhek hangt op het sleutelbord in de keuken. Was de stroom uit, dan duurt het ongeveer vijf uur voor er warm water is.
+
+## Keukens
+De blauwe borden en de inductiepannen horen in de grange, de rest in de voorkeuken. Steek de grote kachel beneden in de grange niet aan als de kachel erboven brandt: ze delen een kanaal.
+@guide.28
+## Aankomst
+Je auto kan op het erf. Was de stroom uit, dan duurt het ongeveer vijf uur voor er warm water is. De meterkast hangt in het trappenhuis bij de badkamer.
+
+## Kano's en was
+De kano's liggen in de kelder onder de keuken. De wasmachine staat in de ruimte van de boiler. Het water is hier kalkrijk, dus doe er een antikalktablet bij.
+@vez.title
+Vézelay en de basiliek
+@vez.intro
+Een middeleeuws pelgrimsstadje op een heuvel, met een kerk die gebouwd is als een compleet universum. Vanuit Saint-Père loop je er zo naartoe.
+@vez.light
+Licht als boodschap
+@vez.light.t
+De basiliek van Maria Magdalena is bijna duizend jaar oud. Ze is niet de grootste van Frankrijk, maar wel een van de slimste. De bouwers hebben haar zo neergezet dat het zonlicht meedoet aan het verhaal.
+
+Rond 24 juni, de geboortedag van Johannes de Doper, valt de zon in vlekken precies op het middenpad. Het zijn de stapstenen waarmee de gelovige de Jordaan kon oversteken naar het beloofde land.
+
+Kom in de zomer rond het middaguur, als de zon hoog staat. Of kom juist in de winter, als het laag invallende licht de beelden boven op de zuilen raakt.
+@vez.visit
+Zelf gaan kijken
+@vez.visit.t
+- De kerk is elke dag open van 7.00 tot 20.00 uur, op maandag vanaf 8.00 uur
+- Broeders en zusters zingen er dagelijks. Op dinsdag tot en met vrijdag om 7.00, 12.15 en 18.00 uur, op zaterdag om 8.00, 12.15 en 18.00 uur
+- Zondag is de mis om 11.00 uur en de vespers om 18.00 uur. Op maandag is er alleen een mis om 12.15 uur
+- Buiten de zomer heb je de crypte vaak voor jezelf
+
+De tijden veranderen soms. Kijk vooraf op [de site van de basiliek](https://www.basiliquedevezelay.org/les-horaires/).
+@vez.stones
+Elf beelden om te zoeken
+@vez.stones.t
+De meeste pelgrims konden niet lezen. Voor hen was deze kerk een soort middeleeuws reli-disney, met stripverhalen in steen. Je vindt ze hoog boven op de pijlers, dus neem een verrekijker mee.
+
+Zo werkt de plattegrond: loop vanuit het voorportaal de kerk in en kijk naar het koor. Tel de losse pijlers, links en rechts apart. De eerste na de deuren is nummer 1. Op de pijlers zelf staat niets, je moet dus echt tellen.
+@vez.mary
+Hoe Maria Magdalena de berg beklom
+@vez.mary.t
+Hoe de botjes van Maria Magdalena in Vézelay kwamen, weet al negenhonderd jaar niemand. Toen er in de elfde eeuw een hype rond ontstond, zette de abt zijn monniken aan het werk om er een geloofwaardig verhaal bij te verzinnen.
+
+Het werd een avonturenroman. De monnik Bodilo groeft het lichaam 's nachts stiekem op in Zuid-Frankrijk en sleept het naar het noorden. Vlak voor het einde, uitgerekend in Saint-Père, krijgt hij het niet meer vooruit of achteruit. Pas als de monniken met zang en gebed van de berg afkomen, laat Maria zich gewillig omhoog dragen.
+
+Het verhaal ging erin als koek. Pelgrims, koningen en pausen kwamen langs. Bernardus van Clairvaux riep hier op tot de tweede kruistocht, en bij de derde stonden de koningen van Engeland en Frankrijk samen klaar.
+
+Na twee eeuwen kwam het slechte nieuws: in het zuiden zeiden ze het echte lichaam te hebben gevonden. De paus ging erin mee en het feest was voorbij. De kerk bleef staan.
+@vez.quiet
+Een week voor jezelf
+@vez.quiet.t
+Sommige gasten komen om te schrijven, na te denken of gewoon stil te zijn. Wandelingen komen vanzelf uit bij de kerk. Net buiten Vézelay, op de helling naar Asquins, staat de middeleeuwse kapel van de franciscanen. Bij het kruis daarnaast verzamelden zich ooit de kruisvaarders.
+
+En dan is er nog koning Arthur. Volgens sommigen lag zijn Avalon niet in Engeland, maar hier in de buurt, bij Avallon. Bewijzen kan niemand het, maar het is een goede reden voor een speurtocht. Een boek met de aanwijzingen vind je in het huis.
+@vez.plan.choir
+Koor
+@vez.plan.nave
+Middenschip
+@vez.plan.door
+Hier kom je binnen
+@vez.plan.left
+Links
+@vez.plan.right
+Rechts
+@vez.capitals
+R1 | Het mystieke gevecht | 1e pijler rechts, kant van de ingang | Mannen vechten met een monster. Waarschijnlijk een scène uit de Apocalyps, maar zeker is het niet.
+R1 | Ganymedes | 1e pijler rechts, kant van de zijbeuk | Zeus ontvoert als adelaar een jongen. Een Griekse mythe, midden in een kerk.
+R2 | Lust en Wanhoop | 2e pijler rechts, kant van de zijbeuk | Slangen bijten een naakte vrouw. Ernaast steekt een demon met brandend haar zichzelf neer.
+R4 | De mystieke molen | 4e pijler rechts, kant van de ingang | Mozes giet graan in een molen en Paulus vangt het meel op. Zo wordt het Oude Testament het Nieuwe. Heb je maar tijd voor één beeld, neem dan dit.
+R4 | De dood van Lazarus | 4e pijler rechts, kant van de zijbeuk | De bedelaar en de rijke man sterven allebei. Kijk onder het bed van de rijke: daar kruipen slangen over zijn geldzakken.
+R5 | Sint-Maarten en de boom | 5e pijler rechts, achterkant | De heidenen laten hun heilige boom op Maarten vallen. Hij maakt een kruisteken en de boom valt de andere kant op.
+L4 | David en Goliath | 4e pijler links, kant van het middenschip | David is klein en Goliath kantelt achterover. De linkerkant met de slinger is later nagemaakt.
+L7 | De heilige Eugenia | 7e pijler links, kant van de zijbeuk | Ze leefde als monnik in een klooster. Voor de rechter opent ze haar kleed, om te bewijzen dat ze een vrouw is.
+L8 | Adam en Eva | 8e pijler links, kant van de zijbeuk | De slang geeft Eva geen appel, maar een tros druiven. Je bent tenslotte in Bourgondië.
+ | De vier rivieren van het Paradijs | Rechterzijbeuk, tegen de muur | Vier naakte figuren gieten water uit. Bij welke halve zuil precies, hebben we niet kunnen vinden.
+ | Een engel bevrijdt Petrus | Links in de kerk | De engel trekt Petrus aan zijn hand langs de slapende wachters. De bronnen spreken elkaar tegen over de plek. Zie jij hem hangen, mail Koert dan.
+@vez.stones.open
+Wat er op de beelden te zien is
+@vez.stones.src
+De plekken komen uit [de beeldencatalogus van de universiteit van Pittsburgh](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). In reisgidsen kom je soms andere nummers tegen, van 1 tot ongeveer 100. Die komen uit een boek van kunsthistoricus Francis Salet uit 1948. In de kerk heb je daar niets aan.
+@vez.practical
+Goed om te weten
+@vez.practical.t
+- Rondleiding in de kerk: van april tot en met juni op zondag om 14.30 uur, in juli en augustus elke dag om 14.30 uur. Dat was het schema van 2026
+- Parkeren in Vézelay kost geld van 9.00 tot 20.00 uur: € 2,50 voor het eerste uur, een dag vanaf € 7. Van 21 december tot en met 31 januari is het gratis
+- Vanaf de huizen kun je lopen. Dat is mooier en gratis
+- Tijdens een dienst loop je niet rond. Ga zitten en luister
+@area.title
+Rond Saint-Père
+@area.intro
+Vanaf de voordeur loop je zo het pelgrimspad op. Voor de rest heb je een kano, een fiets of een auto nodig.
+@area.walk
+Wandelen
+@area.walk.t
+Dit zijn de routes die Koert zelf heeft uitgezet. In de huizen liggen ook geplastificeerde kaarten met alle paadjes in de buurt. En anders ga je gewoon je neus achterna, dat is ook leuk.
+@area.canoe
+Kanoën
+@area.canoe.t
+Bij elk huis horen twee kano's. Je peddelt zo achter het huis weg, stroomopwaarts tot ongeveer de brug, stroomafwaarts een eind verder. Naar Asquins, zo'n drie kilometer, is het water rustig, op één kleine stroomversnelling na.
+
+@area.swim
+Zwemmen
+@area.swim.t
+Poedelen achter het huis kan altijd. Een klein stukje stroomafwaarts komt het water tot je middel en kun je echt zwemmen. Op een kwartier rijden ligt het Lac du Crescent, met een strandje bij de stuwdam. In Avallon is een zwembad.
+
+Dammen bouwen is hartstikke leuk, maar breek ze daarna weer af. Er hopen bladeren achter op, en sommige buren zijn daar scherp op.
+@area.bike
+Fietsen
+@area.bike.t
+Er staan mountainbikes klaar, dus de wandelpaden kun je ook fietsen. Verder zijn er twee mooie ritten over stille asfaltweggetjes:
+
+- [43 km ten zuidwesten van Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [26 km ten noordoosten van Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
+@area.eat
+Eten en drinken
+@area.eat.t
+Je zit in het hart van Frankrijk-lekker-eten-land. Probeer jambon persillé, oeufs en meurette, boeuf bourguignon of coq au vin. De visafdeling van de grote supermarkten in Avallon is verrassend goed.
+
+@area.trips
+Dagje weg
+@area.trips.t
+Afstanden zijn over de weg, vanaf Vézelay. Vijftien minuten meer of minder is op deze weggetjes heel normaal.
+@area.route
+Route
+@area.walks
+Naar Vézelay | kort | Een paar routes omhoog. Verlengen kan tot in het oneindige. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
+Naar Les Fontaines Salées | 8 km | Langs de rivier naar de Romeinse opgraving. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+Van Sermizelles naar Saint-Père | 12 km | Over oude pelgrimswegen, vanaf het treinstation. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
+Rondje bij Arcy-sur-Cure | 9 km | Langs de grot met de mammoeten en die van de slangenkluizenaar Père Leleu. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
+Ten oosten van Vézelay | 10 km | Door het grote bos, langs de 'kabouterhuisjes'. | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD
+Tour de Vézelay | 12 km | Steeds duikt het stadje op de berg weer op. | https://drive.google.com/open?id=1R_Q3JcF3e90klW60_HZ-242l-kBIjD5d
+Van Bazoches naar Saint-Père | 12 km | Over Romeinse wegen terug naar huis. | https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf
+Op en neer naar Tharoiseau | 10 km | Karpers, Kelten en een kasteel op de berg. | https://drive.google.com/open?id=1VtfuLSJf0qAZ3i_F2_Y8xBuhEkPA6vop
+@area.kids
+Met kinderen
+@area.kids.t
+De rivier wint het van elk pretpark. Er zijn schommels, spelletjes, een voetbal, jeu de boules en badmintonrackets. Beide huizen hebben een campingbedje en een kinderstoel. In het Vissershuis vind je ook een badje en speelgoed voor buiten.
+
+Laat jonge kinderen nooit alleen bij het water.
+@area.nature
+Speuren
+@area.nature.t
+In de rivierbedding en op de heuvels liggen fossielen. Boeren gooien ze met de stenen van hun land aan de kant van het pad. In de Cure zit forel, maar voor vissen heb je een vergunning nodig. Kijk ook eens op van je hengel: er vliegt een ijsvogel.
+@area.trips.list
+Les Fontaines Salées | te voet | Zoute bronnen en resten van Romeinse baden, vlak bij Saint-Père. Ongeveer april tot en met oktober open. |
+Pierre-Perthuis | dichtbij | Dorpje hoog boven de rivier, met een oude brug en de Roche Percée. |
+Bazoches | 14 km | Het kasteel van Vauban, de vestingbouwer van Lodewijk XIV. |
+Avallon | 15 km | Oud stadje op een rots, met markt, winkels en een zwembad. |
+Grotten van Arcy-sur-Cure | 19 km | Mammoeten van bijna 30.000 jaar oud. Open van april tot half november, alleen met gids. Reserveer vooraf. | https://www.grottes-arcy.net/
+Noyers-sur-Serein | 40 km | Stadsmuren en vakwerkhuizen. |
+Chablis | 48 km | Van de witte wijn. Proeven kan bij veel wijnboeren. |
+Abdij van Fontenay | 60 km | Een klooster in het bos dat erbij ligt alsof de monniken even weg zijn. | https://www.abbayedefontenay.com/
+Guédelon | 62 km | Hier bouwen ze een kasteel met middeleeuws gereedschap. Open van april tot begin november. Kijk vooraf op de site voor de dagen en prijzen. | https://www.guedelon.fr/
+Tonnerre | verder weg | Een diepe, blauwgroene bron waar de Kelten al kwamen. |
+@prac.title
+Praktisch
+@prac.intro
+Hoe je er komt, waar je brood haalt en wat je in je tas stopt.
+@prac.car
+Met de auto
+@prac.car.t
+Vanaf de grens bij Breda is het ongeveer 6,5 uur rijden, vanaf Maastricht zo'n 5 uur. Koert zette [zijn routes met tips voor tanken, lunch en slapen](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT) op een kaart.
+
+Bij het Vissershuis parkeer je op het erf. Bij het Rivierhuis past een kleine auto in de voortuin. Tegenover het gemeentehuis is een parkeerplaats met laadpaal.
+@prac.train
+Met de trein
+@prac.train.t
+Van Rotterdam naar station Sermizelles-Vézelay reis je in ruim 6 uur. Daarna is het nog 12 kilometer:
+
+- Bus 505 rijdt een paar keer per dag. In het weekend moet je [vooraf reserveren](https://www.viamobigo.fr/)
+- Taxi: +33 3 86 32 36 63
+- Lopen over de pelgrimsweg, als je weinig bagage hebt
+
+Een auto huren kan in Auxerre.
+@prac.pack
+Wat neem je mee?
+@prac.pack.t
+- Lakens, dekbedhoezen, kussenslopen, handdoeken en theedoeken. Of huur ze bij je boeking
+- Je eigen inloggegevens voor Netflix
+- Stevige schoenen, waterschoenen en een zaklamp
+- In de winter: warme sokken en aanmaakhoutjes
+
+Dekbedden en kussens zijn er. Meestal vind je ook wc-papier, koffie, thee en kruiden. Die laten gasten voor elkaar achter. Het systeem gaat uit van mensen van goede wil, en gelukkig zijn de meesten dat.
+@prac.shop
+Boodschappen
+@prac.shop.t
+- Vival in Vézelay: maandag tot en met zaterdag 8.00 tot 13.00 en 15.00 tot 20.00 uur, zondag 8.00 tot 13.00 uur. In de winter op maandag dicht
+- Bakker in Vézelay: 7.30 tot 19.00 uur, woensdag dicht
+- Supermarkt in Asquins: maandag, donderdag, vrijdag en zaterdag 8.00 tot 13.00 en 17.00 tot 20.00 uur, zondag vanaf 10.00 uur
+- Grote supermarkten in Avallon: maandag tot en met zaterdag vanaf 8.30 uur. Op zondag is er 's ochtends meestal één open
+- Postkantoor in Vézelay: maandag tot en met vrijdag 9.00 tot 12.00 en 14.00 tot 15.30 uur, zaterdag 8.45 tot 11.45 uur
+
+Franse openingstijden zijn een richtlijn, dus bel of kijk online als het erop aankomt. En haal op zaterdag genoeg in huis voor de zondag.
+@prac.heat
+Stoken in de koude maanden
+@prac.heat.t
+Voor de houtkachels ligt hout klaar. Eén grote mand per dag zit bij de prijs in. Stook je meer, dan kost een extra mand {wood}.
+
+De elektrische kachels zijn handig om een kamer snel warm te krijgen. De hele dag alles aan wordt een dure grap. Eén kachel gebruikt ongeveer 2 kilowatt, dus reken op zo'n {kwh2} per uur per kachel.
+
+@prac.health
+Ziek of gestoken
+@prac.health.t
+- Alarmnummer: 112
+- Dokter, tandarts en apotheek: het maison de santé aan de rand van Vézelay
+- Ziekenhuis in Avallon: +33 3 86 34 66 00
+- Teken: controleer jezelf na een boswandeling binnen 24 uur. Een tekentang koop je bij de apotheek
+- Slangen zie je zelden. Kijk in hoog gras wel uit waar je loopt
+@prac.house
+In en om het huis
+@prac.house.t
+- Zet na het douchen de deuren open, tegen schimmel
+- Geef de planten water als het droog is
+- Zet de lp's terug op hun plek en neem geen boeken mee naar huis
+- Repareer je lekke band. Plakspul is er, en de volgende gast wil ook fietsen
+- Is er iets stuk? Bel Koert
+
+Als alles betaald is, krijg je een uitgebreide handleiding met sleutel, wifi en afval.
+
+@prac.faq
+Nog een vraag?
+@prac.faq.cta
+Bekijk alle vragen en antwoorden
+@prac.market
+Markten
+@prac.market.t
+- Dinsdag: Quarré-les-Tombes
+- Woensdag: Vézelay, van mei tot en met oktober op de Place du Champ de Foire, 8.00 tot 13.00 uur
+- Donderdag: Avallon, Lormes, Saulieu
+- Vrijdag: Corbigny
+- Zaterdag: Avallon en Saulieu. Die in Avallon is de grootste in de buurt
+- Zondag: Ouroux-en-Morvan met streekproducten, Quarré-les-Tombes
+
+Ze zijn bijna altijd alleen 's ochtends. Kom voor elven, dan is het brood er nog.
+@prac.waste
+Afval
+@prac.waste.t
+- Rode deksel: restafval
+- Gele deksel: plastic, papier en blik
+- Glas: in de glasbak over de brug
+- As en houtskool: koud in de rode container, nooit in de tuin
+
+De wagen komt om de week, heel vroeg op dinsdag. Zet de containers maandag aan het eind van de middag op de hoek van de steeg. De data liggen in het huis. De rode zet je alleen buiten als hij vol is, want hij mag maar vijftien keer per jaar mee.
+@faq.title
+Vragen en antwoorden
+@faq.more
+Staat je vraag er niet bij?
+@faq.intro
+Zoek op een woord of kies een onderwerp.
+@faq.search
+Zoek in de vragen
+@faq.none
+Daar staat nog niets over. Vraag het Koert, dan weet je het zeker.
+@faq.cat.boek
+Boeken en betalen
+@faq.cat.komst
+Aankomst en vertrek
+@faq.cat.huis
+De huizen
+@faq.cat.bed
+Slapen en linnen
+@faq.cat.gezin
+Kinderen en honden
+@faq.cat.warm
+Stoken en winter
+@faq.cat.water
+Rivier en kano's
+@faq.cat.reis
+Vervoer en winkels
+@contact.title
+Vraag het Koert
+@contact.body
+Bel of stuur een bericht. Schrijf erbij wanneer je wilt komen en met hoeveel mensen, dan kan Koert meteen antwoord geven.
+@contact.send
+Verstuur bericht
+@contact.sent
+Je bericht is verstuurd. Koert antwoordt per mail.
+@contact.failed
+Je bericht is bewaard, maar de mail kon niet worden verstuurd. Bel Koert als het haast heeft.
+@contact.address
+Adres van de huizen
+@contact.map
+Bekijk op de kaart
+@terms.title
+Voorwaarden
+@terms.body
+## Boeken
+Je aanvraag is nog geen boeking. Koert keurt hem goed of wijst hem af. Na goedkeuring krijg je een contract. Je gaat akkoord en betaalt {down_pct}% aan. Zodra dat binnen is, staat de boeking vast. Komt er binnen {pay_days} dagen niets binnen, dan vervalt de boeking. De rest betaal je uiterlijk {rest_weeks} weken voor aankomst. Boek je later, dan betaal je alles in één keer.
+
+## Verblijf
+Je huurt van zaterdag 15.00 uur tot zaterdag 10.00 uur, tenzij in je contract andere dagen staan. Er mogen hoogstens {max_people} mensen in een huis slapen. Een hond kan alleen als Koert dat vooraf goedvindt.
+
+## Borg
+De borg is {borg}. In weken waarin je waarschijnlijk elektrisch bijverwarmt, komt daar {borg_heating} per week bij. Per week zit {kwh_free} kWh stroom bij de prijs in, daarna kost het {kwh} per kWh. Eén mand hout per dag is inbegrepen, een extra mand kost {wood}. Dat verrekenen we met de borg.
+
+## Schade
+Gaat er iets kapot, meld het dan meteen aan Koert.
+
+@terms.cancel.title
+Annuleren
+@terms.cancel
+- Tot vier maanden voor aankomst: u ontvangt het voorschot terug, minus 100 euro.
+- Tot zes weken voor aankomst: het voorschot wordt ingehouden.
+- Korter dan zes weken voor aankomst: annuleren kost het hele bedrag, minus de borg, toeristenbelasting en de schoonmaak.
+- Korter dan drie dagen voor aankomst: ook de schoonmaakkosten worden ingehouden.
+
+@privacy.title
+Privacy
+@privacy.body
+Als je een aanvraag of bericht stuurt, bewaren we je naam, mailadres, telefoonnummer en wat je schrijft. Dat is nodig om je te antwoorden en je boeking te regelen. We sturen geen reclame.
+
+Betaal je online, dan gaat dat via Stripe. Stripe krijgt daarvoor je mailadres en het bedrag. Je bankgegevens zien wij niet. Verder geven we niets door aan anderen.
+
+Platforms waar de huizen ook op staan, zien alleen welke dagen bezet zijn. Ze zien niet wie er komt.
+
+Deze site plaatst geen volgcookies en gebruikt geen statistieken van derden. Wil je je gegevens inzien of laten wissen? Mail Koert op {email}.
+
+@footer.legal
+Voorwaarden
+@footer.privacy
+Privacy
+@404.title
+Deze pagina bestaat niet
+@404.body
+Misschien is hij verhuisd toen de site werd vernieuwd.
+@404.home
+Naar de voorpagina
+@mail.requested.subject
+Je aanvraag voor het {house} is binnen
+@mail.requested.head
+Leuk dat je wilt komen!
+
+@mail.requested.body
+Dag {name},
+
+Je aanvraag voor het {house} van {from} tot {to} is binnen. De week blijft {hours} uur voor je vast. Je hoort in die tijd of het doorgaat. Je hoeft nog niets te betalen.
+
+{quote}
+
+Volg je aanvraag hier:
+{link}
+@mail.accepted.subject
+Je contract voor het {house} vanaf {from}
+
+@mail.accepted.head
+Je kunt komen!
+
+@mail.accepted.body
+Dag {name},
+
+Goed nieuws: de week is voor jou. Hieronder staat je contract. Lees het door en open daarna je boekingspagina. Daar geef je akkoord en betaal je. Zodra het geld binnen is, staat je boeking vast. Betaal uiterlijk {paydate}. Is er dan niets binnen, dan vervalt je boeking en komt de week weer vrij.
+
+Akkoord geven en betalen:
+{link}
+
+{contract}
+
+@mail.paid.subject
+Je boeking van het {house} staat vast
+@mail.paid.head
+Het staat vast: je gaat naar de Cure!
+
+@mail.paid.body
+Dag {name},
+
+Wat leuk dat je komt! Je aanbetaling van {got} is binnen. Je bent welkom in het {house} van {from} (vanaf 15.00 uur) tot {to} (voor 10.00 uur).
+
+Er staat nog {left} open. Betaal dat uiterlijk op {restdate}. Je krijgt vooraf een herinnering. Daarna krijg je de sleutelinformatie en de wifi.
+
+Je boeking en contract:
+{link}
+
+@mail.declined.subject
+Je aanvraag voor het {house}
+@mail.declined.head
+Deze keer lukt het niet
+
+@mail.declined.body
+Dag {name},
+
+Het lukt helaas niet om je het {house} van {from} tot {to} te verhuren. Kijk gerust of een andere week past, of stuur me een bericht.
+@mail.cancelled.subject
+Je boeking van het {house} is geannuleerd
+@mail.cancelled.head
+Je boeking is geannuleerd
+
+@mail.cancelled.body
+Dag {name},
+
+Je boeking van het {house} van {from} tot {to} is geannuleerd. Heb je vragen, antwoord dan op deze mail.
+@mail.unpaid.subject
+Je boeking van het {house} is vervallen
+@mail.unpaid.head
+Je boeking is vervallen
+
+@mail.unpaid.body
+Dag {name},
+
+We hebben geen betaling ontvangen voor het {house} van {from} tot {to}. Daarom is je boeking vervallen en komt de week weer vrij. Je hoeft niets te betalen.
+
+Heb je wel geld overgemaakt, of wil je toch nog komen? Antwoord dan snel op deze mail.
+
+@mail.btn
+Open je boekingspagina
+
+@mail.btn.review
+Schrijf een review
+
+@mail.sleeps
+Nog {n} {n|nachtje|nachtjes} slapen
+
+@mail.in
+Aankomst
+
+@mail.in.time
+vanaf 15.00 uur
+
+@mail.out
+Vertrek
+
+@mail.out.time
+voor 10.00 uur
+
+@mail.photo
+Foto van Saint-Père en de huizen aan de Cure
+
+@mail.fun.title
+Alvast om naar uit te kijken
+
+@mail.fun.paid
+Varen op de Cure | Er liggen twee kano’s klaar. Je stapt zo achter het huis in. | area
+De basiliek van Vézelay | Bijna duizend jaar oud, en gebouwd om met de zon mee te spelen. | vezelay
+Een dagje weg | Kastelen, grotten met mammoeten en een glas Chablis. | area
+
+@mail.fun.complete
+De voordeur uit, het pelgrimspad op | Routes die Koert zelf heeft uitgezet. | area
+Dammen bouwen | De rivier wint het van elk pretpark. | area
+Waar haal je brood? | De bakker, de markten en wat je in je tas stopt. | practical
+
+@mail.sign
+Groet,
+Koert van der Velde
+{phone}
+
+@contract.title
+Bevestiging reservering
+
+@contract.body
+{city}, {date}
+
+Beste {name},
+
+Dank voor het huren van het {house}. Hierbij de bevestiging van uw reservering voor de periode van {from} tot en met {to} voor {people}.
+
+{extra}
+
+Het adres van het {house} is {number}, rue du Colombier in Saint-Père. Alle praktische informatie vindt u op uw eigen boekingspagina: {link}
+
+De code van het sleutelkluisje en alle benodigde informatie over het huis krijgt u per e-mail zodra alles betaald is. Op de dag van aankomst staat het huis u vanaf 15.00 uur ter beschikking. Het huis graag op de dag van vertrek vanaf 10.00 uur toegankelijk hebben voor de schoonmakers.
+
+## Kosten
+{costs}
+
+Totaal: {total}
+
+## Betalen
+{plan}
+
+## Annuleren
+{cancel}
+
+Het kan verstandig zijn een annuleringsverzekering af te sluiten.
+
+## Verblijf
+Gebruik van fietsen en kano's is op eigen risico. Huisdieren zijn niet toegestaan, tenzij anders is afgesproken. Bed- en overig linnengoed dient u zelf mee te nemen, tenzij u het hierboven huurt. Bedden: {beds}. Er zijn zowel een- als tweepersoons dekbedden.
+
+Een erg vies achtergelaten huis kan extra schoonmaakkosten met zich meebrengen, die van de borg worden ingehouden. Graag eventuele schade melden, die wordt dan in redelijkheid verrekend met de borg.
+
+Elektriciteit voor verwarming of het opladen van een auto wordt achteraf met de borg verrekend: {kwh_free} kWh per week vrij, daarna {kwh} per kWh. Hout: 1 grote mand per dag, daarna {wood} per mand, zelf bij te houden. Na het verblijf wordt de (rest van de) borg teruggestort.
+
+U een aangenaam verblijf toewensend,
+
+{holder}
+{address}
+{phone}
+{email}
+
+@contract.plan.split
+Graag ter bevestiging van deze overeenkomst {down_pct}% van het totaalbedrag, afgerond {down}, betalen via uw boekingspagina of overmaken op rekening {iban}, t.n.v. {holder}. Het resterende bedrag van {rest} graag uiterlijk {rest_weeks} weken voor aankomst voldoen, dus op {restdate}. Bij overmaken steeds vermelden: {ref}.
+
+@contract.plan.full
+Uw verblijf begint binnen {rest_weeks} weken. Graag daarom ter bevestiging van deze overeenkomst het hele bedrag van {total} betalen via uw boekingspagina of overmaken op rekening {iban}, t.n.v. {holder}. Bij overmaken vermelden: {ref}.
+
+@contract.people
+{a} {a|volwassene|volwassenen}
+
+@contract.children
+en {c} {c|kind|kinderen}
+
+@contract.rent
+Huur inclusief elektriciteit ({kwh_day} kWh per dag), gas, water en hout
+
+@contract.borg
+Borgsom voor elektrische verwarming en eventuele schade
+
+@contract.agree
+Ik heb het contract gelezen en ga akkoord
+
+@contract.name
+Je naam, als handtekening
+
+@contract.print
+Bewaren of printen
+
+@contract.signed
+{name} ging akkoord op {date}.
+
+@contract.show
+Bekijk het contract
+
+@line.rent_nights
+Huur, {n} {n|nacht|nachten}
+
+@quote.grand
+Samen, met borg
+
+@pay.title
+Betalen
+
+@pay.down
+Aanbetaling: {amount}
+
+@pay.rest
+Nog te betalen: {amount}, uiterlijk {date}
+
+@pay.sign_pay
+Akkoord en betaal {amount}
+
+@pay.sign_bank
+Akkoord, ik maak het zelf over
+
+@pay.button
+Betaal {amount}
+
+@pay.note
+{methods} werkt met een Nederlandse of Belgische bank en loopt veilig via Stripe.
+
+@pay.bank
+Zelf overmaken: {amount} naar {iban} op naam van {holder}. Zet erbij: {ref}.
+
+@pay.got
+Ontvangen: {amount}
+
+@pay.done
+Alles is betaald.
+
+@pay.wait
+Je betaling wordt nog verwerkt. Je krijgt een mail zodra die binnen is.
+
+@pay.fail
+De betaling is niet gelukt. Er is niets afgeschreven. Probeer het nog eens of maak het bedrag zelf over.
+
+@err.sign
+Vul je naam in en vink aan dat je akkoord gaat.
+
+@guide.later
+De sleutelinformatie en de wifi komen hier te staan zodra alles betaald is.
+
+@mail.complete.subject
+{eigen|Alles is betaald: het|Het} {house} staat voor je klaar
+
+@mail.complete.head
+Alles is geregeld. Nu alleen nog aftellen.
+
+@mail.complete.body
+Dag {name},
+
+{eigen|Alles is betaald, dank je wel. |}Je bent welkom in het {house} van {from} (vanaf 15.00 uur) tot {to} (voor 10.00 uur).
+
+De sleutelinformatie, de wifi en alles over het huis staan hier:
+{link}
+
+@mail.arrive.subject
+Bijna zover: je verblijf in het {house}
+
+@mail.arrive.head
+Pak je tas maar in!
+
+@mail.arrive.body
+Dag {name},
+
+Op {from} ben je welkom in het {house}, vanaf 15.00 uur. Je vertrekt op {to} voor 10.00 uur.
+
+Waar de sleutel ligt, de code, de wifi en alles over het huis lees je hier:
+{link}
+
+Zet die pagina alvast op je telefoon klaar. Neem lakens en handdoeken mee als je ze niet hebt gehuurd. En haal op zaterdag genoeg boodschappen in huis, want op zondag is er weinig open.
+
+Is er onderweg iets? Bel me op {phone}.
+
+Goede reis!
+
+@mail.after.subject
+Bedankt voor je verblijf in het {house}
+
+@mail.after.head
+Bedankt dat je er was
+
+@mail.after.body
+Dag {name},
+
+Ik hoop dat je het fijn hebt gehad aan de Cure.
+
+{eigen|De borg krijg je terug nadat ik de stroom en het hout heb verrekend.|}
+
+Wil je iets over je verblijf schrijven op Google? Daar hebben nieuwe gasten veel aan:
+https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M
+
+Was er iets stuk of kan er iets beter? Beantwoord dan deze mail, dan weet ik het.
+
+@mail.rest.subject
+Het restbedrag voor het {house}
+
+@mail.rest.head
+Je verblijf komt dichterbij
+
+@mail.rest.body
+Dag {name},
+
+Je verblijf in het {house} vanaf {from} komt dichterbij. Er staat nog {left} open. Betaal dat uiterlijk op {restdate}.
+
+Betalen:
+{link}
+
+Zodra alles betaald is, krijg je de sleutelinformatie en de wifi.
+
+@mail.late.subject
+Er staat nog een bedrag open voor het {house}
+
+@mail.late.head
+Er staat nog een bedrag open
+
+@mail.late.body
+Dag {name},
+
+Ik zie de laatste betaling voor het {house} vanaf {from} nog niet. Het gaat om {left}. Wil je dat zo snel mogelijk betalen?
+
+Nu betalen:
+{link}
+
+Heb je net betaald, dan hoef je niets te doen. Lukt het niet, bel me dan even.
+
+@mail.refund.subject
+Je krijgt {amount} terug
+
+@mail.refund.head
+Je krijgt {amount} terug
+
+@mail.refund.body
+Dag {name},
+
+Je krijgt {amount} terug voor je boeking van het {house} ({from} tot {to}).
+
+{reason}
+
+Het staat meestal binnen vijf tot tien werkdagen op je rekening.
+
+@refund.lines
+Borg | Extra stroom ({kwh} kWh) | Extra hout ({wood} x) | Overig: {why}
+
+@refund.cancel
+Dit bedrag volgt uit de annuleringsregels in je contract.
+
+@story.1.subject
+Hoe in Saint-Père de eeuwen voorbij stroomden
+
+@story.1.head
+Hoe in Saint-Père de eeuwen voorbij stroomden
+
+@story.1.body
+Dag {name},
+
+{mail|Over een week of zes ben je hier. Tot die tijd stuur ik je af en toe een verhaal over de plek waar je straks zit. Dit is het eerste.|}
+
+Al in de prehistorie leefden er mensen langs de oevers van de Cure. Het was de tijd van de mammoeten en de bizons, zo'n 30.000 jaar geleden. 's Winters bewoonden ze de ingangen van de grotten van Arcy, een eind stroomafwaarts, en stroopten al vissend en jagend de rivier af. In de warme zomers woonden ze waarschijnlijk in hutjes langs het water. Handig vanwege drinkwater, vis en was.
+
+En zo bleef het, duizenden jaren lang. Tot de dag dat iemand in de buurt van het huidige Saint-Père zijn vieze handen of voeten probeerde te wassen in een plas die uit een gat in het weiland stroomde. Het tintelde op zijn huid en het smaakte vreemd. Hij zal er waarschijnlijk zijn buidel mee hebben gevuld en het mee naar huis hebben genomen.
+
+We zijn inmiddels bij 3000 voor Christus aanbeland, en het was het begin van een steeds intensiever gebruik van de bronnen met het zoute water. Omdat alles van waarde vroeger religieus werd geduid, werd de bron gezien als wonder, en dat is het eigenlijk ook: dat uit de grond opwellende water, de luchtbellen, de smaak, en vooral, ontdekte men, de geneeskrachtige werking ervan.
+
+Het water uit Saint-Père werd beroemd in heel de streek en daarbuiten. Na verloop van tijd bouwden de Kelten er een tempeltje, gewijd aan de godin van de bron, waarschijnlijk aan Sula. Zieke bedevaartgangers kwamen naar Saint-Père om van het water te drinken en zich ermee te wassen, en om met volle maan de ronde van Sula te lopen: een van stenen gemaakte, ook nu nog zichtbare cirkel rond de hoofdbron.
+
+foto: nb-baden | De baden van Les Fontaines Salées
+
+## Baden, een villa en een klooster
+
+Tussen het jaar nul en 300 bouwden de Romeinen de tempel van Sula om tot badhuis, opgedragen aan hun godin Minerva. In die tijd of iets later vestigde zich een rijke magistraat in wat tegenwoordig Saint-Père heet. De plek werd naar hem genoemd: Vezeliacus. Hij bouwde er een villa, en zoals in die tijd gebruikelijk gastenverblijven, huizen voor bedienden, een bakkerij en minstens een boerderij, zodat het geheel zichzelf kon bedruipen. Het is aannemelijk dat het Rivierhuis en het Vissershuis op het terrein van dat landgoed liggen. Wellicht woonden op die plek vissers met hun families, die bij de villa hoorden.
+
+foto: nb-villa | Zo kan de villa eruit hebben gezien
+
+In 858 vestigden Girart en Berthe van Vienne, op wat inmiddels hun landgoed was geworden, een vrouwenklooster, dat waarschijnlijk als doel had de streek te christianiseren. Dat pakte aanvankelijk anders uit. In plaats van een triomftocht in heidens gebied werden de nonnen al na enkele decennia verjaagd door de Noormannen, die plunderend door de streek trokken. De overlevenden vluchtten de berg op, en broeders stichtten daar, op het hoogste punt, een nieuw klooster. Ze noemden het Vézelay.
+
+foto: nb-ruine | De ruïne van de oude kerk in Saint-Père
+
+De villa, het klooster en de kerk van wat later dan maar Saint-Père ging heten, werden verwoest. De ruïne van de kerk ligt er nog steeds. Op de puinhopen verschenen nieuwe gebouwen, waaronder een kerk die moest concurreren met die van Vézelay. Maar in Saint-Père bleef op één manier altijd alles hetzelfde: door het dorp stroomde het water, en zo bleef het, tot op de dag van vandaag.
+
+De baden kun je straks zelf bekijken. Ze heten nu Les Fontaines Salées en liggen vlak bij het dorp.
+
+@story.2.subject
+Toen de presidenten nog in Saint-Père kwamen eten
+
+@story.2.head
+Toen de presidenten nog in Saint-Père kwamen eten
+
+@story.2.body
+Dag {name},
+
+Saint-Père is een dorp met een paar straten, een kerk en een rivier. Je zou niet zeggen dat hier ooit presidenten met de helikopter kwamen lunchen.
+
+Toch was dat zo. Decennia lang stond hier een van de beroemdste restaurants van Frankrijk: L'Espérance, De Hoop, van Marc Meneau. 's Avonds zag je vanaf het huis de sfeerlichtjes in de tuinen schijnen. Achter de muren was het altijd een komen en gaan van de rijken en machtigen van Frankrijk en de rest van de wereld. Dure auto's, filmsterren, topbestuurders, en af en toe een dictator.
+
+## De jongen van de kruidenier
+
+Meneau kwam niet uit een chique familie. Hij was een jongen uit het dorp. Zijn vader maakte paardentuigen en zijn moeder had een winkeltje annex café. Van dat winkeltje maakte hij, samen met zijn vrouw Françoise, een restaurant. In de jaren zeventig kwam de eerste Michelinster, in de jaren tachtig de derde. Meer zijn er niet.
+
+Hij kookte met wat hier groeide, uit zijn eigen moestuin. Zijn beroemdste hapje was de cromesqui: een krokant gefrituurd blokje met vloeibare foie gras erin. In één keer in je mond, en dan pas bijten. Wie dat vergat, zat onder. Ook hielp hij om de wijngaarden rond Vézelay weer tot leven te brengen. Als je straks een glas witte Vézelay drinkt, drink je dus ook een beetje op hem.
+
+In 1988 zaten de Franse president Mitterrand en de Duitse bondskanselier Kohl er samen aan de lunch. Zanger Serge Gainsbourg vond het er zo fijn dat hij er aan het eind van zijn leven maandenlang bleef logeren.
+
+foto: nb-meneau | Marc Meneau | https://youtu.be/Ui2XER9VFRM
+
+## Een gekookt ei van 85 euro
+
+Als je in Frankrijk de chef-kok bent van een toprestaurant, ben je een soort filmster, en Meneau liet zich dat graag smaken. Een oeuf dur, een gekookt ei met mayonaise, kostte er 85 euro. Fransen zijn niet te beroerd om een groot deel van hun inkomen aan lekker eten uit te geven. Een praatje over dat lekker eten hetzelfde is als de liefde bedrijven, daar houden ze hier wel van.
+
+Maar sterren zijn duur om te houden. Er ging er een af, hij kwam terug, en ging weer. Het geld raakte op, en in 2015 viel het doek. De poorten en luiken gingen dicht en de tuinen raakten overwoekerd. Marc Meneau overleed in december 2020, 77 jaar oud. Het afscheid was in de basiliek van Vézelay, boven op de berg waar hij zijn leven lang tegenaan had gekeken.
+
+## En toch heet het De Hoop
+
+Het verhaal is nog niet uit. In 2024 kocht een van de oprichters van Guédelon, het kasteel dat ze hier in de buurt met middeleeuws gereedschap bouwen, samen met anderen het vervallen L'Espérance. Het plan is er weer een hotel met een restaurant van te maken, als eerbetoon aan Meneau. Loop er straks eens langs en kijk hoe ver ze zijn.
+
+Marc Meneau op video:
+https://youtu.be/Ui2XER9VFRM
+
+Saint-Père vanuit de lucht:
+https://youtu.be/XC_MX1HybF4
+
+In het tweede filmpje zie je L'Espérance na 42 seconden. De daken van onze huizen komen langs na 1 minuut 5 en na 1 minuut 39.
+
+@story.3.subject
+Ligt koning Arthur bij Saint-Père?
+
+@story.3.head
+Is koning Arthur bij Saint-Père gestorven?
+
+@story.3.body
+Dag {name},
+
+{mail|Nog een week of twee. |}Tijd voor een raadsel dat je hier zelf kunt gaan onderzoeken.
+
+De legendarische koning Arthur leidde een leven zo spectaculair, heldhaftig en nobel, dat de legendemakers er tot op de dag van vandaag niet over uitgeschreven raken. Als we terugkeren tot de oudste bronnen doemen uit de mist van fantasie mogelijk flarden realiteit op, die wellicht mondeling zijn overgeleverd uit de zesde eeuw.
+
+foto: nb-ridders | Koning Arthur met zijn ridders
+
+Geoffrey van Monmouth beschrijft in zijn geschiedenis van de Britse koningen, uit 1136, hoe Arthur zes eeuwen eerder door Gallië trekt, het tegenwoordige Frankrijk. Er komen plaatsnamen voorbij zoals Autun. En er klinkt een lofzang op Avallon, het eiland van Avallon om precies te zijn. Een paradijselijke plek. Dat is de plek waar Arthur van de aardbodem is verdwenen.
+
+Engelsen plaatsen die plek van oudsher in hun eigen land. Voor hen is Avalon een soort mythische plek bij Glastonbury. Maar waarom zou Geoffrey Glastonbury, een van de belangrijkste christelijke plekken van Engeland, dan niet gewoon bij naam noemen? Omdat hij het over Avallon bij Vézelay had, denken sommige Arthurspeurders. En dat is een interessante theorie om tijdens een verblijf aan de rivier te onderzoeken.
+
+## Veel vragen
+
+Gewond zou Arthur naar de streek van Avallon zijn gebracht, en daar in een kuuroord door vrouwen zijn behandeld. Waren dat Les Fontaines Salées, vlak bij Saint-Père? Kwam deze man ook in de stad Avallon, een kruispunt van Romeinse wegen? Had hij zijn zwaard laten maken bij de smeden hier in de buurt? Zou zijn maliënkolder uit het Romeinse kamp Cora komen? En was hij begraven in de kapel van Johannes de Doper, vlak buiten Saint-Père? De berg stenen links als je het dorp stroomopwaarts uit loopt, is er een overblijfsel van.
+
+De vreemdste theorieën moeten nog vreemdere mythen en legenden verklaren. En helemaal geen antwoorden. Dat is misschien maar goed ook, want zonder antwoorden is het mysterie op zijn grootst. Wat heeft de zoeker naar de Heilige Graal nog meer te wensen? Eh, toch een schatkaart misschien? Nou vooruit dan maar.
+
+## De schatkaart
+
+foto: nb-schatkaart | Het eiland van Avallon, met alles wat je kunt gaan zoeken
+
+Vind je de Graal, laat het me dan even weten.
+
+@story.4.subject
+Waarom het hout van Parijs langs je huis dreef
+
+@story.4.head
+Waarom je het brandhout in de rivier moest gooien
+
+@story.4.body
+Dag {name},
+
+Langs het Rivierhuis en het Vissershuis stroomt de Cure. Per seconde voert zij gemiddeld tussen de 6 en de 30 m³ water langs, afhankelijk van het jaargetijde. De Cure komt uit in de Yonne, die komt uit in de Seine, en die stroomt door Parijs.
+
+Toen aan het eind van de middeleeuwen de bossen om deze wereldstad opraakten, moesten andere manieren worden gevonden om brandhout in Parijs te krijgen. Zonder hout geen verwarming en ook geen warm eten, dus zonder hout zou het leven in Parijs onmogelijk worden.
+
+foto: nb-parijs | Parijs, waar het hout naartoe ging
+
+De Morvan, de streek die hier begint, was en is een heel erg groot bos. Iemand moet bedacht hebben dat een boomstam in Saint-Père of nog verder stroomopwaarts eigenlijk maar enkele meters sjouwen van Parijs vandaan ligt. Dus waarom het hout niet gewoon in de Cure gooien en het er in Parijs weer uitvissen?
+
+Zo is het gekomen dat houthakkers in de Morvan hun hout massaal de rivier in gingen gooien. Langs Saint-Père kwamen in het najaar eindeloos veel boomstammen voorbij. Ze werden iets verder stroomafwaarts, bij Vermenton, tot enorme vlotten gevormd, van wel 75 meter lang. Van daaraf was het nog twee weken drijven naar Parijs. Zo is het bijna 400 jaar gegaan. Driekwart van de Parijse kachels en fornuizen stookte op hout uit de Morvan.
+
+foto: nb-vlot | Aan het werk op een houtvlot
+
+In 1854 dacht iemand weer een goed idee te hebben. Er werd een dam in de Cure gelegd, waardoor het Lac des Settons werd gevormd, een flink meer, een uur met de auto stroomopwaarts (waar het 's zomers vanaf de rustige strandjes trouwens lekker zwemmen is). Om grote partijen hout vaart te geven zou je alleen de sluizen maar even open hoeven zetten. Maar deze tsunami's van water en hout leverden niet op wat men ervan hoopte.
+
+Bovendien waren bijna tegelijkertijd kanalen en spoorbanen gebouwd, waarmee het hout per boot en trein naar Parijs vervoerd kon worden. De komst van kolen om de kachel te verwarmen maakte een einde aan het belang van de Morvan voor Parijs. Voortaan gooide niemand meer zijn hout in de Cure.
+
+## Met een luchtballon over Vézelay
+
+Aan het eind van een mooie dag zie je vaak luchtballonnen overkomen, met daarin mensen die vrolijk zwaaien als ze laag genoeg vliegen. Soms maken zij van bovenaf filmpjes en zetten die op YouTube.
+
+foto: nb-ballon | Luchtballonnen boven Vézelay en de rivier
+
+Vlieg mee over Vézelay:
+https://youtu.be/P2fiyh_iO9g
+
+Koperblazers in een luchtballon:
+https://youtu.be/W8dXpE5QUPk
+
+@story.5.subject
+Hoe Maria Magdalena in Vézelay terechtkwam
+
+@story.5.head
+Hoe Maria Magdalena de berg van Vézelay beklom
+
+@story.5.body
+Dag {name},
+
+Hoe en wanneer de botjes en haarlokken van Maria Magdalena in Vézelay terecht zijn gekomen, weet al 900 jaar niemand. Ze liggen er al meer dan duizend jaar. Toen in de elfde eeuw een hype rond de relikwieën ontstond, zette de abt zijn geletterde monniken aan het werk om een geloofwaardig herkomstverhaal te verzinnen.
+
+De een verzon dat er een monnik uit Vézelay naar Jeruzalem was afgereisd om ze op te halen, maar dat verhaal was te ongeloofwaardig. Een ander idee was dat Maria Magdalena zelf naar Frankrijk was gekomen, op een bootje zonder zeilen, dus niet geleid door de toevallige wind maar door God. De variant waarin de vriendin van Jezus zelf naar Vézelay was afgereisd, terwijl de rest van haar gezelschap doorreisde naar Glastonbury, vatte alleen maar post in Engeland, en was voor de monniken van Vézelay al te onrealistisch.
+
+Uiteindelijk hielden ze het op de variant dat Maria Magdalena in Zuid-Frankrijk dertig jaar lang naakt in een grot in Sainte-Baume had zitten mediteren, dat haar botten daar begraven zijn, en dat die door een monnik uit Vézelay waren opgegraven om ze te redden van de optrekkende Saracenen.
+
+De tocht van de monnik Badilo leest als een avonturenroman. Eerst 's nachts stiekem het lijk opgraven, het dan onderweg in de stromende regen in stukken moeten hakken omdat het te zwaar blijkt, en het dan vlak bij Vézelay, in Saint-Père, niet meer voor- of achteruit kunnen krijgen. De botten waren zo zwaar geworden dat de monniken van de berg af moesten komen om Maria Magdalena te verlichten met zang en gebed. Gewillig liet ze zich uiteindelijk omhoog dragen.
+
+Het verhaal van Badilo ging erin als koek en de paus erkende Vézelay als de exclusieve bezitter van Maria Magdalena's heilige botten. Een stroom van wonderverhalen kwam los. Mensen genazen in haar buurt, zelfs de dood was voor wie haar aanriep geen onafwendbaarheid. Maar vooral deed Maria het goed als heilige van zondaars, van dieven, gevangenen en prostituees. Hoe slecht je geweten ook was, Maria, zelf ooit een gevallen vrouw, begreep dat.
+
+Miljoenen liepen naar Vézelay. Ook koningen en pausen lieten zich zien. De bomen leken tot in de hemel te groeien, maar na twee eeuwen kwam er slecht nieuws: in Sainte-Baume beweerden ze het echte lijk van Maria te hebben gevonden.
+
+foto: nb-relieken | De relikwieën van Maria Magdalena in de crypte van de kerk in Vézelay
+
+## Het feest is voorbij
+
+Het door de monniken van Vézelay verzonnen verhaal over Magdalena's botjes keerde zich tegen hen. Aanvankelijk deden ze zoals velen die slecht nieuws krijgen: ze negeerden het. De nieuwe kerk was net helemaal af, en bezweek bijkans onder de hoeveelheid beelden die erin was samengebracht. Dat was een novum voor het gros van de pelgrims, die nauwelijks in stenen huizen kwamen en voor wie een beeldhouwwerk uniek was: reli-Disney.
+
+Zolang de massa's gewoon bleven komen, konden de monniken hun luxe leven leiden. Ook de prostitutie leverde hun een slordige duit zwijggeld op. Maar alle inkomsten waren nooit genoeg om de vraatzucht te stillen van het varken dat het klooster inmiddels geworden was. Bij de inwoners, die half als lijfeigenen van het klooster leefden, kookte de haat zozeer op dat ze bij een van de opstanden de vluchtende abt in de kerk doodsloegen.
+
+Toen tot overmaat van ramp de paus ook nog eens meeging in het verhaal van Sainte-Baume, was het met Vézelay gedaan. Er kwam een abrupt einde aan het feest. De pelgrimsstroom boog af naar Sainte-Baume. Vézelays hoogtijdagen waren voorgoed voorbij.
+
+foto: nb-baume | Maria Magdalena bij de concurrentie in Sainte-Baume
+
+@story.off.link
+Liever geen verhalen? Zet ze hier uit
+
+@story.off.title
+Verhalen over de streek
+
+@story.off.text
+Ik stuur je rond je verblijf af en toe een verhaal over Saint-Père en Vézelay.
+
+@story.off.btn
+Stuur geen verhalen meer
+
+@story.off.done
+Je krijgt geen verhalen meer. Mails over je boeking komen gewoon door.
+
+@footer.what
+Twee vakantiehuizen onder Vézelay, in Bourgondië
+
+@seo.name
+Vakantiehuizen Vézelay
+
+@seo.home.title
+Vakantiehuis Vézelay huren, aan de rivier in Bourgondië
+
+@seo.home.desc
+Twee vakantiehuizen voor 7 personen aan de rivier de Cure in Saint-Père, onder Vézelay. Met kano's, fietsen en houtkachel. Direct boeken bij de eigenaar.
+
+@seo.26.title
+Vakantiehuis aan de rivier bij Vézelay | Rivierhuis, 7 pers.
+
+@seo.26.desc
+Oud boerenhuis met terras boven de Cure in Saint-Père, onder Vézelay. Tot 7 personen, houtkachels, kano's, fietsen en wifi. Bekijk foto's en prijzen.
+
+@seo.28.title
+Vakantiehuis met tuin aan de rivier, Vézelay | Vissershuis
+
+@seo.28.desc
+Vissershuis met vier slaapkamers, eigen erf en een zonnige tuin aan de Cure. Tot 7 personen, in Saint-Père bij Vézelay. Bekijk foto's en vrije weken.
+
+@seo.book.title
+Prijzen en vrije weken | Vakantiehuis Vézelay
+
+@seo.book.desc
+Bekijk per week wat vrij is en wat het kost. Boek direct bij de eigenaar en betaal met iDEAL, Bancontact of bankoverschrijving.
+
+@seo.area.title
+Wandelen, kanoën en fietsen rond Vézelay en de Morvan
+
+@seo.area.desc
+Wandelroutes vanaf de voordeur, kanoën en zwemmen in de Cure, fietsen, markten en uitstapjes rond Vézelay en in de Morvan. Tips van de eigenaar.
+
+@seo.vezelay.title
+Basiliek van Vézelay: het licht, de beelden en bezoektips
+
+@seo.vezelay.desc
+Wat je moet zien in de basiliek van Maria Magdalena in Vézelay: het lichtpad rond 24 juni, de mooiste kapitelen en tips voor je bezoek.
+
+@seo.practical.title
+Reis naar Vézelay met auto of trein, en praktische tips
+
+@seo.practical.desc
+Hoe kom je in Saint-Père bij Vézelay? Route met de auto of trein, boodschappen en markten, en wat je meeneemt naar het vakantiehuis.
+
+@seo.faq.title
+Veelgestelde vragen | Vakantiehuis Vézelay
+
+@seo.faq.desc
+Antwoorden over boeken, bedden, honden, de rivier en de reis naar onze vakantiehuizen in Saint-Père bij Vézelay.
+
+@seo.contact.title
+Contact met de eigenaar | Vakantiehuis Vézelay
+
+@seo.contact.desc
+Vraag over de vakantiehuizen in Saint-Père bij Vézelay? Bel of mail Koert van der Velde, de eigenaar.
+
+@seo.stories.title
+Verhalen over Vézelay, Saint-Père en de Morvan
+
+@seo.stories.desc
+Hoe Maria Magdalena in Vézelay terechtkwam, waarom Parijs stookte op hout uit de Cure en of koning Arthur hier ligt. Verhalen van Koert van der Velde.
+
+@seo.story1.title
+Geschiedenis van Saint-Père en Les Fontaines Salées
+
+@seo.story1.desc
+Van mammoetjagers tot Romeinse baden en Noormannen: hoe in Saint-Père bij Vézelay de eeuwen voorbij stroomden.
+
+@seo.story2.title
+Marc Meneau en L'Espérance in Saint-Père bij Vézelay
+
+@seo.story2.desc
+Hoe een jongen uit het dorp drie Michelinsterren kreeg, presidenten liet landen in Saint-Père en alles weer verloor. Het verhaal van Marc Meneau.
+
+@seo.story3.title
+Koning Arthur en Avallon: ligt hij bij Vézelay begraven?
+
+@seo.story3.desc
+Was het eiland Avalon in werkelijkheid Avallon in Bourgondië? Op zoek naar koning Arthur rond Vézelay, met schatkaart.
+
+@seo.story4.title
+Houtvlotten op de Cure: hoe de Morvan Parijs verwarmde
+
+@seo.story4.desc
+Bijna 400 jaar lang dreef brandhout uit de Morvan over de Cure naar Parijs. Het verhaal van de houtvlotten en het Lac des Settons.
+
+@seo.story5.title
+Waar ligt Maria Magdalena begraven? Het verhaal van Vézelay
+
+@seo.story5.desc
+Ligt Maria Magdalena in Vézelay, in Zuid-Frankrijk of in Efeze? Over haar botten, een slimme abt, een monnik met een lijk en miljoenen pelgrims.
+
+@stories.title
+Verhalen uit de streek
+
+@stories.intro
+Koert schrijft voor zijn gasten over de plek waar de huizen staan. Je leest ze hier ook als je nog niet geboekt hebt.
+
+@stories.by
+Geschreven door Koert van der Velde
+
+@stories.stay
+Slapen waar het gebeurde?
+
+@stories.stay.t
+Onze twee vakantiehuizen staan aan de Cure in Saint-Père, onder Vézelay. Elk huis is voor maximaal 7 personen.
+
+@stories.more
+Lees verder
+
+@tip.title
+Tips voor je verblijf
+
+@tip.more
+Meer tips
+
+@tip.canoe.head
+Kanoën op de Cure
+
+@tip.canoe.intro
+Je hoeft geen kano te huren en nergens heen te rijden. Je stapt achter het huis in.
+
+@tip.canoe.body
+## De korte tocht: naar Asquins
+Dit is de tocht om mee te beginnen. Het is ongeveer drie kilometer stroomafwaarts en het water is rustig, op één kleine stroomversnelling na. In Asquins vind je een café en een supermarkt. Wil je alleen even peddelen, dan ga je stroomopwaarts tot ongeveer de brug en laat je je terugdrijven.
+
+## De lange tochten
+- Van de stuwdam van Malassis terug naar huis. Onderweg kom je langs Pierre-Perthuis, het dorpje hoog boven de rivier
+- Van huis naar Sermizelles, waar ook het treinstation is
+
+Je brengt of haalt de kano's zelf met de auto. Geen zin in gesjouw? In het dorp zitten twee verhuurders die je wegbrengen of ophalen.
+
+## Staat er genoeg water?
+Kijk voor je gaat op [Vigicrues](https://www.vigicrues.gouv.fr/) naar het meetpunt Foissy-lès-Vézelay. Onder de 33 cm raak je steeds de bodem en ben je meer aan het lopen dan aan het varen. Na veel regen heb je het omgekeerde probleem: dan stroomt het hard en kun je beter wachten. Twijfel je, bel Koert.
+
+## Wat ligt er klaar?
+Elk huis heeft twee kano's, en die zitten bij de prijs in. Trek een zwemvest aan, ook als je goed zwemt, en neem waterschoenen mee. Je telefoon laat je thuis of doe je waterdicht weg.
+
+## Met kinderen
+Begin met het stukje achter het huis en laat ze eerst wennen. Ga nooit met kinderen het water op als het hard stroomt. Meer ideeën staan bij [Vézelay met kinderen](page:kids).
+
+@seo.tip-canoe.title
+Kanoën op de Cure bij Vézelay: routes, water en tips
+
+@seo.tip-canoe.desc
+Kanoën op de Cure vanuit Saint-Père: een rustige tocht naar Asquins, een lange vanaf Malassis en hoe je ziet of er genoeg water staat.
+
+@tip.kids.head
+Vézelay met kinderen
+
+@tip.kids.intro
+De rivier wint het van elk pretpark. En voor als het regent, zijn er mammoeten.
+
+@tip.kids.body
+## Bij het huis
+De meeste kinderen komen de eerste dag niet verder dan de rivier. Ze bouwen dammen, zoeken fossielen in de bedding en willen er niet meer uit. Breek de dam daarna wel weer af, want er hopen bladeren achter op.
+
+Beide huizen hebben spelletjes, een campingbedje en een kinderstoel. Bij het [Vissershuis](page:28) zijn er ook een schommel, een pingpongtafel, een badje en speelgoed voor buiten.
+
+## Als het warm is
+Een klein stukje stroomafwaarts komt het water tot je middel en kun je zwemmen. Voor een strandje rijd je in een kwartier naar het Lac du Crescent. [Kanoën](page:canoe) kan zo achter het huis vandaan.
+
+## Als het regent
+- [De grotten van Arcy-sur-Cure](https://www.grottes-arcy.net/), 19 km. Daar zijn mammoeten van bijna 30.000 jaar oud op de wand getekend. Open van april tot half november, alleen met gids, dus reserveer
+- Het zwembad in Avallon, 15 km
+
+## Een hele dag weg
+- [Guédelon](https://www.guedelon.fr/), 62 km. Hier bouwen ze een kasteel met middeleeuws gereedschap. Open van april tot begin november, maar niet elke dag
+- Bazoches, 14 km, met het kasteel van Vauban
+- Klimmen in de bomen of dinosaurussen in het bos, zie [wat te doen](page:do)
+
+Voor kinderen die tien kilometer kunnen lopen, is er een [boswandeling langs de 'kabouterhuisjes'](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
+
+## Eerlijk over de rivier
+Beide huizen liggen direct aan het water en na regen stroomt het hard. Laat jonge kinderen er nooit alleen. In de huizen zijn ook trappen. Heb je een kruiper of een ontsnapper, [bel Koert](page:contact) dan even voor je boekt.
+
+@seo.tip-kids.title
+Vézelay met kinderen: rivier, kasteel en grotten
+
+@seo.tip-kids.desc
+Wat doe je met kinderen rond Vézelay? Dammen bouwen, kanoën, zwemmen, een kasteel in aanbouw en grotten met mammoeten. Tips per soort dag.
+
+@tip.walk.head
+Wandelen vanuit Saint-Père
+
+@tip.walk.intro
+Acht wandelingen, van een klim naar de kerk tot 12 kilometer over Romeinse wegen. Koert heeft ze zelf uitgezet.
+
+@tip.walk.body
+## Welke kies je?
+- Eerste dag, nog moe van de reis: loop omhoog naar Vézelay
+- Met een picknick langs het water: naar Les Fontaines Salées
+- Voor het uitzicht: de Tour de Vézelay, waarbij het stadje steeds weer opduikt
+- Zonder auto: begin bij het station van Sermizelles en loop naar het huis
+- Als je iets raars wilt zien: het bos met de 'kabouterhuisjes'
+
+Bij de wandeling vanaf Bazoches heb je iemand nodig die je brengt.
+
+## Voor je gaat
+Trek stevige schoenen aan, want na regen zijn de paden glad. Neem water mee, onderweg kom je weinig tegen. Controleer jezelf na een boswandeling op teken. In het najaar en de winter wordt er in Frankrijk gejaagd: draag dan iets opvallends en keer om als je borden met 'chasse en cours' ziet.
+
+## Kaarten
+De routes hieronder open je op je telefoon. In de bossen heb je niet overal bereik, dus open ze voor je vertrekt. In de huizen liggen ook geplastificeerde kaarten met alle paadjes in de buurt.
+
+Loop je liever verder door? Lees dan over [de pelgrimsweg](page:pilgrim). Met je hond mee kan ook, zie [met de hond](page:dog).
+
+@seo.tip-walk.title
+Wandelen rond Vézelay: acht routes vanuit Saint-Père
+
+@seo.tip-walk.desc
+Acht wandelingen rond Vézelay en Saint-Père, van kort tot 12 kilometer, met kaart. Langs de Cure, door het bos en over oude pelgrimswegen.
+
+@tip.pilgrim.head
+Op de pelgrimsweg bij Vézelay
+
+@tip.pilgrim.intro
+Al bijna duizend jaar vertrekken hier mensen naar Santiago. Je kunt ook gewoon een dag meelopen.
+
+@tip.pilgrim.body
+## Waarom Vézelay?
+In de middeleeuwen kwamen er zoveel pelgrims voor Maria Magdalena dat Vézelay een van de vier grote vertrekpunten in Frankrijk werd voor de tocht naar Santiago de Compostela. De andere drie zijn Parijs, Le Puy en Arles. De route heet de Via Lemovicensis, naar Limoges, waar hij langs komt. Hoe Maria Magdalena hier terechtkwam, is [een verhaal apart](page:stories).
+
+## Een dag meelopen
+Je hoeft niet naar Spanje. Saint-Père ligt aan de voet van de heuvel en het pelgrimspad loopt vlak langs de huizen.
+
+- [Van Sermizelles naar Saint-Père](https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY), 12 km over oude pelgrimswegen. Je kunt bij het treinstation beginnen
+- [Omhoog naar Vézelay](https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA), kort en steil, zoals het hoort
+- [Van Bazoches naar Saint-Père](https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf), 12 km over Romeinse wegen
+
+Meer routes staan bij [wandelen](page:walk).
+
+## Loop je naar Santiago?
+Dan zijn onze huizen waarschijnlijk niet wat je zoekt voor één nacht. Van half april tot half oktober verhuren we per week. In Vézelay zelf vind je herbergen voor pelgrims.
+
+Wel een goed idee: een week met familie of vrienden die je komen uitzwaaien of ophalen. Of een paar dagen buiten het seizoen, om te rusten of je voor te bereiden. [Vraag het Koert](page:contact).
+
+## In de kerk
+Het vertrek is bij de basiliek van Maria Magdalena. Waar je binnen op moet letten, lees je bij [Vézelay](page:vezelay).
+
+@seo.tip-pilgrim.title
+Vézelay en de pelgrimsroute naar Santiago de Compostela
+
+@seo.tip-pilgrim.desc
+Vézelay is een van de vier oude beginpunten in Frankrijk van de weg naar Santiago. Dit kun je lopen vanuit Saint-Père, ook als je maar een dag hebt.
+
+@tip.dog.head
+Met de hond naar Bourgondië
+
+@tip.dog.intro
+Bos, rivier en paden vanaf de voordeur. Je hond is welkom, maar wel in overleg.
+
+@tip.dog.body
+## Mag hij mee?
+Ja, in overleg. Vink de hond aan bij [je aanvraag](page:book) en schrijf erbij wat voor hond het is. Koert kijkt dan of het kan. Een hond kost {dog} per week. Neem je er twee mee, zet dat dan ook in je bericht.
+
+## Welk huis past het best?
+Het [Vissershuis](page:28) heeft een erf en een tuin van zestien meter tot aan de rivier. Het [Rivierhuis](page:26) heeft een voortuin en een terras boven het water. Beide liggen direct aan de rivier en hebben trappen. Is je hond een ontsnapper, vraag dan eerst aan Koert hoe het met hekken zit.
+
+## Lopen
+Je stapt de deur uit en je bent op pad. Alle [wandelingen vanuit Saint-Père](page:walk) kun je met de hond doen, al weten we niet of hij bij elke bezienswaardigheid naar binnen mag. In Frankrijk moet een hond van 15 april tot en met 30 juni in het bos aan de lijn zodra je van de paden af gaat, omdat er dan jonge dieren zijn. In het jachtseizoen hou je hem overal beter dichtbij.
+
+## Voor je vertrekt
+- Een Europees dierenpaspoort, een chip en een geldige inenting tegen hondsdolheid. Bij een eerste inenting moet je daarna nog 21 dagen wachten, dus wees op tijd
+- Iets tegen teken, want die zitten hier
+- Een eigen mand en een oude handdoek, voor na de rivier
+
+## In het water
+De meeste honden liggen binnen vijf minuten in de Cure. Na veel regen stroomt het hard, hou hem dan aan de kant.
+
+@seo.tip-dog.title
+Vakantiehuis met hond in Bourgondië, bij Vézelay
+
+@seo.tip-dog.desc
+Met je hond op vakantie in Bourgondië? In onze huizen bij Vézelay mag dat in overleg. Dit kost het, dit regel je vooraf en hier kun je lopen.
+
+@story.5.web
+## De kruistochten
+
+Voor het zover was, kwamen de kruistochten. De tweede werd in 1146 met veel bombarie vanuit Vézelay gestart door de populaire mysticus en kloosterstichter Bernardus van Clairvaux. Hij hield een vlammend betoog dat Jezus, God en Maria het wilden: dat jij je meldde om naar Palestina te gaan. Het werd zo'n succes dat de streek volgens oude bronnen een generatie lang zonder mannen achterbleef, want een retourtocht zat er voor het gros van het voetvolk niet in. In 1190 stonden zelfs de koningen van Engeland en Frankrijk gebroederlijk klaar in Vézelay, voor de derde. Ook die mislukte. Voor de roem van Vézelay maakte dat niet uit.
+
+En toen de pelgrims later toch wegbleven? De crypte waar de botjes van Magdalena lagen, was voor gewone mensen altijd potdicht gebleven. Die mochten huiverend meegenieten door kleine kijkgaten onder het koor. Door de crypte open te stellen hoopten de monniken het tij te keren.
+
+## De waarde van fraude
+
+Natuurlijk is Maria Magdalena, als ze heeft bestaan, nooit in Frankrijk geweest. In de vroege middeleeuwen wilden mensen de hoofdpersonen uit het leven van Christus dichterbij halen. Dat deden ze met verhalen over hun aanwezigheid in de buurt, en door hun heilige resten over de nieuwe christelijke wereld te verspreiden. Zo ontstond een soort heilige landkaart en een gevoel van nabijheid.
+
+De relikwieën van Maria Magdalena werkten echt. Het geloof erin maakt ze bijzonder, maar ook hun geschiedenis en ouderdom. Zij stond voor vergeving uit begrip: ik was ook zo. Tegenwoordig is ze eerder de heilige van de liefde. Misschien was ze de geliefde van Jezus, en dat maakt haar de ultieme bemiddelaar.
+
+Ze paste ook goed bij de Keltische achtergrond van de nieuwe christenen. In 858 waren Petrus en Paulus de beschermheiligen van Vézelay, maar dat zei de mensen weinig. Maria Magdalena wel. De Kelten hadden veel godinnen, van vruchtbaarheid, aarde en water, van bronnen en grotten.
+
+## Waar ligt Maria Magdalena begraven?
+
+Dat weet niemand. Er zijn drie plekken die haar opeisen:
+
+- Vézelay, in Bourgondië. In de crypte van de basiliek staat een reliekschrijn met wat er van haar over zou zijn. Je kunt er gewoon naartoe
+- Saint-Maximin-la-Sainte-Baume, in de Provence. Daar zou in 1279 haar graf zijn gevonden. In de buurt ligt de grot van Sainte-Baume, waar ze volgens de legende dertig jaar leefde
+- Efeze, in het huidige Turkije. Daar ligt ze volgens de oosters-orthodoxe traditie. Haar resten zouden rond 900 naar Constantinopel zijn gebracht
+
+@tip.market.head
+Markten en winkels rond Vézelay
+
+@tip.market.intro
+Op welke dag waar markt is, wanneer de Vival open is en waar je op zondag nog brood vindt.
+
+@tip.market.body
+## De markten per dag
+
+{market}
+
+## Winkels en openingstijden
+
+{shop}
+
+In Saint-Père zelf zit sinds juli 2026 weer een bakker. Lees meer over [het dorp](page:village).
+
+## Wat neem je mee?
+Kijk op de markt uit naar jambon persillé, ham met peterselie in gelei. In Avallon is de visafdeling van de grote supermarkten verrassend goed. En vraag bij de wijn om crémant de Bourgogne, champagne voor een vriendenprijs.
+
+## Hoe kom je er?
+Vanuit onze huizen in Saint-Père loop je naar de markt in Vézelay. Dat scheelt parkeergeld. Naar Avallon is het 15 kilometer met de auto. Meer handige dingen staan bij [Praktisch](page:practical).
+
+@seo.tip-market.title
+Markten en supermarkten bij Vézelay, met openingstijden
+
+@seo.tip-market.desc
+Markt in Vézelay op woensdag, in Avallon op zaterdag. Alle marktdagen in de buurt, en de openingstijden van de Vival, de bakker en de supermarkten.
+
+@tip.do.head
+Wat te doen rond Vézelay
+
+@tip.do.intro
+Klimmen in de bomen, raften, dinosaurussen en een Picasso. En als je durft, ga je de lucht in.
+
+@tip.do.body
+## Klimmen in de bomen
+In een oud eikenbos bij Avallon ligt het [Parc Aventure des Châtelaines](https://www.abloisirs.com/activites/parc-aventure-chatelaines/). Er zijn routes vanaf drie jaar en je bent er ongeveer tweeënhalf uur zoet. Reken op 16 tot 25 euro per persoon. In juli en augustus kun je de hele dag door starten, in het voor- en najaar alleen 's middags. Reserveer vooraf.
+
+## Raften en andere wilde dingen
+De club die het klimpark runt, zit gewoon bij ons in het dorp, aan de Rue du Gravier. Zij gaan ook [raften op de Chalaux](https://www.abloisirs.com/activites/rafting-bourgogne/), een riviertje dat een stuk wilder is dan de Cure. Dat mag vanaf twaalf jaar, je moet kunnen zwemmen en het kost rond de 58 euro. Verder doen ze aan [paintball, mountainbiken en meer](https://www.abloisirs.com/activites-dans-lyonne/).
+
+Rustiger aan? Pak dan de kano's die bij het huis liggen en lees [kanoën op de Cure](page:canoe).
+
+## Met een ballon over de basiliek
+Van april tot eind oktober gaan er [ballonnen de lucht in bij Vézelay](https://www.franceballoons.com/en/to-book/balloon-ride-from-vezelay/), vroeg in de ochtend of aan het eind van de dag. Goedkoop is het niet: ongeveer 200 tot 250 euro voor een volwassene. Kinderen moeten over de rand van de mand kunnen kijken, dus vanaf zo'n 1,20 of 1,30 meter. Bij te veel wind gaat het niet door.
+
+## Dinosaurussen in het bos
+In Chamoux staan ruim negentig levensgrote dinosaurussen en andere oerbeesten tussen de bomen, in [Cardo Land](https://www.tourisme-yonne.com/patrimoine/cardo-land-parc-prehistorique). In juli en augustus is het elke dag open, daarbuiten moet je het even nakijken. Kinderen betalen rond de 12 euro, volwassenen bijna 20.
+
+## Op een pony of paard
+In Lucy-sur-Cure, zo'n 20 kilometer verderop, kun je bij de [Écurie du Désir](https://www.ecuriedudesir.fr/) paardrijden en ponytochtjes maken. Bel eerst.
+
+## Een Picasso als het regent
+Je verwacht het niet in zo'n klein stadje, maar in Vézelay hangt moderne kunst van onder anderen Picasso, Miró en Kandinsky. Het [Musée Zervos](https://www.grandsite-vezelay.com/points-interet/musee-departemental-dart-moderne-collection-zervos/) zit in het huis waar de schrijver Romain Rolland woonde. Open van begin april tot begin november, op dinsdag dicht, behalve in juli en augustus.
+
+## Zingen in de kerk
+Eind augustus zijn de [Rencontres musicales](https://www.lacitedelavoix.net/), vier dagen koren en stemmen in de basiliek en de kerkjes eromheen. In 2027 is dat van 19 tot en met 22 augustus.
+
+## Vissen
+In de Cure zit forel. Je hebt een Franse viskaart nodig, die koop je per dag, per week of per jaar op [cartedepeche.fr](https://www.cartedepeche.fr/). Daar lees je ook wanneer het seizoen open is.
+
+## Gratis en om de hoek
+[Wandelen](page:walk), dammen bouwen, [de markt](page:market), of een biertje bij [de brouwerij in het dorp](page:village). Voor de kleintjes staan er meer ideeën bij [Vézelay met kinderen](page:kids).
+
+Prijzen en tijden hebben we in december 2026 opgezocht. Kijk voor je gaat op de site van de club of het museum.
+
+@seo.tip-do.title
+Wat te doen rond Vézelay: klimmen, raften, ballonvaren
+
+@seo.tip-do.desc
+Boomklimmen bij Avallon, raften, een ballonvaart boven de basiliek, dinosaurussen en Picasso. Tien ideeën rond Vézelay, met leeftijden en prijzen.
+
+@tip.village.head
+Saint-Père, het dorp
+
+@tip.village.intro
+Zo'n driehonderd inwoners, en toch een bakker, een café, een brouwerij en pizza midden in de nacht.
+
+@tip.village.body
+## De bakker is terug
+Bijna vijf jaar had Saint-Père geen bakker. De gemeente kocht het pand en knapte het op, de inwoners richtten een vereniging op, en in juli 2026 ging de deur weer open. Achter de oven staat Adam Jibril, die eerder in Parijse bakkerijen werkte. Op [een gewone dag komen er zo'n 160 klanten](https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/on-a-depasse-les-previsions-les-plus-optimistes-adam-refugie-soudanais-devenu-boulanger-fait-revivre-ce-village-de-l-yonne-3462983.html), in een dorp van driehonderd mensen. Ga vooral 's ochtends, en niet op maandag.
+
+## Bier van hier
+Aan de Rue du Gravier zit de [Brasserie de Vézelay](https://brasseriedevezelay.fr/visiter-la-brasserie/), met een bar en een winkeltje. Je proeft er drie bieren voor 3 euro. Voor 7 euro leidt een brouwer je rond en mag je daarna proeven. Dat moet je vooraf aanvragen. Meestal zijn ze van dinsdag tot en met zaterdag open vanaf twaalf uur.
+
+## Pizza, ook om drie uur 's nachts
+Bij [La Dent Creuse](https://restaurantvezelay.fr/ladentcreuse/), in de Rue de la Mairie, maken ze pizza's om mee te nemen. Is de winkel dicht, dan is er in het dorp een automaat die dag en nacht pizza's geeft. Handig als je laat aankomt na een lange rit.
+
+## Het café
+Aan de Grande Rue zit het dorpscafé. Zanger Serge Gainsbourg kwam er graag, in de tijd dat hij bij [Marc Meneau](page:stories) logeerde. Een koffie op het terras en je weet wat er speelt in het dorp.
+
+## Even rondlopen
+- De Notre-Dame, de gotische kerk van het dorp
+- De ruïne van de oude kerk
+- De brug over de Cure, waar je kinderen niet meer weg wil hebben
+- L'Espérance, ooit een van de beste restaurants van Frankrijk
+
+Zin om uit eten te gaan? Hier staan [onze restaurants](page:eat). Wat hier door de eeuwen heen is gebeurd, lees je in [de verhalen](page:stories). Voor de markt en de grote supermarkt kijk je bij [markten en winkels](page:market), en [wat er verder te doen is](page:do) staat op een eigen pagina.
+
+De openingstijden hebben we in december 2026 opgezocht. In een dorp verandert dat nog weleens, dus bel even als je er speciaal voor gaat.
+
+@seo.tip-village.title
+Saint-Père-sous-Vézelay: bakker, café, brouwerij en pizza
+
+@seo.tip-village.desc
+Wat vind je in Saint-Père, het dorp onder Vézelay? Een bakker die terug is van weggeweest, een café, een eigen brouwerij en pizza, dag en nacht.
+
+@tip.eat.head
+Restaurants rond Vézelay
+
+@tip.eat.intro
+Zes adressen waar we zelf naartoe zouden gaan. Drie op de heuvel, drie in de dorpen eromheen.
+
+@tip.eat.body
+## In Vézelay
+**[Le Cheval Blanc](https://www.lechevalblancvezelay.fr/)** zit onderaan de stad, aan de Place du Champ de Foire. Het is het chicste van het stel, met Franse gerechten die met de seizoenen meegaan. 's Middags is er een menu van rond de 34 euro. Reserveren kan alleen per telefoon: 03 86 33 22 12. Meestal dicht op woensdag en donderdag.
+
+**[Le Basilic](https://www.lebasilicvezelay.fr/)** zit aan hetzelfde plein. De kaart is klein, verandert elk seizoen en is bedoeld om samen te delen. Telefoon 03 86 33 36 33.
+
+**[Auberge de la Coquille](https://www.bourgogne-tourisme.com/restaurants/auberge-de-la-coquille)** zit in de Rue Saint-Pierre, de straat die omhoog loopt naar de basiliek. Handig voor de lunch als je toch die kant op gaat. Telefoon 03 86 33 35 57.
+
+## In de dorpen
+**Les Hirondelles** is het dorpscafé van Asquins, het volgende dorp aan de rivier. Je eet er 's middags een eenvoudige, stevige maaltijd. Je kunt er ook met [de kano](page:canoe) naartoe. Maandag dicht. Telefoon 03 86 33 24 22.
+
+**Restaurant de la Cure** in Blannay ligt een minuut of tien rijden, aan de weg van Vézelay naar het noorden. Ze koken er zoals thuis, maar dan beter. Alleen overdag open en op zaterdag dicht. Telefoon 09 81 89 20 31.
+
+**[Le Relais Vauban](https://tourisme.parcdumorvan.org/sit/le-relais-vauban)** staat in Bazoches, 14 kilometer verderop, onder het kasteel van Vauban. Mooi te combineren: eerst het kasteel, dan aan tafel. Een menu kost rond de 24 euro. Meestal open van donderdag tot en met zondag, en in de winter een tijd dicht. Telefoon 03 45 50 32 51.
+
+## Voor je de auto in stapt
+
+- Bel altijd even. Restaurants op het platteland gaan zomaar een dag of een maand dicht
+- Lunch is van twaalf tot twee, en dan is het ook echt klaar
+- Op maandag, dinsdag en woensdag is er minder open, dus plan je uitje liever in het weekend
+
+## Of gewoon thuis
+Met iets van [de markt](page:market) en een fles uit de streek zit je op je eigen terras aan de rivier ook goed. Geen zin om te koken? In [het dorp](page:village) is dag en nacht pizza te krijgen.
+
+Prijzen en tijden hebben we in december 2026 opgezocht.
+
+@seo.tip-eat.title
+Restaurants in en rond Vézelay: zes adressen van ons
+
+@seo.tip-eat.desc
+Waar eet je goed in Vézelay en de dorpen eromheen? Zes restaurants die de eigenaar aanraadt, van dorpscafé tot uitgebreid tafelen.
+
+@sky.set
+Vandaag gaat de zon in Saint-Père onder om {set}.
+
+@sky.dark
+In Saint-Père is het nu donker. Morgen komt de zon op om {rise}.
+
+@sky.early
+In Saint-Père slaapt iedereen nog. De zon komt op om {rise}.
+
+@sky.light
+Rond kwart voor twee ligt er deze dagen een pad van zonlicht door de basiliek.
+
+@sky.mary
+Het is de feestdag van Maria Magdalena, en dat vieren ze boven op de heuvel.
+
+@sky.stars
+Vannacht vallen er sterren. Achter het huis is het donker genoeg.
+
+@sky.turn
+De kortste dag is geweest, vanaf nu wordt het elke dag een beetje lichter.
+
+@sky.full
+En het is volle maan.
+
+@sky.map
+Schatkaart

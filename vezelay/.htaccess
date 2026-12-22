@@ -1,0 +1,8 @@
+# De hele map mag in public_html: alles gaat via public/
+Options -Indexes
+RewriteEngine On
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteRule ^\.well-known/ - [L]
+RewriteRule ^public/ - [L]
+RewriteRule ^(.*)$ public/$1 [L]
