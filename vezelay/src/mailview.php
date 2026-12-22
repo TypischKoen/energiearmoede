@@ -5,9 +5,11 @@ declare(strict_types=1);
 const MAIL_SERIF = "font-family:Garamond26,'EB Garamond',Garamond,Georgia,'Times New Roman',serif;";
 const MAIL_SANS = "font-family:Ysabeau,'Gill Sans','Trebuchet MS',Arial,sans-serif;";
 /** Grote foto per mail: voor huis 26 en 28. Mails met slecht nieuws hebben er geen. */
-const MAIL_HERO = ['requested' => ['r-rivierzijde', 'v-achtertuin'], 'accepted' => ['r-terras', 'v-eetkamer'], 'complete' => ['r-uitzicht', 'v-rivier'], 'rest' => ['pad', 'pad'], 'arrive' => ['luchtfoto', 'luchtfoto'], 'during' => ['r-uitzicht', 'v-rivier'], 'after' => ['ochtend', 'ochtend']];
+const MAIL_HERO = ['requested' => ['r-rivierzijde', 'v-achtertuin'], 'accepted' => ['r-terras', 'v-eetkamer'], 'complete' => ['r-uitzicht', 'v-rivier'], 'rest' => ['pad', 'pad'], 'arrive' => ['luchtfoto', 'luchtfoto'], 'story.1' => ['nb-opgraving', 'nb-opgraving'], 'story.2' => ['nb-koolzaad', 'nb-koolzaad'], 'story.3' => ['nb-arthur', 'nb-arthur'], 'story.4' => ['nb-hout', 'nb-hout'], 'story.5' => ['pad', 'pad'], 'after' => ['ochtend', 'ochtend']];
 const MAIL_FUN = ['paid' => ['kano', 'koor', 'wijngaard'], 'complete' => ['bospad', 'dammen', 'r-tafel']];
 
+/** De nieuwsbrieven staan in de teksten als story.1 tot en met story.5. */
+function is_story(string $key): bool { return str_starts_with($key, 'story.'); }
 function mail_img(string $f): string { return abs_url("assets/mail/$f.jpg"); }
 function mail_hero(string $key, array $b): ?string {
     if ($key === 'paid') { $m = (int)substr($b['start'], 5, 2); return $m >= 3 && $m <= 5 ? 'lente' : ($m >= 6 && $m <= 8 ? 'zomer' : ($m >= 9 && $m <= 11 ? 'rivier-herfst' : 'winter')); }
@@ -16,11 +18,20 @@ function mail_hero(string $key, array $b): ?string {
 function mail_button(string $url, string $label): string {
     return '<table role="presentation" cellpadding="0" cellspacing="0" style="margin:26px 0"><tr><td bgcolor="#5B2E31" style="background:#5B2E31"><a href="' . e($url) . '" style="display:inline-block;padding:16px 30px;color:#ffffff;text-decoration:none;font-size:18px;font-weight:bold;' . MAIL_SANS . '">' . e($label) . '</a></td></tr></table>';
 }
+/** Een verhaal kan foto's hebben ("foto: naam | onderschrift") en tussenkoppen ("## Kop"). In de platte tekst vallen die weg. */
+const MAIL_FIG = '/^foto: *([\w-]+) *(?:\| *(.*))?$/';
+function mail_plain(string $s): string { return trim(preg_replace(['/^foto: *[\w-]+ *(\|.*)?\R+/m', '/^## +/m'], '', $s . "\n")); }
+function mail_figure(string $f, string $x): string {
+    if (!is_file(ROOT . "/public/assets/mail/$f.jpg")) return '';
+    return '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:8px 0 28px"><tr><td><img src="' . e(mail_img($f)) . '" width="520" alt="' . e($x) . '" style="display:block;width:100%;height:auto;border:0">' . ($x !== '' ? '<span style="display:block;padding:8px 0 0;font-size:15px;line-height:1.4;color:#56625F">' . e($x) . '</span>' : '') . '</td></tr></table>';
+}
 /** Gewone tekst naar opgemaakte alinea's. Een regel met alleen een link wordt een knop. */
 function mail_blocks(string $s, array $own = [], string $label = ''): string {
     $o = ''; $p = fn(string $x) => '<p style="margin:0 0 18px">' . $x . '</p>';
     foreach (preg_split('/\R\s*\R/', trim($s)) as $block) {
         if (isset($own[$block])) { $o .= $own[$block]; continue; }
+        if (preg_match(MAIL_FIG, trim($block), $m)) { $o .= mail_figure($m[1], $m[2] ?? ''); continue; }
+        if (preg_match('/^## +(.+)$/', trim($block), $m)) { $o .= '<h2 style="margin:36px 0 14px;font-weight:normal;font-size:27px;line-height:1.2;' . MAIL_SERIF . '">' . e($m[1]) . '</h2>'; continue; }
         $text = [];
         foreach (preg_split('/\R/', trim($block)) as $line) {
             if (!preg_match('#^https?://\S+$#', $line)) { $text[] = $line; continue; }
@@ -73,13 +84,14 @@ function mail_shell(string $l, string $head, string $inner, ?string $hero = null
 }
 /** De hele mail voor een gast. $p zijn de waarden voor de tekst. */
 function mail_guest_html(array $b, string $key, array $p): string {
-    $l = $b['lang']; $Q = "\x02q"; $C = "\x02c"; $body = t("mail.$key.body", ['quote' => $Q, 'contract' => $C] + $p, $l);
+    $l = $b['lang']; $Q = "\x02q"; $C = "\x02c"; $m = is_story($key) ? $key : "mail.$key"; $body = t("$m.body", ['quote' => $Q, 'contract' => $C] + $p, $l);
     $hero = mail_hero($key, $b); $good = $hero !== null; $first = preg_split('/\R\s*\R/', $body)[1] ?? '';
     $own = [$Q => mail_quote($b, $l), $C => $b['contract'] !== '' ? mail_contract($b['contract'], $l) : ''];
     // Aanhef eerst, dan de data, dan de rest
     [$hi, $rest] = explode("\n\n", $body, 2) + [1 => ''];
-    $dates = $good && !in_array($key, ['after', 'during'], true) ? mail_dates($b, $key, $l) : '';
-    return mail_shell($l, t("mail.$key.head", $p, $l), $dates . mail_blocks($hi) . mail_blocks($rest, $own, t($key === 'after' ? 'mail.btn.review' : 'mail.btn', [], $l)) . '<p style="margin:26px 0 18px">' . nl2br(e(t('mail.sign', $p, $l))) . '</p>' . mail_fun($key, $l), $hero, t('mail.photo', [], $l), $b['house'] . ' ' . house_name($b['house'], $l), $first);
+    $dates = $good && $key !== 'after' && !is_story($key) ? mail_dates($b, $key, $l) : '';
+    $off = is_story($key) ? '<p style="margin:0 0 18px;font-size:15px"><a href="' . e($p['link'] . '#verhalen') . '" style="color:#56625F">' . e(t('story.off.link', [], $l)) . '</a></p>' : '';
+    return mail_shell($l, t("$m.head", $p, $l), $dates . mail_blocks($hi) . mail_blocks($rest, $own, t($key === 'after' ? 'mail.btn.review' : 'mail.btn', [], $l)) . '<p style="margin:26px 0 18px">' . nl2br(e(t('mail.sign', $p, $l))) . '</p>' . $off . mail_fun($key, $l), $hero, t('mail.photo', [], $l), $b['house'] . ' ' . house_name($b['house'], $l), $first);
 }
 /** Mail aan Koert: zelfde vel, zonder foto. */
 function mail_owner_html(string $subject, string $body): string { return mail_shell('nl', $subject, mail_blocks($body, [], 'Open deze boeking')); }

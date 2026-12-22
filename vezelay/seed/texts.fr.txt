@@ -1119,14 +1119,6 @@ Un souci en route ? Appelez-moi au {phone}.
 
 Bon voyage !
 
-@mail.during.subject
-Pendant votre séjour ({house})
-
-@mail.during.head
-Heureux de vous savoir là
-
-@mail.during.body
-
 @mail.after.subject
 Merci pour votre séjour ({house})
 
@@ -1197,3 +1189,193 @@ Caution | Électricité en plus ({kwh} kWh) | Bois en plus ({wood} x) | Autre : 
 
 @refund.cancel
 Ce montant découle des conditions d’annulation de votre contrat.
+
+@story.1.subject
+Comment les siècles ont coulé à Saint-Père
+
+@story.1.head
+Comment les siècles ont coulé à Saint-Père
+
+@story.1.body
+Bonjour {name},
+
+Dans six semaines environ, vous serez ici. D’ici là, je vous enverrai de temps en temps une histoire sur l’endroit où vous allez séjourner. Voici la première.
+
+Dès la préhistoire, des gens vivaient sur les rives de la Cure. C’était le temps des mammouths et des bisons, il y a environ 30 000 ans. L’hiver, ils habitaient l’entrée des grottes d’Arcy, un peu en aval, et parcouraient la rivière en pêchant et en chassant. Pendant les étés chauds, ils vivaient sans doute dans des huttes au bord de l’eau. Pratique pour boire, pêcher et faire la lessive.
+
+Et cela a duré des milliers d’années. Jusqu’au jour où quelqu’un, près de l’actuel Saint-Père, a voulu laver ses mains ou ses pieds sales dans une flaque qui sortait d’un trou dans le pré. L’eau picotait la peau et avait un drôle de goût. Il en a sans doute rempli sa gourde pour la rapporter chez lui.
+
+Nous voici vers 3000 avant Jésus-Christ, et on s’est mis à utiliser de plus en plus ces sources d’eau salée. Comme on donnait alors un sens religieux à tout ce qui avait de la valeur, la source passait pour un miracle. Et c’en est un, au fond : cette eau qui jaillit du sol, les bulles, le goût et surtout, comme on l’a découvert, son pouvoir de guérison.
+
+L’eau de Saint-Père est devenue célèbre dans toute la région et au-delà. Avec le temps, les Celtes y ont bâti un petit temple dédié à la déesse de la source, probablement Sula. Des pèlerins malades venaient à Saint-Père boire l’eau et s’y laver, et faire à la pleine lune la ronde de Sula : un cercle de pierres autour de la source principale, que l’on voit encore aujourd’hui.
+
+## Des thermes, une villa et un couvent
+
+Entre l’an zéro et l’an 300, les Romains ont transformé le temple de Sula en thermes, dédiés à leur déesse Minerve. À cette époque ou un peu plus tard, un riche magistrat s’est installé dans l’actuel Saint-Père. L’endroit a pris son nom : Vezeliacus. Il y a construit une villa et, comme c’était l’usage, des logements pour les invités, des maisons pour les domestiques, une boulangerie et au moins une ferme, pour que le domaine vive de ses propres ressources. La Maison de la Rivière et la Maison du Pêcheur se trouvent sans doute sur les terres de ce domaine. Peut-être des pêcheurs attachés à la villa vivaient-ils ici avec leurs familles.
+
+En 858, Girart et Berthe de Vienne ont fondé un couvent de femmes sur ce qui était devenu leur domaine, sans doute pour christianiser la région. Les choses ont d’abord tourné autrement. Au lieu d’une marche triomphale en terre païenne, les religieuses ont été chassées au bout de quelques décennies par les Normands, qui pillaient la région. Les survivantes ont fui sur la colline, et des moines y ont fondé, au point le plus haut, un nouveau monastère. Ils l’ont appelé Vézelay.
+
+foto: nb-ruine | Les ruines de l’ancienne église de Saint-Père
+
+La villa, le couvent et l’église de ce qui allait s’appeler Saint-Père ont été détruits. Les ruines de l’église sont toujours là. Sur les décombres se sont élevés de nouveaux bâtiments, dont une église censée rivaliser avec celle de Vézelay. Mais à Saint-Père, une chose n’a jamais changé : l’eau traversait le village, et elle le traverse encore aujourd’hui.
+
+Vous pourrez voir les thermes vous-mêmes. Ils s’appellent maintenant Les Fontaines Salées et se trouvent tout près du village.
+
+@story.2.subject
+Quand les présidents venaient déjeuner à Saint-Père
+
+@story.2.head
+Quand les présidents venaient déjeuner à Saint-Père
+
+@story.2.body
+Bonjour {name},
+
+Saint-Père est un village avec quelques rues, une église et une rivière. On n’imaginerait pas que des présidents y venaient déjeuner en hélicoptère.
+
+Et pourtant. Pendant des décennies, l’un des restaurants les plus célèbres de France se trouvait ici : L’Espérance, de Marc Meneau. Le soir, depuis la maison, on voyait briller les lumières dans les jardins. Derrière les murs, c’était un va-et-vient permanent des riches et des puissants de France et du reste du monde. Des voitures de luxe, des vedettes de cinéma, des grands patrons et, de temps en temps, un dictateur.
+
+## Le fils de l’épicière
+
+Meneau ne venait pas d’une grande famille. C’était un enfant du village. Son père était bourrelier, sa mère tenait une petite épicerie avec un café. De cette épicerie, il a fait un restaurant avec sa femme Françoise. La première étoile Michelin est arrivée dans les années 1970, la troisième dans les années 1980. On ne peut pas monter plus haut.
+
+Il cuisinait ce qui poussait ici, dans son propre potager. Sa bouchée la plus célèbre était le cromesquis : un cube frit et croustillant, rempli de foie gras liquide. Il fallait le mettre entier dans la bouche, et ne croquer qu’ensuite. Gare à la chemise de ceux qui l’oubliaient. Il a aussi aidé à faire renaître les vignes autour de Vézelay. Si vous buvez ici un verre de vézelay blanc, vous buvez donc un peu à sa santé.
+
+En 1988, le président Mitterrand et le chancelier allemand Kohl y ont déjeuné ensemble. Serge Gainsbourg s’y plaisait tant qu’il y est resté des mois, à la fin de sa vie.
+
+foto: nb-tafel | On peut aussi cuisiner soi-même, à la table de la Maison de la Rivière
+
+## Un œuf dur à 85 euros
+
+En France, le chef d’un grand restaurant est une sorte de vedette de cinéma, et Meneau ne s’en plaignait pas. Un œuf dur mayonnaise coûtait chez lui 85 euros. Les Français dépensent volontiers une bonne part de leurs revenus pour bien manger. Dites que bien manger, c’est comme faire l’amour, et la conversation est lancée pour la soirée.
+
+Mais les étoiles coûtent cher. L’une est partie, revenue, puis repartie. L’argent a manqué et, en 2015, le rideau est tombé. Les portes et les volets se sont fermés, les jardins sont retournés à l’état sauvage. Marc Meneau est mort en décembre 2020, à 77 ans. Ses obsèques ont eu lieu à la basilique de Vézelay, en haut de la colline qu’il avait eue sous les yeux toute sa vie.
+
+## Et pourtant, elle s’appelle L’Espérance
+
+L’histoire n’est pas finie. En 2024, l’une des fondatrices de Guédelon, le château que l’on construit dans la région avec des outils du Moyen Âge, a racheté avec d’autres L’Espérance à l’abandon. Le projet est d’en refaire un hôtel avec un restaurant, en hommage à Meneau. Passez devant pendant votre séjour, vous verrez où ils en sont.
+
+Marc Meneau en vidéo :
+https://youtu.be/Ui2XER9VFRM
+
+Saint-Père vu du ciel :
+https://youtu.be/XC_MX1HybF4
+
+Dans le deuxième film, on voit L’Espérance au bout de 42 secondes. Les toits de nos maisons passent à 1 minute 5 et à 1 minute 39.
+
+@story.3.subject
+Le roi Arthur repose-t-il près de Saint-Père ?
+
+@story.3.head
+Le roi Arthur est-il mort près de Saint-Père ?
+
+@story.3.body
+Bonjour {name},
+
+Plus que deux semaines environ. C’est le moment d’une énigme sur laquelle vous pourrez enquêter ici.
+
+Le légendaire roi Arthur a mené une vie si spectaculaire, héroïque et noble qu’on n’a toujours pas fini d’en écrire l’histoire. Si l’on revient aux sources les plus anciennes, des bribes de réalité surgissent peut-être de la brume de l’imagination, transmises de bouche à oreille depuis le VIe siècle.
+
+foto: nb-ridders | Le roi Arthur et ses chevaliers
+
+Dans son histoire des rois de Bretagne, écrite en 1136, Geoffroy de Monmouth raconte comment Arthur, six siècles plus tôt, traverse la Gaule, la France d’aujourd’hui. On y croise des noms comme Autun. Et on y entend l’éloge d’Avallon, ou plus précisément de l’île d’Avallon. Un lieu paradisiaque. C’est là qu’Arthur a disparu de la surface de la terre.
+
+Les Anglais ont toujours situé ce lieu chez eux. Pour eux, Avalon est un endroit mythique près de Glastonbury. Mais pourquoi Geoffroy n’aurait-il pas simplement nommé Glastonbury, l’un des hauts lieux chrétiens d’Angleterre ? Parce qu’il parlait d’Avallon, près de Vézelay, pensent certains chercheurs. Voilà une théorie intéressante à vérifier pendant un séjour au bord de la rivière.
+
+## Beaucoup de questions
+
+Blessé, Arthur aurait été amené dans la région d’Avallon et soigné par des femmes dans une station thermale. Était-ce Les Fontaines Salées, tout près de Saint-Père ? Est-il aussi passé dans la ville d’Avallon, où se croisaient des voies romaines ? A-t-il fait forger son épée par les forgerons du coin ? Sa cotte de mailles venait-elle du camp romain de Cora ? Et a-t-il été enterré dans la chapelle Saint-Jean-Baptiste, juste à la sortie de Saint-Père ? Le tas de pierres à gauche, quand on quitte le village vers l’amont, en est un vestige.
+
+Les théories les plus étranges, pour expliquer des mythes et des légendes plus étranges encore. Et pas la moindre réponse. C’est peut-être mieux ainsi, car un mystère n’est jamais aussi beau que sans réponse. Que peut souhaiter de plus celui qui cherche le Saint Graal ? Euh, une carte au trésor peut-être ? Bon, d’accord.
+
+## La carte au trésor
+
+1. Les Fontaines Salées : les bains où il aurait été soigné.
+2. Le tas de pierres à la sortie du village : sa tombe ?
+3. Avallon : l’île qui n’est pas une île.
+4. Le camp de Cora, près de Saint-Moré : pour la cotte de mailles.
+5. Quarré-les-Tombes : des cercueils de pierre autour de l’église, et personne ne sait exactement pourquoi.
+
+Si vous trouvez le Graal, prévenez-moi.
+
+@story.4.subject
+Pourquoi le bois de Paris passait devant votre maison
+
+@story.4.head
+Pourquoi il fallait jeter le bois de chauffage à la rivière
+
+@story.4.body
+Bonjour {name},
+
+La Cure coule juste devant la Maison de la Rivière et la Maison du Pêcheur. Selon la saison, son débit moyen va de 6 à 30 m³ d’eau par seconde. La Cure se jette dans l’Yonne, l’Yonne dans la Seine, et la Seine traverse Paris.
+
+À la fin du Moyen Âge, les forêts autour de la capitale s’épuisaient et il a fallu trouver d’autres moyens d’y faire venir du bois de chauffage. Sans bois, pas de chauffage ni de repas chaud : sans bois, la vie à Paris serait devenue impossible.
+
+foto: nb-parijs | Paris, où partait tout ce bois
+
+Le Morvan, la région qui commence ici, était et reste une immense forêt. Quelqu’un a dû se dire qu’un tronc d’arbre à Saint-Père, ou même plus en amont, n’était au fond qu’à quelques mètres de Paris : juste de quoi le traîner jusqu’à l’eau. Alors pourquoi ne pas jeter le bois dans la Cure et le repêcher à Paris ?
+
+C’est ainsi que les bûcherons du Morvan se sont mis à jeter leur bois en masse dans la rivière. En automne, des troncs passaient sans fin devant Saint-Père. Un peu plus en aval, près de Vermenton, on les assemblait en énormes trains de bois, longs de 75 mètres. De là, il restait deux semaines de dérive jusqu’à Paris. Cela a duré près de 400 ans. Les trois quarts des poêles et des fourneaux parisiens brûlaient du bois du Morvan.
+
+foto: nb-vlot | Au travail sur un train de bois
+
+En 1854, quelqu’un a cru avoir encore une bonne idée. On a construit un barrage sur la Cure, ce qui a créé le lac des Settons, un beau lac à une heure de voiture en amont (où il fait d’ailleurs bon se baigner l’été, depuis ses petites plages tranquilles). Pour donner de l’élan à de grandes quantités de bois, il suffirait d’ouvrir un instant les vannes. Mais ces tsunamis d’eau et de bois n’ont pas donné ce qu’on en espérait.
+
+De plus, on construisait presque au même moment des canaux et des voies ferrées, et le bois pouvait partir pour Paris en bateau et en train. Puis le charbon est arrivé dans les poêles, et le Morvan a perdu son importance pour Paris. Depuis, plus personne ne jette son bois dans la Cure.
+
+## En montgolfière au-dessus de Vézelay
+
+À la fin d’une belle journée, on voit souvent passer des montgolfières, avec des gens qui saluent joyeusement quand ils volent assez bas. Parfois, ils filment la vue d’en haut et la mettent sur YouTube.
+
+Survoler Vézelay :
+https://youtu.be/P2fiyh_iO9g
+
+Des cuivres en montgolfière :
+https://youtu.be/W8dXpE5QUPk
+
+@story.5.subject
+Comment Marie Madeleine est arrivée à Vézelay
+
+@story.5.head
+Comment Marie Madeleine a gravi la colline de Vézelay
+
+@story.5.body
+Bonjour {name},
+
+Comment et quand les os et les mèches de cheveux de Marie Madeleine sont-ils arrivés à Vézelay ? Depuis 900 ans, personne ne le sait. Ils y sont depuis plus de mille ans. Au XIe siècle, quand tout le monde s’est pris de passion pour les reliques, l’abbé a demandé à ses moines lettrés d’inventer une origine crédible.
+
+L’un d’eux a imaginé qu’un moine de Vézelay était parti les chercher à Jérusalem, mais c’était trop invraisemblable. Une autre idée était que Marie Madeleine était venue elle-même en France, sur une petite barque sans voiles, donc guidée non par le hasard du vent mais par Dieu. La version où l’amie de Jésus se rendait en personne à Vézelay, tandis que ses compagnons continuaient vers Glastonbury, n’a pris qu’en Angleterre. Les moines de Vézelay la trouvaient trop irréaliste.
+
+Ils ont fini par s’en tenir à ceci : Marie Madeleine avait médité nue pendant trente ans dans une grotte de la Sainte-Baume, dans le sud de la France, ses os y avaient été enterrés, et un moine de Vézelay les avait déterrés pour les sauver des Sarrasins qui avançaient.
+
+Le voyage du moine Badilon se lit comme un roman d’aventures. D’abord, il déterre le corps en secret, la nuit. Puis, en route, sous une pluie battante, il doit le découper parce qu’il est trop lourd. Et tout près de Vézelay, à Saint-Père, impossible d’avancer ou de reculer. Les os étaient devenus si lourds que les moines ont dû descendre de la colline pour alléger Marie Madeleine par le chant et la prière. De bonne grâce, elle s’est enfin laissé porter jusqu’en haut.
+
+foto: nb-koor | La basilique de Vézelay, vue de derrière
+
+L’histoire de Badilon est passée comme une lettre à la poste, et le pape a reconnu Vézelay comme seul propriétaire des saints os de Marie Madeleine. Les récits de miracles se sont multipliés. On guérissait près d’elle, et pour qui l’invoquait, même la mort n’était plus une fatalité. Mais Marie avait surtout du succès comme sainte des pécheurs : des voleurs, des prisonniers et des prostituées. Si lourde que soit votre conscience, Marie, elle-même jadis femme déchue, comprenait.
+
+Des millions de gens ont marché jusqu’à Vézelay. Des rois et des papes sont venus aussi. On croyait que cela ne finirait jamais, mais au bout de deux siècles est arrivée une mauvaise nouvelle : à la Sainte-Baume, on affirmait avoir trouvé le vrai corps de Marie.
+
+## La fête est finie
+
+L’histoire inventée par les moines de Vézelay s’est alors retournée contre eux. Au début, ils ont fait comme beaucoup de gens devant une mauvaise nouvelle : ils l’ont ignorée. La nouvelle église venait d’être achevée et croulait presque sous les sculptures qu’on y avait rassemblées. C’était du jamais vu pour la plupart des pèlerins, qui n’entraient guère dans des maisons en pierre et n’avaient jamais vu de sculpture. Un Disneyland pieux.
+
+foto: nb-schip | À l’intérieur de la basilique. Les reliques sont dans la crypte, en dessous
+
+Tant que les foules continuaient à venir, les moines pouvaient mener leur vie de luxe. La prostitution leur rapportait aussi une jolie somme pour prix de leur silence. Mais aucun revenu ne suffisait à rassasier le cochon vorace qu’était devenu le monastère. Les habitants y vivaient presque en serfs, et leur haine a tant bouillonné que, lors d’un des soulèvements, ils ont tué dans l’église l’abbé qui s’enfuyait.
+
+Quand, pour comble de malheur, le pape a cru lui aussi à l’histoire de la Sainte-Baume, c’en était fini de Vézelay. La fête s’est arrêtée net. Le flot des pèlerins s’est détourné vers la Sainte-Baume, et les grandes heures de Vézelay étaient passées pour toujours.
+
+@story.off.link
+Vous préférez ne pas recevoir ces histoires ? C’est ici
+
+@story.off.title
+Histoires de la région
+
+@story.off.text
+Autour de votre séjour, je vous envoie de temps en temps une histoire sur Saint-Père et Vézelay.
+
+@story.off.btn
+Ne plus recevoir d’histoires
+
+@story.off.done
+Vous ne recevrez plus d’histoires. Les mails sur votre réservation continueront d’arriver.

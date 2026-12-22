@@ -39,5 +39,6 @@ $p = ['methods' => implode(['nl' => ' of ', 'en' => ' or ', 'de' => ' oder ', 'f
     <?php foreach (key_photos() as $i => $_): ?><img class="kluis" src="<?= e("$here/sleutel-" . ($i + 1)) ?>" alt="<?= e(t('guide.key.photo')) ?>" width="1000" height="562" loading="lazy"><?php endforeach; endif ?>
     <?php if (setting('wifi_name') !== ''): ?><h3><?= e(t('guide.wifi')) ?></h3><p><?= nl2br(e(t('guide.wifi.how', ['name' => setting('wifi_name'), 'pass' => setting('wifi_pass')]))) ?></p><?php endif; endif ?>
     <?= rich(t("guide.$h", price_vars())) . rich(t('guide.common', price_vars())) ?></div><?php endif ?>
+  <?php if ($s === 'paid' && $own && $b['end'] > today()): $no = str_contains($b['auto'], ',nostory,'); ?><div id="verhalen"><h2><?= e(t('story.off.title')) ?></h2><p><?= e(t($no ? 'story.off.done' : 'story.off.text')) ?></p><?php if (!$no): ?><form method="post" action="<?= e($here) ?>"><button class="recalc" name="do" value="nostory"><?= e(t('story.off.btn')) ?></button></form><?php endif ?></div><?php endif ?>
   <p><a class="more" href="<?= e(page_url('contact')) ?>"><?= e(t('koert.cta')) ?></a></p>
 </section>

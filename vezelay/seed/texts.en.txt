@@ -1119,14 +1119,6 @@ Any trouble on the way? Call me on {phone}.
 
 Have a good journey!
 
-@mail.during.subject
-During your stay at the {house}
-
-@mail.during.head
-Good to have you here
-
-@mail.during.body
-
 @mail.after.subject
 Thank you for staying at the {house}
 
@@ -1197,3 +1189,193 @@ Deposit | Extra electricity ({kwh} kWh) | Extra firewood ({wood} x) | Other: {wh
 
 @refund.cancel
 This amount follows from the cancellation terms in your contract.
+
+@story.1.subject
+How the centuries flowed past Saint-Père
+
+@story.1.head
+How the centuries flowed past Saint-Père
+
+@story.1.body
+Dear {name},
+
+In about six weeks you will be here. Until then I'll send you a story now and again about the place you are coming to. This is the first one.
+
+People were already living along the banks of the Cure in prehistoric times. It was the age of mammoths and bison, some 30,000 years ago. In winter they lived in the mouths of the caves at Arcy, some way downstream, and roamed the river fishing and hunting. In the warm summers they probably lived in huts by the water. Handy for drinking, fishing and the washing.
+
+And so it went on for thousands of years. Until the day somebody near what is now Saint-Père tried to wash their dirty hands or feet in a pool that welled up from a hole in the meadow. It tingled on the skin and it tasted strange. They probably filled a pouch with it and took it home.
+
+By now we have reached 3000 BC, and it was the start of an ever busier use of the salt springs. In those days everything of value was given a religious meaning, so the spring was seen as a miracle. And really it is one: the water welling up from the ground, the bubbles, the taste and above all, as people discovered, its healing power.
+
+The water of Saint-Père became famous all over the region and beyond. In time the Celts built a small temple here for the goddess of the spring, who was probably Sula. Sick pilgrims came to Saint-Père to drink the water and wash in it, and to walk the round of Sula at full moon: a circle of stones around the main spring, which you can still see today.
+
+## Baths, a villa and a convent
+
+Between the year nought and 300 the Romans turned Sula's temple into a bathhouse, dedicated to their goddess Minerva. Around that time or a little later a rich magistrate settled in what is now Saint-Père. The place was named after him: Vezeliacus. He built a villa and, as was usual then, guest quarters, houses for the servants, a bakery and at least one farm, so that the estate could look after itself. The Riverhouse and the Fisherhouse quite likely stand on the land of that estate. Perhaps fishermen who belonged to the villa lived on this spot with their families.
+
+In 858 Girart and Berthe of Vienne founded a convent on what had become their estate, probably to bring Christianity to the region. At first things turned out differently. Instead of a triumphal march through pagan country, the nuns were driven out within a few decades by the Vikings, who came plundering through the region. The survivors fled up the hill, and there, at the highest point, monks founded a new monastery. They called it Vézelay.
+
+foto: nb-ruine | The ruin of the old church in Saint-Père
+
+The villa, the convent and the church of what later came to be called Saint-Père were destroyed. The ruin of the church is still there. New buildings rose from the rubble, including a church meant to compete with the one in Vézelay. But in one way everything in Saint-Père always stayed the same: the water flowed through the village, and it still does today.
+
+You can see the baths for yourself when you are here. They are now called Les Fontaines Salées, and they are close to the village.
+
+@story.2.subject
+When presidents still came to Saint-Père for lunch
+
+@story.2.head
+When presidents still came to Saint-Père for lunch
+
+@story.2.body
+Dear {name},
+
+Saint-Père is a village with a few streets, a church and a river. You wouldn't guess that presidents once came here for lunch by helicopter.
+
+But they did. For decades one of the most famous restaurants in France stood here: L'Espérance, which means Hope, run by Marc Meneau. In the evening you could see the lights glowing in its gardens from the house. Behind the walls the rich and powerful of France and the rest of the world came and went. Expensive cars, film stars, captains of industry, and now and then a dictator.
+
+## The grocer's boy
+
+Meneau did not come from a grand family. He was a boy from the village. His father made harnesses and his mother ran a little shop with a café. Together with his wife Françoise he turned that shop into a restaurant. The first Michelin star came in the 1970s, the third in the 1980s. It doesn't go any higher.
+
+He cooked with what grew here, from his own vegetable garden. His most famous bite was the cromesqui: a crisp fried cube with liquid foie gras inside. You had to put it in your mouth whole, and only then bite. Anyone who forgot ended up wearing it. He also helped bring the vineyards around Vézelay back to life. So when you drink a glass of white Vézelay here, you are drinking to him a little as well.
+
+In 1988 the French president Mitterrand and the German chancellor Kohl had lunch there together. The singer Serge Gainsbourg liked it so much that he stayed for months at the end of his life.
+
+foto: nb-tafel | You can also cook for yourself, at the table in the Riverhouse
+
+## A boiled egg for 85 euros
+
+In France the chef of a top restaurant is a kind of film star, and Meneau rather enjoyed that. An oeuf dur, a boiled egg with mayonnaise, cost 85 euros there. The French don't mind spending a good part of their income on food. Tell them that eating well is the same as making love, and they will happily talk about it all evening.
+
+But stars are expensive to keep. One went, came back, and went again. The money ran out, and in 2015 it was over. The gates and shutters closed and the gardens grew wild. Marc Meneau died in December 2020, aged 77. His funeral was in the basilica of Vézelay, on top of the hill he had looked up at all his life.
+
+## Still, it is called Hope
+
+The story isn't finished. In 2024 one of the founders of Guédelon, the castle being built near here with medieval tools, bought the derelict L'Espérance together with others. The plan is to turn it into a hotel with a restaurant again, as a tribute to Meneau. Walk past when you are here and see how far they have got.
+
+Marc Meneau on video:
+https://youtu.be/Ui2XER9VFRM
+
+Saint-Père from the air:
+https://youtu.be/XC_MX1HybF4
+
+In the second film you can see L'Espérance after 42 seconds. The roofs of our houses go by at 1 minute 5 and at 1 minute 39.
+
+@story.3.subject
+Is King Arthur buried near Saint-Père?
+
+@story.3.head
+Did King Arthur die near Saint-Père?
+
+@story.3.body
+Dear {name},
+
+About two weeks to go. Time for a riddle you can look into yourself once you are here.
+
+The legendary King Arthur led a life so spectacular, heroic and noble that people are still writing about it today. If we go back to the oldest sources, scraps of reality may loom up out of the mist of fantasy, perhaps passed on by word of mouth since the sixth century.
+
+foto: nb-ridders | King Arthur and his knights
+
+In his history of the kings of Britain, from 1136, Geoffrey of Monmouth describes how Arthur marched through Gaul, now France, six centuries earlier. Place names such as Autun come by. And he sings the praises of Avallon, or the isle of Avallon to be precise. A paradise. That is where Arthur vanished from the face of the earth.
+
+The English have always put that place in their own country. For them Avalon is a sort of mythical spot near Glastonbury. But why would Geoffrey not simply have named Glastonbury, one of the most important Christian places in England? Because he meant Avallon near Vézelay, some Arthur hunters think. And that is an interesting theory to look into while you are staying by the river.
+
+## Many questions
+
+The wounded Arthur is said to have been taken to the Avallon region and cared for by women at a spa. Was that Les Fontaines Salées, close to Saint-Père? Did he also visit the town of Avallon, where Roman roads crossed? Did he have his sword made by the smiths around here? Did his chain mail come from the Roman camp of Cora? And was he buried in the chapel of John the Baptist, just outside Saint-Père? The heap of stones on the left as you walk upstream out of the village is what remains of it.
+
+The strangest theories, to explain even stranger myths and legends. And no answers at all. Perhaps that is just as well, because a mystery is at its best without answers. What more could anyone looking for the Holy Grail want? Er, a treasure map perhaps? Oh, go on then.
+
+## The treasure map
+
+1. Les Fontaines Salées: the baths where he is said to have been nursed.
+2. The heap of stones outside the village: his grave?
+3. Avallon: the island that isn't an island.
+4. The camp of Cora near Saint-Moré: for the chain mail.
+5. Quarré-les-Tombes: stone coffins around the church, and nobody knows exactly why.
+
+If you find the Grail, do let me know.
+
+@story.4.subject
+Why the firewood of Paris floated past your house
+
+@story.4.head
+Why you had to throw your firewood into the river
+
+@story.4.body
+Dear {name},
+
+The Cure flows right past the Riverhouse and the Fisherhouse. It carries between 6 and 30 m³ of water a second on average, depending on the season. The Cure runs into the Yonne, the Yonne into the Seine, and the Seine flows through Paris.
+
+When the forests around that great city ran out at the end of the Middle Ages, people had to find other ways of getting firewood to Paris. No wood meant no heating and no hot food, so without it life in Paris would have become impossible.
+
+foto: nb-parijs | Paris, where all the wood was going
+
+The Morvan, the region that starts here, was and is one very big forest. Someone must have worked out that a tree trunk in Saint-Père, or even further upstream, is really only a few metres of hauling away from Paris. So why not just throw the wood into the Cure and fish it out again in Paris?
+
+And so the woodcutters of the Morvan began throwing their wood into the river on a huge scale. In autumn an endless stream of trunks came past Saint-Père. A little further downstream, near Vermenton, they were bound into enormous rafts, up to 75 metres long. From there it was another two weeks of drifting to Paris. It went on like that for almost 400 years. Three quarters of the stoves and cookers in Paris burned wood from the Morvan.
+
+foto: nb-vlot | At work on a timber raft
+
+In 1854 somebody thought they had another good idea. A dam was built across the Cure, which created the Lac des Settons, a good-sized lake an hour's drive upstream (and a lovely place for a swim in summer, by the way, from its quiet little beaches). To speed up big loads of wood, all you would have to do was open the sluices for a moment. But these tsunamis of water and wood never delivered what people had hoped.
+
+Besides, canals and railways were being built at almost the same time, so the wood could go to Paris by boat and train. Then coal arrived to heat the stoves, and the Morvan no longer mattered to Paris. From then on nobody threw their wood into the Cure any more.
+
+## Over Vézelay in a hot-air balloon
+
+At the end of a fine day you often see hot-air balloons drifting over, full of people who wave cheerfully when they are low enough. Sometimes they film the view from up there and put it on YouTube.
+
+Fly along over Vézelay:
+https://youtu.be/P2fiyh_iO9g
+
+A brass quintet in a balloon:
+https://youtu.be/W8dXpE5QUPk
+
+@story.5.subject
+How Mary Magdalene ended up in Vézelay
+
+@story.5.head
+How Mary Magdalene climbed the hill of Vézelay
+
+@story.5.body
+Dear {name},
+
+For 900 years nobody has known how or when the bones and locks of hair of Mary Magdalene ended up in Vézelay. They have been here for more than a thousand years. When relics became all the rage in the eleventh century, the abbot set his most learned monks to work on inventing a believable story about where they came from.
+
+One of them made up a monk from Vézelay who had travelled to Jerusalem to fetch them, but nobody would have believed that. Another idea was that Mary Magdalene had come to France herself, in a little boat without sails, so guided not by a chance wind but by God. The version in which Jesus' friend travelled to Vézelay in person, while the rest of her party went on to Glastonbury, only caught on in England. The monks of Vézelay found it too far-fetched.
+
+In the end they settled on the version in which Mary Magdalene had spent thirty years meditating naked in a cave at Sainte-Baume, in the south of France. Her bones were buried there, and a monk from Vézelay had dug them up to save them from the advancing Saracens.
+
+The journey of this monk, Badilo, reads like an adventure novel. First he secretly digs up the body at night. Then, on the way, in the pouring rain, he has to chop it into pieces because it turns out to be too heavy. And then, close to Vézelay, in Saint-Père, it won't move forwards or backwards. The bones had become so heavy that the monks had to come down the hill to lighten Mary Magdalene with song and prayer. In the end she willingly let herself be carried up.
+
+foto: nb-koor | The basilica of Vézelay, seen from behind
+
+People lapped up Badilo's story, and the pope recognised Vézelay as the only owner of Mary Magdalene's holy bones. A flood of miracle stories followed. People were healed near her, and for those who called on her even death was not inevitable. But above all Mary did well as the saint of sinners: of thieves, prisoners and prostitutes. However bad your conscience was, Mary, once a fallen woman herself, understood.
+
+Millions walked to Vézelay. Kings and popes came too. It looked as if the good times would never end, but after two centuries there was bad news: in Sainte-Baume they claimed to have found Mary's real body.
+
+## The party is over
+
+The story the monks of Vézelay had made up about Magdalene's bones now turned against them. At first they did what many people do with bad news: they ignored it. The new church had only just been finished, and was almost collapsing under all the sculpture that had been brought together in it. That was something new for most pilgrims, who hardly ever set foot in a stone house and had never seen a carving. Holy Disneyland.
+
+foto: nb-schip | Inside the basilica. The relics are in the crypt below
+
+As long as the crowds kept coming, the monks could go on living in luxury. Prostitution earned them a tidy sum in hush money as well. But no income was ever enough to satisfy the greedy pig the monastery had become. The townspeople lived almost as its serfs, and their hatred boiled over so badly that during one of the uprisings they beat the fleeing abbot to death in the church.
+
+When, to make matters worse, the pope also went along with the story from Sainte-Baume, it was all over for Vézelay. The party came to an abrupt end. The stream of pilgrims turned towards Sainte-Baume, and Vézelay's glory days were gone for good.
+
+@story.off.link
+Prefer no stories? Turn them off here
+
+@story.off.title
+Stories about the area
+
+@story.off.text
+Around your stay I send you a story about Saint-Père and Vézelay now and again.
+
+@story.off.btn
+Stop sending stories
+
+@story.off.done
+You won't get any more stories. Emails about your booking will still arrive.

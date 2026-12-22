@@ -1119,14 +1119,6 @@ Ist unterwegs etwas? Ruft mich an: {phone}.
 
 Gute Reise!
 
-@mail.during.subject
-Während eures Aufenthalts ({house})
-
-@mail.during.head
-Schön, dass ihr da seid
-
-@mail.during.body
-
 @mail.after.subject
 Danke für euren Aufenthalt ({house})
 
@@ -1197,3 +1189,193 @@ Kaution | Zusätzlicher Strom ({kwh} kWh) | Zusätzliches Holz ({wood} x) | Sons
 
 @refund.cancel
 Der Betrag ergibt sich aus den Stornobedingungen im Vertrag.
+
+@story.1.subject
+Wie in Saint-Père die Jahrhunderte vorbeiflossen
+
+@story.1.head
+Wie in Saint-Père die Jahrhunderte vorbeiflossen
+
+@story.1.body
+Guten Tag {name},
+
+in etwa sechs Wochen seid ihr hier. Bis dahin schicke ich euch ab und zu eine Geschichte über den Ort, an dem ihr dann wohnt. Das ist die erste.
+
+Schon in der Urzeit lebten Menschen an den Ufern der Cure. Es war die Zeit der Mammuts und Bisons, vor etwa 30.000 Jahren. Im Winter bewohnten sie die Eingänge der Höhlen von Arcy, ein Stück flussabwärts, und zogen fischend und jagend den Fluss entlang. In den warmen Sommern wohnten sie wahrscheinlich in Hütten am Wasser. Praktisch zum Trinken, Fischen und Waschen.
+
+Und so blieb es, Tausende von Jahren. Bis zu dem Tag, an dem jemand in der Nähe des heutigen Saint-Père seine schmutzigen Hände oder Füße in einer Pfütze waschen wollte, die aus einem Loch in der Wiese quoll. Es kribbelte auf der Haut und schmeckte seltsam. Wahrscheinlich hat er seinen Beutel damit gefüllt und es mit nach Hause genommen.
+
+Wir sind inzwischen bei 3000 vor Christus, und die Salzquellen wurden von da an immer mehr genutzt. Weil man früher alles Wertvolle religiös deutete, galt die Quelle als Wunder. Und das ist sie eigentlich auch: das Wasser, das aus dem Boden quillt, die Luftblasen, der Geschmack und vor allem, wie man entdeckte, seine heilende Wirkung.
+
+Das Wasser aus Saint-Père wurde in der ganzen Gegend und darüber hinaus berühmt. Mit der Zeit bauten die Kelten hier einen kleinen Tempel für die Göttin der Quelle, wahrscheinlich Sula. Kranke Pilger kamen nach Saint-Père, um das Wasser zu trinken und sich damit zu waschen, und um bei Vollmond die Runde der Sula zu gehen: einen Kreis aus Steinen um die Hauptquelle, den man heute noch sieht.
+
+## Bäder, eine Villa und ein Kloster
+
+Zwischen dem Jahr null und 300 bauten die Römer den Tempel der Sula zu einem Badehaus um, geweiht ihrer Göttin Minerva. In dieser Zeit oder etwas später ließ sich ein reicher Beamter im heutigen Saint-Père nieder. Der Ort wurde nach ihm benannt: Vezeliacus. Er baute eine Villa und, wie damals üblich, Gästehäuser, Häuser für die Bediensteten, eine Bäckerei und mindestens einen Bauernhof, damit sich das Ganze selbst versorgen konnte. Gut möglich, dass das Flusshaus und das Fischerhaus auf dem Gelände dieses Landguts stehen. Vielleicht wohnten hier Fischer mit ihren Familien, die zur Villa gehörten.
+
+Im Jahr 858 gründeten Girart und Berthe von Vienne auf dem Landgut, das inzwischen ihnen gehörte, ein Frauenkloster, wahrscheinlich um die Gegend zu christianisieren. Das kam zunächst anders. Statt eines Triumphzugs durch heidnisches Gebiet wurden die Nonnen schon nach einigen Jahrzehnten von den Normannen vertrieben, die plündernd durch die Gegend zogen. Die Überlebenden flohen auf den Berg, und Mönche gründeten dort, am höchsten Punkt, ein neues Kloster. Sie nannten es Vézelay.
+
+foto: nb-ruine | Die Ruine der alten Kirche in Saint-Père
+
+Die Villa, das Kloster und die Kirche des Ortes, der später Saint-Père hieß, wurden zerstört. Die Ruine der Kirche steht noch. Auf den Trümmern entstanden neue Gebäude, darunter eine Kirche, die der von Vézelay Konkurrenz machen sollte. Aber in einem blieb in Saint-Père immer alles gleich: Durch das Dorf floss das Wasser, und so ist es bis heute.
+
+Die Bäder könnt ihr euch selbst ansehen. Sie heißen heute Les Fontaines Salées und liegen ganz in der Nähe des Dorfes.
+
+@story.2.subject
+Als noch Präsidenten zum Essen nach Saint-Père kamen
+
+@story.2.head
+Als noch Präsidenten zum Essen nach Saint-Père kamen
+
+@story.2.body
+Guten Tag {name},
+
+Saint-Père ist ein Dorf mit ein paar Straßen, einer Kirche und einem Fluss. Man würde nicht denken, dass hier einmal Präsidenten mit dem Hubschrauber zum Mittagessen kamen.
+
+Aber so war es. Jahrzehntelang stand hier eines der berühmtesten Restaurants Frankreichs: L'Espérance, die Hoffnung, von Marc Meneau. Abends sah man vom Haus aus die Lichter in den Gärten leuchten. Hinter den Mauern war es ein ständiges Kommen und Gehen der Reichen und Mächtigen aus Frankreich und dem Rest der Welt. Teure Autos, Filmstars, Konzernchefs und ab und zu ein Diktator.
+
+## Der Junge aus dem Dorfladen
+
+Meneau kam nicht aus einer vornehmen Familie. Er war ein Junge aus dem Dorf. Sein Vater machte Pferdegeschirre, seine Mutter hatte einen kleinen Laden mit Café. Aus diesem Laden machte er mit seiner Frau Françoise ein Restaurant. In den siebziger Jahren kam der erste Michelin-Stern, in den achtziger Jahren der dritte. Mehr gibt es nicht.
+
+Er kochte mit dem, was hier wuchs, aus dem eigenen Gemüsegarten. Sein berühmtester Happen war das Cromesqui: ein knusprig frittierter Würfel mit flüssiger Foie gras darin. Im Ganzen in den Mund, und erst dann zubeißen. Wer das vergaß, hatte alles auf dem Hemd. Er half auch, die Weinberge rund um Vézelay wieder zum Leben zu erwecken. Wenn ihr hier ein Glas weißen Vézelay trinkt, trinkt ihr also auch ein bisschen auf ihn.
+
+1988 saßen der französische Präsident Mitterrand und Bundeskanzler Kohl hier zusammen beim Mittagessen. Dem Sänger Serge Gainsbourg gefiel es so gut, dass er am Ende seines Lebens monatelang blieb.
+
+foto: nb-tafel | Selbst kochen geht auch, am Tisch im Flusshaus
+
+## Ein gekochtes Ei für 85 Euro
+
+Wer in Frankreich Küchenchef eines Spitzenrestaurants ist, ist eine Art Filmstar, und Meneau genoss das durchaus. Ein oeuf dur, ein gekochtes Ei mit Mayonnaise, kostete bei ihm 85 Euro. Die Franzosen geben gern einen großen Teil ihres Einkommens für gutes Essen aus. Dass gutes Essen dasselbe ist wie Liebe machen, darüber reden sie hier mit Vergnügen.
+
+Aber Sterne sind teuer. Einer ging, kam zurück und ging wieder. Das Geld ging aus, und 2015 war Schluss. Tore und Fensterläden wurden geschlossen, die Gärten wuchsen zu. Marc Meneau starb im Dezember 2020 mit 77 Jahren. Die Trauerfeier war in der Basilika von Vézelay, oben auf dem Berg, zu dem er sein Leben lang hinaufgeschaut hatte.
+
+## Und doch heißt es Hoffnung
+
+Die Geschichte ist noch nicht zu Ende. 2024 kaufte eine der Gründerinnen von Guédelon, der Burg, die hier in der Gegend mit mittelalterlichem Werkzeug gebaut wird, zusammen mit anderen das verfallene L'Espérance. Es soll wieder ein Hotel mit Restaurant werden, als Hommage an Meneau. Geht mal vorbei und schaut, wie weit sie sind.
+
+Marc Meneau im Video:
+https://youtu.be/Ui2XER9VFRM
+
+Saint-Père aus der Luft:
+https://youtu.be/XC_MX1HybF4
+
+Im zweiten Film seht ihr L'Espérance nach 42 Sekunden. Die Dächer unserer Häuser kommen nach 1 Minute 5 und nach 1 Minute 39.
+
+@story.3.subject
+Liegt König Artus bei Saint-Père?
+
+@story.3.head
+Ist König Artus bei Saint-Père gestorben?
+
+@story.3.body
+Guten Tag {name},
+
+noch etwa zwei Wochen. Zeit für ein Rätsel, dem ihr hier selbst nachgehen könnt.
+
+Der legendäre König Artus führte ein so spektakuläres, heldenhaftes und edles Leben, dass bis heute darüber geschrieben wird. Gehen wir zu den ältesten Quellen zurück, tauchen aus dem Nebel der Fantasie vielleicht Fetzen von Wirklichkeit auf, die seit dem sechsten Jahrhundert mündlich weitergegeben wurden.
+
+foto: nb-ridders | König Artus mit seinen Rittern
+
+Geoffrey von Monmouth beschreibt in seiner Geschichte der britischen Könige von 1136, wie Artus sechs Jahrhunderte zuvor durch Gallien zog, das heutige Frankreich. Ortsnamen wie Autun kommen vor. Und er singt ein Loblied auf Avallon, genauer gesagt auf die Insel Avallon. Ein paradiesischer Ort. Dort ist Artus vom Erdboden verschwunden.
+
+Die Engländer suchen diesen Ort seit jeher im eigenen Land. Für sie ist Avalon ein mythischer Ort bei Glastonbury. Aber warum hätte Geoffrey Glastonbury, einen der wichtigsten christlichen Orte Englands, dann nicht einfach beim Namen genannt? Weil er Avallon bei Vézelay meinte, denken manche Artus-Forscher. Und das ist eine interessante Theorie, der man bei einem Aufenthalt am Fluss nachgehen kann.
+
+## Viele Fragen
+
+Verwundet soll Artus in die Gegend von Avallon gebracht und dort in einem Kurbad von Frauen gepflegt worden sein. Waren das Les Fontaines Salées, ganz nah bei Saint-Père? Kam er auch in die Stadt Avallon, wo sich römische Straßen kreuzten? Ließ er sein Schwert bei den Schmieden hier in der Gegend machen? Stammte sein Kettenhemd aus dem römischen Lager Cora? Und wurde er in der Kapelle von Johannes dem Täufer begraben, gleich außerhalb von Saint-Père? Der Steinhaufen links, wenn man flussaufwärts aus dem Dorf geht, ist ein Rest davon.
+
+Die seltsamsten Theorien, um noch seltsamere Mythen und Legenden zu erklären. Und überhaupt keine Antworten. Vielleicht ist das auch gut so, denn ohne Antworten ist ein Rätsel am schönsten. Was kann sich jemand auf der Suche nach dem Heiligen Gral noch wünschen? Äh, vielleicht doch eine Schatzkarte? Na gut.
+
+## Die Schatzkarte
+
+1. Les Fontaines Salées: die Bäder, in denen er gepflegt worden sein soll.
+2. Der Steinhaufen vor dem Dorf: sein Grab?
+3. Avallon: die Insel, die keine Insel ist.
+4. Das Lager Cora bei Saint-Moré: für das Kettenhemd.
+5. Quarré-les-Tombes: steinerne Särge rund um die Kirche, und niemand weiß genau, warum.
+
+Wenn ihr den Gral findet, sagt mir kurz Bescheid.
+
+@story.4.subject
+Warum das Holz für Paris an eurem Haus vorbeischwamm
+
+@story.4.head
+Warum man das Brennholz in den Fluss werfen musste
+
+@story.4.body
+Guten Tag {name},
+
+am Flusshaus und am Fischerhaus fließt die Cure vorbei. Je nach Jahreszeit führt sie im Durchschnitt 6 bis 30 m³ Wasser pro Sekunde. Die Cure mündet in die Yonne, die Yonne in die Seine, und die fließt durch Paris.
+
+Als am Ende des Mittelalters die Wälder rund um diese Weltstadt knapp wurden, musste man andere Wege finden, um Brennholz nach Paris zu bekommen. Ohne Holz keine Heizung und kein warmes Essen, ohne Holz wäre das Leben in Paris also unmöglich geworden.
+
+foto: nb-parijs | Paris, das Ziel des ganzen Holzes
+
+Der Morvan, die Gegend, die hier beginnt, war und ist ein riesiger Wald. Irgendjemand muss sich gedacht haben, dass man einen Baumstamm in Saint-Père oder noch weiter flussaufwärts eigentlich nur ein paar Meter schleppen muss, damit er nach Paris kommt. Warum also das Holz nicht einfach in die Cure werfen und es in Paris wieder herausfischen?
+
+So kam es, dass die Holzfäller im Morvan ihr Holz massenweise in den Fluss warfen. Im Herbst trieben endlos viele Baumstämme an Saint-Père vorbei. Etwas weiter flussabwärts, bei Vermenton, wurden sie zu gewaltigen Flößen zusammengebunden, bis zu 75 Meter lang. Von dort trieben sie noch zwei Wochen bis Paris. So ging es fast 400 Jahre lang. Drei Viertel der Pariser Öfen und Herde brannten mit Holz aus dem Morvan.
+
+foto: nb-vlot | Bei der Arbeit auf einem Holzfloß
+
+1854 meinte wieder jemand, eine gute Idee zu haben. Man baute einen Damm in die Cure, und so entstand der Lac des Settons, ein ordentlicher See, eine Autostunde flussaufwärts (an den ruhigen kleinen Stränden kann man im Sommer übrigens herrlich baden). Um große Mengen Holz in Schwung zu bringen, müsste man nur kurz die Schleusen öffnen. Aber diese Tsunamis aus Wasser und Holz brachten nicht, was man sich erhofft hatte.
+
+Außerdem wurden fast zur gleichen Zeit Kanäle und Bahnstrecken gebaut, sodass das Holz mit Schiff und Zug nach Paris kommen konnte. Als dann mit Kohle geheizt wurde, war der Morvan für Paris nicht mehr wichtig. Seitdem wirft niemand mehr sein Holz in die Cure.
+
+## Im Heißluftballon über Vézelay
+
+Am Ende eines schönen Tages sieht man oft Heißluftballons vorbeiziehen, mit Leuten darin, die fröhlich winken, wenn sie tief genug fliegen. Manchmal filmen sie von oben und stellen die Videos auf YouTube.
+
+Mitfliegen über Vézelay:
+https://youtu.be/P2fiyh_iO9g
+
+Blechbläser im Heißluftballon:
+https://youtu.be/W8dXpE5QUPk
+
+@story.5.subject
+Wie Maria Magdalena nach Vézelay kam
+
+@story.5.head
+Wie Maria Magdalena den Berg von Vézelay erklomm
+
+@story.5.body
+Guten Tag {name},
+
+wie und wann die Knochen und Haarlocken von Maria Magdalena nach Vézelay gekommen sind, weiß seit 900 Jahren niemand. Sie liegen schon über tausend Jahre hier. Als im elften Jahrhundert ein Hype um Reliquien entstand, ließ der Abt seine gelehrten Mönche eine glaubwürdige Herkunftsgeschichte erfinden.
+
+Einer dachte sich aus, dass ein Mönch aus Vézelay nach Jerusalem gereist war, um sie zu holen, aber das war zu unglaubwürdig. Eine andere Idee war, dass Maria Magdalena selbst nach Frankreich gekommen war, in einem kleinen Boot ohne Segel, also nicht vom zufälligen Wind gelenkt, sondern von Gott. Die Variante, in der die Freundin von Jesus selbst nach Vézelay gereist war, während der Rest ihrer Gesellschaft nach Glastonbury weiterzog, kam nur in England an. Den Mönchen von Vézelay war sie zu unrealistisch.
+
+Am Ende blieben sie bei dieser Fassung: Maria Magdalena hatte in Südfrankreich dreißig Jahre lang nackt in einer Höhle in Sainte-Baume meditiert, ihre Knochen waren dort begraben, und ein Mönch aus Vézelay hatte sie ausgegraben, um sie vor den anrückenden Sarazenen zu retten.
+
+Die Reise des Mönchs Badilo liest sich wie ein Abenteuerroman. Erst gräbt er nachts heimlich die Leiche aus. Dann muss er sie unterwegs im strömenden Regen in Stücke hacken, weil sie zu schwer ist. Und kurz vor Vézelay, in Saint-Père, geht es weder vor noch zurück. Die Knochen waren so schwer geworden, dass die Mönche vom Berg herunterkommen mussten, um Maria Magdalena mit Gesang und Gebet leichter zu machen. Bereitwillig ließ sie sich schließlich hinauftragen.
+
+foto: nb-koor | Die Basilika von Vézelay, von hinten gesehen
+
+Badilos Geschichte kam bestens an, und der Papst erkannte Vézelay als einzigen Besitzer der heiligen Knochen an. Eine Flut von Wundergeschichten folgte. In ihrer Nähe wurden Menschen geheilt, und wer sie anrief, für den war selbst der Tod nicht unabwendbar. Vor allem aber war Maria beliebt als Heilige der Sünder, der Diebe, Gefangenen und Prostituierten. Wie schlecht das Gewissen auch war, Maria, selbst einmal eine gefallene Frau, verstand das.
+
+Millionen zogen zu Fuß nach Vézelay. Auch Könige und Päpste ließen sich sehen. Die Bäume schienen in den Himmel zu wachsen, aber nach zwei Jahrhunderten kam eine schlechte Nachricht: In Sainte-Baume behauptete man, die echte Leiche von Maria gefunden zu haben.
+
+## Das Fest ist vorbei
+
+Die Geschichte, die sich die Mönche von Vézelay über Magdalenas Knochen ausgedacht hatten, wandte sich nun gegen sie. Zuerst machten sie es wie viele, die schlechte Nachrichten bekommen: Sie ignorierten sie. Die neue Kirche war gerade erst fertig und brach fast zusammen unter all den Skulpturen, die man darin zusammengetragen hatte. Für die meisten Pilger war das etwas völlig Neues. Sie kamen kaum je in ein Haus aus Stein, und eine Skulptur hatten sie noch nie gesehen. Ein frommes Disneyland.
+
+foto: nb-schip | In der Basilika. Die Reliquien liegen in der Krypta darunter
+
+Solange die Massen weiter kamen, konnten die Mönche ihr Luxusleben führen. Auch die Prostitution brachte ihnen ein hübsches Sümmchen Schweigegeld ein. Aber alle Einnahmen reichten nie, um das gefräßige Schwein satt zu bekommen, zu dem das Kloster geworden war. Die Einwohner lebten halb als Leibeigene des Klosters, und ihr Hass kochte so hoch, dass sie bei einem der Aufstände den fliehenden Abt in der Kirche erschlugen.
+
+Als zu allem Unglück auch noch der Papst der Geschichte aus Sainte-Baume glaubte, war es um Vézelay geschehen. Das Fest war schlagartig vorbei. Der Pilgerstrom bog nach Sainte-Baume ab, und Vézelays große Zeit war für immer vorüber.
+
+@story.off.link
+Lieber keine Geschichten? Hier abstellen
+
+@story.off.title
+Geschichten aus der Gegend
+
+@story.off.text
+Rund um euren Aufenthalt schicke ich euch ab und zu eine Geschichte über Saint-Père und Vézelay.
+
+@story.off.btn
+Keine Geschichten mehr schicken
+
+@story.off.done
+Ihr bekommt keine Geschichten mehr. Mails zu eurer Buchung kommen weiterhin an.

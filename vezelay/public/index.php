@@ -78,6 +78,7 @@ if (($seg[1] ?? '') === 'b' && ($b = row('SELECT * FROM bookings WHERE token=?',
                 $b = row('SELECT * FROM bookings WHERE id=?', [$id]);
                 if ($b['signed'] || $b['status'] === 'paid') redirect(start_checkout($b) ?? "$here?betaald=1");
             }
+            if ($do === 'nostory') { once($b, 'nostory'); redirect("$here#verhalen"); }
             if (!$err) redirect($here);
         }
     } catch (RuntimeException $x) { error_log((string)$x); if ($method === 'POST') redirect("$here?betaald=0"); }

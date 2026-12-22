@@ -5,7 +5,22 @@ declare(strict_types=1);
 function mail_time(): bool { $h = (int)date('G'); return $h >= 9 && $h < 21 || getenv('VEZELAY_NO_MAIL'); }
 /** Zet een vinkje bij een boeking. Geeft alleen de eerste keer true, dus elke mail gaat één keer uit. */
 function once(array $b, string $what): bool { return q("UPDATE bookings SET auto=auto||? WHERE id=? AND instr(auto,?)=0", [",$what,", $b['id'], ",$what,"])->rowCount() > 0; }
-/** Voor aankomst, tijdens het verblijf en na vertrek. */
+/** Nieuwsbrieven: dagen vanaf aankomst, van en tot en met. Wie laat boekt, slaat de eerste over. */
+const STORIES = ['story.1' => [-42, -38], 'story.2' => [-28, -24], 'story.3' => [-14, -10], 'story.4' => [1, 3], 'story.5' => [4, 8]];
+function story_due(array $b): ?string {
+    $d = (int)round((strtotime(today()) - strtotime($b['start'])) / 86400);
+    foreach (STORIES as $k => [$from, $to]) if ($d >= $from && $d <= $to && today() < $b['end']) return $k;
+    return null;
+}
+/** Alleen eigen boekingen, niet als er nog een betaling te laat is, en nooit op dezelfde dag als een andere mail. Alleen een streepje in het beheer zet een verhaal uit. */
+function send_stories(): void {
+    foreach (rows("SELECT * FROM bookings WHERE status='paid' AND start<=? AND end>? AND instr(auto,',nostory,')=0", [add_days(today(), 42), today()]) as $b) {
+        $k = story_due($b); if (!$k || !in_array($b['source'], OWN, true) || !filter_var($b['email'], FILTER_VALIDATE_EMAIL) || trim(t("$k.body", [], $b['lang']), " -\n") === '') continue;
+        if (!fully_paid($b) && rest_date($b) < today() || val('SELECT 1 FROM mails WHERE rcpt=? AND ts>?', [$b['email'], time() - 72000])) continue;
+        if (once($b, $k)) mail_guest($b, $k);
+    }
+}
+/** Voor aankomst en na vertrek. */
 function stay_mails(): void {
     $now = today();
     foreach (rows("SELECT * FROM bookings WHERE status='paid' AND start<=? AND end>=?", [add_days($now, 3), add_days($now, -7)]) as $b) {
@@ -14,8 +29,6 @@ function stay_mails(): void {
             if (!fully_paid($b)) { if (once($b, 'open')) mail_owner("Let op: {$b['name']} heeft nog niet alles betaald", "{$b['name']} komt op " . fmt_date($b['start'], true, 'nl') . " in huis {$b['house']}, maar er staat nog " . money(grand($b) - received((int)$b['id']), 'nl') . " open. Tot het betaald is, ziet de gast de code van het kluisje niet.\nBel eventueel: {$b['phone']}\n\n$url"); }
             // Net alles betaald? Dan staat dezelfde link al in die mail.
             elseif ($mail && once($b, 'arrive') && !val('SELECT 1 FROM mails WHERE rcpt=? AND subject=? AND ts>?', [$b['email'], clean_line(t('mail.complete.subject', ['house' => house_name($b['house'], $b['lang'])], $b['lang']), 200), time() - 3 * 86400])) mail_guest($b, 'arrive');
-        } elseif ($now < $b['end']) {
-            if ($own && $mail && t('mail.during.body', [], $b['lang']) !== '' && once($b, 'during')) mail_guest($b, 'during');
         } elseif ($now > $b['end'] && $own) {
             if ($mail && once($b, 'after')) mail_guest($b, 'after');
             if (!$b['settled'] && $b['borg'] > 0 && received((int)$b['id']) > 0 && once($b, 'borg')) mail_owner("Borg terug: {$b['name']}", "{$b['name']} is op " . fmt_date($b['end'], true, 'nl') . " vertrokken uit huis {$b['house']}. De borg was " . money((int)$b['borg'], 'nl') . ".\n\nKijk naar de stroom, het hout en eventuele schade. Daarna kun je de borg terugbetalen.\n\n$url");

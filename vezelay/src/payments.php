@@ -181,6 +181,7 @@ function tick(): void {
             mail_guest($b, 'late'); mail_owner("Nog niet betaald: {$b['name']}", "{$b['name']} moet nog " . money($n['cents'], 'nl') . " betalen voor huis {$b['house']} vanaf {$b['start']}. De gast heeft net een herinnering gekregen. Bel eventueel: {$b['phone']}\n\n" . abs_url("beheer/boeking/{$b['id']}"));
         }
     }
+    send_stories();
 }
 /** Draait tick() hoogstens elk kwartier, nadat de bezoeker zijn pagina al heeft. Een cronjob is daardoor niet nodig. */
 function maybe_tick(): void {

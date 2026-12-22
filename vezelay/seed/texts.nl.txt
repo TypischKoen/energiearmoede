@@ -1119,14 +1119,6 @@ Is er onderweg iets? Bel me op {phone}.
 
 Goede reis!
 
-@mail.during.subject
-Tijdens je verblijf in het {house}
-
-@mail.during.head
-Fijn dat je er bent
-
-@mail.during.body
-
 @mail.after.subject
 Bedankt voor je verblijf in het {house}
 
@@ -1197,3 +1189,193 @@ Borg | Extra stroom ({kwh} kWh) | Extra hout ({wood} x) | Overig: {why}
 
 @refund.cancel
 Dit bedrag volgt uit de annuleringsregels in je contract.
+
+@story.1.subject
+Hoe in Saint-Père de eeuwen voorbij stroomden
+
+@story.1.head
+Hoe in Saint-Père de eeuwen voorbij stroomden
+
+@story.1.body
+Dag {name},
+
+Over een week of zes ben je hier. Tot die tijd stuur ik je af en toe een verhaal over de plek waar je straks zit. Dit is het eerste.
+
+Al in de prehistorie leefden er mensen langs de oevers van de Cure. Het was de tijd van de mammoeten en de bizons, zo'n 30.000 jaar geleden. 's Winters bewoonden ze de ingangen van de grotten van Arcy, een eind stroomafwaarts, en stroopten al vissend en jagend de rivier af. In de warme zomers woonden ze waarschijnlijk in hutjes langs het water. Handig vanwege drinkwater, vis en was.
+
+En zo bleef het, duizenden jaren lang. Tot de dag dat iemand in de buurt van het huidige Saint-Père zijn vieze handen of voeten probeerde te wassen in een plas die uit een gat in het weiland stroomde. Het tintelde op zijn huid en het smaakte vreemd. Hij zal er waarschijnlijk zijn buidel mee hebben gevuld en het mee naar huis hebben genomen.
+
+We zijn inmiddels bij 3000 voor Christus aanbeland, en het was het begin van een steeds intensiever gebruik van de bronnen met het zoute water. Omdat alles van waarde vroeger religieus werd geduid, werd de bron gezien als wonder, en dat is het eigenlijk ook: dat uit de grond opwellende water, de luchtbellen, de smaak, en vooral, ontdekte men, de geneeskrachtige werking ervan.
+
+Het water uit Saint-Père werd beroemd in heel de streek en daarbuiten. Na verloop van tijd bouwden de Kelten er een tempeltje, gewijd aan de godin van de bron, waarschijnlijk aan Sula. Zieke bedevaartgangers kwamen naar Saint-Père om van het water te drinken en zich ermee te wassen, en om met volle maan de ronde van Sula te lopen: een van stenen gemaakte, ook nu nog zichtbare cirkel rond de hoofdbron.
+
+## Baden, een villa en een klooster
+
+Tussen het jaar nul en 300 bouwden de Romeinen de tempel van Sula om tot badhuis, opgedragen aan hun godin Minerva. In die tijd of iets later vestigde zich een rijke magistraat in wat tegenwoordig Saint-Père heet. De plek werd naar hem genoemd: Vezeliacus. Hij bouwde er een villa, en zoals in die tijd gebruikelijk gastenverblijven, huizen voor bedienden, een bakkerij en minstens een boerderij, zodat het geheel zichzelf kon bedruipen. Het is aannemelijk dat het Rivierhuis en het Vissershuis op het terrein van dat landgoed liggen. Wellicht woonden op die plek vissers met hun families, die bij de villa hoorden.
+
+In 858 vestigden Girart en Berthe van Vienne, op wat inmiddels hun landgoed was geworden, een vrouwenklooster, dat waarschijnlijk als doel had de streek te christianiseren. Dat pakte aanvankelijk anders uit. In plaats van een triomftocht in heidens gebied werden de nonnen al na enkele decennia verjaagd door de Noormannen, die plunderend door de streek trokken. De overlevenden vluchtten de berg op, en broeders stichtten daar, op het hoogste punt, een nieuw klooster. Ze noemden het Vézelay.
+
+foto: nb-ruine | De ruïne van de oude kerk in Saint-Père
+
+De villa, het klooster en de kerk van wat later dan maar Saint-Père ging heten, werden verwoest. De ruïne van de kerk ligt er nog steeds. Op de puinhopen verschenen nieuwe gebouwen, waaronder een kerk die moest concurreren met die van Vézelay. Maar in Saint-Père bleef op één manier altijd alles hetzelfde: door het dorp stroomde het water, en zo bleef het, tot op de dag van vandaag.
+
+De baden kun je straks zelf bekijken. Ze heten nu Les Fontaines Salées en liggen vlak bij het dorp.
+
+@story.2.subject
+Toen de presidenten nog in Saint-Père kwamen eten
+
+@story.2.head
+Toen de presidenten nog in Saint-Père kwamen eten
+
+@story.2.body
+Dag {name},
+
+Saint-Père is een dorp met een paar straten, een kerk en een rivier. Je zou niet zeggen dat hier ooit presidenten met de helikopter kwamen lunchen.
+
+Toch was dat zo. Decennia lang stond hier een van de beroemdste restaurants van Frankrijk: L'Espérance, De Hoop, van Marc Meneau. 's Avonds zag je vanaf het huis de sfeerlichtjes in de tuinen schijnen. Achter de muren was het altijd een komen en gaan van de rijken en machtigen van Frankrijk en de rest van de wereld. Dure auto's, filmsterren, topbestuurders, en af en toe een dictator.
+
+## De jongen van de kruidenier
+
+Meneau kwam niet uit een chique familie. Hij was een jongen uit het dorp. Zijn vader maakte paardentuigen en zijn moeder had een winkeltje annex café. Van dat winkeltje maakte hij, samen met zijn vrouw Françoise, een restaurant. In de jaren zeventig kwam de eerste Michelinster, in de jaren tachtig de derde. Meer zijn er niet.
+
+Hij kookte met wat hier groeide, uit zijn eigen moestuin. Zijn beroemdste hapje was de cromesqui: een krokant gefrituurd blokje met vloeibare foie gras erin. In één keer in je mond, en dan pas bijten. Wie dat vergat, zat onder. Ook hielp hij om de wijngaarden rond Vézelay weer tot leven te brengen. Als je straks een glas witte Vézelay drinkt, drink je dus ook een beetje op hem.
+
+In 1988 zaten de Franse president Mitterrand en de Duitse bondskanselier Kohl er samen aan de lunch. Zanger Serge Gainsbourg vond het er zo fijn dat hij er aan het eind van zijn leven maandenlang bleef logeren.
+
+foto: nb-tafel | Zelf koken kan ook, aan tafel in het Rivierhuis
+
+## Een gekookt ei van 85 euro
+
+Als je in Frankrijk de chef-kok bent van een toprestaurant, ben je een soort filmster, en Meneau liet zich dat graag smaken. Een oeuf dur, een gekookt ei met mayonaise, kostte er 85 euro. Fransen zijn niet te beroerd om een groot deel van hun inkomen aan lekker eten uit te geven. Een praatje over dat lekker eten hetzelfde is als de liefde bedrijven, daar houden ze hier wel van.
+
+Maar sterren zijn duur om te houden. Er ging er een af, hij kwam terug, en ging weer. Het geld raakte op, en in 2015 viel het doek. De poorten en luiken gingen dicht en de tuinen raakten overwoekerd. Marc Meneau overleed in december 2020, 77 jaar oud. Het afscheid was in de basiliek van Vézelay, boven op de berg waar hij zijn leven lang tegenaan had gekeken.
+
+## En toch heet het De Hoop
+
+Het verhaal is nog niet uit. In 2024 kocht een van de oprichters van Guédelon, het kasteel dat ze hier in de buurt met middeleeuws gereedschap bouwen, samen met anderen het vervallen L'Espérance. Het plan is er weer een hotel met een restaurant van te maken, als eerbetoon aan Meneau. Loop er straks eens langs en kijk hoe ver ze zijn.
+
+Marc Meneau op video:
+https://youtu.be/Ui2XER9VFRM
+
+Saint-Père vanuit de lucht:
+https://youtu.be/XC_MX1HybF4
+
+In het tweede filmpje zie je L'Espérance na 42 seconden. De daken van onze huizen komen langs na 1 minuut 5 en na 1 minuut 39.
+
+@story.3.subject
+Ligt koning Arthur bij Saint-Père?
+
+@story.3.head
+Is koning Arthur bij Saint-Père gestorven?
+
+@story.3.body
+Dag {name},
+
+Nog een week of twee. Tijd voor een raadsel dat je hier zelf kunt gaan onderzoeken.
+
+De legendarische koning Arthur leidde een leven zo spectaculair, heldhaftig en nobel, dat de legendemakers er tot op de dag van vandaag niet over uitgeschreven raken. Als we terugkeren tot de oudste bronnen doemen uit de mist van fantasie mogelijk flarden realiteit op, die wellicht mondeling zijn overgeleverd uit de zesde eeuw.
+
+foto: nb-ridders | Koning Arthur met zijn ridders
+
+Geoffrey van Monmouth beschrijft in zijn geschiedenis van de Britse koningen, uit 1136, hoe Arthur zes eeuwen eerder door Gallië trekt, het tegenwoordige Frankrijk. Er komen plaatsnamen voorbij zoals Autun. En er klinkt een lofzang op Avallon, het eiland van Avallon om precies te zijn. Een paradijselijke plek. Dat is de plek waar Arthur van de aardbodem is verdwenen.
+
+Engelsen plaatsen die plek van oudsher in hun eigen land. Voor hen is Avalon een soort mythische plek bij Glastonbury. Maar waarom zou Geoffrey Glastonbury, een van de belangrijkste christelijke plekken van Engeland, dan niet gewoon bij naam noemen? Omdat hij het over Avallon bij Vézelay had, denken sommige Arthurspeurders. En dat is een interessante theorie om tijdens een verblijf aan de rivier te onderzoeken.
+
+## Veel vragen
+
+Gewond zou Arthur naar de streek van Avallon zijn gebracht, en daar in een kuuroord door vrouwen zijn behandeld. Waren dat Les Fontaines Salées, vlak bij Saint-Père? Kwam deze man ook in de stad Avallon, een kruispunt van Romeinse wegen? Had hij zijn zwaard laten maken bij de smeden hier in de buurt? Zou zijn maliënkolder uit het Romeinse kamp Cora komen? En was hij begraven in de kapel van Johannes de Doper, vlak buiten Saint-Père? De berg stenen links als je het dorp stroomopwaarts uit loopt, is er een overblijfsel van.
+
+De vreemdste theorieën moeten nog vreemdere mythen en legenden verklaren. En helemaal geen antwoorden. Dat is misschien maar goed ook, want zonder antwoorden is het mysterie op zijn grootst. Wat heeft de zoeker naar de Heilige Graal nog meer te wensen? Eh, toch een schatkaart misschien? Nou vooruit dan maar.
+
+## De schatkaart
+
+1. Les Fontaines Salées: de baden waar hij verpleegd zou zijn.
+2. De berg stenen buiten het dorp: zijn graf?
+3. Avallon: het eiland dat geen eiland is.
+4. Het kamp van Cora bij Saint-Moré: voor de maliënkolder.
+5. Quarré-les-Tombes: stenen grafkisten rond de kerk, en niemand weet precies waarom.
+
+Vind je de Graal, laat het me dan even weten.
+
+@story.4.subject
+Waarom het hout van Parijs langs je huis dreef
+
+@story.4.head
+Waarom je het brandhout in de rivier moest gooien
+
+@story.4.body
+Dag {name},
+
+Langs het Rivierhuis en het Vissershuis stroomt de Cure. Per seconde voert zij gemiddeld tussen de 6 en de 30 m³ water langs, afhankelijk van het jaargetijde. De Cure komt uit in de Yonne, die komt uit in de Seine, en die stroomt door Parijs.
+
+Toen aan het eind van de middeleeuwen de bossen om deze wereldstad opraakten, moesten andere manieren worden gevonden om brandhout in Parijs te krijgen. Zonder hout geen verwarming en ook geen warm eten, dus zonder hout zou het leven in Parijs onmogelijk worden.
+
+foto: nb-parijs | Parijs, waar het hout naartoe ging
+
+De Morvan, de streek die hier begint, was en is een heel erg groot bos. Iemand moet bedacht hebben dat een boomstam in Saint-Père of nog verder stroomopwaarts eigenlijk maar enkele meters sjouwen van Parijs vandaan ligt. Dus waarom het hout niet gewoon in de Cure gooien en het er in Parijs weer uitvissen?
+
+Zo is het gekomen dat houthakkers in de Morvan hun hout massaal de rivier in gingen gooien. Langs Saint-Père kwamen in het najaar eindeloos veel boomstammen voorbij. Ze werden iets verder stroomafwaarts, bij Vermenton, tot enorme vlotten gevormd, van wel 75 meter lang. Van daaraf was het nog twee weken drijven naar Parijs. Zo is het bijna 400 jaar gegaan. Driekwart van de Parijse kachels en fornuizen stookte op hout uit de Morvan.
+
+foto: nb-vlot | Aan het werk op een houtvlot
+
+In 1854 dacht iemand weer een goed idee te hebben. Er werd een dam in de Cure gelegd, waardoor het Lac des Settons werd gevormd, een flink meer, een uur met de auto stroomopwaarts (waar het 's zomers vanaf de rustige strandjes trouwens lekker zwemmen is). Om grote partijen hout vaart te geven zou je alleen de sluizen maar even open hoeven zetten. Maar deze tsunami's van water en hout leverden niet op wat men ervan hoopte.
+
+Bovendien waren bijna tegelijkertijd kanalen en spoorbanen gebouwd, waarmee het hout per boot en trein naar Parijs vervoerd kon worden. De komst van kolen om de kachel te verwarmen maakte een einde aan het belang van de Morvan voor Parijs. Voortaan gooide niemand meer zijn hout in de Cure.
+
+## Met een luchtballon over Vézelay
+
+Aan het eind van een mooie dag zie je vaak luchtballonnen overkomen, met daarin mensen die vrolijk zwaaien als ze laag genoeg vliegen. Soms maken zij van bovenaf filmpjes en zetten die op YouTube.
+
+Vlieg mee over Vézelay:
+https://youtu.be/P2fiyh_iO9g
+
+Koperblazers in een luchtballon:
+https://youtu.be/W8dXpE5QUPk
+
+@story.5.subject
+Hoe Maria Magdalena in Vézelay terechtkwam
+
+@story.5.head
+Hoe Maria Magdalena de berg van Vézelay beklom
+
+@story.5.body
+Dag {name},
+
+Hoe en wanneer de botjes en haarlokken van Maria Magdalena in Vézelay terecht zijn gekomen, weet al 900 jaar niemand. Ze liggen er al meer dan duizend jaar. Toen in de elfde eeuw een hype rond de relikwieën ontstond, zette de abt zijn geletterde monniken aan het werk om een geloofwaardig herkomstverhaal te verzinnen.
+
+De een verzon dat er een monnik uit Vézelay naar Jeruzalem was afgereisd om ze op te halen, maar dat verhaal was te ongeloofwaardig. Een ander idee was dat Maria Magdalena zelf naar Frankrijk was gekomen, op een bootje zonder zeilen, dus niet geleid door de toevallige wind maar door God. De variant waarin de vriendin van Jezus zelf naar Vézelay was afgereisd, terwijl de rest van haar gezelschap doorreisde naar Glastonbury, vatte alleen maar post in Engeland, en was voor de monniken van Vézelay al te onrealistisch.
+
+Uiteindelijk hielden ze het op de variant dat Maria Magdalena in Zuid-Frankrijk dertig jaar lang naakt in een grot in Sainte-Baume had zitten mediteren, dat haar botten daar begraven zijn, en dat die door een monnik uit Vézelay waren opgegraven om ze te redden van de optrekkende Saracenen.
+
+De tocht van de monnik Badilo leest als een avonturenroman. Eerst 's nachts stiekem het lijk opgraven, het dan onderweg in de stromende regen in stukken moeten hakken omdat het te zwaar blijkt, en het dan vlak bij Vézelay, in Saint-Père, niet meer voor- of achteruit kunnen krijgen. De botten waren zo zwaar geworden dat de monniken van de berg af moesten komen om Maria Magdalena te verlichten met zang en gebed. Gewillig liet ze zich uiteindelijk omhoog dragen.
+
+foto: nb-koor | De basiliek van Vézelay, van achteren gezien
+
+Het verhaal van Badilo ging erin als koek en de paus erkende Vézelay als de exclusieve bezitter van Maria Magdalena's heilige botten. Een stroom van wonderverhalen kwam los. Mensen genazen in haar buurt, zelfs de dood was voor wie haar aanriep geen onafwendbaarheid. Maar vooral deed Maria het goed als heilige van zondaars, van dieven, gevangenen en prostituees. Hoe slecht je geweten ook was, Maria, zelf ooit een gevallen vrouw, begreep dat.
+
+Miljoenen liepen naar Vézelay. Ook koningen en pausen lieten zich zien. De bomen leken tot in de hemel te groeien, maar na twee eeuwen kwam er slecht nieuws: in Sainte-Baume beweerden ze het echte lijk van Maria te hebben gevonden.
+
+## Het feest is voorbij
+
+Het door de monniken van Vézelay verzonnen verhaal over Magdalena's botjes keerde zich tegen hen. Aanvankelijk deden ze zoals velen die slecht nieuws krijgen: ze negeerden het. De nieuwe kerk was net helemaal af, en bezweek bijkans onder de hoeveelheid beelden die erin was samengebracht. Dat was een novum voor het gros van de pelgrims, die nauwelijks in stenen huizen kwamen en voor wie een beeldhouwwerk uniek was: reli-Disney.
+
+foto: nb-schip | Binnen in de basiliek. In de crypte eronder liggen de relikwieën
+
+Zolang de massa's gewoon bleven komen, konden de monniken hun luxe leven leiden. Ook de prostitutie leverde hun een slordige duit zwijggeld op. Maar alle inkomsten waren nooit genoeg om de vraatzucht te stillen van het varken dat het klooster inmiddels geworden was. Bij de inwoners, die half als lijfeigenen van het klooster leefden, kookte de haat zozeer op dat ze bij een van de opstanden de vluchtende abt in de kerk doodsloegen.
+
+Toen tot overmaat van ramp de paus ook nog eens meeging in het verhaal van Sainte-Baume, was het met Vézelay gedaan. Er kwam een abrupt einde aan het feest. De pelgrimsstroom boog af naar Sainte-Baume. Vézelays hoogtijdagen waren voorgoed voorbij.
+
+@story.off.link
+Liever geen verhalen? Zet ze hier uit
+
+@story.off.title
+Verhalen over de streek
+
+@story.off.text
+Ik stuur je rond je verblijf af en toe een verhaal over Saint-Père en Vézelay.
+
+@story.off.btn
+Stuur geen verhalen meer
+
+@story.off.done
+Je krijgt geen verhalen meer. Mails over je boeking komen gewoon door.
