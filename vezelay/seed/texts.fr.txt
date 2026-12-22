@@ -812,7 +812,7 @@ Confidentialité
 @privacy.body
 Quand vous envoyez une demande ou un message, nous gardons votre nom, votre e-mail, votre téléphone et votre texte. C’est nécessaire pour vous répondre et gérer la réservation. Nous n’envoyons pas de publicité.
 
-Si vous payez en ligne, le paiement passe par Stripe. Stripe reçoit votre e-mail et le montant. Nous ne voyons jamais vos données bancaires. Nous ne transmettons rien d’autre.
+Nous ne transmettons rien à des tiers.
 
 Les autres plateformes où figurent les maisons voient seulement quels jours sont pris. Elles ne voient pas qui vient.
 
@@ -981,20 +981,11 @@ Acompte : {amount}
 @pay.rest
 Reste à payer : {amount}, au plus tard le {date}
 
-@pay.sign_pay
-J’accepte et je paie {amount}
-
-@pay.sign_bank
-J’accepte et je fais un virement
-
-@pay.button
-Payer {amount}
-
-@pay.note
-Le paiement en ligne se fait par iDEAL (banques néerlandaises) ou Bancontact (banques belges), en toute sécurité par Stripe. Votre banque est ailleurs ? Merci de payer par virement.
+@pay.sign
+J’accepte le contrat
 
 @pay.bank
-Virement : {amount} sur le compte {iban} au nom de {holder}. Référence : {ref}.
+Merci de virer {amount} sur le compte {iban} au nom de {holder}. Référence : {ref}.
 
 @pay.got
 Reçu : {amount}
@@ -1003,10 +994,7 @@ Reçu : {amount}
 Tout est payé.
 
 @pay.wait
-Votre paiement est en cours de traitement. Vous recevrez un e-mail dès qu’il sera arrivé.
-
-@pay.fail
-Le paiement n’a pas abouti. Rien n’a été débité. Réessayez ou faites un virement.
+Un virement prend en général un ou deux jours ouvrés. Vous recevrez un e-mail dès que Koert aura reçu l’argent.
 
 @err.sign
 Indiquez votre nom et cochez la case pour accepter.

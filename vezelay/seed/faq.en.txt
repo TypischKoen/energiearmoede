@@ -18,7 +18,7 @@ Gas, water, wifi, {kwh_free} kWh of electricity per week, one large basket of fi
 
 You see the total before you send your request. Only extra electricity and firewood are not in it, because that depends on how much you use.
 @boek| When do I pay?
-Only once Koert has approved your request. You then receive a contract and pay {down_pct}% down. You can pay by bank transfer, iDEAL or Bancontact. We don't accept credit cards. You pay the rest, with the deposit, at least {rest_weeks} weeks before arrival. You will get a reminder.
+Only once Koert has approved your request. You then receive a contract and pay {down_pct}% down. You can pay by bank transfer. We don't accept credit cards. You pay the rest, with the deposit, at least {rest_weeks} weeks before arrival. You will get a reminder.
 @boek| How does the deposit work?
 The deposit is {borg} and you get it back. In the heating season {borg_heating} per week is added, because you may be using the electric heaters. We deduct extra electricity and firewood from it.
 @boek| Can I cancel?

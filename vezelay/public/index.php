@@ -34,12 +34,6 @@ if (($seg[0] ?? '') === 'ical' && preg_match('/^([a-f0-9]{32})\.ics$/', $seg[1] 
 }
 if (($seg[0] ?? '') === 'cron' && hash_equals(setting('cron_key'), $seg[1] ?? '')) { tick(); exit('ok'); }
 register_shutdown_function('maybe_tick');
-if ($path === 'stripe' && $method === 'POST') {
-    // Alleen een seintje: of er echt betaald is, vragen we zelf aan Stripe
-    $ref = json_decode((string)file_get_contents('php://input', false, null, 0, 200000), true)['data']['object']['id'] ?? '';
-    if (is_string($ref) && $ref !== '') check_payments(null, $ref);
-    exit('ok');
-}
 if (($seg[0] ?? '') === 'beheer') { require ROOT . '/src/admin.php'; exit; }
 
 // Oude adressen van de WordPress-site
@@ -59,25 +53,17 @@ if (!isset(LANGS[$seg[0]])) render('404', ['page' => null, 'title' => t('404.tit
 lang($seg[0]);
 
 if (($seg[1] ?? '') === 'b' && ($b = row('SELECT * FROM bookings WHERE token=?', [$seg[2] ?? '']))) {
-    expire_requests(); $id = (int)$b['id']; $here = url(lang() . "/b/{$b['token']}"); $err = null; $back = $_GET['betaald'] ?? null;
+    expire_requests(); $id = (int)$b['id']; $here = url(lang() . "/b/{$b['token']}"); $err = null;
     header('Cache-Control: no-store'); header('Referrer-Policy: no-referrer'); header('X-Robots-Tag: noindex');
-    header("Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self' https://checkout.stripe.com; frame-ancestors 'none'");
-    try {
-        if ($back === '1') check_payments($id);
-        if ($method === 'POST') {
-            $do = (string)($_POST['do'] ?? ''); $who = clean_line(is_string($_POST['who'] ?? null) ? $_POST['who'] : '');
-            if (str_starts_with($do, 'sign') && ($_POST['v'] ?? '') !== md5($b['contract'])) redirect($here); // contract is intussen aangepast
-            if (str_starts_with($do, 'sign') && $b['status'] === 'accepted' && !$b['signed']) { if ($who === '' || empty($_POST['agree'])) $err = 'sign'; else sign_contract($id, $who); }
-            if (!$err && in_array($do, ['sign_pay', 'pay'], true) && rate_ok('pay', 20, 3600)) {
-                $b = row('SELECT * FROM bookings WHERE id=?', [$id]);
-                if ($b['signed'] || $b['status'] === 'paid') redirect(start_checkout($b) ?? "$here?betaald=1");
-            }
-            if (!$err) redirect($here);
-        }
-    } catch (RuntimeException $x) { error_log((string)$x); if ($method === 'POST') redirect("$here?betaald=0"); }
+    header("Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'");
+    if ($method === 'POST') {
+        $who = clean_line(is_string($_POST['who'] ?? null) ? $_POST['who'] : '');
+        if (($_POST['v'] ?? '') === md5($b['contract']) && $b['status'] === 'accepted' && !$b['signed']) { if ($who === '' || empty($_POST['agree'])) $err = 'sign'; else sign_contract($id, $who); } // anders is het contract intussen aangepast
+        if (!$err) redirect($here);
+    }
     $b = row('SELECT * FROM bookings WHERE id=?', [$id]);
     if (($seg[3] ?? '') === 'contract' && $b['contract'] !== '') render('contract-page', ['page' => null, 'b' => $b, 'title' => t('contract.title')]);
-    render('status', ['page' => null, 'b' => $b, 'err' => $err, 'back' => $back, 'title' => t('status.title', ['house' => house_name($b['house'])])]);
+    render('status', ['page' => null, 'b' => $b, 'err' => $err, 'title' => t('status.title', ['house' => house_name($b['house'])])]);
 }
 $page = count($seg) > 2 ? false : array_search($seg[1] ?? '', SLUGS[lang()], true);
 if ($page === false) render('404', ['page' => null, 'title' => t('404.title')], 404);
