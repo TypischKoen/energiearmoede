@@ -14,67 +14,116 @@ Contact
 Menu
 @nav.skip
 Aller au contenu
+@nav.vezelay
+Vézelay
+@nav.practical
+Pratique
 @hero.title
-Deux vieilles maisons au bord de la Cure, avec Vézelay sur la colline
+Deux vieilles maisons au bord de la rivière
 @hero.sub
-On entend la rivière, et pas grand-chose d’autre. Les numéros 26 et 28 sont à Saint-Père, au nord du Morvan.
+Saint-Père, au pied de Vézelay, au cœur de la Bourgogne.
 @hero.house
 Quelle maison ?
 @hero.week
 Quelle semaine ?
 @hero.go
 Voir cette semaine
+@home.intro
+Vous posez une chaise dans la Cure et les pieds dans l’eau. Au-dessus de vous, sur la colline, Vézelay et son église millénaire. Une journée n’a pas besoin de beaucoup plus.
+@home.body
+Rue du Colombier, deux maisons se tiennent côte à côte, toutes deux dos à la rivière. Dans l’une vivait une famille de paysans, dans l’autre on gardait le poisson de la Cure. Les sols sont anciens, les poutres tordues, et les poêles marchent au bois.
+
+Venez à sept, à deux ou seul. De vieux chemins de pèlerins partent de la porte et mènent droit dans la nature.
+@home.facts
+- Jusqu’à 7 personnes par maison
+- Deux canoës et des vélos par maison
+- Poêles à bois, bois compris
+- Lave-vaisselle, lave-linge et fibre
+@home.from
+La semaine commence à {price}.
+@home.vez.title
+Une église qui joue avec le soleil
+@home.vez.t
+Les bâtisseurs de la basilique ont joué avec la lumière. Vers le 24 juin, des taches de soleil tombent exactement dans l’axe de la nef, comme des pierres de gué vers le chœur. Pas besoin de croire à quoi que ce soit pour en rester muet.
+@home.vez.cta
+En savoir plus sur Vézelay
+@season.title
+Quelle saison vous ressemble ?
+@season.price
+{low} à {high} par semaine
+@season.price1
+{low} par semaine
+@season.spring
+Printemps
+@season.spring.t
+Le colza sous la colline et les premiers petits déjeuners dehors. Les chemins sont encore calmes.
+@season.summer
+Été
+@season.summer.t
+Construire des barrages, pagayer, puis emporter son plateau au jardin. C’est la période la plus demandée, réservez tôt.
+@season.autumn
+Automne
+@season.autumn.t
+De la brume sur l’eau et des couleurs dans les bois. On marche le jour, on allume le poêle le soir.
+@season.winter
+Hiver
+@season.winter.t
+Volets fermés, bûches à portée de main. L’église de Vézelay est souvent à vous seuls.
 @house.26.name
 Maison de la Rivière
 @house.26.title
-Maison de la Rivière : manger, lire et dormir au-dessus de l’eau
+Manger, lire et dormir au-dessus de l’eau
 @house.26.short
-Une ancienne ferme dont la grange descend jusqu’à la rivière. On mange sur la terrasse au-dessus de l’eau et on dort sous les poutres, si l’on aime grimper.
+Une ferme dont la grange descend jusqu’à la rivière. On mange sur la terrasse au-dessus de l’eau et on dort sous les poutres, si l’on aime grimper.
 @house.26.body
-Une famille de paysans vivait ici autrefois. La grange fait maintenant partie de la maison et donne directement sur l’eau. À l’étage, un grand salon avec vue sur la rivière, une belle charpente et une mezzanine avec un lit double.
+De la terrasse, vous regardez la Cure, qui passe ici depuis des millions d’années. Une famille de paysans vivait autrefois dans cette maison. Elle est assez grande pour sept, mais on y est tout aussi bien à deux ou seul.
 
-De l’autre côté du chemin se trouve un moulin à eau, à l’arrêt depuis des temps immémoriaux. Les paysans y faisaient moudre leur grain.
+La grange a été rattachée à la maison et donne sur l’eau. De l’autre côté du chemin se trouve un moulin arrêté de mémoire d’homme. Autrefois, les paysans allaient et venaient ici pour faire moudre leur grain.
 
-Il y a deux cuisines. Dans la cuisine de campagne, à l’avant, on cuisine au gaz à côté du poêle à bois. Celle du bas, dans la grange, est idéale en été : deux pas et vous êtes à table sur la terrasse.
-
-Le petit salon abrite une grande collection de vinyles, une bibliothèque et des jeux.
+Hors saison, on s’installe près du poêle, avec un vinyle du meuble et un livre de l’étagère.
 @house.26.facts
-- Jusqu’à 7 personnes : 5 lits simples et un lit double (190 x 140 cm) en mezzanine
-- Terrasse au bord de la rivière
-- Deux cuisines, lave-vaisselle, cafetière et lave-linge
-- Poêles à bois, bois compris, et radiateurs électriques
-- Internet rapide par fibre, télévision avec Netflix et YouTube (votre compte)
-- Deux canoës, un gilet de sauvetage et des vélos
+- Jusqu’à 7 personnes
+- Terrasse au-dessus de la rivière
+- Deux cuisines, lave-vaisselle et machine à café
+- Lave-linge, corde à linge, planche à repasser
+- Poêles à bois, bois compris
+- Radiateurs électriques pendant les mois froids
+- Wifi par fibre, télé avec Netflix et YouTube
+- Deux canoës stables, un gilet et un bidon étanche
+- Vélos, pétanque et jeux
 @house.26.know
-- La mezzanine est le plus bel endroit, mais les toilettes sont en bas. Cela fait un bout de chemin.
-- On peut se garer dans le jardin de devant. Le passage fait un peu plus de 2,40 mètres : une grande voiture sera mieux dehors.
-- La maison a des escaliers et ne convient pas aux personnes à mobilité réduite.
-- Les vieux carreaux du petit salon sont posés à la chaux, sans être scellés. Merci de balayer, sans aspirateur.
+- Les toilettes sont en bas. Depuis la mezzanine, en pleine nuit, c’est presque une randonnée.
+- Une petite voiture tient dans le jardin de devant, le passage fait un peu plus de 2,40 mètres. Avec une grande voiture, garez-vous près du petit pont ou de la mairie. Il y a aussi une borne de recharge.
+- Il y a des escaliers. Si vous marchez difficilement, cette maison ne convient pas.
+- Les carreaux du petit salon sont posés sans joint dans la chaux depuis des siècles. On balaie, on n’aspire jamais.
 @house.28.name
 Maison du Pêcheur
 @house.28.title
-Maison du Pêcheur : une cour côté rue, un jardin côté rivière
+Une cour côté rue, un jardin côté rivière
 @house.28.short
 Quatre chambres, une grande cour pour la voiture et la table de ping-pong, et derrière la maison un jardin ensoleillé de seize mètres jusqu’à l’eau.
 @house.28.body
-La cave voûtée a gardé les bassins où nageaient les poissons pêchés dans la rivière. D’où le nom.
+Dans la cave voûtée se trouvent encore les bassins où nageait le poisson pêché. D’où le nom.
 
-C’est dans la cuisine que tout le monde se retrouve, autour de la longue table, près du poêle à bois. En été, on emporte son plateau au jardin. Il est au soleil et regarde les collines, les bois et les prés d’en face.
+La cuisine est l’endroit où l’on s’attarde, à la longue table près du poêle. L’été, on emporte son plateau au jardin. Il est en plein soleil et regarde les collines d’en face, avec bois et prairies.
 
-À l’intérieur : des carrelages anciens, de solides poutres, des placards et une vieille cheminée. Le « gigajukebox » du salon contient des milliers d’heures de musique.
-
-Dans la cour, il y a une table de pique-nique couverte, une balançoire et une table de ping-pong.
+La maison a de vieux carrelages, de solides poutres, des placards muraux et une cheminée. Les meubles sont vieux aussi, et cela va bien ensemble.
 @house.28.facts
-- Jusqu’à 7 personnes dans quatre chambres : 5 lits simples et un lit double (200 x 160 cm)
-- Jardin de 16 mètres de profondeur au bord de la rivière, avec barbecue
-- Cuisine avec lave-vaisselle et four, et un lave-linge
-- Poêles à bois, bois compris, et radiateurs électriques
-- Internet rapide par fibre, télévision avec Chromecast
+- Jusqu’à 7 personnes, quatre chambres
+- Jardin au bord de la rivière avec barbecue
+- Cour privée avec place de parking
+- Cuisine avec four, lave-vaisselle et machine à café
+- Lave-linge, étendoir, planche à repasser
+- Poêles à bois, bois compris
+- Radiateur électrique dans chaque pièce
+- Wifi par fibre, télé avec Chromecast
 - Deux canoës et deux VTT
+- Lit parapluie, chaise haute et baignoire bébé
 @house.28.know
-- La salle de bains et les toilettes sont dans l’annexe, près de l’escalier. Depuis la cuisine, le plus simple est de passer quelques mètres par l’extérieur.
-- Les meubles sont anciens et le style est simple. Si vous cherchez du neuf, ce n’est pas ici.
-- La maison a des escaliers et ne convient pas aux personnes à mobilité réduite.
+- La salle de bains et les toilettes sont dans l’annexe près de l’escalier. Depuis la cuisine, le plus simple est de passer quelques mètres par l’extérieur.
+- Le style est simple et les meubles sont vieux. Si vous cherchez du neuf et du lisse, ce n’est pas ici.
+- Il y a des escaliers. Si vous marchez difficilement, cette maison ne convient pas.
+- Le poêle du salon est un défi quand il est resté longtemps éteint. Commencez petit, avec beaucoup de feu et peu de bois.
 @house.facts
 Ce qu’il y a
 @house.know
@@ -93,6 +142,58 @@ Voir aussi : {house}
 Semaines libres et prix
 @house.more
 Voir la {house}
+@house.rooms
+Pièce par pièce
+@house.26.rooms
+## La cuisine de campagne
+Pour cuisiner vraiment, au gaz. Tout le monde tient à table et le poêle à bois est juste à côté.
+
+## La cuisine de la grange
+Pour l’été. Deux pas et vous voilà sur la terrasse avec votre assiette. Avec plaque à induction et lave-vaisselle.
+
+## Le grand salon
+Au premier étage de la grange, avec de vieilles poutres et une fenêtre sur la rivière. Un poêle à bois et une table couverte de cartes de randonnée.
+
+## La mezzanine
+Un lit double (190 x 140 cm) au-dessus du grand salon. Le plus bel endroit pour se réveiller.
+
+## Le petit salon
+Des centaines de vinyles : le classique en bas, la pop et le jazz au-dessus. Des livres, des jeux et une télé avec Netflix et YouTube, avec votre propre compte.
+
+## Les chambres
+Cinq lits simples. Deux d’entre eux sont réunis dans un même cadre double.
+
+## La cave
+Canoës, vélos, meubles de jardin, pétanque, lave-linge et planche à repasser.
+@house.26.beds
+Cinq lits simples et un lit double (190 x 140 cm) sur la mezzanine
+@house.28.rooms
+## La cuisine
+Longue table, poêle à bois, four, lave-vaisselle et machine à café à grains. Les portes ouvrent sur la cour.
+
+## Le salon
+Une vieille cheminée, un poêle à bois et le « giga juke-box » avec des milliers d’heures de musique. Des livres et des jeux aussi.
+
+## La pièce du fond
+La télé est ici, cachée derrière les portes d’un vieux placard. Avec Chromecast, donc Netflix avec votre propre compte.
+
+## Les chambres
+Quatre chambres à l’étage, avec cinq lits simples et un lit double (200 x 160 cm).
+
+## Le jardin
+Seize mètres de profondeur, avec des meubles de jardin et un barbecue. Au bout, on entre directement dans la rivière.
+
+## La cour
+De la place pour la voiture, une balançoire, une table de ping-pong et une table de pique-nique sous un abri. On peut donc manger dehors sous la pluie.
+
+## La cave
+Canoës, jouets d’extérieur et les anciens bassins à poissons.
+@house.28.beds
+Cinq lits simples et un lit double (200 x 160 cm), répartis dans quatre chambres
+@house.sleep
+Dormir
+@house.from
+À partir de {price} par semaine, plus ménage et taxe de séjour
 @cmp.title
 Quelle maison vous convient ?
 @cmp.intro
@@ -124,7 +225,7 @@ Jukebox, livres et une longue table
 @cmp.best
 Idéal pour
 @cmp.best.26
-Ceux qui lisent, cuisinent et veulent entendre la rivière
+Les lecteurs, les cuisiniers et ceux qui veulent entendre la rivière
 @cmp.best.28
 Les familles qui veulent de la place pour jouer
 @river.title
@@ -170,9 +271,9 @@ Lire tous les avis sur Google
 @koert.title
 Vous louez à Koert
 @koert.body
-« Je trouve Vézelay magnifique. J’y viens depuis 30 ans. La nature, l’histoire et la religion y sont bouleversantes. »
+« Vézelay est pour moi un endroit magnifique. J’y viens depuis 30 ans. La nature, l’histoire et la religion y sont bouleversantes. »
 
-Koert van der Velde a fait de ces deux maisons des maisons de vacances et les loue lui-même. Il répond à votre demande et, s’il y a quelque chose pendant votre séjour, vous l’appelez.
+Koert van der Velde a fait des deux maisons des maisons de vacances et les loue lui-même. Il n’y a donc pas d’agence entre vous. S’il se passe quelque chose pendant votre séjour, vous l’appelez, tout simplement.
 @koert.cta
 Poser une question à Koert
 @book.title
@@ -354,56 +455,189 @@ Vous pouvez garer la voiture dans la cour. Si le courant était coupé, il faut 
 
 ## Canoës et lessive
 Les canoës sont dans la cave sous la cuisine. Le lave-linge est dans la pièce du chauffe-eau. L’eau est très calcaire, ajoutez une tablette anticalcaire.
+@vez.title
+Vézelay et la basilique
+@vez.intro
+Une petite ville de pèlerins médiévale sur une colline, avec une église construite comme un univers entier. Depuis Saint-Père, on y monte à pied.
+@vez.light
+La lumière comme message
+@vez.light.t
+La basilique Sainte-Marie-Madeleine a presque mille ans. Ce n’est pas la plus grande de France, mais c’est l’une des plus ingénieuses. Les bâtisseurs l’ont placée pour que le soleil participe au récit.
+
+Vers le 24 juin, jour de la naissance de Jean-Baptiste, le soleil tombe en taches exactement dans l’axe de la nef. Ce sont les pierres de gué sur lesquelles le croyant pouvait traverser le Jourdain vers la terre promise.
+
+Venez l’été vers midi, quand le soleil est haut. Ou justement l’hiver, quand la lumière basse touche les sculptures en haut des colonnes.
+@vez.visit
+Aller voir
+@vez.visit.t
+- L’église est ouverte tous les jours de 7 h à 20 h, le lundi à partir de 8 h
+- Des frères et des sœurs y chantent chaque jour. Du mardi au vendredi à 7 h, 12 h 15 et 18 h, le samedi à 8 h, 12 h 15 et 18 h
+- Le dimanche, la messe est à 11 h et les vêpres à 18 h. Le lundi, il n’y a qu’une messe à 12 h 15
+- Hors été, la crypte est souvent à vous seuls
+
+Les horaires changent parfois. Vérifiez sur [le site de la basilique](https://www.basiliquedevezelay.org/les-horaires/).
+@vez.stones
+Des bandes dessinées en pierre
+@vez.stones.t
+La plupart des pèlerins ne savaient pas lire et n’avaient jamais vu de sculpture. Pour eux, cette église était une sorte de Disney religieux du Moyen Âge. Prenez des jumelles et cherchez ces scènes en haut des colonnes. Le numéro est celui de la colonne.
+
+- 8 : les sources des quatre fleuves du Paradis
+- 11 : le combat mystique, peut-être une scène de l’Apocalypse
+- 15 : la Luxure et le Désespoir, avec un serpent et une femme nue
+- 20 : le moulin mystique. Moïse y verse le grain, Paul recueille la farine
+- 26 : saint Martin abat un arbre sacré
+- 50 : David bat Goliath
+- 59 : Eugénie, qui vécut comme un moine, prouve son innocence
+- 65 : Ève ne cueille pas une pomme mais une grappe de raisin
+@vez.mary
+Comment Marie-Madeleine a gravi la colline
+@vez.mary.t
+Comment les os de Marie-Madeleine sont arrivés à Vézelay, personne ne le sait depuis neuf cents ans. Quand l’engouement est né au onzième siècle, l’abbé a chargé ses moines d’inventer une histoire crédible.
+
+Cela a donné un roman d’aventures. Le moine Badilon déterre le corps en secret, de nuit, dans le sud de la France et le traîne vers le nord. Juste avant l’arrivée, à Saint-Père justement, impossible d’avancer ou de reculer. Ce n’est que lorsque les moines descendent la colline en chantant et en priant que Marie se laisse porter là-haut.
+
+L’histoire a fait un tabac. Pèlerins, rois et papes sont passés. Bernard de Clairvaux a appelé ici à la deuxième croisade, et pour la troisième, les rois d’Angleterre et de France s’y sont retrouvés.
+
+Deux siècles plus tard, mauvaise nouvelle : dans le sud, on disait avoir trouvé le vrai corps. Le pape a suivi et la fête était finie. L’église, elle, est restée.
+@vez.quiet
+Une semaine pour soi
+@vez.quiet.t
+Certains viennent pour écrire, réfléchir ou simplement se taire. Les promenades finissent d’elles-mêmes à l’église. Juste à la sortie de Vézelay, sur la pente vers Asquins, se trouve la chapelle médiévale des franciscains. Près de la croix voisine se rassemblaient autrefois les croisés.
+
+Et puis il y a le roi Arthur. Selon certains, son Avalon n’était pas en Angleterre mais tout près d’ici, à Avallon. Personne ne peut le prouver, mais c’est une bonne raison de partir en quête.
 @area.title
 Autour de Saint-Père
 @area.intro
-Le chemin des pèlerins commence devant la porte. Pour le reste, il faut un vélo, un canoë ou une voiture.
-@area.vezelay
-Vézelay et la basilique
-@area.vezelay.t
-L’église Sainte-Marie-Madeleine a presque mille ans et figure au patrimoine mondial de l’Unesco. Ses bâtisseurs ont joué avec la lumière : vers le 24 juin, des taches de soleil tombent juste au milieu de l’allée centrale. Assistez aussi à un office chanté par les frères et les sœurs.
+Le chemin des pèlerins commence devant la porte. Pour le reste, il faut un canoë, un vélo ou une voiture.
 @area.walk
-À pied
+Marcher
 @area.walk.t
-- Vers Vézelay par les anciens chemins de pèlerinage
-- Tour de Vézelay, 12 km : la ville réapparaît sans cesse
-- Boucle à l’est de Vézelay, 10 km dans la grande forêt
-- Aller-retour à Tharoiseau, 10 km
-- De Bazoches à Saint-Père, 12 km sur des voies romaines
-- Boucle des grottes d’Arcy-sur-Cure, 9 km
-
-Des cartes de randonnée plastifiées vous attendent dans les maisons.
+Koert a tracé ces itinéraires lui-même. Dans les maisons, vous trouverez aussi des cartes plastifiées avec tous les petits chemins du coin. Ou marchez au hasard, c’est bien aussi.
 @area.canoe
-En canoë
+Canoë
 @area.canoe.t
-Chaque maison a deux canoës. On part juste derrière la maison, en remontant à peu près jusqu’au pont. Vers Asquins, l’eau est calme, sauf un petit rapide.
+Chaque maison a deux canoës. Vous partez de derrière la maison, vers l’amont à peu près jusqu’au pont, vers l’aval bien plus loin. Jusqu’à Asquins, environ trois kilomètres, l’eau est calme, à part un petit rapide.
 
-Pour les longues descentes, depuis le barrage de Malassis ou jusqu’à Sermizelles, il faut transporter les canoës en voiture. On peut aussi en louer tout près.
+Pour une longue sortie, partez du barrage de Malassis et rentrez à la maison, ou continuez depuis la maison jusqu’à Sermizelles. Il faut alors déposer ou reprendre les canoës en voiture. Pas envie de porter ? Deux loueurs du village vous déposent ou viennent vous chercher.
+
+Regardez d’abord [le niveau de l’eau à Foissy](https://www.vigicrues.gouv.fr/). Sous 33 cm, on touche le fond. Après de fortes pluies, le courant est rapide.
 @area.swim
-Se baigner
+Nager
 @area.swim.t
-Un peu en aval, l’eau arrive à la taille et on peut nager. Le lac du Crescent, à un quart d’heure en voiture, a une petite plage. Avallon a une piscine.
+Barboter derrière la maison, c’est toujours possible. Un peu en aval, l’eau arrive à la taille et on peut vraiment nager. À un quart d’heure de route se trouve le lac du Crescent, avec une petite plage près du barrage. Avallon a une piscine.
+
+Construire des barrages est très amusant, mais défaites-les ensuite. Les feuilles s’y accumulent, et certains voisins y tiennent.
 @area.bike
-À vélo
+Vélo
 @area.bike.t
-Des VTT vous attendent. Deux belles sorties sur de petites routes tranquilles : 26 km au sud-ouest et 43 km au nord-est de Vézelay.
+Des VTT vous attendent, vous pouvez donc aussi rouler sur les sentiers. Il y a en plus deux belles boucles sur de petites routes tranquilles :
+
+- [26 km au sud-ouest de Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [43 km au nord-est de Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
 @area.eat
-À table
+Manger et boire
 @area.eat.t
-Passez chez le boucher du coin, qui prépare beaucoup de choses lui-même. Goûtez le jambon persillé, les œufs en meurette et le crémant de Bourgogne. Il y a un marché à Avallon le samedi matin.
+Vous êtes au cœur de la France qui mange bien. Goûtez le jambon persillé, les œufs en meurette, le bœuf bourguignon ou le coq au vin. Le rayon poisson des grands supermarchés d’Avallon est étonnamment bon.
+
+Les vignes montent le long de la colline. Demandez aussi un crémant de Bourgogne, du champagne à prix d’ami. Le village a un café, une brasserie artisanale et une pizzeria.
+
+Le samedi matin, c’est grand marché à Avallon. À voir aussi : Ouroux-en-Morvan le dimanche matin, pour les produits du coin.
 @area.trips
 Excursions
 @area.trips.t
+- Pierre-Perthuis : un hameau perché au-dessus de la rivière, avec un vieux pont et la Roche Percée
+- Grottes d’Arcy-sur-Cure : des mammouths vieux de presque 30 000 ans. Ouvertes d’avril à mi-novembre, visite guidée uniquement. [Réservez](https://www.grottes-arcy.net/)
+- Les Fontaines Salées : sources salées et vestiges de thermes romains, tout près de Saint-Père. Fermé l’hiver
 - Noyers-sur-Serein : remparts et maisons à colombages
-- Fontenay : une abbaye médiévale dans les bois
-- Tonnerre : une source profonde, bleu-vert
-- Les Fontaines Salées : site de fouilles accessible à pied
-@area.travel
-Venir
-@area.travel.t
-En voiture, comptez environ 6 h 30 depuis la frontière néerlandaise au sud de Breda et 5 h depuis Maastricht.
+- Tonnerre : une source profonde, bleu-vert, où venaient déjà les Celtes
+- Fontenay : une abbaye dans les bois, comme si les moines venaient de sortir
+@area.route
+Itinéraire
+@area.walks
+Vers Vézelay | court | Plusieurs façons de monter. On peut allonger à l’infini. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
+Vers Les Fontaines Salées | court | Le long de la rivière jusqu’aux fouilles romaines. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+De Sermizelles à Saint-Père | 12 km | Par de vieux chemins de pèlerins, depuis la gare. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
+Boucle à Arcy-sur-Cure | 9 km | Par la grotte aux mammouths et celle du père Leleu, l’ermite aux serpents. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
+À l’est de Vézelay | 10 km | Par la grande forêt, en passant devant les « maisons de lutins ». | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD
+Tour de Vézelay | 12 km | La petite ville sur la colline réapparaît sans cesse. | https://drive.google.com/open?id=1R_Q3JcF3e90klW60_HZ-242l-kBIjD5d
+De Bazoches à Saint-Père | 12 km | Retour à la maison par des voies romaines. | https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf
+Aller-retour à Tharoiseau | 10 km | Des carpes, des Celtes et un château sur la hauteur. | https://drive.google.com/open?id=1VtfuLSJf0qAZ3i_F2_Y8xBuhEkPA6vop
+@area.kids
+Avec des enfants
+@area.kids.t
+La rivière bat tous les parcs d’attractions. Il y a des balançoires, des jeux, un ballon, une pétanque et des raquettes de badminton. La Maison du Pêcheur a aussi un lit parapluie, une chaise haute, une baignoire bébé et des jouets d’extérieur.
 
-En train, le trajet de Rotterdam à Sermizelles prend 6 heures ou un peu plus. Les 12 derniers kilomètres se font en bus, en taxi ou à pied.
+Ne laissez jamais de jeunes enfants seuls près de l’eau.
+@area.nature
+Ouvrir l’œil
+@area.nature.t
+Il y a des fossiles dans le lit de la rivière et sur les collines. Les paysans les jettent au bord du chemin avec les pierres de leurs champs. La Cure a des truites, mais il faut un permis pour pêcher. Levez parfois les yeux de votre canne : voilà un martin-pêcheur.
+@prac.title
+Pratique
+@prac.intro
+Comment venir, où acheter du pain et quoi mettre dans le sac.
+@prac.car
+En voiture
+@prac.car.t
+Comptez environ 6 h 30 depuis la frontière néerlandaise à Breda et 5 heures depuis Maastricht. Koert a mis [ses itinéraires, avec des conseils pour l’essence, le déjeuner et la nuit](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT) sur une carte.
+
+À la Maison du Pêcheur, on se gare dans la cour. À la Maison de la Rivière, une petite voiture tient dans le jardin de devant. En face de la mairie, il y a un parking avec une borne de recharge.
+@prac.train
+En train
+@prac.train.t
+De Rotterdam à la gare de Sermizelles-Vézelay, il faut un peu plus de 6 heures. Restent 12 kilomètres :
+
+- Le bus 505 passe quelques fois par jour. Le week-end, il faut [réserver](https://www.viamobigo.fr/)
+- Taxi : 03 86 32 36 63
+- À pied par le chemin des pèlerins, si vous voyagez léger
+
+On peut louer une voiture à Auxerre.
+@prac.pack
+Que faut-il apporter ?
+@prac.pack.t
+- Draps, housses de couette, taies, serviettes et torchons. Ou louez-les en réservant
+- Vos identifiants Netflix
+- De bonnes chaussures, des chaussures d’eau et une lampe de poche
+- En hiver : des chaussettes chaudes et du petit bois
+
+Les couettes et les oreillers sont là. On trouve souvent aussi du papier toilette, du café, du thé et des épices, que les hôtes se laissent entre eux. Le système compte sur les gens de bonne volonté, et heureusement, la plupart le sont.
+@prac.shop
+Courses
+@prac.shop.t
+- Vival à Vézelay : du lundi au samedi de 8 h à 13 h et de 15 h à 20 h, le dimanche de 8 h à 13 h. Fermé le lundi en hiver
+- Boulangerie à Vézelay : de 7 h 30 à 19 h, fermée le mercredi
+- Grands supermarchés à Avallon : du lundi au samedi à partir de 8 h 30
+- Marché à Avallon : jeudi et samedi matin
+
+Les horaires sont donnés à titre indicatif. Faites donc assez de courses le samedi pour tenir le dimanche.
+@prac.heat
+Se chauffer pendant les mois froids
+@prac.heat.t
+Du bois est prêt pour les poêles. Un poêle allumé est compris dans le prix. Si vous en voulez plusieurs en même temps, un panier de bois en plus coûte 5 euros.
+
+Les radiateurs électriques sont pratiques pour chauffer vite une pièce. Tout laisser allumé toute la journée finit par coûter cher. Un radiateur consomme environ 2 kilowatts, comptez donc à peu près {kwh2} par heure et par radiateur.
+@prac.health
+Malade ou piqué
+@prac.health.t
+- Urgences : 112
+- Médecin, dentiste et pharmacie : la maison de santé à l’entrée de Vézelay
+- Hôpital d’Avallon : 03 86 34 66 00
+- Tiques : vérifiez dans les 24 heures après une promenade en forêt. La pharmacie vend des tire-tiques
+- On voit rarement des serpents. Regardez quand même où vous marchez dans les hautes herbes
+@prac.house
+Dans la maison et autour
+@prac.house.t
+- Laissez les portes ouvertes après la douche, contre la moisissure
+- Arrosez les plantes quand il fait sec
+- Rangez les vinyles à leur place et n’emportez pas de livres
+- Réparez votre pneu crevé. Il y a des rustines, et le prochain hôte veut rouler aussi
+- Quelque chose est cassé ? Appelez Koert
+
+Après votre acompte, vous recevez un guide complet avec la clé, le wifi et les déchets.
+@prac.faq
+Une autre question ?
+@prac.faq.cta
+Voir les questions fréquentes
 @faq.title
 Les questions des hôtes
 @faq.more

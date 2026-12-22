@@ -28,14 +28,16 @@ function nights(string $a, string $b): int { return (int)(new DateTimeImmutable(
 function today(): string { return date('Y-m-d'); }
 
 /** Eenvoudige opmaak: lege regel = alinea, "- " = lijst, "## " = kop. Alles wordt eerst ontsnapt. */
+/** Tekst met [linktekst](https://adres). */
+function inline(string $s): string { return preg_replace('~\[([^\]]+)\]\((https://[^\s()]+)\)~', '<a href="$2" rel="noopener">$1</a>', e($s)); }
 function rich(string $s): string {
     $out = '';
     foreach (preg_split('/\R\s*\R/', trim($s)) as $block) {
         $lines = preg_split('/\R/', $block);
         if (str_starts_with($lines[0], '## ')) { $out .= '<h3>' . e(substr(array_shift($lines), 3)) . '</h3>'; if (!$lines) continue; }
         if ($lines && !array_filter($lines, fn($l) => !str_starts_with($l, '- ')))
-            $out .= '<ul>' . implode('', array_map(fn($l) => '<li>' . e(substr($l, 2)) . '</li>', $lines)) . '</ul>';
-        else $out .= '<p>' . implode('<br>', array_map('e', $lines)) . '</p>';
+            $out .= '<ul>' . implode('', array_map(fn($l) => '<li>' . inline(substr($l, 2)) . '</li>', $lines)) . '</ul>';
+        else $out .= '<p>' . implode('<br>', array_map('inline', $lines)) . '</p>';
     }
     return $out;
 }

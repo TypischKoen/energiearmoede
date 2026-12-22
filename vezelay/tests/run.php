@@ -42,6 +42,8 @@ ok('halve agenda telt als fout', sync_channel($A, fn() => "BEGIN:VCALENDAR\r\n")
 ok('niet terug naar zelfde platform', substr_count(ical_export($A), 'BEGIN:VEVENT'), 1); ok('wel naar ander platform', substr_count(ical_export($B), 'BEGIN:VEVENT'), 2); ok('geen gastnaam in agenda', str_contains(ical_export($B), 'Test'), false);
 ok('lege agenda geeft vrij', [sync_channel($A, fn() => "BEGIN:VCALENDAR\r\nEND:VCALENDAR"), is_free('26', $w(2), $w(3))], [true, true]);
 ok('interne adressen geweigerd', [safe_url('http://127.0.0.1/'), safe_url('http://169.254.169.254/'), safe_url('file:///etc/passwd')], [null, null, null]);
+ok('link in tekst', rich('[a](https://x.nl/?a=1&b=2) [b](javascript:x)'), '<p><a href="https://x.nl/?a=1&amp;b=2" rel="noopener">a</a> [b](javascript:x)</p>');
+$tk = array_map(fn($l) => array_keys(default_texts($l)), array_keys(LANGS)); ok('zelfde tekstsleutels in alle talen', [array_diff($tk[0], $tk[1]), array_diff($tk[0], $tk[2]), array_diff($tk[0], $tk[3])], [[], [], []]);
 ok('html ontsnapt', rich("<script>x</script>"), '<p>&lt;script&gt;x&lt;/script&gt;</p>');
 ok('afzender zonder komma of accent', preg_match('/^[A-Za-z ]+ <info@vezelay\.eu>$/', mail_from('info@vezelay.eu')), 1);
 ok('week en weken', array_map(fn($x) => t('line.rent', ['n' => $x[1]], $x[0]), [['nl', 1], ['nl', 2], ['en', 1], ['en', 3], ['de', 1], ['de', 2], ['fr', 1], ['fr', 2]]), ['Huur, 1 week', 'Huur, 2 weken', 'Rent, 1 week', 'Rent, 3 weeks', 'Miete, 1 Woche', 'Miete, 2 Wochen', 'Loyer, 1 semaine', 'Loyer, 2 semaines']);

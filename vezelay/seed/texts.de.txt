@@ -14,67 +14,116 @@ Kontakt
 Menü
 @nav.skip
 Zum Inhalt
+@nav.vezelay
+Vézelay
+@nav.practical
+Praktisches
 @hero.title
-Zwei alte Häuser an der Cure, dahinter Vézelay auf dem Hügel
+Zwei alte Häuser am Fluss
 @hero.sub
-Man hört den Fluss und sonst nicht viel. Nummer 26 und 28 stehen in Saint-Père, am Nordrand des Morvan.
+Saint-Père, am Fuß von Vézelay, im Herzen von Burgund.
 @hero.house
 Welches Haus?
 @hero.week
 Welche Woche?
 @hero.go
 Diese Woche ansehen
+@home.intro
+Ihr stellt einen Stuhl in die Cure und haltet die Füße ins Wasser. Über euch auf dem Hügel liegt Vézelay mit seiner tausend Jahre alten Kirche. Viel mehr muss an einem Tag eigentlich nicht passieren.
+@home.body
+In der Rue du Colombier stehen zwei Häuser nebeneinander, beide mit der Rückseite zum Fluss. Im einen lebte eine Bauernfamilie, im anderen bewahrte man die Fische aus der Cure auf. Die Böden sind alt, die Balken krumm, und die Öfen brennen mit Holz.
+
+Kommt zu siebt, zu zweit oder allein. Über alte Pilgerwege lauft ihr von der Haustür direkt in die Natur.
+@home.facts
+- Bis zu 7 Personen pro Haus
+- Zwei Kanus und Fahrräder pro Haus
+- Holzöfen, Holz inklusive
+- Spülmaschine, Waschmaschine und Glasfaser
+@home.from
+Eine Woche gibt es ab {price}.
+@home.vez.title
+Eine Kirche, die mit der Sonne arbeitet
+@home.vez.t
+Die Erbauer der Basilika spielten mit dem Licht. Um den 24. Juni fallen Sonnenflecken genau auf den Mittelgang, wie Trittsteine zum Chor. Man muss an nichts glauben, um davon still zu werden.
+@home.vez.cta
+Mehr über Vézelay
+@season.title
+Welche Jahreszeit passt zu euch?
+@season.price
+{low} bis {high} pro Woche
+@season.price1
+{low} pro Woche
+@season.spring
+Frühling
+@season.spring.t
+Raps unter dem Hügel und das erste Frühstück draußen. Die Wege sind noch leer.
+@season.summer
+Sommer
+@season.summer.t
+Dämme bauen, paddeln und danach mit dem Tablett in den Garten. Das ist die beliebteste Zeit, bucht also früh.
+@season.autumn
+Herbst
+@season.autumn.t
+Nebel über dem Wasser und Farbe in den Wäldern. Tagsüber wandern, abends den Ofen anmachen.
+@season.winter
+Winter
+@season.winter.t
+Läden zu, Holz bereit. Die Kirche von Vézelay habt ihr oft für euch allein.
 @house.26.name
 Flusshaus
 @house.26.title
-Flusshaus: essen, lesen und schlafen über dem Wasser
+Essen, lesen und schlafen über dem Wasser
 @house.26.short
-Ein altes Bauernhaus mit einer Scheune, die bis an den Fluss reicht. Man isst auf der Terrasse über dem Wasser und schläft unter den Balken, wenn man gern klettert.
+Ein Bauernhaus mit einer Scheune, die bis an den Fluss reicht. Man isst auf der Terrasse über dem Wasser und schläft unter den Balken, wenn man gern klettert.
 @house.26.body
-Hier lebte einst eine Bauernfamilie. Die alte Kornscheune, die Grange, gehört heute zum Haus und steht direkt am Wasser. Oben liegt ein großes Wohnzimmer mit Blick auf den Fluss, einem schweren Balkendach und einem Schlafboden mit Doppelbett.
+Von der Terrasse schaut ihr auf die Cure, die hier seit Millionen Jahren vorbeifließt. In diesem Haus lebte einst eine Bauernfamilie. Es ist groß genug für sieben, aber auch zu zweit oder allein lebt es sich hier gut.
 
-Auf der anderen Seite des Weges steht eine Wassermühle, die seit Menschengedenken stillsteht. Früher ließen die Bauern hier ihr Getreide mahlen.
+Die Grange, die alte Kornscheune, gehört jetzt zum Haus und steht am Wasser. Auf der anderen Seite des Weges liegt eine Wassermühle, die seit Menschengedenken stillsteht. Früher kamen und gingen hier die Bauern, um ihr Korn mahlen zu lassen.
 
-Es gibt zwei Küchen. In der ländlichen Küche vorne kocht man mit Gas, gleich neben dem Holzofen. Die Küche unten in der Scheune ist für den Sommer: zwei Schritte, und man sitzt mit dem Teller auf der Terrasse.
-
-Im kleinen Wohnzimmer steht eine große Schallplattensammlung, dazu ein Bücherregal und Spiele.
+Außerhalb der Saison setzt ihr euch an den Holzofen, mit einer LP aus dem Schrank und einem Buch aus dem Regal.
 @house.26.facts
-- Bis zu 7 Personen: 5 Einzelbetten und ein Doppelbett (190 x 140 cm) auf dem Schlafboden
-- Terrasse am Fluss
-- Zwei Küchen, Geschirrspüler, Kaffeemaschine und Waschmaschine
-- Holzöfen, Brennholz inklusive, und elektrische Heizkörper
-- Schnelles Glasfaserinternet, Fernseher mit Netflix und YouTube (eigenes Konto)
-- Zwei Kanus, eine Schwimmweste und Fahrräder
+- Bis zu 7 Personen
+- Terrasse über dem Fluss
+- Zwei Küchen, Spülmaschine und Kaffeemaschine
+- Waschmaschine, Wäscheleine, Bügelbrett
+- Holzöfen, Holz inklusive
+- Elektroheizer in den kalten Monaten
+- Glasfaser-WLAN, Fernseher mit Netflix und YouTube
+- Zwei stabile Kanus, Schwimmweste und wasserdichte Tonne
+- Fahrräder, Boule und Spiele
 @house.26.know
-- Der Schlafboden ist der schönste Platz, aber die Toilette ist unten. Das ist ein ganzes Stück.
-- Parken kann man im Vorgarten. Die Einfahrt ist gut 2,40 Meter breit, ein großes Auto steht besser draußen.
-- Das Haus hat Treppen und eignet sich nicht für Menschen mit eingeschränkter Mobilität.
-- Die alten Fliesen im kleinen Wohnzimmer liegen lose im Kalk. Bitte fegen, nicht saugen.
+- Die Toilette ist unten. Vom Schlafboden aus ist das mitten in der Nacht fast eine Wanderung.
+- Ein kleines Auto passt in den Vorgarten, die Einfahrt ist gut 2,40 Meter breit. Mit einem großen Auto parkt ihr besser an der kleinen Brücke oder am Rathaus. Dort gibt es auch eine Ladesäule.
+- Es gibt Treppen. Wer schlecht zu Fuß ist, hat es in diesem Haus schwer.
+- Die Bodenfliesen im kleinen Wohnzimmer liegen seit Jahrhunderten lose im Kalk. Also fegen, nie staubsaugen.
 @house.28.name
 Fischerhaus
 @house.28.title
-Fischerhaus: ein Hof zur Straße, ein Garten zum Fluss
+Ein Hof zur Straße, ein Garten zum Fluss
 @house.28.short
 Vier Schlafzimmer, ein großer Hof für Auto und Tischtennisplatte und hinter dem Haus ein sonniger Garten, der sechzehn Meter bis ans Wasser reicht.
 @house.28.body
-Im Gewölbekeller sind noch die Becken, in denen die gefangenen Fische aus dem Fluss schwammen. Daher der Name.
+Im Gewölbekeller sind noch die Becken, in denen die gefangenen Fische schwammen. Daher der Name.
 
-In der Wohnküche bleibt man gern sitzen, am langen Tisch beim Holzofen. Im Sommer trägt man das Tablett in den Garten. Er liegt in der Sonne, mit Blick auf Hügel, Wald und Wiesen gegenüber.
+In der Wohnküche bleibt man hängen, am langen Tisch beim Holzofen. Im Sommer geht ihr mit dem Tablett in den Garten. Er liegt in der Sonne und schaut auf die Hügel gegenüber, mit Wald und Weiden.
 
-Drinnen gibt es alte Bodenfliesen, kräftige Balken, Einbauschränke und einen alten Kamin. Die 'Gigajukebox' im Wohnzimmer enthält Tausende Stunden Musik.
-
-Im Hof stehen ein überdachter Picknicktisch, eine Schaukel und eine Tischtennisplatte.
+Das Haus hat alte Bodenfliesen, kräftige Balken, Einbauschränke und einen Kamin. Die Möbel sind auch alt, und das passt.
 @house.28.facts
-- Bis zu 7 Personen in vier Schlafzimmern: 5 Einzelbetten und ein Doppelbett (200 x 160 cm)
-- 16 Meter tiefer Garten am Fluss, mit Grill
-- Wohnküche mit Geschirrspüler und Backofen, dazu eine Waschmaschine
-- Holzöfen, Brennholz inklusive, und elektrische Heizkörper
-- Schnelles Glasfaserinternet, Fernseher mit Chromecast
+- Bis zu 7 Personen, vier Schlafzimmer
+- Garten am Fluss mit Grill
+- Eigener Hof mit Parkplatz
+- Wohnküche mit Backofen, Spülmaschine und Kaffeemaschine
+- Waschmaschine, Wäscheständer, Bügelbrett
+- Holzöfen, Holz inklusive
+- Elektroheizer in jedem Zimmer
+- Glasfaser-WLAN, Fernseher mit Chromecast
 - Zwei Kanus und zwei Mountainbikes
+- Reisebett, Hochstuhl und Babywanne
 @house.28.know
 - Bad und Toilette sind im Anbau bei der Treppe. Von der Küche geht man am einfachsten ein paar Meter außen herum.
-- Die Möbel sind alt und der Stil ist einfach. Wer es glatt und neu mag, ist hier falsch.
-- Das Haus hat Treppen und eignet sich nicht für Menschen mit eingeschränkter Mobilität.
+- Der Stil ist einfach und die Möbel sind alt. Wer es glatt und neu mag, ist hier falsch.
+- Es gibt Treppen. Wer schlecht zu Fuß ist, hat es in diesem Haus schwer.
+- Der Ofen im Wohnzimmer ist eine Herausforderung, wenn er lange aus war. Fangt klein an, mit viel Feuer und wenig Holz.
 @house.facts
 Das gibt es
 @house.know
@@ -93,6 +142,58 @@ Auch ansehen: {house}
 Freie Wochen und Preise
 @house.more
 {house} ansehen
+@house.rooms
+Zimmer für Zimmer
+@house.26.rooms
+## Die Landküche
+Hier wird richtig gekocht, mit Gas. Alle passen an den Tisch, und der Holzofen steht daneben.
+
+## Die Küche in der Scheune
+Für den Sommer. Zwei Schritte, und ihr sitzt mit dem Teller auf der Terrasse. Mit Induktionsplatte und Spülmaschine.
+
+## Das große Wohnzimmer
+Im ersten Stock der Scheune, mit alten Balken und einem Fenster zum Fluss. Dazu ein Holzofen und ein Tisch voller Wanderkarten.
+
+## Der Schlafboden
+Ein Doppelbett (190 x 140 cm) auf der offenen Empore über dem großen Wohnzimmer. Der schönste Platz zum Aufwachen.
+
+## Das kleine Wohnzimmer
+Hunderte LPs: unten Klassik, darüber Pop und Jazz. Dazu Bücher, Spiele und ein Fernseher mit Netflix und YouTube, mit eigenem Konto.
+
+## Die Schlafzimmer
+Fünf Einzelbetten. Zwei davon stehen zusammen in einem Doppelrahmen.
+
+## Der Keller
+Kanus, Fahrräder, Gartenmöbel, Boule, Waschmaschine und Bügelbrett.
+@house.26.beds
+Fünf Einzelbetten und ein Doppelbett (190 x 140 cm) auf dem Schlafboden
+@house.28.rooms
+## Die Wohnküche
+Langer Tisch, Holzofen, Backofen, Spülmaschine und eine Kaffeemaschine für Bohnen. Die Türen gehen zum Hof auf.
+
+## Das Wohnzimmer
+Ein alter Kamin, ein Holzofen und die 'Giga-Jukebox' mit Tausenden Stunden Musik. Dazu Bücher und Spiele.
+
+## Das hintere Zimmer
+Hier steht der Fernseher, versteckt hinter den Türen eines alten Einbauschranks. Mit Chromecast, Netflix läuft also über euer eigenes Konto.
+
+## Die Schlafzimmer
+Vier Zimmer oben, mit fünf Einzelbetten und einem Doppelbett (200 x 160 cm).
+
+## Der Garten
+Sechzehn Meter tief, mit Gartenmöbeln und Grill. Am Ende steigt ihr direkt in den Fluss.
+
+## Der Hof
+Platz für das Auto, eine Schaukel, eine Tischtennisplatte und ein überdachter Picknicktisch. Man kann also auch bei Regen draußen essen.
+
+## Der Keller
+Kanus, Spielzeug für draußen und die alten Fischbecken.
+@house.28.beds
+Fünf Einzelbetten und ein Doppelbett (200 x 160 cm), verteilt auf vier Zimmer
+@house.sleep
+Schlafen
+@house.from
+Ab {price} pro Woche, plus Reinigung und Kurtaxe
 @cmp.title
 Welches Haus passt zu euch?
 @cmp.intro
@@ -170,9 +271,9 @@ Alle Bewertungen auf Google lesen
 @koert.title
 Ihr mietet von Koert
 @koert.body
-„Vézelay finde ich einen wunderschönen Ort. Ich komme seit 30 Jahren hierher. Die Natur, die Geschichte und die Religion sind überwältigend.“
+"Vézelay finde ich einen wunderschönen Ort. Ich komme seit 30 Jahren hierher. Die Natur, die Geschichte und die Religion sind überwältigend."
 
-Koert van der Velde hat aus den zwei Häusern Ferienhäuser gemacht und vermietet sie selbst. Er beantwortet eure Anfrage, und wenn während des Aufenthalts etwas ist, ruft ihr ihn an.
+Koert van der Velde hat aus den beiden Häusern Ferienhäuser gemacht und vermietet sie selbst. Eine Agentur gibt es nicht. Ist während eures Aufenthalts etwas, ruft ihr ihn einfach an.
 @koert.cta
 Koert etwas fragen
 @book.title
@@ -354,56 +455,189 @@ Das Auto kann im Hof stehen. War der Strom aus, dauert es etwa fünf Stunden bis
 
 ## Kanus und Wäsche
 Die Kanus liegen im Keller unter der Küche. Die Waschmaschine steht im Boilerraum. Das Wasser ist sehr kalkhaltig, bitte eine Entkalkertablette dazugeben.
+@vez.title
+Vézelay und die Basilika
+@vez.intro
+Ein mittelalterliches Pilgerstädtchen auf einem Hügel, mit einer Kirche, die als ganzes Universum gebaut ist. Von Saint-Père aus lauft ihr einfach hinauf.
+@vez.light
+Licht als Botschaft
+@vez.light.t
+Die Basilika der Maria Magdalena ist fast tausend Jahre alt. Sie ist nicht die größte Frankreichs, aber eine der klügsten. Die Erbauer haben sie so ausgerichtet, dass das Sonnenlicht mitspielt.
+
+Um den 24. Juni, den Geburtstag Johannes des Täufers, fällt die Sonne in Flecken genau auf den Mittelgang. Es sind die Trittsteine, auf denen die Gläubigen den Jordan ins gelobte Land überqueren konnten.
+
+Kommt im Sommer um die Mittagszeit, wenn die Sonne hoch steht. Oder gerade im Winter, wenn das tiefe Licht die Figuren oben auf den Säulen trifft.
+@vez.visit
+Selbst hingehen
+@vez.visit.t
+- Die Kirche ist täglich von 7 bis 20 Uhr geöffnet, montags ab 8 Uhr
+- Brüder und Schwestern singen dort jeden Tag. Dienstag bis Freitag um 7.00, 12.15 und 18.00 Uhr, samstags um 8.00, 12.15 und 18.00 Uhr
+- Sonntags ist die Messe um 11 Uhr und die Vesper um 18 Uhr. Montags gibt es nur eine Messe um 12.15 Uhr
+- Außerhalb des Sommers habt ihr die Krypta oft für euch
+
+Die Zeiten ändern sich manchmal. Schaut vorher auf [die Seite der Basilika](https://www.basiliquedevezelay.org/les-horaires/).
+@vez.stones
+Comics aus Stein
+@vez.stones.t
+Die meisten Pilger konnten nicht lesen und hatten noch nie eine Skulptur gesehen. Für sie war diese Kirche eine Art mittelalterliches Religions-Disney. Nehmt ein Fernglas mit und sucht oben auf den Säulen diese Bilder. Die Nummer gehört zur Säule.
+
+- 8: die Quellen der vier Flüsse im Paradies
+- 11: der mystische Kampf, vielleicht eine Szene aus der Apokalypse
+- 15: Wollust und Verzweiflung, mit einer Schlange und einer nackten Frau
+- 20: die mystische Mühle. Mose schüttet Korn hinein, Paulus fängt das Mehl auf
+- 26: der heilige Martin fällt einen heiligen Baum
+- 50: David besiegt Goliath
+- 59: Eugenia, die als Mönch lebte, beweist ihre Unschuld
+- 65: Eva pflückt keinen Apfel, sondern eine Weintraube
+@vez.mary
+Wie Maria Magdalena auf den Berg kam
+@vez.mary.t
+Wie die Knochen der Maria Magdalena nach Vézelay kamen, weiß seit neunhundert Jahren niemand. Als im elften Jahrhundert ein Hype darum entstand, ließ der Abt seine Mönche eine glaubwürdige Geschichte dazu erfinden.
+
+Es wurde ein Abenteuerroman. Der Mönch Bodilo gräbt den Leichnam nachts heimlich in Südfrankreich aus und schleppt ihn nach Norden. Kurz vor dem Ziel, ausgerechnet in Saint-Père, geht es weder vor noch zurück. Erst als die Mönche mit Gesang und Gebet den Berg herunterkommen, lässt sich Maria bereitwillig hinauftragen.
+
+Die Geschichte kam bestens an. Pilger, Könige und Päpste kamen vorbei. Bernhard von Clairvaux rief hier zum zweiten Kreuzzug auf, und beim dritten standen die Könige von England und Frankreich gemeinsam bereit.
+
+Nach zwei Jahrhunderten kam die schlechte Nachricht: Im Süden behauptete man, den echten Leichnam gefunden zu haben. Der Papst schloss sich an, und das Fest war vorbei. Die Kirche blieb stehen.
+@vez.quiet
+Eine Woche für sich
+@vez.quiet.t
+Manche Gäste kommen, um zu schreiben, nachzudenken oder einfach still zu sein. Spaziergänge enden wie von selbst bei der Kirche. Gleich außerhalb von Vézelay, am Hang Richtung Asquins, steht die mittelalterliche Kapelle der Franziskaner. Am Kreuz daneben sammelten sich einst die Kreuzfahrer.
+
+Und dann ist da noch König Artus. Manche sagen, sein Avalon lag nicht in England, sondern hier in der Nähe, bei Avallon. Beweisen kann es niemand, aber es ist ein guter Grund für eine Spurensuche.
 @area.title
 Rund um Saint-Père
 @area.intro
-Der Pilgerweg beginnt vor der Haustür. Für den Rest braucht man ein Rad, ein Kanu oder ein Auto.
-@area.vezelay
-Vézelay und die Basilika
-@area.vezelay.t
-Die Kirche der Maria Magdalena ist fast tausend Jahre alt und Unesco-Welterbe. Die Baumeister spielten mit dem Licht: Um den 24. Juni fallen Sonnenflecken genau auf den Mittelgang. Hört euch auch einen gesungenen Gottesdienst der Brüder und Schwestern an.
+Der Pilgerweg beginnt an der Haustür. Für den Rest braucht ihr ein Kanu, ein Fahrrad oder ein Auto.
 @area.walk
 Wandern
 @area.walk.t
-- Nach Vézelay auf alten Pilgerwegen
-- Tour de Vézelay, 12 km: Das Städtchen taucht immer wieder auf
-- Runde östlich von Vézelay, 10 km durch den großen Wald
-- Nach Tharoiseau und zurück, 10 km
-- Von Bazoches nach Saint-Père, 12 km auf Römerstraßen
-- Runde bei den Höhlen von Arcy-sur-Cure, 9 km
-
-In den Häusern liegen laminierte Wanderkarten.
+Diese Routen hat Koert selbst zusammengestellt. In den Häusern liegen auch laminierte Karten mit allen kleinen Wegen der Umgebung. Oder ihr lauft einfach der Nase nach, das ist auch schön.
 @area.canoe
 Kanufahren
 @area.canoe.t
-Zu jedem Haus gehören zwei Kanus. Man paddelt direkt hinter dem Haus los, flussaufwärts etwa bis zur Brücke. Bis Asquins ist das Wasser ruhig, bis auf eine kleine Stromschnelle.
+Zu jedem Haus gehören zwei Kanus. Ihr paddelt direkt hinter dem Haus los, flussaufwärts etwa bis zur Brücke, flussabwärts ein gutes Stück weiter. Bis Asquins, rund drei Kilometer, ist das Wasser ruhig, bis auf eine kleine Stromschnelle.
 
-Für längere Touren, ab dem Staudamm Malassis oder weiter bis Sermizelles, bringt man die Kanus mit dem Auto. In der Nähe kann man auch eines mieten.
+Für eine lange Tour startet ihr am Staudamm von Malassis und paddelt nach Hause, oder ihr fahrt vom Haus weiter bis Sermizelles. Die Kanus bringt oder holt ihr dann mit dem Auto. Keine Lust auf Schleppen? Im Dorf gibt es zwei Verleiher, die euch hinbringen oder abholen.
+
+Schaut zuerst auf [den Wasserstand bei Foissy](https://www.vigicrues.gouv.fr/). Unter 33 cm setzt ihr auf. Nach viel Regen ist die Strömung stark.
 @area.swim
 Schwimmen
 @area.swim.t
-Ein kleines Stück flussabwärts reicht das Wasser bis zur Taille, dort kann man schwimmen. Am Lac du Crescent, eine Viertelstunde mit dem Auto, gibt es einen kleinen Strand. Avallon hat ein Schwimmbad.
+Planschen hinter dem Haus geht immer. Ein kleines Stück flussabwärts reicht das Wasser bis zur Taille, da kann man richtig schwimmen. Eine Viertelstunde mit dem Auto entfernt liegt der Lac du Crescent mit einem kleinen Strand am Staudamm. In Avallon gibt es ein Schwimmbad.
+
+Dämme bauen macht großen Spaß, aber baut sie danach wieder ab. Dahinter sammelt sich Laub, und manche Nachbarn achten darauf.
 @area.bike
 Radfahren
 @area.bike.t
-Mountainbikes stehen bereit. Zwei schöne Touren auf ruhigen Straßen: 26 km südwestlich und 43 km nordöstlich von Vézelay.
+Mountainbikes stehen bereit, ihr könnt also auch die Wanderwege fahren. Dazu gibt es zwei schöne Touren auf ruhigen Asphaltstraßen:
+
+- [26 km südwestlich von Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [43 km nordöstlich von Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
 @area.eat
-Essen
+Essen und Trinken
 @area.eat.t
-Geht zum Metzger um die Ecke, er macht vieles selbst. Probiert Jambon persillé, Oeufs en meurette und Crémant de Bourgogne. Samstagvormittags ist Markt in Avallon.
+Ihr seid mitten im Frankreich des guten Essens. Probiert Jambon persillé, Oeufs en meurette, Boeuf bourguignon oder Coq au Vin. Die Fischtheke der großen Supermärkte in Avallon ist überraschend gut.
+
+Die Weinberge ziehen sich den Hügel hinauf. Fragt auch nach Crémant de Bourgogne, Champagner zum Freundschaftspreis. Im Dorf gibt es ein Café, eine kleine Brauerei und eine Pizzeria.
+
+Samstagvormittag ist großer Markt in Avallon. Auch schön: sonntagvormittags nach Ouroux-en-Morvan, für Produkte aus der Region.
 @area.trips
 Ausflüge
 @area.trips.t
+- Pierre-Perthuis: Dörfchen hoch über dem Fluss, mit einer alten Brücke und der Roche Percée
+- Höhlen von Arcy-sur-Cure: fast 30.000 Jahre alte Mammuts. Geöffnet von April bis Mitte November, nur mit Führung. [Vorher reservieren](https://www.grottes-arcy.net/)
+- Les Fontaines Salées: Salzquellen und Reste römischer Bäder, nah bei Saint-Père. Im Winter geschlossen
 - Noyers-sur-Serein: Stadtmauern und Fachwerkhäuser
-- Fontenay: mittelalterliches Kloster im Wald
-- Tonnerre: eine tiefe, blaugrüne Quelle
-- Les Fontaines Salées: Ausgrabung, zu Fuß erreichbar
-@area.travel
-Anreise
-@area.travel.t
-Mit dem Auto dauert es ab der niederländischen Grenze bei Breda etwa 6,5 Stunden, ab Maastricht 5 Stunden.
+- Tonnerre: eine tiefe, blaugrüne Quelle, zu der schon die Kelten kamen
+- Fontenay: ein Kloster im Wald, das aussieht, als wären die Mönche nur kurz weg
+@area.route
+Route
+@area.walks
+Nach Vézelay | kurz | Ein paar Wege hinauf. Verlängern geht endlos. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
+Zu Les Fontaines Salées | kurz | Am Fluss entlang zur römischen Ausgrabung. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+Von Sermizelles nach Saint-Père | 12 km | Über alte Pilgerwege, ab dem Bahnhof. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
+Runde bei Arcy-sur-Cure | 9 km | Vorbei an der Mammuthöhle und der Höhle von Père Leleu, dem Einsiedler mit den Schlangen. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
+Östlich von Vézelay | 10 km | Durch den großen Wald, vorbei an den 'Zwergenhäuschen'. | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD
+Tour de Vézelay | 12 km | Immer wieder taucht das Städtchen auf dem Berg auf. | https://drive.google.com/open?id=1R_Q3JcF3e90klW60_HZ-242l-kBIjD5d
+Von Bazoches nach Saint-Père | 12 km | Auf römischen Straßen nach Hause. | https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf
+Nach Tharoiseau und zurück | 10 km | Karpfen, Kelten und ein Schloss auf dem Berg. | https://drive.google.com/open?id=1VtfuLSJf0qAZ3i_F2_Y8xBuhEkPA6vop
+@area.kids
+Mit Kindern
+@area.kids.t
+Der Fluss schlägt jeden Freizeitpark. Es gibt Schaukeln, Spiele, einen Fußball, Boule und Badmintonschläger. Im Fischerhaus findet ihr auch ein Reisebett, einen Hochstuhl, eine Babywanne und Spielzeug für draußen.
 
-Mit dem Zug fährt man von Rotterdam nach Sermizelles in 6 Stunden oder etwas länger. Die letzten 12 Kilometer geht es mit Bus, Taxi oder zu Fuß.
+Lasst kleine Kinder nie allein am Wasser.
+@area.nature
+Auf Spurensuche
+@area.nature.t
+Im Flussbett und auf den Hügeln liegen Fossilien. Bauern werfen sie mit den Steinen von ihren Feldern an den Wegrand. In der Cure gibt es Forellen, zum Angeln braucht ihr aber eine Erlaubnis. Schaut auch mal von der Angel auf: Da fliegt ein Eisvogel.
+@prac.title
+Praktisches
+@prac.intro
+Wie ihr herkommt, wo es Brot gibt und was in die Tasche gehört.
+@prac.car
+Mit dem Auto
+@prac.car.t
+Von der niederländischen Grenze bei Breda sind es etwa 6,5 Stunden, von Maastricht rund 5. Koert hat [seine Routen mit Tipps zum Tanken, Essen und Schlafen](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT) auf einer Karte eingetragen.
+
+Beim Fischerhaus parkt ihr im Hof. Beim Flusshaus passt ein kleines Auto in den Vorgarten. Gegenüber vom Rathaus ist ein Parkplatz mit Ladesäule.
+@prac.train
+Mit dem Zug
+@prac.train.t
+Von Rotterdam zum Bahnhof Sermizelles-Vézelay dauert es gut 6 Stunden. Dann bleiben noch 12 Kilometer:
+
+- Bus 505 fährt ein paar Mal am Tag. Am Wochenende müsst ihr [vorher reservieren](https://www.viamobigo.fr/)
+- Taxi: +33 3 86 32 36 63
+- Zu Fuß über den Pilgerweg, wenn ihr wenig Gepäck habt
+
+Ein Auto mieten könnt ihr in Auxerre.
+@prac.pack
+Was nehmt ihr mit?
+@prac.pack.t
+- Laken, Bettbezüge, Kissenbezüge, Handtücher und Geschirrtücher. Oder ihr mietet sie bei der Buchung
+- Eure eigenen Zugangsdaten für Netflix
+- Feste Schuhe, Wasserschuhe und eine Taschenlampe
+- Im Winter: warme Socken und Anzündholz
+
+Decken und Kissen sind da. Meist findet ihr auch Klopapier, Kaffee, Tee und Gewürze. Die lassen Gäste füreinander da. Das System setzt auf Menschen guten Willens, und das sind zum Glück die meisten.
+@prac.shop
+Einkaufen
+@prac.shop.t
+- Vival in Vézelay: Montag bis Samstag 8 bis 13 und 15 bis 20 Uhr, Sonntag 8 bis 13 Uhr. Im Winter montags geschlossen
+- Bäcker in Vézelay: 7.30 bis 19 Uhr, mittwochs geschlossen
+- Große Supermärkte in Avallon: Montag bis Samstag ab 8.30 Uhr
+- Markt in Avallon: Donnerstag- und Samstagvormittag
+
+Französische Öffnungszeiten sind ein Richtwert. Kauft also am Samstag genug für den Sonntag ein.
+@prac.heat
+Heizen in den kalten Monaten
+@prac.heat.t
+Für die Holzöfen liegt Holz bereit. Einen Ofen zu heizen ist im Preis enthalten. Wollt ihr mehrere gleichzeitig brennen lassen, kostet ein zusätzlicher Korb Holz 5 Euro.
+
+Die Elektroheizer sind praktisch, um ein Zimmer schnell warm zu bekommen. Den ganzen Tag alle an, das wird ein teurer Spaß. Ein Heizer braucht etwa 2 Kilowatt, rechnet also mit rund {kwh2} pro Stunde und Heizer.
+@prac.health
+Krank oder gestochen
+@prac.health.t
+- Notruf: 112
+- Arzt, Zahnarzt und Apotheke: das Maison de santé am Rand von Vézelay
+- Krankenhaus in Avallon: +33 3 86 34 66 00
+- Zecken: Sucht euch nach einem Waldspaziergang innerhalb von 24 Stunden ab. Zeckenzangen gibt es in der Apotheke
+- Schlangen sieht man selten. Passt im hohen Gras trotzdem auf, wohin ihr tretet
+@prac.house
+Im und um das Haus
+@prac.house.t
+- Lasst nach dem Duschen die Türen offen, gegen Schimmel
+- Gießt die Pflanzen, wenn es trocken ist
+- Stellt die LPs an ihren Platz zurück und nehmt keine Bücher mit nach Hause
+- Flickt euren platten Reifen. Flickzeug ist da, und der nächste Gast will auch radeln
+- Ist etwas kaputt? Ruft Koert an
+
+Nach der Anzahlung bekommt ihr eine ausführliche Anleitung zu Schlüssel, WLAN und Müll.
+@prac.faq
+Noch eine Frage?
+@prac.faq.cta
+Zu den häufigen Fragen
 @faq.title
 Was Gäste fragen
 @faq.more

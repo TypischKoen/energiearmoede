@@ -1,5 +1,10 @@
-<?php $pics = ['vezelay' => ['o-basiliek', 1800, 1350], 'walk' => ['o-schelp', 1280, 720], 'canoe' => ['o-kano', 1280, 720], 'swim' => ['o-dorp', 1800, 1048], 'eat' => ['r-terras', 1280, 920], 'travel' => ['o-bos', 1280, 720], 'bike' => ['o-klaprozen', 1280, 920], 'trips' => ['o-brug', 1280, 920]]; ?>
-<section class="area-top"><?= img('assets/img/o-herfst', t('area.title'), '100vw', true, 1800, 810) ?><div class="wrap"><h1><?= e(t('area.title')) ?></h1><p class="lead"><?= e(t('area.intro')) ?></p></div></section>
+<section class="hero low"><?= pic('ochtend', t('river.4.t'), '100vw', true) ?><div class="wrap"><h1><?= e(t('area.title')) ?></h1><p><?= e(t('area.intro')) ?></p></div></section>
 <?php require __DIR__ . '/river.php' ?>
-<div class="wrap areas"><?php foreach (['vezelay', 'walk', 'canoe', 'swim', 'bike', 'eat', 'trips', 'travel'] as $k): ?>
-  <section class="a-<?= $k ?>"><?php if (isset($pics[$k])) echo img('assets/img/' . $pics[$k][0], t("area.$k"), '(max-width:800px) 100vw, 45vw', false, $pics[$k][1], $pics[$k][2]) ?><div><h2><?= e(t("area.$k")) ?></h2><?= rich(t("area.$k.t")) ?></div></section><?php endforeach ?></div>
+<section class="wrap walks" id="walk">
+  <div><h2><?= e(t('area.walk')) ?></h2><?= rich(t('area.walk.t')) ?></div>
+  <ul><?php foreach (preg_split('/\R/', t('area.walks')) as $w): [$n, $d, $x, $u] = array_map('trim', explode('|', $w)) + ['', '', '', '']; if ($n === '') continue; ?>
+    <li><h3><?php if (str_starts_with($u, 'https://')): ?><a href="<?= e($u) ?>" rel="noopener"><?= e($n) ?></a><?php else: echo e($n); endif ?></h3><span><?= e($d) ?></span><p><?= e($x) ?></p></li><?php endforeach ?></ul>
+</section>
+<div class="wide"><?= pic('schelp', '', '100vw') ?></div>
+<div class="wrap areas"><?php foreach (['canoe' => 'kano', 'swim' => 'zomer', 'bike' => 'koolzaad', 'eat' => 'wijngaard', 'trips' => 'opgraving', 'kids' => 'brug', 'nature' => 'bospad'] as $k => $f): ?>
+  <section id="<?= $k ?>"><?= pic($f, '', '(max-width:860px) 100vw, 55vw') ?><div><h2><?= e(t("area.$k")) ?></h2><?= rich(t("area.$k.t")) ?></div></section><?php endforeach ?></div>

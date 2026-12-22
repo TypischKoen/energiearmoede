@@ -1,0 +1,7 @@
+<section class="hero"><?= pic('winter', t('nav.vezelay'), '100vw', true) ?><div class="wrap"><h1><?= e(t('vez.title')) ?></h1><p><?= e(t('vez.intro')) ?></p></div></section>
+<section class="wrap split"><div class="prose first"><h2><?= e(t('vez.light')) ?></h2><?= rich(t('vez.light.t')) ?></div><?= pic('schip', t('vez.title'), '(max-width:860px) 100vw, 45vw') ?></section>
+<section class="wrap split rev"><?= pic('koor', t('vez.title'), '(max-width:860px) 100vw, 45vw') ?><div class="prose"><h2><?= e(t('vez.visit')) ?></h2><?= rich(t('vez.visit.t')) ?></div></section>
+<section class="stones"><div class="wrap"><h2><?= e(t('vez.stones')) ?></h2><?php foreach (preg_split('/\R\s*\R/', trim(t('vez.stones.t'))) as $b0): if (!str_starts_with($b0, '- ')) { echo rich($b0); continue; } ?>
+  <dl><?php foreach (preg_split('/\R/', $b0) as $x): [$a, $c] = array_map('trim', explode(':', substr($x, 2), 2)) + ['', '']; ?><div><dt><?= e($a) ?></dt><dd><?= e(mb_strtoupper(mb_substr($c, 0, 1)) . mb_substr($c, 1)) ?></dd></div><?php endforeach ?></dl><?php endforeach ?></div></section>
+<section class="wrap split"><div class="prose"><h2><?= e(t('vez.mary')) ?></h2><?= rich(t('vez.mary.t')) ?></div><?= pic('lente', t('nav.vezelay'), '(max-width:860px) 100vw, 45vw') ?></section>
+<section class="wrap split rev"><?= pic('pad', '', '(max-width:860px) 100vw, 45vw') ?><div class="prose"><h2><?= e(t('vez.quiet')) ?></h2><?= rich(t('vez.quiet.t')) ?><p><a class="more" href="<?= e(page_url('area')) ?>#walk"><?= e(t('area.walk')) ?></a></p></div></section>

@@ -25,4 +25,4 @@ Verplaats WordPress naar een map buiten `public_html`, zet deze bestanden in `pu
 php -S localhost:8000 -t public public/index.php
 php tests/run.php
 ```
-Lettertypes: Besley en Alegreya Sans, SIL Open Font License.
+Lettertypes: EB Garamond en Ysabeau, SIL Open Font License.

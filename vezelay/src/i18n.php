@@ -2,10 +2,10 @@
 declare(strict_types=1);
 
 const SLUGS = [
-    'nl' => ['home' => '', '26' => 'rivierhuis', '28' => 'vissershuis', 'book' => 'prijzen-boeken', 'area' => 'omgeving', 'faq' => 'vragen', 'contact' => 'contact', 'terms' => 'voorwaarden', 'privacy' => 'privacy'],
-    'en' => ['home' => '', '26' => 'riverhouse', '28' => 'fisherhouse', 'book' => 'prices-booking', 'area' => 'surroundings', 'faq' => 'questions', 'contact' => 'contact', 'terms' => 'terms', 'privacy' => 'privacy'],
-    'de' => ['home' => '', '26' => 'flusshaus', '28' => 'fischerhaus', 'book' => 'preise-buchen', 'area' => 'umgebung', 'faq' => 'fragen', 'contact' => 'kontakt', 'terms' => 'bedingungen', 'privacy' => 'datenschutz'],
-    'fr' => ['home' => '', '26' => 'maison-riviere', '28' => 'maison-pecheur', 'book' => 'prix-reserver', 'area' => 'alentours', 'faq' => 'questions', 'contact' => 'contact', 'terms' => 'conditions', 'privacy' => 'confidentialite'],
+    'nl' => ['home' => '', '26' => 'rivierhuis', '28' => 'vissershuis', 'book' => 'prijzen-boeken', 'area' => 'omgeving', 'vezelay' => 'vezelay', 'practical' => 'praktisch', 'faq' => 'vragen', 'contact' => 'contact', 'terms' => 'voorwaarden', 'privacy' => 'privacy'],
+    'en' => ['home' => '', '26' => 'riverhouse', '28' => 'fisherhouse', 'book' => 'prices-booking', 'area' => 'surroundings', 'vezelay' => 'vezelay', 'practical' => 'practical', 'faq' => 'questions', 'contact' => 'contact', 'terms' => 'terms', 'privacy' => 'privacy'],
+    'de' => ['home' => '', '26' => 'flusshaus', '28' => 'fischerhaus', 'book' => 'preise-buchen', 'area' => 'umgebung', 'vezelay' => 'vezelay', 'practical' => 'praktisches', 'faq' => 'fragen', 'contact' => 'kontakt', 'terms' => 'bedingungen', 'privacy' => 'datenschutz'],
+    'fr' => ['home' => '', '26' => 'maison-riviere', '28' => 'maison-pecheur', 'book' => 'prix-reserver', 'area' => 'alentours', 'vezelay' => 'vezelay', 'practical' => 'pratique', 'faq' => 'questions', 'contact' => 'contact', 'terms' => 'conditions', 'privacy' => 'confidentialite'],
 ];
 const MONTHS = [
     'nl' => ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],
@@ -62,11 +62,17 @@ function week_label(string $a, string $b): string {
 function price_vars(): array {
     $v = [];
     foreach (['cleaning', 'tax', 'extra_adult', 'extra_child', 'dog', 'sheets_single', 'sheets_double', 'kitchen', 'towels', 'kwh', 'borg', 'borg_heating', 'solo_price'] as $k) $v[$k] = money((int)setting($k));
+    $v['kwh2'] = money(2 * (int)setting('kwh'));
     return $v + ['down_pct' => setting('down_pct'), 'max_people' => setting('max_people'), 'hours' => setting('hold_hours'), 'email' => setting('email')];
 }
 function quote_html(array $x): string {
     $h = '<table class="quote"><tbody>';
     foreach ($x['lines'] as $l) $h .= '<tr><th scope="row">' . e(t('line.' . $l['k'], ['n' => $l['n']])) . '</th><td>' . e(money($l['cents'])) . '</td></tr>';
     return $h . '</tbody><tfoot><tr class="total"><th scope="row">' . e(t('quote.total')) . '</th><td>' . e(money($x['total'])) . '</td></tr><tr><th scope="row">' . e(t('quote.down')) . '</th><td>' . e(money($x['down'])) . '</td></tr><tr><th scope="row">' . e(t('quote.borg')) . '</th><td>' . e(money($x['borg'])) . '</td></tr></tfoot></table>';
+}
+/** Laagste en hoogste weekprijs, alles of per seizoen (lente, zomer, herfst, winter). */
+function price_range(?array $months = null): ?array {
+    $c = []; foreach (weeks() as $w) if (!$months || in_array((int)substr($w['start'], 5, 2), $months, true)) $c[] = (int)$w['cents'];
+    return $c ? [min($c), max($c)] : null;
 }
 function plate(string $h, string $class = ''): string { return "<span class=\"plate $class\" aria-hidden=\"true\">" . e($h) . '</span>'; }

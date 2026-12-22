@@ -14,67 +14,116 @@ Contact
 Menu
 @nav.skip
 Skip to content
+@nav.vezelay
+Vézelay
+@nav.practical
+Practical
 @hero.title
-Two old houses on the Cure, with Vézelay on the hill behind
+Two old houses on the river
 @hero.sub
-You hear the river and not much else. Numbers 26 and 28 are in Saint-Père, at the northern edge of the Morvan.
+Saint-Père, at the foot of Vézelay, in the heart of Burgundy.
 @hero.house
 Which house?
 @hero.week
 Which week?
 @hero.go
 See this week
+@home.intro
+You put a chair in the Cure and your feet in the water. Above you, on the hill, is Vézelay with its thousand-year-old church. Not much more needs to happen in a day.
+@home.body
+Two houses stand side by side on the Rue du Colombier, both with their backs to the river. A farming family lived in one, the other was where they kept the fish from the Cure. The floors are old, the beams are crooked and the stoves burn wood.
+
+Come with seven, with two, or on your own. Old pilgrim paths take you from the front door straight into the countryside.
+@home.facts
+- Up to 7 people per house
+- Two canoes and bikes with each house
+- Wood stoves, firewood included
+- Dishwasher, washing machine and fibre internet
+@home.from
+A week starts at {price}.
+@home.vez.title
+A church that works with the sun
+@home.vez.t
+The builders of the basilica played with light. Around 24 June, patches of sun fall exactly along the middle of the nave, like stepping stones to the choir. You don't have to believe in anything to go quiet at that.
+@home.vez.cta
+Read about Vézelay
+@season.title
+Which season suits you?
+@season.price
+{low} to {high} a week
+@season.price1
+{low} a week
+@season.spring
+Spring
+@season.spring.t
+Yellow rapeseed below the hill and the first breakfasts outside. The paths are still quiet.
+@season.summer
+Summer
+@season.summer.t
+Building dams, paddling, then carrying your tray out to the garden. This is the busiest time, so book early.
+@season.autumn
+Autumn
+@season.autumn.t
+Mist over the water and colour in the woods. Walk by day, light the stove at night.
+@season.winter
+Winter
+@season.winter.t
+Shutters closed, logs within reach. You often have the church of Vézelay to yourself.
 @house.26.name
 Riverhouse
 @house.26.title
-Riverhouse: eat, read and sleep above the water
+Eat, read and sleep above the water
 @house.26.short
-An old farmhouse with a barn that reaches down to the river. You eat on the terrace above the water and sleep under the beams, if you don't mind the climb.
+A farmhouse with a barn that reaches down to the river. You eat on the terrace above the water and sleep under the beams, if you don't mind the climb.
 @house.26.body
-A farming family once lived here. The barn, or grange, is now part of the house and stands right on the water. Upstairs is a large living room overlooking the river, with a heavy timber roof and a sleeping loft with a double bed.
+From the terrace you look out over the Cure, which has been flowing past here for millions of years. A farming family once lived in this house. It is big enough for seven, but it works just as well for two, or for one.
 
-Across the lane is a watermill that has been silent for as long as anyone remembers. Farmers used to bring their grain here.
+The grange, the old grain barn, was joined to the house and stands on the water. Across the path is a watermill that nobody alive has seen turning. Farmers used to come and go here to have their grain milled.
 
-There are two kitchens. In the country kitchen at the front you cook on gas, next to the wood stove. The kitchen downstairs in the barn is for summer: two steps and you are on the terrace with your plate.
-
-The small living room has a big collection of LPs, plus a bookcase and games.
+Out of season you settle by the wood stove, with an LP from the cabinet and a book from the shelf.
 @house.26.facts
-- Up to 7 people: 5 single beds and a double bed (190 x 140 cm) in the sleeping loft
-- Terrace on the river
-- Two kitchens, dishwasher, coffee machine and washing machine
-- Wood stoves, firewood included, and electric heaters
-- Fast fibre internet, TV with Netflix and YouTube (your own account)
-- Two canoes, a life jacket and bicycles
+- Up to 7 people
+- Terrace above the river
+- Two kitchens, dishwasher and coffee machine
+- Washing machine, clothes line, ironing board
+- Wood stoves, firewood included
+- Electric heaters in the cold months
+- Fibre wifi, TV with Netflix and YouTube
+- Two stable canoes, a life vest and a waterproof barrel
+- Bikes, boules and games
 @house.26.know
-- The sleeping loft is the best spot, but the toilet is downstairs. It is quite a walk.
-- You can park in the front garden. The gate is just over 2.40 metres wide, so a large car is better off outside.
-- The house has stairs and is not suitable for people with reduced mobility.
-- The old tiles in the small living room lie loose in lime. Sweep them, don't vacuum.
+- The toilet is downstairs. From the sleeping loft, that is almost a hike in the middle of the night.
+- A small car fits in the front garden, the entrance is just over 2.40 metres wide. With a big car, park by the little bridge or at the town hall, where there is also a charging point.
+- There are stairs. If you have trouble walking, this house won't suit you.
+- The floor tiles in the small living room have been lying loose in the lime for centuries. So sweep, never vacuum.
 @house.28.name
 Fisherhouse
 @house.28.title
-Fisherhouse: a courtyard on the street, a garden on the river
+A courtyard on the street, a garden on the river
 @house.28.short
 Four bedrooms, a large courtyard for the car and the table tennis table, and behind the house a sunny garden running sixteen metres down to the water.
 @house.28.body
-The vaulted cellar still has the basins where fish from the river were kept alive. That is where the name comes from.
+The vaulted cellar still has the basins where the catch was kept alive. That is where the name comes from.
 
-The kitchen is where everyone ends up, around a long table by the wood stove. In summer you carry your tray out to the garden. It gets the sun and looks across to hills, woods and meadows.
+The kitchen is where you end up staying, at the long table by the wood stove. In summer you carry your tray out to the garden. It gets the sun and looks out on the hills across the river, with woods and pasture.
 
-Inside there are old floor tiles, sturdy beams, built-in cupboards and an old fireplace. The 'gigajukebox' in the living room holds thousands of hours of music.
-
-The courtyard has a picnic table under a roof, a swing and a table tennis table.
+The house has old floor tiles, solid beams, built-in cupboards and a fireplace. The furniture is old too, and it fits.
 @house.28.facts
-- Up to 7 people in four bedrooms: 5 single beds and a double bed (200 x 160 cm)
-- Garden 16 metres deep on the river, with a barbecue
-- Kitchen with dishwasher and oven, and a washing machine
-- Wood stoves, firewood included, and electric heaters
-- Fast fibre internet, TV with Chromecast
+- Up to 7 people, four bedrooms
+- Riverside garden with barbecue
+- Private courtyard with parking
+- Kitchen with oven, dishwasher and coffee machine
+- Washing machine, drying rack, ironing board
+- Wood stoves, firewood included
+- Electric heater in every room
+- Fibre wifi, TV with Chromecast
 - Two canoes and two mountain bikes
+- Travel cot, high chair and baby bath
 @house.28.know
-- The bathroom and toilet are in the extension by the stairs. From the kitchen, the easiest way is a few metres outside.
-- The furniture is old and the style is simple. If you want sleek and new, this is not your house.
-- The house has stairs and is not suitable for people with reduced mobility.
+- The bathroom and toilet are in the extension by the stairs. From the kitchen, the easiest way is a few metres around the outside.
+- The style is simple and the furniture is old. If you want sleek and new, this is not your house.
+- There are stairs. If you have trouble walking, this house won't suit you.
+- The stove in the living room is a challenge when it hasn't been lit for a while. Start small, with a lot of flame and little wood.
 @house.facts
 What you get
 @house.know
@@ -93,6 +142,58 @@ See the {house} too
 Free weeks and prices
 @house.more
 See the {house}
+@house.rooms
+Room by room
+@house.26.rooms
+## The country kitchen
+For proper cooking, on gas. There is room for everyone at the table, and the wood stove is right beside it.
+
+## The kitchen in the barn
+For summer. Two steps and you are on the terrace with your plate. It has an induction hob and a dishwasher.
+
+## The large living room
+On the first floor of the barn, with old beams and a window on the river. There is a wood stove and a table full of walking maps.
+
+## The sleeping loft
+A double bed (190 x 140 cm) on the open loft above the large living room. The best place in the house to wake up.
+
+## The small living room
+Hundreds of LPs: classical at the bottom, pop and jazz above. Also books, games and a TV with Netflix and YouTube, using your own account.
+
+## The bedrooms
+Five single beds. Two of them stand together in one double frame.
+
+## The cellar
+Canoes, bikes, garden furniture, boules, the washing machine and an ironing board.
+@house.26.beds
+Five single beds and a double bed (190 x 140 cm) in the loft
+@house.28.rooms
+## The kitchen
+A long table, wood stove, oven, dishwasher and a bean-to-cup coffee machine. The doors open onto the courtyard.
+
+## The living room
+An old fireplace, a wood stove and the 'giga jukebox' with thousands of hours of music. Books and games too.
+
+## The back room
+The TV is here, hidden behind the doors of an old built-in cupboard. It has Chromecast, so you watch Netflix with your own account.
+
+## The bedrooms
+Four rooms upstairs, with five single beds and one double (200 x 160 cm).
+
+## The garden
+Sixteen metres deep, with garden furniture and a barbecue. At the end you step straight into the river.
+
+## The courtyard
+Room for the car, a swing, a table tennis table and a picnic table under a roof. So you can eat outside in the rain.
+
+## The cellar
+Canoes, outdoor toys and the old fish basins.
+@house.28.beds
+Five single beds and a double bed (200 x 160 cm), spread over four rooms
+@house.sleep
+Sleeping
+@house.from
+From {price} a week, plus cleaning and tourist tax
 @cmp.title
 Which house suits you?
 @cmp.intro
@@ -170,9 +271,9 @@ Read all reviews on Google
 @koert.title
 You rent from Koert
 @koert.body
-"I think Vézelay is a beautiful place. I have been coming here for 30 years. The nature, the history and the religion are overwhelming."
+"I think Vézelay is a wonderful place. I have been coming here for 30 years. The nature, the history and the religion are overwhelming."
 
-Koert van der Velde turned the two houses into holiday homes and rents them out himself. He answers your request, and if something comes up during your stay, you call him.
+Koert van der Velde turned both houses into holiday homes and rents them out himself, so there is no agency in between. If something comes up during your stay, you just call him.
 @koert.cta
 Ask Koert a question
 @book.title
@@ -354,56 +455,189 @@ You can park in the courtyard. If the power was off, hot water takes about five 
 
 ## Canoes and laundry
 The canoes are in the cellar under the kitchen. The washing machine is in the boiler room. The water here is very hard, so add an anti-limescale tablet.
+@vez.title
+Vézelay and the basilica
+@vez.intro
+A medieval pilgrim town on a hill, with a church built as a complete universe. From Saint-Père you simply walk up.
+@vez.light
+Light as the message
+@vez.light.t
+The basilica of Mary Magdalene is almost a thousand years old. It is not the largest in France, but it is one of the cleverest. The builders placed it so that sunlight takes part in the story.
+
+Around 24 June, the birthday of John the Baptist, the sun falls in patches exactly along the middle of the nave. They are the stepping stones on which the faithful could cross the Jordan to the promised land.
+
+Come around midday in summer, when the sun is high. Or come in winter, when the low light reaches the carvings on top of the columns.
+@vez.visit
+Going to see it
+@vez.visit.t
+- The church is open every day from 7:00 to 20:00, on Mondays from 8:00
+- Brothers and sisters sing there daily. Tuesday to Friday at 7:00, 12:15 and 18:00, Saturday at 8:00, 12:15 and 18:00
+- On Sunday, mass is at 11:00 and vespers at 18:00. On Monday there is only a mass at 12:15
+- Outside summer you often have the crypt to yourself
+
+Times do change. Check [the basilica's website](https://www.basiliquedevezelay.org/les-horaires/) first.
+@vez.stones
+Comic strips in stone
+@vez.stones.t
+Most pilgrims could not read and had never seen a sculpture. To them this church was a kind of medieval religious Disney. Bring binoculars and look above the columns for these carvings. The number is that of the column.
+
+- 8: the springs of the four rivers in Paradise
+- 11: the mystical combat, perhaps a scene from the Apocalypse
+- 15: Lust and Despair, with a snake and a naked woman
+- 20: the mystic mill. Moses pours in grain, Paul catches the flour
+- 26: Saint Martin cuts down a sacred tree
+- 50: David defeats Goliath
+- 59: Eugenia, who lived as a monk, proves her innocence
+- 65: Eve picks not an apple but a bunch of grapes
+@vez.mary
+How Mary Magdalene climbed the hill
+@vez.mary.t
+Nobody has known for nine hundred years how the bones of Mary Magdalene got to Vézelay. When they became a craze in the eleventh century, the abbot set his monks to work inventing a believable story.
+
+It turned into an adventure novel. The monk Bodilo secretly digs up the body at night in the south of France and drags it north. Just before the end, in Saint-Père of all places, it won't move forwards or backwards. Only when the monks come down the hill with song and prayer does Mary let herself be carried up.
+
+People loved it. Pilgrims, kings and popes came by. Bernard of Clairvaux called for the second crusade here, and for the third the kings of England and France gathered here together.
+
+After two centuries came the bad news: in the south they said they had found the real body. The pope agreed and the party was over. The church stayed.
+@vez.quiet
+A week to yourself
+@vez.quiet.t
+Some guests come to write, to think or simply to be quiet. Walks tend to end up at the church. Just outside Vézelay, on the slope towards Asquins, is the medieval chapel of the Franciscans. The crusaders once gathered at the cross beside it.
+
+And then there is King Arthur. Some say his Avalon was not in England but near here, at Avallon. Nobody can prove it, but it is a good excuse for a quest.
 @area.title
 Around Saint-Père
 @area.intro
-The pilgrims' path starts at the front door. For the rest you need a bike, a canoe or a car.
-@area.vezelay
-Vézelay and the basilica
-@area.vezelay.t
-The church of Mary Magdalene is almost a thousand years old and a Unesco World Heritage Site. The builders played with light: around 24 June, patches of sun fall exactly along the central aisle. Do go to a sung service by the brothers and sisters.
+The pilgrim path starts at the front door. For the rest you need a canoe, a bike or a car.
 @area.walk
 Walking
 @area.walk.t
-- To Vézelay along old pilgrim paths
-- Tour de Vézelay, 12 km: the town keeps coming back into view
-- Loop east of Vézelay, 10 km through the big forest
-- To Tharoiseau and back, 10 km
-- From Bazoches to Saint-Père, 12 km on Roman roads
-- Loop at the caves of Arcy-sur-Cure, 9 km
-
-There are laminated walking maps in the houses.
+Koert mapped out these routes himself. In the houses you will also find laminated maps with every little path in the area. Or just follow your nose, that works too.
 @area.canoe
 Canoeing
 @area.canoe.t
-Each house has two canoes. You paddle off from behind the house, upstream roughly to the bridge. The water to Asquins is calm, apart from one small rapid.
+Each house comes with two canoes. You paddle off from behind the house, upstream to about the bridge, downstream a good deal further. To Asquins, some three kilometres, the water is calm, apart from one small rapid.
 
-For longer trips, from the Malassis dam or on to Sermizelles, you move the canoes by car. You can also hire one nearby.
+For a long trip, start at the Malassis dam and paddle home, or carry on from the house to Sermizelles. You drop off or pick up the canoes by car. Don't fancy the hauling? Two rental companies in the village will drive you there or collect you.
+
+Check [the water level at Foissy](https://www.vigicrues.gouv.fr/) first. Below 33 cm you scrape the bottom. After heavy rain the current is strong.
 @area.swim
 Swimming
 @area.swim.t
-A little way downstream the water comes up to your waist and you can swim. Lac du Crescent, fifteen minutes by car, has a small beach. Avallon has a swimming pool.
+You can always splash about behind the house. A little way downstream the water comes up to your waist and you can really swim. A quarter of an hour's drive away is the Lac du Crescent, with a small beach by the dam. Avallon has a swimming pool.
+
+Building dams is great fun, but do take them down afterwards. Leaves pile up behind them, and some neighbours are keen on that.
 @area.bike
 Cycling
 @area.bike.t
-Mountain bikes are ready for you. Two good rides on quiet roads: 26 km south-west and 43 km north-east of Vézelay.
+There are mountain bikes ready for you, so you can ride the walking paths too. There are also two good rides on quiet tarmac roads:
+
+- [26 km south-west of Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [43 km north-east of Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
 @area.eat
-Food
+Food and drink
 @area.eat.t
-Go to the butcher round the corner, who makes a lot himself. Try jambon persillé, oeufs en meurette and crémant de Bourgogne. Avallon has a market on Saturday morning.
+You are in the heart of good-food France. Try jambon persillé, oeufs en meurette, boeuf bourguignon or coq au vin. The fish counter in the big supermarkets in Avallon is surprisingly good.
+
+The vineyards run up the hill. Ask for crémant de Bourgogne too, champagne at a friendly price. The village has a café, a craft brewery and a pizza place.
+
+Avallon has its big market on Saturday morning. Also fun: Ouroux-en-Morvan on Sunday morning, for local produce.
 @area.trips
 Day trips
 @area.trips.t
+- Pierre-Perthuis: a small village high above the river, with an old bridge and the Roche Percée
+- Caves of Arcy-sur-Cure: mammoths almost 30,000 years old. Open from April to mid-November, with a guide only. [Book ahead](https://www.grottes-arcy.net/)
+- Les Fontaines Salées: salt springs and the remains of Roman baths, close to Saint-Père. Closed in winter
 - Noyers-sur-Serein: town walls and half-timbered houses
-- Fontenay: a medieval abbey in the woods
-- Tonnerre: a deep blue-green spring
-- Les Fontaines Salées: excavation within walking distance
-@area.travel
-Getting there
-@area.travel.t
-By car it is about 6.5 hours from the Dutch border south of Breda and 5 hours from Maastricht.
+- Tonnerre: a deep blue-green spring where the Celts already came
+- Fontenay: an abbey in the woods that looks as if the monks have just stepped out
+@area.route
+Route
+@area.walks
+To Vézelay | short | A few ways up. You can make them as long as you like. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
+To Les Fontaines Salées | short | Along the river to the Roman excavation. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+From Sermizelles to Saint-Père | 12 km | Along old pilgrim paths, starting at the train station. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
+Loop at Arcy-sur-Cure | 9 km | Past the mammoth cave and the cave of Père Leleu, the hermit with the snakes. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
+East of Vézelay | 10 km | Through the big forest, past the 'gnome houses'. | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD
+Tour de Vézelay | 12 km | The town on the hill keeps popping up. | https://drive.google.com/open?id=1R_Q3JcF3e90klW60_HZ-242l-kBIjD5d
+From Bazoches to Saint-Père | 12 km | Back home over Roman roads. | https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf
+To Tharoiseau and back | 10 km | Carp, Celts and a castle on the hill. | https://drive.google.com/open?id=1VtfuLSJf0qAZ3i_F2_Y8xBuhEkPA6vop
+@area.kids
+With children
+@area.kids.t
+The river beats any theme park. There are swings, games, a football, boules and badminton rackets. The Fisherhouse also has a travel cot, a high chair, a baby bath and outdoor toys.
 
-By train, Rotterdam to Sermizelles takes 6 hours or a little more. For the last 12 kilometres you take the bus, a taxi or walk.
+Never leave young children alone near the water.
+@area.nature
+Things to look for
+@area.nature.t
+There are fossils in the riverbed and on the hills. Farmers throw them to the side of the path with the other stones from their land. The Cure has trout, but you need a permit to fish. Do look up from your rod now and then: that was a kingfisher.
+@prac.title
+Practical
+@prac.intro
+How to get here, where to buy bread and what to pack.
+@prac.car
+By car
+@prac.car.t
+It is about 6.5 hours from the Dutch border at Breda and about 5 hours from Maastricht. Koert put [his routes, with tips for fuel, lunch and sleeping](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT) on a map.
+
+At the Fisherhouse you park in the courtyard. At the Riverhouse a small car fits in the front garden. Opposite the town hall is a car park with a charging point.
+@prac.train
+By train
+@prac.train.t
+From Rotterdam to Sermizelles-Vézelay station takes just over 6 hours. Then there are 12 kilometres left:
+
+- Bus 505 runs a few times a day. At weekends you have to [book ahead](https://www.viamobigo.fr/)
+- Taxi: +33 3 86 32 36 63
+- On foot along the pilgrim path, if you travel light
+
+You can rent a car in Auxerre.
+@prac.pack
+What to bring
+@prac.pack.t
+- Sheets, duvet covers, pillowcases, towels and tea towels. Or rent them when you book
+- Your own Netflix login
+- Sturdy shoes, water shoes and a torch
+- In winter: warm socks and kindling
+
+Duvets and pillows are there. You will usually find toilet paper, coffee, tea and spices too. Guests leave them for each other. The system relies on people of good will, and luckily that is most of them.
+@prac.shop
+Shopping
+@prac.shop.t
+- Vival in Vézelay: Monday to Saturday 8:00 to 13:00 and 15:00 to 20:00, Sunday 8:00 to 13:00. Closed on Mondays in winter
+- Bakery in Vézelay: 7:30 to 19:00, closed on Wednesday
+- Big supermarkets in Avallon: Monday to Saturday from 8:30
+- Market in Avallon: Thursday and Saturday morning
+
+French opening hours are a guideline. So get enough in on Saturday to last through Sunday.
+@prac.heat
+Heating in the cold months
+@prac.heat.t
+There is wood ready for the stoves. Burning one stove is included in the price. If you want more than one going at a time, an extra basket of wood costs 5 euros.
+
+The electric heaters are handy for warming up a room quickly. Leaving them all on all day gets expensive. One heater uses about 2 kilowatts, so count on around {kwh2} per hour per heater.
+@prac.health
+Ill or bitten
+@prac.health.t
+- Emergency number: 112
+- Doctor, dentist and pharmacy: the maison de santé on the edge of Vézelay
+- Hospital in Avallon: +33 3 86 34 66 00
+- Ticks: check yourself within 24 hours of a walk in the woods. The pharmacy sells tick removers
+- You rarely see snakes. Still, watch your step in long grass
+@prac.house
+In and around the house
+@prac.house.t
+- Leave the doors open after a shower, to prevent mould
+- Water the plants when it is dry
+- Put the LPs back where they belong and don't take books home
+- Fix your flat tyre. There is a repair kit, and the next guest wants to cycle too
+- Something broken? Call Koert
+
+After your deposit you get a full guide with details on the key, wifi and rubbish.
+@prac.faq
+Another question?
+@prac.faq.cta
+See the frequently asked questions
 @faq.title
 Questions guests ask
 @faq.more

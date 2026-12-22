@@ -36,10 +36,11 @@ if (($seg[0] ?? '') === 'cron' && hash_equals(setting('cron_key'), $seg[1] ?? ''
 if (($seg[0] ?? '') === 'beheer') { require ROOT . '/src/admin.php'; exit; }
 
 // Oude adressen van de WordPress-site
-$old = ['rivierhuis' => ['nl', '26'], 'vissershuis' => ['nl', '28'], 'prijzen' => ['nl', 'book'], 'praktisch' => ['nl', 'faq'], '26info' => ['nl', '26'], '28info' => ['nl', '28'], 'e/riverhouse' => ['en', '26'], 'e/fisherhouse' => ['en', '28'], 'e/prices' => ['en', 'book'],
+$old = ['rivierhuis' => ['nl', '26'], 'vissershuis' => ['nl', '28'], 'prijzen' => ['nl', 'book'], 'praktisch' => ['nl', 'practical'], 'auto' => ['nl', 'practical'], 'ov' => ['nl', 'practical'], 'bereikbaarheid' => ['nl', 'practical'], 'vezelay' => ['nl', 'vezelay'], 'mariamagdalena' => ['nl', 'vezelay'], 'sabbatical' => ['nl', 'vezelay'], 'arthur' => ['nl', 'vezelay'], '26info' => ['nl', '26'], '28info' => ['nl', '28'], 'e/riverhouse' => ['en', '26'], 'e/fisherhouse' => ['en', '28'], 'e/prices' => ['en', 'book'],
     'd/flusshaus' => ['de', '26'], 'd/fischerhaus' => ['de', '28'], 'd/preise' => ['de', 'book'], 'f/maison-riviere' => ['fr', '26'], 'f/maison-pecheur' => ['fr', '28'], 'f/prix' => ['fr', 'book'], 'e' => ['en', 'home'], 'd' => ['de', 'home'], 'f' => ['fr', 'home']];
 if (isset($old[$path])) redirect(page_url($old[$path][1], $old[$path][0]), 301);
-if (in_array($path, ['omgeving', 'doen', 'zien', 'wandelen', 'fietsen', 'kanoen', 'zwemmen', 'eten', 'vezelay', 'markten', 'auto', 'ov', 'bereikbaarheid', 'vanalles', 'laagseizoen'], true)) redirect(page_url('area', 'nl'), 301);
+$old = ['omgeving' => '', 'doen' => '', 'zien' => '#trips', 'wandelen' => '#walk', 'fietsen' => '#bike', 'kanoen' => '#canoe', 'zwemmen' => '#swim', 'eten' => '#eat', 'markten' => '#eat', 'bodemschatten' => '#nature', 'vanalles' => '#nature', 'laagseizoen' => ''];
+if (isset($old[$path])) redirect(page_url('area', 'nl') . $old[$path], 301);
 if (count($seg) === 2 && ($l = ['e' => 'en', 'd' => 'de', 'f' => 'fr'][$seg[0]] ?? null)) redirect(page_url('area', $l), 301);
 
 if (!$seg) {
@@ -92,4 +93,4 @@ if ($page === 'contact') {
     render('contact', compact('page', 'g', 'err', 'done') + ['title' => t('contact.title')], $err ? 422 : 200);
 }
 if (isset(HOUSES[$page])) render('house', ['page' => $page, 'h' => $page, 'title' => house_name($page)]);
-render($page, ['page' => $page, 'title' => $page === 'home' ? '' : t("$page.title")]);
+render($page, ['page' => $page, 'title' => $page === 'home' ? '' : t((['vezelay' => 'vez', 'practical' => 'prac'][$page] ?? $page) . '.title')]);

@@ -1,7 +1,7 @@
 document.documentElement.classList.add('js');
 
 // Voorpagina: alleen weken tonen die vrij zijn voor het gekozen huis
-const pick = document.querySelector('.sign form');
+const pick = document.querySelector('.pickbar');
 if (pick) {
   const sel = pick.elements.from, all = [...sel.options];
   const fill = () => {

@@ -4,10 +4,19 @@ declare(strict_types=1);
 function photos(string $house): array {
     return array_map(function ($p) { $a = json_decode($p['alt'], true) ?: []; $p['alt_all'] = $a; $p['alt'] = ($a[lang()] ?? '') ?: ($a['nl'] ?? ''); return $p; }, rows('SELECT * FROM photos WHERE house=? ORDER BY sort,id', [$house]));
 }
-/** <img> met twee formaten. */
+/** <img> in de formaten die er zijn. */
 function img(string $file, string $alt, string $sizes = '100vw', bool $eager = false, int $w = 1800, int $h = 1200): string {
-    $v = is_file(ROOT . "/public/$file-1800.webp") ? '?v=' . filemtime(ROOT . "/public/$file-1800.webp") : '';
-    return '<img src="' . e(url("$file-1800.webp$v")) . '" srcset="' . e(url("$file-720.webp$v")) . ' 720w, ' . e(url("$file-1800.webp$v")) . " {$w}w\" sizes=\"$sizes\" width=\"$w\" height=\"$h\" alt=\"" . e($alt) . '"' . ($eager ? ' fetchpriority="high"' : ' loading="lazy"') . '>';
+    $set = []; $src = '';
+    foreach ([720 => 720, 1800 => $w, 2800 => 2800] as $n => $real) {
+        $f = ROOT . "/public/$file-$n.webp"; if (!is_file($f)) continue;
+        $u = e(url("$file-$n.webp") . '?v=' . filemtime($f)); $set[] = "$u {$real}w"; if ($n === 1800) $src = $u;
+    }
+    return "<img src=\"$src\" srcset=\"" . implode(', ', $set) . "\" sizes=\"$sizes\" width=\"$w\" height=\"$h\" alt=\"" . e($alt) . '"' . ($eager ? ' fetchpriority="high"' : ' loading="lazy"') . '>';
+}
+/** Vaste foto uit assets/img, met de echte maten. */
+function pic(string $name, string $alt, string $sizes = '100vw', bool $eager = false): string {
+    [$w, $h] = getimagesize(ROOT . "/public/assets/img/$name-1800.webp");
+    return img("assets/img/$name", $alt, $sizes, $eager, $w, $h);
 }
 /** Slaat een upload op als webp, zonder locatie- of cameragegevens. */
 function save_photo(string $tmp, string $house): ?string {
