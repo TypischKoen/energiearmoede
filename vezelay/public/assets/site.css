@@ -220,4 +220,4 @@ div.tales,div.tales:has(>:nth-child(5)){grid-template-columns:1fr 1fr;gap:1.6rem
 @media(min-width:861px){.tales.verh:has(>:nth-child(5)){grid-template-columns:2fr 1fr 1fr;gap:2.2rem 1.6rem}.verh>a:first-child{grid-row:1/3;display:flex;flex-direction:column}.verh>a:first-child img{flex:1;min-height:0;height:0;object-position:65% 15%}.tales.verh>a:first-child h3{font-size:clamp(1.9rem,2.9vw,2.7rem);line-height:1.08;letter-spacing:-.015em;max-width:18ch}}
 @media(max-width:860px){.tales.verh>:first-child{grid-column:1/-1}.tales.verh>:first-child h3{font-size:1.75rem}.tales.verh>:last-child:nth-child(odd){grid-column:auto}}
 .nw{white-space:nowrap}
-@media (max-width:350px){.month li{font-size:.98rem;gap:.25rem}.month .p{padding-right:.2rem}}
+.tales>*{min-width:0}@media (max-width:350px){h1,.tales h3{hyphens:auto;overflow-wrap:anywhere}.month li{font-size:.98rem;gap:.25rem}.month .p{padding-right:.2rem}}
