@@ -1086,7 +1086,7 @@ Bitte den Namen eintragen und das Kästchen ankreuzen.
 Schlüssel und WLAN stehen hier, sobald alles bezahlt ist.
 
 @mail.complete.subject
-Alles bezahlt: {house}
+{eigen|Alles bezahlt|Eure Buchung}: {house}
 
 @mail.complete.head
 Alles geregelt. Jetzt nur noch Tage zählen.
@@ -1094,7 +1094,7 @@ Alles geregelt. Jetzt nur noch Tage zählen.
 @mail.complete.body
 Guten Tag {name},
 
-alles ist bezahlt, vielen Dank. Willkommen ({house}) vom {from} (ab 15.00 Uhr) bis {to} (vor 10.00 Uhr).
+{eigen|alles ist bezahlt, vielen Dank. Willkommen|willkommen} ({house}) vom {from} (ab 15.00 Uhr) bis {to} (vor 10.00 Uhr).
 
 Schlüssel, WLAN und alles zum Haus stehen hier:
 {link}
@@ -1130,7 +1130,7 @@ Guten Tag {name},
 
 ich hoffe, ihr hattet eine schöne Zeit an der Cure.
 
-Die Kaution bekommt ihr zurück, sobald ich Strom und Holz abgerechnet habe.
+{eigen|Die Kaution bekommt ihr zurück, sobald ich Strom und Holz abgerechnet habe.|}
 
 Möchtet ihr auf Google etwas über euren Aufenthalt schreiben? Das hilft neuen Gästen sehr:
 https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M

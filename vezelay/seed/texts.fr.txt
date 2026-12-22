@@ -1086,7 +1086,7 @@ Indiquez votre nom et cochez la case pour accepter.
 Les informations sur la clé et le wifi apparaîtront ici dès que tout sera payé.
 
 @mail.complete.subject
-Tout est payé ({house})
+{eigen|Tout est payé|Votre réservation} ({house})
 
 @mail.complete.head
 Tout est réglé. Il ne reste qu’à compter les jours.
@@ -1094,7 +1094,7 @@ Tout est réglé. Il ne reste qu’à compter les jours.
 @mail.complete.body
 Bonjour {name},
 
-Tout est payé, merci. Vous êtes les bienvenus ({house}) du {from} (à partir de 15 h) au {to} (avant 10 h).
+{eigen|Tout est payé, merci. |}Vous êtes les bienvenus ({house}) du {from} (à partir de 15 h) au {to} (avant 10 h).
 
 La clé, le wifi et tout ce qui concerne la maison se trouvent ici :
 {link}
@@ -1130,7 +1130,7 @@ Bonjour {name},
 
 J’espère que vous avez passé un bon moment au bord de la Cure.
 
-La caution vous sera rendue dès que j’aurai fait le compte de l’électricité et du bois.
+{eigen|La caution vous sera rendue dès que j’aurai fait le compte de l’électricité et du bois.|}
 
 Voulez-vous écrire quelques mots sur votre séjour sur Google ? Cela aide beaucoup les nouveaux hôtes :
 https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M

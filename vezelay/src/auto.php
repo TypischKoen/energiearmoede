@@ -12,10 +12,10 @@ function story_due(array $b): ?string {
     foreach (STORIES as $k => [$from, $to]) if ($d >= $from && $d <= $to && today() < $b['end']) return $k;
     return null;
 }
-/** Alleen eigen boekingen, niet als er nog een betaling te laat is, en nooit op dezelfde dag als een andere mail. Alleen een streepje in het beheer zet een verhaal uit. */
+/** Iedereen van wie we een mailadres hebben, ook via een platform. Niet als er nog een betaling te laat is, en nooit op dezelfde dag als een andere mail. Alleen een streepje in het beheer zet een verhaal uit. */
 function send_stories(): void {
     foreach (rows("SELECT * FROM bookings WHERE status='paid' AND start<=? AND end>? AND instr(auto,',nostory,')=0", [add_days(today(), 42), today()]) as $b) {
-        $k = story_due($b); if (!$k || !in_array($b['source'], OWN, true) || !filter_var($b['email'], FILTER_VALIDATE_EMAIL) || trim(t("$k.body", [], $b['lang']), " -\n") === '') continue;
+        $k = story_due($b); if (!$k || platform_gone($b) || !filter_var($b['email'], FILTER_VALIDATE_EMAIL) || trim(t("$k.body", [], $b['lang']), " -\n") === '') continue;
         if (!fully_paid($b) && rest_date($b) < today() || val('SELECT 1 FROM mails WHERE rcpt=? AND ts>?', [$b['email'], time() - 72000])) continue;
         if (once($b, $k)) mail_guest($b, $k);
     }
@@ -25,13 +25,15 @@ function stay_mails(): void {
     $now = today();
     foreach (rows("SELECT * FROM bookings WHERE status='paid' AND start<=? AND end>=?", [add_days($now, 3), add_days($now, -7)]) as $b) {
         $own = in_array($b['source'], OWN, true); $mail = (bool)filter_var($b['email'], FILTER_VALIDATE_EMAIL); $url = abs_url("beheer/boeking/{$b['id']}");
+        if (platform_gone($b)) continue;
         if ($now <= $b['start']) {
             if (!fully_paid($b)) { if (once($b, 'open')) mail_owner("Let op: {$b['name']} heeft nog niet alles betaald", "{$b['name']} komt op " . fmt_date($b['start'], true, 'nl') . " in huis {$b['house']}, maar er staat nog " . money(grand($b) - received((int)$b['id']), 'nl') . " open. Tot het betaald is, ziet de gast de code van het kluisje niet.\nBel eventueel: {$b['phone']}\n\n$url"); }
             // Net alles betaald? Dan staat dezelfde link al in die mail.
-            elseif ($mail && once($b, 'arrive') && !val('SELECT 1 FROM mails WHERE rcpt=? AND subject=? AND ts>?', [$b['email'], clean_line(t('mail.complete.subject', ['house' => house_name($b['house'], $b['lang'])], $b['lang']), 200), time() - 3 * 86400])) mail_guest($b, 'arrive');
-        } elseif ($now > $b['end'] && $own) {
+            elseif (!$mail) { if (once($b, 'arrive')) mail_owner("Stuur {$b['name']} de sleutelinformatie", "{$b['name']} komt op " . fmt_date($b['start'], true, 'nl') . " in huis {$b['house']}, via {$b['source']}. We hebben geen mailadres. Open de boeking, kopieer het bericht dat daar klaarstaat en plak het in de chat van {$b['source']}.\n\n$url"); }
+            elseif (once($b, 'arrive') && !val('SELECT 1 FROM mails WHERE rcpt=? AND subject=? AND ts>?', [$b['email'], clean_line(t('mail.complete.subject', guest_vars($b), $b['lang']), 200), time() - 3 * 86400])) mail_guest($b, 'arrive');
+        } elseif ($now > $b['end']) {
             if ($mail && once($b, 'after')) mail_guest($b, 'after');
-            if (!$b['settled'] && $b['borg'] > 0 && received((int)$b['id']) > 0 && once($b, 'borg')) mail_owner("Borg terug: {$b['name']}", "{$b['name']} is op " . fmt_date($b['end'], true, 'nl') . " vertrokken uit huis {$b['house']}. De borg was " . money((int)$b['borg'], 'nl') . ".\n\nKijk naar de stroom, het hout en eventuele schade. Daarna kun je de borg terugbetalen.\n\n$url");
+            if ($own && !$b['settled'] && $b['borg'] > 0 && received((int)$b['id']) > 0 && once($b, 'borg')) mail_owner("Borg terug: {$b['name']}", "{$b['name']} is op " . fmt_date($b['end'], true, 'nl') . " vertrokken uit huis {$b['house']}. De borg was " . money((int)$b['borg'], 'nl') . ".\n\nKijk naar de stroom, het hout en eventuele schade. Daarna kun je de borg terugbetalen.\n\n$url");
         }
     }
 }

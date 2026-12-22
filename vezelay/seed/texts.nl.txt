@@ -1086,7 +1086,7 @@ Vul je naam in en vink aan dat je akkoord gaat.
 De sleutelinformatie en de wifi komen hier te staan zodra alles betaald is.
 
 @mail.complete.subject
-Alles is betaald: het {house} staat voor je klaar
+{eigen|Alles is betaald: het|Het} {house} staat voor je klaar
 
 @mail.complete.head
 Alles is geregeld. Nu alleen nog aftellen.
@@ -1094,7 +1094,7 @@ Alles is geregeld. Nu alleen nog aftellen.
 @mail.complete.body
 Dag {name},
 
-Alles is betaald, dank je wel. Je bent welkom in het {house} van {from} (vanaf 15.00 uur) tot {to} (voor 10.00 uur).
+{eigen|Alles is betaald, dank je wel. |}Je bent welkom in het {house} van {from} (vanaf 15.00 uur) tot {to} (voor 10.00 uur).
 
 De sleutelinformatie, de wifi en alles over het huis staan hier:
 {link}
@@ -1130,7 +1130,7 @@ Dag {name},
 
 Ik hoop dat je het fijn hebt gehad aan de Cure.
 
-De borg krijg je terug nadat ik de stroom en het hout heb verrekend.
+{eigen|De borg krijg je terug nadat ik de stroom en het hout heb verrekend.|}
 
 Wil je iets over je verblijf schrijven op Google? Daar hebben nieuwe gasten veel aan:
 https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M

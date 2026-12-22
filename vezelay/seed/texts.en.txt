@@ -1086,7 +1086,7 @@ Enter your name and tick the box to agree.
 The key details and wifi will appear here once everything has been paid.
 
 @mail.complete.subject
-All paid: the {house} is ready for you
+{eigen|All paid: the|The} {house} is ready for you
 
 @mail.complete.head
 All sorted. Now just count the days.
@@ -1094,7 +1094,7 @@ All sorted. Now just count the days.
 @mail.complete.body
 Dear {name},
 
-Everything has been paid, thank you. You are welcome at the {house} from {from} (after 15:00) to {to} (before 10:00).
+{eigen|Everything has been paid, thank you. |}You are welcome at the {house} from {from} (after 15:00) to {to} (before 10:00).
 
 The key details, the wifi and everything about the house are here:
 {link}
@@ -1130,7 +1130,7 @@ Dear {name},
 
 I hope you had a good time by the Cure.
 
-You will get your deposit back once I have settled the electricity and firewood.
+{eigen|You will get your deposit back once I have settled the electricity and firewood.|}
 
 Would you like to write something about your stay on Google? It helps new guests a lot:
 https://search.google.com/local/writereview?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M

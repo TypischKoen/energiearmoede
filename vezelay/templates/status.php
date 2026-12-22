@@ -28,7 +28,7 @@ $p = ['methods' => implode(['nl' => ' of ', 'en' => ' or ', 'de' => ' oder ', 'f
     <?= lang() === 'nl' ? $online . $bank : $bank . $online ?></div>
   <?php elseif ($s === 'paid' && $own && !$due): ?><p class="pay"><?= e(t('pay.done')) ?></p><?php endif ?>
   <?php if (in_array($s, ['requested', 'accepted', 'paid'], true)): ?>
-  <?= quote_html(['lines' => json_decode($b['quote'], true), 'total' => (int)$b['total'], 'down' => (int)$b['down'], 'borg' => (int)$b['borg']]) ?>
+  <?php if ($own): ?><?= quote_html(['lines' => json_decode($b['quote'], true), 'total' => (int)$b['total'], 'down' => (int)$b['down'], 'borg' => (int)$b['borg']]) ?><?php endif ?>
   <?php if ($b['signed'] && $b['contract'] !== ''): ?><p><?= e(t('contract.signed', ['name' => $b['signed_name'], 'date' => fmt_date(date('Y-m-d', (int)$b['signed']))])) ?> <a href="<?= e("$here/contract") ?>"><?= e(t('contract.show')) ?></a></p><?php endif ?>
   <p class="hint"><?= e(t('status.keep')) ?></p>
   <?php endif ?>
@@ -39,6 +39,6 @@ $p = ['methods' => implode(['nl' => ' of ', 'en' => ' or ', 'de' => ' oder ', 'f
     <?php foreach (key_photos() as $i => $_): ?><img class="kluis" src="<?= e("$here/sleutel-" . ($i + 1)) ?>" alt="<?= e(t('guide.key.photo')) ?>" width="1000" height="562" loading="lazy"><?php endforeach; endif ?>
     <?php if (setting('wifi_name') !== ''): ?><h3><?= e(t('guide.wifi')) ?></h3><p><?= nl2br(e(t('guide.wifi.how', ['name' => setting('wifi_name'), 'pass' => setting('wifi_pass')]))) ?></p><?php endif; endif ?>
     <?= rich(t("guide.$h", price_vars())) . rich(t('guide.common', price_vars())) ?></div><?php endif ?>
-  <?php if ($s === 'paid' && $own && $b['end'] > today()): $no = str_contains($b['auto'], ',nostory,'); ?><div id="verhalen"><h2><?= e(t('story.off.title')) ?></h2><p><?= e(t($no ? 'story.off.done' : 'story.off.text')) ?></p><?php if (!$no): ?><form method="post" action="<?= e($here) ?>"><button class="recalc" name="do" value="nostory"><?= e(t('story.off.btn')) ?></button></form><?php endif ?></div><?php endif ?>
+  <?php if ($s === 'paid' && $b['end'] > today()): $no = str_contains($b['auto'], ',nostory,'); ?><div id="verhalen"><h2><?= e(t('story.off.title')) ?></h2><p><?= e(t($no ? 'story.off.done' : 'story.off.text')) ?></p><?php if (!$no): ?><form method="post" action="<?= e($here) ?>"><button class="recalc" name="do" value="nostory"><?= e(t('story.off.btn')) ?></button></form><?php endif ?></div><?php endif ?>
   <p><a class="more" href="<?= e(page_url('contact')) ?>"><?= e(t('koert.cta')) ?></a></p>
 </section>

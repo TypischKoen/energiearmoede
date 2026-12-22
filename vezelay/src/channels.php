@@ -29,7 +29,7 @@ function ical_channel(string $token): ?array {
 }
 function ical_export(array $ch): string {
     expire_requests();
-    $r = rows("SELECT 'b'||id id,start,end FROM bookings WHERE house=? AND end>=? AND status IN " . HOLDING . " UNION ALL SELECT 'k'||id,start,end FROM blocks WHERE house=? AND end>=? AND (channel_id IS NULL OR channel_id<>?)", [$ch['house'], today(), $ch['house'], today(), $ch['id']]);
+    $r = rows("SELECT 'b'||id id,start,end FROM bookings WHERE house=? AND end>=? AND (channel_id IS NULL OR channel_id<>?) AND status IN " . HOLDING . " UNION ALL SELECT 'k'||id,start,end FROM blocks WHERE house=? AND end>=? AND (channel_id IS NULL OR channel_id<>?)", [$ch['house'], today(), $ch['id'], $ch['house'], today(), $ch['id']]);
     $o = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//vezelay.eu//Beschikbaarheid//NL', 'CALSCALE:GREGORIAN'];
     foreach ($r as $x) array_push($o, 'BEGIN:VEVENT', 'UID:' . $x['id'] . UID_SUFFIX, 'DTSTAMP:' . gmdate('Ymd\THis\Z'), 'DTSTART;VALUE=DATE:' . str_replace('-', '', $x['start']), 'DTEND;VALUE=DATE:' . str_replace('-', '', $x['end']), 'SUMMARY:Bezet', 'END:VEVENT');
     $o[] = 'END:VCALENDAR';
@@ -71,6 +71,7 @@ function sync_channel(array $ch, ?callable $fetch = null): bool {
             q("UPDATE channels SET last_ok=?, error='' WHERE id=?", [time(), $ch['id']]);
             db()->exec('COMMIT');
         } catch (Throwable $x) { db()->exec('ROLLBACK'); throw $x; }
+        foreach (rows("SELECT * FROM bookings WHERE channel_id=? AND status='paid' AND start>?", [$ch['id'], today()]) as $b) if (platform_gone($b) && once($b, 'weg')) mail_owner("Kijk even na: {$b['name']} via {$ch['name']}", "{$b['name']} staat bij jou in huis {$b['house']} van " . fmt_date($b['start'], true, 'nl') . ' tot ' . fmt_date($b['end'], true, 'nl') . ", maar niet meer op die dagen in de agenda van {$ch['name']}. Waarschijnlijk is de boeking daar geannuleerd of verschoven.\n\nKlopt dat? Annuleer hem dan ook hier, dan komen de dagen weer vrij. Tot die tijd krijgt de gast geen mails van ons.\n\n" . abs_url("beheer/boeking/{$b['id']}"));
         return true;
     } catch (RuntimeException $x) {
         q('UPDATE channels SET error=? WHERE id=?', [clean_line($x->getMessage(), 200), $ch['id']]);
@@ -80,9 +81,30 @@ function sync_channel(array $ch, ?callable $fetch = null): bool {
 function sync_all(int $olderThan = 0, ?string $house = null): void {
     foreach (rows("SELECT * FROM channels WHERE url<>'' AND COALESCE(last_try,0)<=?" . ($house ? ' AND house=?' : ''), $house ? [time() - $olderThan, $house] : [time() - $olderThan]) as $c) sync_channel($c);
 }
+/** Gast van een platform die daar niet meer op deze dagen staat. */
+function platform_gone(array $b): bool { return $b['channel_id'] && $b['start'] > today() && !val('SELECT 1 FROM blocks WHERE channel_id=? AND house=? AND start=? AND end=?', [$b['channel_id'], $b['house'], $b['start'], $b['end']]); }
+/** Blokkades waar nog geen gast bij is ingevuld. */
+const NO_GUEST = "NOT EXISTS(SELECT 1 FROM bookings x WHERE x.status='paid' AND x.channel_id=k.channel_id AND x.house=k.house AND x.start=k.start AND x.end=k.end)";
+/** Maakt van een blokkade een boeking met gastgegevens. Het geld loopt via het platform. Een blokkade van het platform zelf blijft staan, want die komt toch steeds terug. */
+function guest_from_block(int $id, array $g): array {
+    if (clean_line((string)($g['name'] ?? '')) === '') return ['error' => 'name']; if (clean_line((string)($g['email'] ?? '')) !== '' && ($e = guest_error($g))) return ['error' => $e];
+    $a = (int)($g['adults'] ?? 0); $c = (int)($g['children'] ?? 0); if ($a < 1 || $c < 0 || $a + $c > (int)setting('max_people')) return ['error' => 'people'];
+    $s = fn(string $k, int $n = 120) => clean_line((string)($g[$k] ?? ''), $n);
+    db()->exec('BEGIN IMMEDIATE');
+    try {
+        $k = row('SELECT k.*,c.name channel FROM blocks k LEFT JOIN channels c ON c.id=k.channel_id WHERE k.id=? AND k.end>? AND ' . NO_GUEST, [$id, today()]);
+        if (!$k || val('SELECT 1 FROM bookings WHERE house=? AND start<? AND end>? AND status IN ' . HOLDING, [$k['house'], $k['end'], $k['start']])) { db()->exec('ROLLBACK'); return ['error' => 'taken']; }
+        $via = $k['channel'] ?? $s('via', 40); if ($via === '' || in_array(strtolower($via), OWN, true)) $via = 'een andere site';
+        q("INSERT INTO bookings(token,house,start,end,adults,children,name,email,phone,lang,status,source,quote,total,down,borg,created,channel_id) VALUES(?,?,?,?,?,?,?,?,?,?,'paid',?,'[]',0,0,0,?,?)",
+            [bin2hex(random_bytes(16)), $k['house'], $k['start'], $k['end'], $a, $c, $s('name'), $s('email'), $s('phone', 40), isset(LANGS[$g['lang'] ?? '']) ? $g['lang'] : 'nl', $via, time(), $k['channel_id']]);
+        $new = (int)db()->lastInsertId(); if (!$k['channel_id']) q('DELETE FROM blocks WHERE id=?', [$id]);
+        db()->exec('COMMIT');
+    } catch (Throwable $x) { db()->exec('ROLLBACK'); throw $x; }
+    return ['booking' => row('SELECT * FROM bookings WHERE id=?', [$new])];
+}
 /** Weken waarin een eigen boeking botst met een platform. */
 function conflicts(): array {
-    return rows('SELECT b.id,b.name,b.house,b.start,b.end,k.start kstart,k.end kend,c.name channel FROM bookings b JOIN blocks k ON k.house=b.house AND k.start<b.end AND k.end>b.start LEFT JOIN channels c ON c.id=k.channel_id WHERE b.end>=? AND b.status IN ' . HOLDING, [today()]);
+    return rows('SELECT b.id,b.name,b.house,b.start,b.end,k.start kstart,k.end kend,c.name channel FROM bookings b JOIN blocks k ON k.house=b.house AND k.start<b.end AND k.end>b.start LEFT JOIN channels c ON c.id=k.channel_id WHERE b.end>=? AND (b.channel_id IS NULL OR k.channel_id IS NULL OR b.channel_id<>k.channel_id) AND b.status IN ' . HOLDING, [today()]);
 }
 
 function api(string $method, array $path): never {
