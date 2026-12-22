@@ -846,6 +846,9 @@ It may have moved when the site was renewed.
 Go to the front page
 @mail.requested.subject
 Your request for the {house} has arrived
+@mail.requested.head
+How nice that you want to come!
+
 @mail.requested.body
 Dear {name},
 
@@ -858,10 +861,13 @@ Follow your request here:
 @mail.accepted.subject
 Your contract for the {house} from {from}
 
+@mail.accepted.head
+Yes, you can come!
+
 @mail.accepted.body
 Dear {name},
 
-You can come! Your contract is below. Please read it and then open your booking page, where you can agree and pay. Your booking is final once the money has arrived. Please pay by {paydate}. If nothing has arrived by then, your booking lapses and the week becomes available again.
+Good news: the week is yours. Your contract is below. Please read it and then open your booking page, where you can agree and pay. Your booking is final once the money has arrived. Please pay by {paydate}. If nothing has arrived by then, your booking lapses and the week becomes available again.
 
 Agree and pay:
 {link}
@@ -870,6 +876,9 @@ Agree and pay:
 
 @mail.paid.subject
 Your booking of the {house} is final
+@mail.paid.head
+It’s settled: you’re off to the Cure!
+
 @mail.paid.body
 Dear {name},
 
@@ -882,24 +891,70 @@ Your booking and contract:
 
 @mail.declined.subject
 Your request for the {house}
+@mail.declined.head
+Not this time, sorry
+
 @mail.declined.body
 Dear {name},
 
 Unfortunately I can't rent you the {house} from {from} to {to}. Have a look at another week, or send me a message.
 @mail.cancelled.subject
 Your booking of the {house} has been cancelled
+@mail.cancelled.head
+Your booking is cancelled
+
 @mail.cancelled.body
 Dear {name},
 
 Your booking of the {house} from {from} to {to} has been cancelled. If you have any questions, just reply to this email.
 @mail.unpaid.subject
 Your booking of the {house} has lapsed
+@mail.unpaid.head
+Your booking has lapsed
+
 @mail.unpaid.body
 Dear {name},
 
 We have not received a payment for the {house} from {from} to {to}. Your booking has therefore lapsed and the week is available again. You don't have to pay anything.
 
 Did you transfer the money after all, or would you still like to come? Please reply to this email soon.
+
+@mail.btn
+Open your booking page
+
+@mail.btn.review
+Write a review
+
+@mail.sleeps
+{n} {n|sleep|sleeps} to go
+
+@mail.in
+Arrival
+
+@mail.in.time
+from 15:00
+
+@mail.out
+Departure
+
+@mail.out.time
+before 10:00
+
+@mail.photo
+Photo of Saint-Père and the houses on the Cure
+
+@mail.fun.title
+To look forward to
+
+@mail.fun.paid
+Paddling on the Cure | Two canoes are waiting. You get in right behind the house. | area
+The basilica of Vézelay | Almost a thousand years old, and built to play with the sun. | vezelay
+A day out | Castles, caves with mammoths and a glass of Chablis. | area
+
+@mail.fun.complete
+Out of the front door, onto the pilgrim path | Walks that Koert mapped out himself. | area
+Building dams | The river beats any theme park. | area
+Where do you buy bread? | The baker, the markets and what to pack. | practical
 
 @mail.sign
 Kind regards,
@@ -1033,6 +1088,9 @@ The key details and wifi will appear here once everything has been paid.
 @mail.complete.subject
 All paid: the {house} is ready for you
 
+@mail.complete.head
+All sorted. Now just count the days.
+
 @mail.complete.body
 Dear {name},
 
@@ -1043,6 +1101,9 @@ The key details, the wifi and everything about the house are here:
 
 @mail.arrive.subject
 Nearly time: your stay at the {house}
+
+@mail.arrive.head
+Time to pack!
 
 @mail.arrive.body
 Dear {name},
@@ -1061,15 +1122,21 @@ Have a good journey!
 @mail.during.subject
 During your stay at the {house}
 
+@mail.during.head
+Good to have you here
+
 @mail.during.body
 
 @mail.after.subject
 Thank you for staying at the {house}
 
+@mail.after.head
+Thank you for coming
+
 @mail.after.body
 Dear {name},
 
-Thank you for coming. I hope you had a good time by the Cure.
+I hope you had a good time by the Cure.
 
 You will get your deposit back once I have settled the electricity and firewood.
 
@@ -1080,6 +1147,9 @@ Was something broken, or could something be better? Just reply to this email and
 
 @mail.rest.subject
 The remaining payment for the {house}
+
+@mail.rest.head
+Your stay is getting closer
 
 @mail.rest.body
 Dear {name},
@@ -1094,17 +1164,24 @@ Once everything has been paid, you receive the key details and the wifi.
 @mail.late.subject
 There is still an amount open for the {house}
 
+@mail.late.head
+There is still an amount open
+
 @mail.late.body
 Dear {name},
 
 I have not seen the last payment for the {house} from {from} yet. It is {left}. Could you pay it as soon as possible?
 
+Pay now:
 {link}
 
 If you have just paid, you don't need to do anything. If there is a problem, please call me.
 
 @mail.refund.subject
 You are getting {amount} back
+
+@mail.refund.head
+You will get {amount} back
 
 @mail.refund.body
 Dear {name},

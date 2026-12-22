@@ -846,6 +846,9 @@ Elle a peut-être changé d’adresse avec le nouveau site.
 Vers la page d’accueil
 @mail.requested.subject
 Votre demande est arrivée : {house}
+@mail.requested.head
+Quelle bonne idée !
+
 @mail.requested.body
 Bonjour {name},
 
@@ -858,10 +861,13 @@ Suivez votre demande ici :
 @mail.accepted.subject
 Votre contrat ({house}) à partir du {from}
 
+@mail.accepted.head
+C’est oui, vous pouvez venir !
+
 @mail.accepted.body
 Bonjour {name},
 
-Vous pouvez venir ! Votre contrat se trouve ci-dessous. Lisez-le, puis ouvrez votre page de réservation pour donner votre accord et payer. Votre réservation sera confirmée dès réception du paiement. Payez au plus tard le {paydate}. Sans paiement à cette date, votre réservation sera annulée et la semaine de nouveau libre.
+Bonne nouvelle : la semaine est à vous. Votre contrat se trouve ci-dessous. Lisez-le, puis ouvrez votre page de réservation pour donner votre accord et payer. Votre réservation sera confirmée dès réception du paiement. Payez au plus tard le {paydate}. Sans paiement à cette date, votre réservation sera annulée et la semaine de nouveau libre.
 
 Accepter et payer :
 {link}
@@ -870,6 +876,9 @@ Accepter et payer :
 
 @mail.paid.subject
 Votre réservation est confirmée : {house}
+@mail.paid.head
+C’est confirmé : direction la Cure !
+
 @mail.paid.body
 Bonjour {name},
 
@@ -882,24 +891,70 @@ Votre réservation et votre contrat :
 
 @mail.declined.subject
 Votre demande : {house}
+@mail.declined.head
+Cette fois, ce n’est pas possible
+
 @mail.declined.body
 Bonjour {name},
 
 Je ne peux malheureusement pas vous louer la maison ({house}) du {from} au {to}. Regardez si une autre semaine vous convient, ou écrivez-moi.
 @mail.cancelled.subject
 Votre réservation est annulée : {house}
+@mail.cancelled.head
+Votre réservation est annulée
+
 @mail.cancelled.body
 Bonjour {name},
 
 Votre réservation ({house}, du {from} au {to}) est annulée. Pour toute question, répondez simplement à cet e-mail.
 @mail.unpaid.subject
 Votre réservation est annulée, faute de paiement : {house}
+@mail.unpaid.head
+Votre réservation a expiré
+
 @mail.unpaid.body
 Bonjour {name},
 
 Nous n’avons pas reçu de paiement pour votre réservation ({house}, du {from} au {to}). Elle est donc annulée et la semaine est de nouveau libre. Vous n’avez rien à payer.
 
 Vous avez tout de même fait un virement, ou vous souhaitez encore venir ? Répondez vite à cet e-mail.
+
+@mail.btn
+Ouvrir votre page de réservation
+
+@mail.btn.review
+Écrire un avis
+
+@mail.sleeps
+Plus que {n} {n|dodo|dodos}
+
+@mail.in
+Arrivée
+
+@mail.in.time
+à partir de 15 h
+
+@mail.out
+Départ
+
+@mail.out.time
+avant 10 h
+
+@mail.photo
+Photo de Saint-Père et des maisons au bord de la Cure
+
+@mail.fun.title
+De quoi se réjouir d’avance
+
+@mail.fun.paid
+Pagayer sur la Cure | Deux canoës vous attendent. Vous embarquez juste derrière la maison. | area
+La basilique de Vézelay | Presque mille ans, et construite pour jouer avec le soleil. | vezelay
+Une journée dehors | Des châteaux, des grottes à mammouths et un verre de chablis. | area
+
+@mail.fun.complete
+De la porte au chemin des pèlerins | Des itinéraires tracés par Koert lui-même. | area
+Construire des barrages | La rivière bat tous les parcs d’attractions. | area
+Où acheter du pain ? | La boulangerie, les marchés et ce qu’il faut emporter. | practical
 
 @mail.sign
 Cordialement,
@@ -1033,6 +1088,9 @@ Les informations sur la clé et le wifi apparaîtront ici dès que tout sera pay
 @mail.complete.subject
 Tout est payé ({house})
 
+@mail.complete.head
+Tout est réglé. Il ne reste qu’à compter les jours.
+
 @mail.complete.body
 Bonjour {name},
 
@@ -1043,6 +1101,9 @@ La clé, le wifi et tout ce qui concerne la maison se trouvent ici :
 
 @mail.arrive.subject
 Votre séjour approche ({house})
+
+@mail.arrive.head
+À vos valises !
 
 @mail.arrive.body
 Bonjour {name},
@@ -1061,15 +1122,21 @@ Bon voyage !
 @mail.during.subject
 Pendant votre séjour ({house})
 
+@mail.during.head
+Heureux de vous savoir là
+
 @mail.during.body
 
 @mail.after.subject
 Merci pour votre séjour ({house})
 
+@mail.after.head
+Merci d’être venus
+
 @mail.after.body
 Bonjour {name},
 
-Merci d’être venus. J’espère que vous avez passé un bon moment au bord de la Cure.
+J’espère que vous avez passé un bon moment au bord de la Cure.
 
 La caution vous sera rendue dès que j’aurai fait le compte de l’électricité et du bois.
 
@@ -1080,6 +1147,9 @@ Quelque chose était cassé, ou pourrait être mieux ? Répondez simplement à c
 
 @mail.rest.subject
 Le solde de votre séjour ({house})
+
+@mail.rest.head
+Votre séjour approche
 
 @mail.rest.body
 Bonjour {name},
@@ -1094,16 +1164,23 @@ Dès que tout est payé, vous recevez les informations sur la clé et le wifi.
 @mail.late.subject
 Il reste un montant à payer ({house})
 
+@mail.late.head
+Il reste un montant à payer
+
 @mail.late.body
 Bonjour {name},
 
 Je n’ai pas encore reçu le dernier paiement pour votre séjour ({house}) à partir du {from}. Il s’agit de {left}. Pouvez-vous le régler dès que possible ?
 
+Payer maintenant :
 {link}
 
 Si vous venez de payer, vous n’avez rien à faire. En cas de problème, appelez-moi.
 
 @mail.refund.subject
+{amount} vous sont remboursés
+
+@mail.refund.head
 {amount} vous sont remboursés
 
 @mail.refund.body

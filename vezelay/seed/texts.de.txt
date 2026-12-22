@@ -846,6 +846,9 @@ Vielleicht ist sie beim Umbau der Website umgezogen.
 Zur Startseite
 @mail.requested.subject
 Die Anfrage ist da: {house}
+@mail.requested.head
+Schön, dass ihr kommen möchtet!
+
 @mail.requested.body
 Guten Tag {name},
 
@@ -858,10 +861,13 @@ Hier steht der aktuelle Stand:
 @mail.accepted.subject
 Euer Vertrag: {house} ab {from}
 
+@mail.accepted.head
+Ihr könnt kommen!
+
 @mail.accepted.body
 Guten Tag {name},
 
-ihr könnt kommen! Unten steht der Vertrag. Lest ihn bitte durch und öffnet dann eure Buchungsseite. Dort stimmt ihr zu und bezahlt. Sobald das Geld da ist, ist die Buchung fest. Bitte zahlt bis zum {paydate}. Ist bis dahin nichts eingegangen, verfällt die Buchung und die Woche wird wieder frei.
+gute Nachrichten: Die Woche gehört euch. Unten steht der Vertrag. Lest ihn bitte durch und öffnet dann eure Buchungsseite. Dort stimmt ihr zu und bezahlt. Sobald das Geld da ist, ist die Buchung fest. Bitte zahlt bis zum {paydate}. Ist bis dahin nichts eingegangen, verfällt die Buchung und die Woche wird wieder frei.
 
 Zustimmen und bezahlen:
 {link}
@@ -870,6 +876,9 @@ Zustimmen und bezahlen:
 
 @mail.paid.subject
 Die Buchung ist fest: {house}
+@mail.paid.head
+Es steht fest: Ihr fahrt an die Cure!
+
 @mail.paid.body
 Guten Tag {name},
 
@@ -882,24 +891,70 @@ Buchung und Vertrag:
 
 @mail.declined.subject
 Eure Anfrage: {house}
+@mail.declined.head
+Dieses Mal klappt es nicht
+
 @mail.declined.body
 Guten Tag {name},
 
 leider kann ich das Haus ({house}) vom {from} bis {to} nicht vermieten. Vielleicht passt eine andere Woche, oder schreibt mir einfach.
 @mail.cancelled.subject
 Die Buchung wurde storniert: {house}
+@mail.cancelled.head
+Eure Buchung ist storniert
+
 @mail.cancelled.body
 Guten Tag {name},
 
 die Buchung ({house}, {from} bis {to}) wurde storniert. Bei Fragen einfach auf diese E-Mail antworten.
 @mail.unpaid.subject
 Die Buchung ist verfallen: {house}
+@mail.unpaid.head
+Eure Buchung ist verfallen
+
 @mail.unpaid.body
 Guten Tag {name},
 
 für die Buchung ({house}, {from} bis {to}) ist keine Zahlung eingegangen. Deshalb ist sie verfallen und die Woche ist wieder frei. Ihr müsst nichts bezahlen.
 
 Habt ihr doch überwiesen oder möchtet ihr noch kommen? Dann antwortet bitte bald auf diese E-Mail.
+
+@mail.btn
+Buchungsseite öffnen
+
+@mail.btn.review
+Bewertung schreiben
+
+@mail.sleeps
+Noch {n}-mal schlafen
+
+@mail.in
+Anreise
+
+@mail.in.time
+ab 15 Uhr
+
+@mail.out
+Abreise
+
+@mail.out.time
+vor 10 Uhr
+
+@mail.photo
+Foto von Saint-Père und den Häusern an der Cure
+
+@mail.fun.title
+Darauf könnt ihr euch freuen
+
+@mail.fun.paid
+Paddeln auf der Cure | Zwei Kanus liegen bereit. Ihr steigt direkt hinter dem Haus ein. | area
+Die Basilika von Vézelay | Fast tausend Jahre alt und gebaut, um mit der Sonne zu spielen. | vezelay
+Ein Tagesausflug | Schlösser, Höhlen mit Mammuts und ein Glas Chablis. | area
+
+@mail.fun.complete
+Aus der Haustür auf den Pilgerweg | Routen, die Koert selbst zusammengestellt hat. | area
+Dämme bauen | Der Fluss schlägt jeden Freizeitpark. | area
+Wo gibt es Brot? | Der Bäcker, die Märkte und was in die Tasche gehört. | practical
 
 @mail.sign
 Viele Grüße
@@ -1033,6 +1088,9 @@ Schlüssel und WLAN stehen hier, sobald alles bezahlt ist.
 @mail.complete.subject
 Alles bezahlt: {house}
 
+@mail.complete.head
+Alles geregelt. Jetzt nur noch Tage zählen.
+
 @mail.complete.body
 Guten Tag {name},
 
@@ -1043,6 +1101,9 @@ Schlüssel, WLAN und alles zum Haus stehen hier:
 
 @mail.arrive.subject
 Bald ist es so weit: euer Aufenthalt ({house})
+
+@mail.arrive.head
+Koffer packen!
 
 @mail.arrive.body
 Guten Tag {name},
@@ -1061,15 +1122,21 @@ Gute Reise!
 @mail.during.subject
 Während eures Aufenthalts ({house})
 
+@mail.during.head
+Schön, dass ihr da seid
+
 @mail.during.body
 
 @mail.after.subject
 Danke für euren Aufenthalt ({house})
 
+@mail.after.head
+Danke, dass ihr da wart
+
 @mail.after.body
 Guten Tag {name},
 
-danke, dass ihr da wart. Ich hoffe, ihr hattet eine schöne Zeit an der Cure.
+ich hoffe, ihr hattet eine schöne Zeit an der Cure.
 
 Die Kaution bekommt ihr zurück, sobald ich Strom und Holz abgerechnet habe.
 
@@ -1080,6 +1147,9 @@ War etwas kaputt oder könnte etwas besser sein? Antwortet einfach auf diese Mai
 
 @mail.rest.subject
 Der Restbetrag für eure Buchung ({house})
+
+@mail.rest.head
+Euer Aufenthalt rückt näher
 
 @mail.rest.body
 Guten Tag {name},
@@ -1094,16 +1164,23 @@ Sobald alles bezahlt ist, bekommt ihr die Informationen zu Schlüssel und WLAN.
 @mail.late.subject
 Es ist noch ein Betrag offen ({house})
 
+@mail.late.head
+Es ist noch ein Betrag offen
+
 @mail.late.body
 Guten Tag {name},
 
 die letzte Zahlung für euren Aufenthalt ({house}) ab {from} ist noch nicht da. Es geht um {left}. Könnt ihr sie bitte so bald wie möglich bezahlen?
 
+Jetzt bezahlen:
 {link}
 
 Wenn ihr gerade bezahlt habt, müsst ihr nichts tun. Falls etwas nicht klappt, ruft mich bitte an.
 
 @mail.refund.subject
+Ihr bekommt {amount} zurück
+
+@mail.refund.head
 Ihr bekommt {amount} zurück
 
 @mail.refund.body

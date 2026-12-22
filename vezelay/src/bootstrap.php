@@ -4,7 +4,7 @@ date_default_timezone_set('Europe/Amsterdam');
 const ROOT = __DIR__ . '/..';
 const LANGS = ['nl' => 'Nederlands', 'en' => 'English', 'de' => 'Deutsch', 'fr' => 'Français'];
 const HOUSES = ['26' => 'r', '28' => 'v'];
-foreach (['db', 'i18n', 'pricing', 'bookings', 'contract', 'payments', 'channels', 'mail', 'auth', 'photos', 'auto'] as $f) require __DIR__ . "/$f.php";
+foreach (['db', 'i18n', 'pricing', 'bookings', 'contract', 'payments', 'channels', 'mail', 'auth', 'photos', 'auto', 'mailview'] as $f) require __DIR__ . "/$f.php";
 
 function e(string|int|null $s): string { return htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
 

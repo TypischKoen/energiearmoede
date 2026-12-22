@@ -846,6 +846,9 @@ Misschien is hij verhuisd toen de site werd vernieuwd.
 Naar de voorpagina
 @mail.requested.subject
 Je aanvraag voor het {house} is binnen
+@mail.requested.head
+Leuk dat je wilt komen!
+
 @mail.requested.body
 Dag {name},
 
@@ -858,10 +861,13 @@ Volg je aanvraag hier:
 @mail.accepted.subject
 Je contract voor het {house} vanaf {from}
 
+@mail.accepted.head
+Je kunt komen!
+
 @mail.accepted.body
 Dag {name},
 
-Je kunt komen! Hieronder staat je contract. Lees het door en open daarna je boekingspagina. Daar geef je akkoord en betaal je. Zodra het geld binnen is, staat je boeking vast. Betaal uiterlijk {paydate}. Is er dan niets binnen, dan vervalt je boeking en komt de week weer vrij.
+Goed nieuws: de week is voor jou. Hieronder staat je contract. Lees het door en open daarna je boekingspagina. Daar geef je akkoord en betaal je. Zodra het geld binnen is, staat je boeking vast. Betaal uiterlijk {paydate}. Is er dan niets binnen, dan vervalt je boeking en komt de week weer vrij.
 
 Akkoord geven en betalen:
 {link}
@@ -870,10 +876,13 @@ Akkoord geven en betalen:
 
 @mail.paid.subject
 Je boeking van het {house} staat vast
+@mail.paid.head
+Het staat vast: je gaat naar de Cure!
+
 @mail.paid.body
 Dag {name},
 
-Je aanbetaling van {got} is binnen. Je bent welkom in het {house} van {from} (vanaf 15.00 uur) tot {to} (voor 10.00 uur).
+Wat leuk dat je komt! Je aanbetaling van {got} is binnen. Je bent welkom in het {house} van {from} (vanaf 15.00 uur) tot {to} (voor 10.00 uur).
 
 Er staat nog {left} open. Betaal dat uiterlijk op {restdate}. Je krijgt vooraf een herinnering. Daarna krijg je de sleutelinformatie en de wifi.
 
@@ -882,24 +891,70 @@ Je boeking en contract:
 
 @mail.declined.subject
 Je aanvraag voor het {house}
+@mail.declined.head
+Deze keer lukt het niet
+
 @mail.declined.body
 Dag {name},
 
 Het lukt helaas niet om je het {house} van {from} tot {to} te verhuren. Kijk gerust of een andere week past, of stuur me een bericht.
 @mail.cancelled.subject
 Je boeking van het {house} is geannuleerd
+@mail.cancelled.head
+Je boeking is geannuleerd
+
 @mail.cancelled.body
 Dag {name},
 
 Je boeking van het {house} van {from} tot {to} is geannuleerd. Heb je vragen, antwoord dan op deze mail.
 @mail.unpaid.subject
 Je boeking van het {house} is vervallen
+@mail.unpaid.head
+Je boeking is vervallen
+
 @mail.unpaid.body
 Dag {name},
 
 We hebben geen betaling ontvangen voor het {house} van {from} tot {to}. Daarom is je boeking vervallen en komt de week weer vrij. Je hoeft niets te betalen.
 
 Heb je wel geld overgemaakt, of wil je toch nog komen? Antwoord dan snel op deze mail.
+
+@mail.btn
+Open je boekingspagina
+
+@mail.btn.review
+Schrijf een review
+
+@mail.sleeps
+Nog {n} {n|nachtje|nachtjes} slapen
+
+@mail.in
+Aankomst
+
+@mail.in.time
+vanaf 15.00 uur
+
+@mail.out
+Vertrek
+
+@mail.out.time
+voor 10.00 uur
+
+@mail.photo
+Foto van Saint-Père en de huizen aan de Cure
+
+@mail.fun.title
+Alvast om naar uit te kijken
+
+@mail.fun.paid
+Varen op de Cure | Er liggen twee kano’s klaar. Je stapt zo achter het huis in. | area
+De basiliek van Vézelay | Bijna duizend jaar oud, en gebouwd om met de zon mee te spelen. | vezelay
+Een dagje weg | Kastelen, grotten met mammoeten en een glas Chablis. | area
+
+@mail.fun.complete
+De voordeur uit, het pelgrimspad op | Routes die Koert zelf heeft uitgezet. | area
+Dammen bouwen | De rivier wint het van elk pretpark. | area
+Waar haal je brood? | De bakker, de markten en wat je in je tas stopt. | practical
 
 @mail.sign
 Groet,
@@ -1033,6 +1088,9 @@ De sleutelinformatie en de wifi komen hier te staan zodra alles betaald is.
 @mail.complete.subject
 Alles is betaald: het {house} staat voor je klaar
 
+@mail.complete.head
+Alles is geregeld. Nu alleen nog aftellen.
+
 @mail.complete.body
 Dag {name},
 
@@ -1043,6 +1101,9 @@ De sleutelinformatie, de wifi en alles over het huis staan hier:
 
 @mail.arrive.subject
 Bijna zover: je verblijf in het {house}
+
+@mail.arrive.head
+Pak je tas maar in!
 
 @mail.arrive.body
 Dag {name},
@@ -1061,15 +1122,21 @@ Goede reis!
 @mail.during.subject
 Tijdens je verblijf in het {house}
 
+@mail.during.head
+Fijn dat je er bent
+
 @mail.during.body
 
 @mail.after.subject
 Bedankt voor je verblijf in het {house}
 
+@mail.after.head
+Bedankt dat je er was
+
 @mail.after.body
 Dag {name},
 
-Bedankt dat je er was. Ik hoop dat je het fijn hebt gehad aan de Cure.
+Ik hoop dat je het fijn hebt gehad aan de Cure.
 
 De borg krijg je terug nadat ik de stroom en het hout heb verrekend.
 
@@ -1080,6 +1147,9 @@ Was er iets stuk of kan er iets beter? Beantwoord dan deze mail, dan weet ik het
 
 @mail.rest.subject
 Het restbedrag voor het {house}
+
+@mail.rest.head
+Je verblijf komt dichterbij
 
 @mail.rest.body
 Dag {name},
@@ -1094,16 +1164,23 @@ Zodra alles betaald is, krijg je de sleutelinformatie en de wifi.
 @mail.late.subject
 Er staat nog een bedrag open voor het {house}
 
+@mail.late.head
+Er staat nog een bedrag open
+
 @mail.late.body
 Dag {name},
 
 Ik zie de laatste betaling voor het {house} vanaf {from} nog niet. Het gaat om {left}. Wil je dat zo snel mogelijk betalen?
 
+Nu betalen:
 {link}
 
 Heb je net betaald, dan hoef je niets te doen. Lukt het niet, bel me dan even.
 
 @mail.refund.subject
+Je krijgt {amount} terug
+
+@mail.refund.head
 Je krijgt {amount} terug
 
 @mail.refund.body

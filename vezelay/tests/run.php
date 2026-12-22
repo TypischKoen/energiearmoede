@@ -116,7 +116,14 @@ ok('SIRET', [siret_ok('73282932000074'), siret_ok('73282932000075'), siret_ok('7
 // Ingelogd blijven en de knop in de mail
 $pwd = setting('password'); set_setting('password', password_hash('oud', PASSWORD_DEFAULT)); $k1 = stay_new(); $k2 = stay_new(); q('UPDATE logins SET until=1 WHERE hash=?', [stay_hash($k2)]);
 ok('ingelogd blijven', [stay_ok($k1), stay_ok($k2), stay_ok(''), stay_ok('x'), (int)val('SELECT COUNT(*) FROM logins WHERE hash=?', [$k1])], [true, false, false, false, 0]); set_setting('password', password_hash('nieuw', PASSWORD_DEFAULT)); ok('nieuw wachtwoord logt uit', stay_ok($k1), false); set_setting('password', $pwd);
-$x = mail_html("<b>Jan</b>\nhoi\n\n" . abs_url('beheer/boeking/7')); ok('knop in de mail', [str_contains($x, '<b>'), substr_count($x, 'href="' . abs_url('beheer/boeking/7') . '"'), str_contains(mail_html('zonder link'), 'href')], [false, 1, false]);
+$x = mail_owner_html('Test', "<b>Jan</b>\nhoi\n\n" . abs_url('beheer/boeking/7')); ok('knop in de mail', [str_contains($x, '<b>'), substr_count($x, 'href="' . abs_url('beheer/boeking/7') . '"')], [false, 1]);
+$mb = ['id' => 0, 'token' => 'tk', 'house' => '28', 'start' => add_days(today(), 12), 'end' => add_days(today(), 19), 'name' => 'Jan <script>', 'expires' => time(), 'contract' => "Beste\n\n## Kosten\n- Huur", 'total' => 57400, 'borg' => 10000, 'quote' => json_encode([['k' => 'cleaning', 'n' => 1, 'cents' => 7400]])]; $miss = [];
+foreach (array_keys(LANGS) as $l) foreach (['requested', 'accepted', 'paid', 'complete', 'rest', 'late', 'arrive', 'during', 'after', 'refund', 'declined', 'cancelled', 'unpaid'] as $k) {
+    $h = mail_guest_html(['lang' => $l] + $mb, $k, ['name' => $mb['name'], 'house' => 'H', 'from' => 'F', 'to' => 'T', 'left' => 'L', 'restdate' => 'R', 'hours' => '48', 'paydate' => 'P', 'link' => abs_url("$l/b/tk"), 'phone' => '1', 'got' => 'G', 'amount' => 'A', 'reason' => 'B']);
+    preg_match_all('#assets/mail/([\w-]+\.jpg)#', $h, $im); foreach ($im[1] as $f) if (!is_file(ROOT . "/public/assets/mail/$f")) $miss[] = "$k $f";
+    if (str_contains($h, '<script') || preg_match('/>[^<]*(\{\w|mail\.\w|\x02)/', preg_replace('#<style>.*?</style>#s', '', $h)) || strlen($h) > 60000 || (in_array($k, ['late', 'declined', 'cancelled', 'unpaid', 'refund'], true) && $im[1])) $miss[] = "$l $k";
+}
+ok('opmaak van alle gastmails', $miss, []);
 // Oude database krijgt de nieuwe kolommen en houdt zijn gegevens
 $old = new PDO("sqlite:$tmp/oud.sqlite", null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]); $old->exec("CREATE TABLE settings(k TEXT PRIMARY KEY, v TEXT); INSERT INTO settings VALUES('wood','999'),('cancel_published','1'); CREATE TABLE bookings(id INTEGER PRIMARY KEY, name TEXT); INSERT INTO bookings VALUES(1,'Oud')"); migrate($old); migrate($old);
 ok('oude database bijgewerkt', [$old->query('SELECT name,contract,settled FROM bookings')->fetch(PDO::FETCH_NUM), $old->query("SELECT v FROM settings WHERE k='wood'")->fetchColumn(), $old->query("SELECT COUNT(*) FROM settings WHERE k='cancel_published'")->fetchColumn()], [['Oud', '', 0], '999', 0]);
