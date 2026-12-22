@@ -41,6 +41,11 @@ function refresh_methods(?string $key = null): void {
         if ($c['is_default'] && $c['active'] && !$c['application']) $on = array_filter(array_keys(PAY_METHODS), fn($m) => !empty($c[$m]['available']));
     set_setting('stripe_methods', implode(',', $on)); set_setting('stripe_day', today());
 }
+/** Slaat een nieuwe sleutel op. Van proef naar echt bestaan de oude betaalpagina's niet meer, dus die gaan dicht. */
+function connect_stripe(string $k): void {
+    refresh_methods($k); $old = setting('stripe_key'); set_setting('stripe_key', $k); set_setting('stripe_hook', '');
+    if ($old !== '' && str_contains($old, '_test_') !== str_contains($k, '_test_')) q("UPDATE payments SET status='expired' WHERE status='open' AND method='stripe'");
+}
 function stripe_on(): bool { return setting('stripe_key') !== '' && stripe_methods(); }
 /** De gast koos voor overmaken via Stripe en dat geld is nog onderweg. */
 function transfer_pending(int $id): bool { return (bool)val("SELECT 1 FROM payments WHERE booking_id=? AND status='open' AND intent='transfer'", [$id]); }
@@ -62,8 +67,9 @@ function start_checkout(array $b): ?string {
         if (!drop_payment($s)) return null;
     }
     // Eén klant bij Stripe per boeking: die houdt dan steeds hetzelfde rekeningnummer om naar over te maken
-    $old = val("SELECT ref FROM payments WHERE booking_id=? AND method='stripe' AND kind<>'refund' ORDER BY id LIMIT 1", [$b['id']]);
-    $l = $b['lang']; $u = abs_url("$l/b/{$b['token']}"); $who = $old ? stripe('GET', "checkout/sessions/$old")['customer'] : stripe('POST', 'customers', ['email' => $b['email'], 'preferred_locales' => [$l], 'description' => 'Boeking ' . booking_ref($b)], 'klant-' . md5($b['token']))['id'];
+    $old = val("SELECT ref FROM payments WHERE booking_id=? AND method='stripe' AND kind<>'refund' ORDER BY id DESC LIMIT 1", [$b['id']]); $who = null;
+    if ($old) try { $who = stripe('GET', "checkout/sessions/$old")['customer']; } catch (RuntimeException) {} // van een andere sleutel
+    $l = $b['lang']; $u = abs_url("$l/b/{$b['token']}"); $who ??= stripe('POST', 'customers', ['email' => $b['email'], 'preferred_locales' => [$l], 'description' => 'Boeking ' . booking_ref($b)], 'klant-' . md5($b['token']))['id'];
     $make = fn() => ['mode' => 'payment', 'locale' => $l, 'customer' => $who, 'client_reference_id' => booking_ref($b), 'allowed_payment_method_types' => stripe_methods(), 'adaptive_pricing' => ['enabled' => 'false'],
         'line_items' => [['quantity' => 1, 'price_data' => ['currency' => 'eur', 'unit_amount' => $n['cents'], 'product_data' => ['name' => house_name($b['house'], $l) . ', ' . fmt_date($b['start'], true, $l) . ' - ' . fmt_date($b['end'], true, $l)]]]],
         'payment_intent_data' => ['description' => 'Boeking ' . booking_ref($b)], 'success_url' => "$u?betaald=1", 'cancel_url' => "$u?betaald=0"]

@@ -336,8 +336,8 @@ case 'instellingen':
         if (in_array($in('do'), ['stripe', 'stripe_check'], true)) {
             $k = $in('do') === 'stripe' ? preg_replace('/\s+/', '', $in('stripe_key')) : setting('stripe_key');
             if (!preg_match('/^[sr]k_(test|live)_\w{8,}$/', $k)) $flash('Dit is niet de goede sleutel. Die begint met sk_live_ of rk_live_ (sk_test_ is om te proberen).', $here, true);
-            try { refresh_methods($k); } catch (RuntimeException $x) { $flash('Het koppelen lukt niet. ' . $x->getMessage(), $here, true); }
-            set_setting('stripe_key', $k); set_setting('stripe_hook', ''); $flash(stripe_methods() ? 'Stripe werkt. Gasten kunnen nu online betalen.' : 'De sleutel klopt, maar er staat nog geen betaalwijze aan. Zet bij Stripe Bankoverschrijving aan, en iDEAL als dat kan.', $here, !stripe_methods());
+            try { connect_stripe($k); } catch (RuntimeException $x) { $flash('Het koppelen lukt niet. ' . $x->getMessage(), $here, true); }
+            $flash(stripe_methods() ? 'Stripe werkt. Gasten kunnen nu online betalen.' : 'De sleutel klopt, maar er staat nog geen betaalwijze aan. Zet bij Stripe Bankoverschrijving aan, en iDEAL als dat kan.', $here, !stripe_methods());
         }
         $new = [];
         foreach ($T[$g][2] as $k => [$n, $kind]) {
