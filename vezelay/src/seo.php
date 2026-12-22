@@ -17,6 +17,8 @@ const TIP_PAGES = [
     'pilgrim' => ['schelp', 'luchtfoto', ['nl' => 'pelgrimsroute-vezelay', 'en' => 'way-of-st-james-vezelay', 'de' => 'jakobsweg-vezelay', 'fr' => 'chemin-de-saint-jacques-vezelay']],
     'dog' => ['bospad', 'k-bospad', ['nl' => 'met-de-hond', 'en' => 'with-your-dog', 'de' => 'mit-hund', 'fr' => 'avec-un-chien']],
 ];
+/** De vermelding van de huizen op Google Maps, dezelfde als bij de reviews. */
+const GOOGLE_PLACE = 'https://www.google.com/maps?cid=14114149344794203521';
 const OG_PHOTO = ['26' => 'r-terras', '28' => 'v-achtertuin', 'vezelay' => 'luchtfoto', 'area' => 'pad', 'practical' => 'ochtend'];
 
 /** Kop waarin Saint-Père niet halverwege afbreekt. */
@@ -55,7 +57,7 @@ function seo_data(?string $page, int|string|null $story, string $url, string $im
     if ($page === 'home') {
         $g[] = ['@type' => 'WebSite', '@id' => full(url('')) . '#site', 'url' => full(url('')), 'name' => t('seo.name'), 'alternateName' => 'vezelay.eu', 'inLanguage' => array_keys(LANGS)];
         $low = price_range();
-        $g[] = ['@type' => 'LodgingBusiness', '@id' => full(url('')) . '#huizen', 'name' => t('seo.name'), 'description' => seo_text('home', null, 'desc'), 'url' => $home, 'image' => $img, 'telephone' => setting('phone'), 'email' => setting('email'), 'address' => $adr('26-28'), 'founder' => $owner, 'checkinTime' => '15:00', 'checkoutTime' => '10:00', 'currenciesAccepted' => 'EUR', 'availableLanguage' => array_keys(LANGS)]
+        $g[] = ['@type' => 'LodgingBusiness', '@id' => full(url('')) . '#huizen', 'name' => t('seo.name'), 'description' => seo_text('home', null, 'desc'), 'url' => $home, 'image' => $img, 'telephone' => setting('phone'), 'email' => setting('email'), 'address' => $adr('26-28'), 'geo' => ['@type' => 'GeoCoordinates', 'latitude' => 47.461915, 'longitude' => 3.764058], 'hasMap' => GOOGLE_PLACE, 'sameAs' => [GOOGLE_PLACE], 'founder' => $owner, 'checkinTime' => '15:00', 'checkoutTime' => '10:00', 'currenciesAccepted' => 'EUR', 'availableLanguage' => array_keys(LANGS)]
             + ($low ? ['priceRange' => money($low[0]) . ' - ' . money($low[1])] : []);
     } elseif (isset(HOUSES[$page ?? ''])) {
         $g[] = ['@type' => 'VacationRental', '@id' => $url . '#huis', 'identifier' => "vezelay-$page", 'name' => house_name($page) . ', ' . t('seo.name'), 'description' => seo_text($page, null, 'desc'), 'url' => $url, 'telephone' => setting('phone'), 'address' => $adr($page), 'checkinTime' => '15:00', 'checkoutTime' => '10:00', 'knowsLanguage' => array_keys(LANGS),
