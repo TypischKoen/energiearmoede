@@ -991,10 +991,10 @@ Akkoord, ik maak het zelf over
 Betaal {amount}
 
 @pay.note
-Je betaalt met iDEAL, veilig via Stripe.
+Je betaalt met {methods}, veilig via Stripe.
 
 @pay.bank
-Zelf overmaken kan ook: {amount} naar {iban} op naam van {holder}. Zet erbij: {ref}.
+Zelf overmaken: {amount} naar {iban} op naam van {holder}. Zet erbij: {ref}.
 
 @pay.got
 Ontvangen: {amount}

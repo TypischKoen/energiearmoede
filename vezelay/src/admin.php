@@ -87,7 +87,7 @@ case '':
     $todo = [];
     if (setting('iban') === '') $todo[] = ['Vul je rekeningnummer in. Zonder kun je geen contract versturen.', 'instellingen/betalen'];
     if (setting('address') === '') $todo[] = ['Vul je adres in. Dat staat onder het contract.', 'instellingen/gegevens'];
-    if (!stripe_on()) $todo[] = ['Koppel Stripe, dan kunnen Nederlandse gasten met iDEAL betalen.', 'instellingen/betalen'];
+    if (!stripe_on()) $todo[] = ['Koppel Stripe, dan kunnen gasten met iDEAL of Bancontact betalen.', 'instellingen/betalen'];
     elseif (str_contains(setting('stripe_key'), '_test_')) $todo[] = ['Stripe staat in de proefstand. Er komt nog geen echt geld binnen.', 'instellingen/betalen'];
     if (setting('key_info') === '' || setting('wifi_name') === '') $todo[] = ['Vul in waar de sleutel ligt en wat de wifi is.', 'instellingen/sleutel'];
     if (!val("SELECT 1 FROM channels WHERE url<>''")) $todo[] = ['Koppel Airbnb en andere platforms, anders kun je dubbel geboekt worden.', 'koppelingen'];
@@ -336,8 +336,8 @@ case 'instellingen':
         if (in_array($in('do'), ['stripe', 'stripe_check'], true)) {
             $k = $in('do') === 'stripe' ? preg_replace('/\s+/', '', $in('stripe_key')) : setting('stripe_key');
             if (!preg_match('/^[sr]k_(test|live)_\w{8,}$/', $k)) $flash('Dit is niet de goede sleutel. Die begint met sk_live_ of rk_live_ (sk_test_ is om te proberen).', $here, true);
-            try { connect_stripe($k); } catch (RuntimeException $x) { $flash('Het koppelen lukt niet. ' . $x->getMessage(), $here, true); }
-            $flash(stripe_methods() ? 'Stripe werkt. Nederlandse gasten kunnen nu met iDEAL betalen.' : 'De sleutel klopt, maar er staat nog geen betaalwijze aan. Zet bij Stripe iDEAL aan.', $here, !stripe_methods());
+            try { if ($in('do') === 'stripe') enable_methods($k); connect_stripe($k); } catch (RuntimeException $x) { $flash('Het koppelen lukt niet. ' . $x->getMessage(), $here, true); }
+            $flash(stripe_methods() ? 'Stripe werkt. Gasten kunnen nu betalen met ' . implode(' en ', array_map(fn($m) => PAY_METHODS[$m], stripe_methods())) . '.' : 'De sleutel klopt, maar er staat nog geen betaalwijze aan. Zet bij Stripe iDEAL en Bancontact aan en klik op Opnieuw nakijken.', $here, !stripe_methods());
         }
         $new = [];
         foreach ($T[$g][2] as $k => [$n, $kind]) {
@@ -364,7 +364,7 @@ case 'instellingen':
         echo '<h2>Stripe</h2>'; $k = setting('stripe_key');
         if ($k !== '') { echo '<p class="allok">Stripe is gekoppeld' . (str_contains($k, '_test_') ? ' in de proefstand. Er wordt geen echt geld betaald.' : '.') . '</p><ul>'; foreach (PAY_METHODS as $m => $n) echo '<li>' . e($n) . ': <strong>' . (in_array($m, stripe_methods(), true) ? 'aan' : 'uit') . '</strong></li>';
             echo '</ul><p class="hint">Aan- en uitzetten doe je bij Stripe. Andere betaalwijzen, zoals creditcard, laat de site nooit zien. Die kosten te veel.</p><form method="post">' . csrf() . '<button class="plain" name="do" value="stripe_check">Opnieuw nakijken</button> <button class="plain" name="do" value="stripe_off" data-confirm="Stripe loskoppelen? Gasten kunnen dan alleen nog naar je eigen rekening overmaken.">Stripe loskoppelen</button></form>'; }
-        echo '<details class="item"' . ($k === '' ? ' open' : '') . '><summary>' . ($k === '' ? 'Zo koppel je Stripe' : 'Een andere sleutel invullen') . '</summary><ol class="uitleg"><li>Maak een account op <a href="https://dashboard.stripe.com/register" target="_blank" rel="noopener">stripe.com</a> en vul alles in, ook je bankrekening.</li><li>Zet bij Instellingen, Betaalmethoden iDEAL aan.</li><li>Zoek bij Stripe naar "API-sleutels" en kopieer de geheime sleutel. Die begint met sk_live_.</li><li>Plak hem hieronder. Geef hem aan niemand anders en zet hem niet in een mail.</li></ol><form method="post" class="form">' . csrf() . '<label>Geheime sleutel van Stripe<input type="password" name="stripe_key" autocomplete="off" required></label><button class="btn" name="do" value="stripe">Koppelen</button></form></details>';
+        echo '<details class="item"' . ($k === '' ? ' open' : '') . '><summary>' . ($k === '' ? 'Zo koppel je Stripe' : 'Een andere sleutel invullen') . '</summary><ol class="uitleg"><li>Maak een account op <a href="https://dashboard.stripe.com/register" target="_blank" rel="noopener">stripe.com</a> en vul alles in, ook je bankrekening.</li><li>Zoek bij Stripe naar "API-sleutels" en kopieer de geheime sleutel. Die begint met sk_live_.</li><li>Plak hem hieronder. Geef hem aan niemand anders en zet hem niet in een mail. De site zet iDEAL en Bancontact dan zelf aan bij Stripe.</li></ol><form method="post" class="form">' . csrf() . '<label>Geheime sleutel van Stripe<input type="password" name="stripe_key" autocomplete="off" required></label><button class="btn" name="do" value="stripe">Koppelen</button></form></details>';
     }
     if ($g === 'wachtwoord') echo '<form method="post" class="small">' . csrf() . '<label>Oud wachtwoord<input type="password" name="old" required autocomplete="current-password"></label><label>Nieuw wachtwoord (minstens 12 tekens)<input type="password" name="pw" minlength="12" required autocomplete="new-password"></label><button class="btn">Wijzigen</button></form>';
     if ($g === 'mails') foreach (rows('SELECT * FROM mails ORDER BY id DESC LIMIT 50') as $m) echo '<details class="item"><summary>' . ($m['ok'] ? '' : 'Niet verstuurd: ') . e($m['subject']) . '</summary><p class="hint">Aan ' . e($m['rcpt']) . ', ' . date('j-n-Y H:i', (int)$m['ts']) . '</p><p>' . nl2br(e($m['body'])) . '</p></details>';

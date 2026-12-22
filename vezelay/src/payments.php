@@ -19,7 +19,7 @@ function next_payment(array $b): ?array {
     return ['kind' => 'rest', 'cents' => $left, 'by' => max(rest_date($b), today())];
 }
 
-const PAY_METHODS = ['ideal' => 'iDEAL | Wero']; // alleen voor Nederlandse gasten; de rest maakt over
+const PAY_METHODS = ['ideal' => 'iDEAL', 'bancontact' => 'Bancontact']; // alleen wat een vast klein bedrag kost, dus geen creditcard
 
 /** @throws RuntimeException met een leesbare melding */
 function stripe(string $method, string $path, array $p = [], string $idem = '', ?string $key = null): array {
@@ -41,12 +41,21 @@ function refresh_methods(?string $key = null): void {
         if ($c['is_default'] && $c['active'] && !$c['application']) $on = array_filter(array_keys(PAY_METHODS), fn($m) => !empty($c[$m]['available']));
     set_setting('stripe_methods', implode(',', $on)); set_setting('stripe_day', today());
 }
+/** Zet onze betaalwijzen aan bij Stripe. Mag de sleutel dat niet, dan doet Koert het daar zelf. */
+function enable_methods(string $key): void {
+    foreach (stripe('GET', 'payment_method_configurations', ['limit' => 100], '', $key)['data'] as $c) {
+        if (!$c['is_default'] || !$c['active'] || $c['application']) continue;
+        foreach (array_keys(PAY_METHODS) as $m) if (empty($c[$m]['available'])) try { stripe('POST', "payment_method_configurations/{$c['id']}", [$m => ['display_preference' => ['preference' => 'on']]], '', $key); } catch (RuntimeException $x) { error_log("$m aanzetten: " . $x->getMessage()); }
+    }
+}
 /** Slaat een nieuwe sleutel op. Van proef naar echt bestaan de oude betaalpagina's niet meer, dus die gaan dicht. */
 function connect_stripe(string $k): void {
     refresh_methods($k); $old = setting('stripe_key'); set_setting('stripe_key', $k); set_setting('stripe_hook', '');
     if ($old !== '' && str_contains($old, '_test_') !== str_contains($k, '_test_')) q("UPDATE payments SET status='expired' WHERE status='open' AND method='stripe'");
 }
 function stripe_on(): bool { return setting('stripe_key') !== '' && stripe_methods(); }
+/** Online betalen heeft alleen zin met een Nederlandse of Belgische bank. Franstalige gasten zien de knop dus alleen als Bancontact aan staat. */
+function pay_online(string $lang): bool { return stripe_on() && ($lang === 'nl' || ($lang === 'fr' && in_array('bancontact', stripe_methods(), true))); }
 /** Maakt een betaalpagina bij Stripe en geeft het adres. Een open betaling wordt hergebruikt, zodat niemand dubbel betaalt. */
 function start_checkout(array $b): ?string {
     check_payments((int)$b['id']);

@@ -18,7 +18,7 @@ Le gaz, l’eau, le wifi, {kwh_free} kWh d’électricité par semaine, un grand
 
 Vous voyez le total avant d’envoyer votre demande. Seuls l’électricité et le bois en plus n’y figurent pas, car ils dépendent de votre consommation.
 @boek| Quand faut-il payer ?
-Seulement quand Koert a accepté votre demande. Vous recevez alors un contrat et versez {down_pct} % d’acompte. Vous pouvez payer par virement. Nous n’acceptons pas les cartes de crédit. Vous réglez le reste, avec la caution, au plus tard {rest_weeks} semaines avant l’arrivée. Vous recevrez un rappel.
+Seulement quand Koert a accepté votre demande. Vous recevez alors un contrat et versez {down_pct} % d’acompte. Vous pouvez payer par virement ou par Bancontact. Nous n’acceptons pas les cartes de crédit. Vous réglez le reste, avec la caution, au plus tard {rest_weeks} semaines avant l’arrivée. Vous recevrez un rappel.
 @boek| Comment fonctionne la caution ?
 La caution est de {borg} et elle vous est rendue. En période de chauffage, on ajoute {borg_heating} par semaine, car vous utiliserez peut-être les radiateurs électriques. Nous en déduisons l’électricité et le bois supplémentaires.
 @boek| Peut-on annuler ?

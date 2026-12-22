@@ -991,10 +991,10 @@ J’accepte le contrat
 Payer {amount}
 
 @pay.note
-iDEAL fonctionne uniquement avec les banques néerlandaises, en toute sécurité par Stripe.
+Vous payez par {methods}, en toute sécurité via Stripe.
 
 @pay.bank
-Merci de virer {amount} sur le compte {iban} au nom de {holder}. Référence : {ref}.
+Par virement : {amount} sur le compte {iban} au nom de {holder}. Référence : {ref}.
 
 @pay.got
 Reçu : {amount}

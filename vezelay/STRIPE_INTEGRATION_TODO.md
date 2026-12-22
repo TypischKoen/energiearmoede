@@ -1,6 +1,6 @@
 # Stripe: wat er nog moet gebeuren
 
-De site gebruikt Stripe Checkout op een pagina van Stripe (hosted), alleen voor Nederlandse gasten en alleen met iDEAL. De aanroep stond er al en is bijgewerkt volgens Checkout Studio.
+De site gebruikt Stripe Checkout op een pagina van Stripe (hosted), op de Nederlandse en Franse pagina's, met iDEAL en Bancontact. De aanroep stond er al en is bijgewerkt volgens Checkout Studio.
 
 ## Values to Replace
 
@@ -27,9 +27,8 @@ Geen. `mode`, `success_url`, `cancel_url` en `line_items` worden per boeking ing
 
 ## Instellen
 
-1. Zet iDEAL aan bij [Betaalmethoden](https://dashboard.stripe.com/settings/payment_methods).
-2. Vul de geheime sleutel in bij Beheer > Instellingen > Betalen. Zet hem nooit in de code of in deze openbare repository. Er is geen `.env` nodig.
-3. Het seintje op `/stripe` meldt de site zelf aan zodra hij live staat.
+1. Vul de geheime sleutel in bij Beheer > Instellingen > Betalen. Zet hem nooit in de code of in deze openbare repository. Er is geen `.env` nodig. De site zet iDEAL en Bancontact dan zelf aan. Een beperkte sleutel heeft daarvoor schrijfrecht op Payment Method Configurations nodig.
+2. Het seintje op `/stripe` meldt de site zelf aan zodra hij live staat.
 
 ## Zo werkt het
 
