@@ -1782,7 +1782,7 @@ Le café du village est dans la Grande Rue. Serge Gainsbourg aimait y venir, à 
 - Le pont sur la Cure, que vos enfants ne voudront plus quitter
 - L’Espérance, autrefois l’un des meilleurs restaurants de France
 
-Ce qui s’est passé ici au fil des siècles est dans [les histoires](page:stories). Pour le marché et le grand supermarché, voyez [marchés et commerces](page:market) ; [les autres activités](page:do) ont leur propre page.
+Envie d’aller au restaurant ? Voici [nos adresses](page:eat). Ce qui s’est passé ici au fil des siècles est dans [les histoires](page:stories). Pour le marché et le grand supermarché, voyez [marchés et commerces](page:market) ; [les autres activités](page:do) ont leur propre page.
 
 Nous avons relevé les horaires en décembre 2026. Dans un village, cela change parfois, alors appelez si vous venez exprès.
 
@@ -1791,3 +1791,41 @@ Saint-Père-sous-Vézelay : boulangerie, café, bière, pizza
 
 @seo.tip-village.desc
 Que trouve-t-on à Saint-Père, au pied de Vézelay ? Une boulangerie qui revit, un café, une brasserie artisanale et de la pizza jour et nuit.
+
+@tip.eat.head
+Où manger autour de Vézelay ?
+
+@tip.eat.intro
+Six adresses où nous irions nous-mêmes. Trois sur la colline, trois dans les villages voisins.
+
+@tip.eat.body
+## À Vézelay
+**[Le Cheval Blanc](https://www.lechevalblancvezelay.fr/)** est en bas de la ville, place du Champ de Foire. C’est le plus chic du lot, avec une cuisine française qui suit les saisons. Le midi, il y a un menu à environ 34 euros. On réserve uniquement par téléphone : 03 86 33 22 12. En général fermé le mercredi et le jeudi.
+
+**[Le Basilic](https://www.lebasilicvezelay.fr/)** est sur la même place. La carte est courte, change à chaque saison et se partage. Téléphone : 03 86 33 36 33.
+
+**[L’Auberge de la Coquille](https://www.bourgogne-tourisme.com/restaurants/auberge-de-la-coquille)** est rue Saint-Pierre, la rue qui monte vers la basilique. Pratique pour déjeuner si vous passez par là. Téléphone : 03 86 33 35 57.
+
+## Dans les villages
+**Les Hirondelles**, c’est le café d’Asquins, le village suivant au bord de la rivière. Le midi, on y mange simplement et copieusement. On peut aussi y aller en [canoë](page:canoe). Fermé le lundi. Téléphone : 03 86 33 24 22.
+
+**Le Restaurant de la Cure**, à Blannay, est à une dizaine de minutes en voiture, sur la route qui part de Vézelay vers le nord. On y mange comme à la maison, en mieux. Ouvert en journée seulement, fermé le samedi. Téléphone : 09 81 89 20 31.
+
+**[Le Relais Vauban](https://tourisme.parcdumorvan.org/sit/le-relais-vauban)** est à Bazoches, à 14 kilomètres, au pied du château de Vauban. Les deux vont bien ensemble : d’abord le château, puis à table. Comptez environ 24 euros pour un menu. En général ouvert du jeudi au dimanche, et fermé une partie de l’hiver. Téléphone : 03 45 50 32 51.
+
+## Avant de prendre la voiture
+
+- Appelez toujours. À la campagne, un restaurant peut fermer un jour ou un mois sans prévenir
+- Le déjeuner, c’est de midi à deux heures, et après c’est vraiment fini
+- Le lundi, le mardi et le mercredi, moins d’adresses sont ouvertes : gardez plutôt le week-end pour sortir
+
+## Ou tout simplement à la maison
+Avec quelques produits du [marché](page:market) et une bouteille du coin, on est bien aussi sur sa terrasse au bord de l’eau. Pas envie de cuisiner ? Au [village](page:village), il y a de la pizza jour et nuit.
+
+Nous avons relevé les prix et les horaires en décembre 2026.
+
+@seo.tip-eat.title
+Restaurants à Vézelay et alentours : nos six adresses
+
+@seo.tip-eat.desc
+Où bien manger à Vézelay et dans les villages voisins ? Six restaurants conseillés par le propriétaire, du café de village à la bonne table.

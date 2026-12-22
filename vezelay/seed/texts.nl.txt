@@ -1782,7 +1782,7 @@ Aan de Grande Rue zit het dorpscafé. Zanger Serge Gainsbourg kwam er graag, in 
 - De brug over de Cure, waar je kinderen niet meer weg wil hebben
 - L'Espérance, ooit een van de beste restaurants van Frankrijk
 
-Wat hier door de eeuwen heen is gebeurd, lees je in [de verhalen](page:stories). Voor de markt en de grote supermarkt kijk je bij [markten en winkels](page:market), en [wat er verder te doen is](page:do) staat op een eigen pagina.
+Zin om uit eten te gaan? Hier staan [onze restaurants](page:eat). Wat hier door de eeuwen heen is gebeurd, lees je in [de verhalen](page:stories). Voor de markt en de grote supermarkt kijk je bij [markten en winkels](page:market), en [wat er verder te doen is](page:do) staat op een eigen pagina.
 
 De openingstijden hebben we in december 2026 opgezocht. In een dorp verandert dat nog weleens, dus bel even als je er speciaal voor gaat.
 
@@ -1791,3 +1791,41 @@ Saint-Père-sous-Vézelay: bakker, café, brouwerij en pizza
 
 @seo.tip-village.desc
 Wat vind je in Saint-Père, het dorp onder Vézelay? Een bakker die terug is van weggeweest, een café, een eigen brouwerij en pizza, dag en nacht.
+
+@tip.eat.head
+Restaurants rond Vézelay
+
+@tip.eat.intro
+Zes adressen waar we zelf naartoe zouden gaan. Drie op de heuvel, drie in de dorpen eromheen.
+
+@tip.eat.body
+## In Vézelay
+**[Le Cheval Blanc](https://www.lechevalblancvezelay.fr/)** zit onderaan de stad, aan de Place du Champ de Foire. Het is het chicste van het stel, met Franse gerechten die met de seizoenen meegaan. 's Middags is er een menu van rond de 34 euro. Reserveren kan alleen per telefoon: 03 86 33 22 12. Meestal dicht op woensdag en donderdag.
+
+**[Le Basilic](https://www.lebasilicvezelay.fr/)** zit aan hetzelfde plein. De kaart is klein, verandert elk seizoen en is bedoeld om samen te delen. Telefoon 03 86 33 36 33.
+
+**[Auberge de la Coquille](https://www.bourgogne-tourisme.com/restaurants/auberge-de-la-coquille)** zit in de Rue Saint-Pierre, de straat die omhoog loopt naar de basiliek. Handig voor de lunch als je toch die kant op gaat. Telefoon 03 86 33 35 57.
+
+## In de dorpen
+**Les Hirondelles** is het dorpscafé van Asquins, het volgende dorp aan de rivier. Je eet er 's middags een eenvoudige, stevige maaltijd. Je kunt er ook met [de kano](page:canoe) naartoe. Maandag dicht. Telefoon 03 86 33 24 22.
+
+**Restaurant de la Cure** in Blannay ligt een minuut of tien rijden, aan de weg van Vézelay naar het noorden. Ze koken er zoals thuis, maar dan beter. Alleen overdag open en op zaterdag dicht. Telefoon 09 81 89 20 31.
+
+**[Le Relais Vauban](https://tourisme.parcdumorvan.org/sit/le-relais-vauban)** staat in Bazoches, 14 kilometer verderop, onder het kasteel van Vauban. Mooi te combineren: eerst het kasteel, dan aan tafel. Een menu kost rond de 24 euro. Meestal open van donderdag tot en met zondag, en in de winter een tijd dicht. Telefoon 03 45 50 32 51.
+
+## Voor je de auto in stapt
+
+- Bel altijd even. Restaurants op het platteland gaan zomaar een dag of een maand dicht
+- Lunch is van twaalf tot twee, en dan is het ook echt klaar
+- Op maandag, dinsdag en woensdag is er minder open, dus plan je uitje liever in het weekend
+
+## Of gewoon thuis
+Met iets van [de markt](page:market) en een fles uit de streek zit je op je eigen terras aan de rivier ook goed. Geen zin om te koken? In [het dorp](page:village) is dag en nacht pizza te krijgen.
+
+Prijzen en tijden hebben we in december 2026 opgezocht.
+
+@seo.tip-eat.title
+Restaurants in en rond Vézelay: zes adressen van ons
+
+@seo.tip-eat.desc
+Waar eet je goed in Vézelay en de dorpen eromheen? Zes restaurants die de eigenaar aanraadt, van dorpscafé tot uitgebreid tafelen.

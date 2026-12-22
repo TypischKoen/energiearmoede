@@ -1782,7 +1782,7 @@ The village café is on the Grande Rue. The singer Serge Gainsbourg liked to com
 - The bridge over the Cure, which your children won't want to leave
 - L'Espérance, once one of the best restaurants in France
 
-What happened here over the centuries is in [the stories](page:stories). For the market and the big supermarket, see [markets and shops](page:market), and [other things to do](page:do) have their own page.
+Feel like eating out? Here are [our restaurants](page:eat). What happened here over the centuries is in [the stories](page:stories). For the market and the big supermarket, see [markets and shops](page:market), and [other things to do](page:do) have their own page.
 
 We looked up the opening hours in December 2026. In a village these change now and then, so call if you are making a special trip.
 
@@ -1791,3 +1791,41 @@ Saint-Père-sous-Vézelay: bakery, café, brewery and pizza
 
 @seo.tip-village.desc
 What is there in Saint-Père, the village below Vézelay? A bakery that came back, a café, its own brewery and pizza, day and night.
+
+@tip.eat.head
+Restaurants around Vézelay
+
+@tip.eat.intro
+Six places we would go to ourselves. Three on the hill, three in the villages around it.
+
+@tip.eat.body
+## In Vézelay
+**[Le Cheval Blanc](https://www.lechevalblancvezelay.fr/)** is at the bottom of the town, on the Place du Champ de Foire. It is the smartest of the lot, with French dishes that follow the seasons. There is a lunch menu for about 34 euros. You can only book by phone: +33 3 86 33 22 12. Usually closed on Wednesday and Thursday.
+
+**[Le Basilic](https://www.lebasilicvezelay.fr/)** is on the same square. The menu is short, changes every season and is meant for sharing. Phone +33 3 86 33 36 33.
+
+**[Auberge de la Coquille](https://www.bourgogne-tourisme.com/restaurants/auberge-de-la-coquille)** is on Rue Saint-Pierre, the street that climbs to the basilica. Handy for lunch when you are going that way anyway. Phone +33 3 86 33 35 57.
+
+## In the villages
+**Les Hirondelles** is the village café of Asquins, the next village along the river. At lunchtime you get a simple, filling meal. You can also get there by [canoe](page:canoe). Closed on Mondays. Phone +33 3 86 33 24 22.
+
+**Restaurant de la Cure** in Blannay is about ten minutes by car, on the road north from Vézelay. The chef cooks like at home, only better. Open in the daytime only and closed on Saturdays. Phone +33 9 81 89 20 31.
+
+**[Le Relais Vauban](https://tourisme.parcdumorvan.org/sit/le-relais-vauban)** is in Bazoches, 14 kilometres away, below Vauban's castle. They go well together: first the castle, then the table. A set menu is about 24 euros. Usually open Thursday to Sunday, and closed for part of the winter. Phone +33 3 45 50 32 51.
+
+## Before you get in the car
+
+- Always call first. Country restaurants close for a day or a month without much warning
+- Lunch is from twelve to two, and then it really is over
+- Fewer places are open on Monday, Tuesday and Wednesday, so plan your evening out for the weekend
+
+## Or simply at home
+With something from [the market](page:market) and a local bottle, your own terrace by the river is a good place too. Don't feel like cooking? [The village](page:village) has pizza day and night.
+
+We looked up prices and times in December 2026.
+
+@seo.tip-eat.title
+Restaurants in and around Vézelay: six of our own tips
+
+@seo.tip-eat.desc
+Where do you eat well in Vézelay and the villages around it? Six restaurants recommended by the owner, from village café to a proper long dinner.

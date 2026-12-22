@@ -30,6 +30,7 @@ function today(): string { return date('Y-m-d'); }
 /** Tekst met [linktekst](https://adres) of [linktekst](page:practical#shop) voor een pagina van de site zelf. */
 function inline(string $s): string {
     $s = preg_replace('~\[([^\]]+)\]\((https://[^\s()]+)\)~', '<a href="$2" rel="noopener">$1</a>', e($s));
+    $s = preg_replace('~\*\*([^*]+)\*\*~', '<strong>$1</strong>', $s);
     return preg_replace_callback('~\[([^\]]+)\]\(page:(\w+)(#[\w-]+)?\)~', fn($m) => isset(TIP_PAGES[$m[2]]) ? '<a href="' . e(tip_url($m[2])) . "\">$m[1]</a>" : (isset(SLUGS['nl'][$m[2]]) ? '<a href="' . e(page_url($m[2]) . ($m[3] ?? '')) . "\">$m[1]</a>" : $m[1]), $s);
 }
 /** Eenvoudige opmaak: lege regel = alinea, "- " = lijst, "## " = kop. Alles wordt eerst ontsnapt. */

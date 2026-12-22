@@ -13,6 +13,7 @@ const STORY_PAGES = [
 const TIP_PAGES = [
     'do' => ['zomer', 'zomer', ['nl' => 'wat-te-doen', 'en' => 'things-to-do', 'de' => 'unternehmungen', 'fr' => 'que-faire']],
     'village' => ['r-steeg', 'nb-dorp', ['nl' => 'saint-pere', 'en' => 'saint-pere', 'de' => 'saint-pere', 'fr' => 'saint-pere']],
+    'eat' => ['r-terras', 'r-terras', ['nl' => 'restaurants-vezelay', 'en' => 'restaurants-vezelay', 'de' => 'restaurants-vezelay', 'fr' => 'restaurants-vezelay']],
     'canoe' => ['kano', 'k-kano', ['nl' => 'kanoen-op-de-cure', 'en' => 'canoeing-on-the-cure', 'de' => 'kanufahren-auf-der-cure', 'fr' => 'canoe-sur-la-cure']],
     'kids' => ['kinderen-kano', 'k-dammen', ['nl' => 'vezelay-met-kinderen', 'en' => 'vezelay-with-children', 'de' => 'vezelay-mit-kindern', 'fr' => 'vezelay-avec-des-enfants']],
     'walk' => ['pad', 'pad', ['nl' => 'wandelen-vezelay', 'en' => 'walks-around-vezelay', 'de' => 'wandern-vezelay', 'fr' => 'randonnees-vezelay']],
@@ -90,11 +91,11 @@ function sitemap(): string {
 
 /** Pagina's van de oude WordPress-site => pagina of tip waar dat nu staat. */
 const OLD_PAGES = [
-    'nl' => ['doen' => 'do', 'wandelen' => 'walk', 'kanoen' => 'canoe', 'markten' => 'market', 'ov' => 'practical#train', 'auto' => 'practical#car', 'bereikbaarheid' => 'practical#car', 'inhoud/De reis.pdf' => 'practical#car', 'inhoud/89_guide de pêche dans l\'Yonne_2011.pdf' => 'do', 'wp-content/uploads/2018/11/Vertrek-28.pdf' => 'practical#house', 'wp-content/plugins/helpie-faq' => 'faq',
+    'nl' => ['doen' => 'do', 'eten' => 'eat', 'wandelen' => 'walk', 'kanoen' => 'canoe', 'markten' => 'market', 'ov' => 'practical#train', 'auto' => 'practical#car', 'bereikbaarheid' => 'practical#car', 'inhoud/De reis.pdf' => 'practical#car', 'inhoud/89_guide de pêche dans l\'Yonne_2011.pdf' => 'do', 'wp-content/uploads/2018/11/Vertrek-28.pdf' => 'practical#house', 'wp-content/plugins/helpie-faq' => 'faq',
         'faq/boodschappen' => 'market', 'faq/boodschappen-2' => 'market', 'faq/yours-first-faq-question' => 'practical#car', 'faq/parkeren' => 'practical#car', 'faq/dammen-bouwen-in-de-rivier' => 'kids', 'faq/ziekte-en-ongeval' => 'practical#health', 'faq/zwemmen' => 'area#swim'],
-    'en' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'whattodo' => 'do', 'walking' => 'walk', 'canoeing' => 'canoe', 'biking' => 'area#bike', 'swimming' => 'area#swim', 'eat' => 'area#eat', 'schatten' => 'area#nature', 'rest' => 'area#nature', '26info' => '26', '28info' => '28', 'departure' => 'practical', 'search-availability' => 'book', 'search-results' => 'book'],
-    'de' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'wastun' => 'do', 'wandern' => 'walk', 'kanufahren' => 'canoe', 'radfahren' => 'area#bike', 'schwimmen' => 'area#swim', 'essen' => 'area#eat', 'schatten' => 'area#nature', 'ausserdem' => 'area#nature', '26info' => '26', '28info' => '28', 'abreise' => 'practical', 'suchergebnisse' => 'book', 'verfuegbarkeitsuche' => 'book', 'unterkuenfte' => 'home'],
-    'fr' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'quoifaire' => 'do', 'promener' => 'walk', 'canoe' => 'canoe', 'velo' => 'area#bike', 'nager' => 'area#swim', 'manger' => 'area#eat', 'schatten' => 'area#nature', 'ailleurs' => 'area#nature', '26info' => '26', '28info' => '28', 'depart' => 'practical', 'manuel28' => 'practical', 'zoekresultaten' => 'book', 'accommodaties' => 'home'],
+    'en' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'whattodo' => 'do', 'walking' => 'walk', 'canoeing' => 'canoe', 'biking' => 'area#bike', 'swimming' => 'area#swim', 'eat' => 'eat', 'schatten' => 'area#nature', 'rest' => 'area#nature', '26info' => '26', '28info' => '28', 'departure' => 'practical', 'search-availability' => 'book', 'search-results' => 'book'],
+    'de' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'wastun' => 'do', 'wandern' => 'walk', 'kanufahren' => 'canoe', 'radfahren' => 'area#bike', 'schwimmen' => 'area#swim', 'essen' => 'eat', 'schatten' => 'area#nature', 'ausserdem' => 'area#nature', '26info' => '26', '28info' => '28', 'abreise' => 'practical', 'suchergebnisse' => 'book', 'verfuegbarkeitsuche' => 'book', 'unterkuenfte' => 'home'],
+    'fr' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'quoifaire' => 'do', 'promener' => 'walk', 'canoe' => 'canoe', 'velo' => 'area#bike', 'nager' => 'area#swim', 'manger' => 'eat', 'schatten' => 'area#nature', 'ailleurs' => 'area#nature', '26info' => '26', '28info' => '28', 'depart' => 'practical', 'manuel28' => 'practical', 'zoekresultaten' => 'book', 'accommodaties' => 'home'],
 ];
 function old_page(string $path): ?string {
     $l = ['e/' => 'en', 'd/' => 'de', 'f/' => 'fr'][substr($path, 0, 2)] ?? 'nl'; $p = $l === 'nl' ? $path : substr($path, 2);
