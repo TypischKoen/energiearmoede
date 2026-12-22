@@ -33,7 +33,7 @@ function quote(string $house, string $from, int $weeks, array $g): array {
     $add('extra_child', $ec * $weeks, (int)setting('extra_child'));
     $add('dog', empty($g['dog']) ? 0 : $weeks, (int)setting('dog'));
     $add('sheets_single', $n('sheets_single', 5), (int)setting('sheets_single'));
-    $add('sheets_double', $n('sheets_double', 1), (int)setting('sheets_double'));
+    $add('sheets_double', $n('sheets_double', $house === '26' ? 2 : 1), (int)setting('sheets_double'));
     $add('kitchen', $n('kitchen', 5), (int)setting('kitchen'));
     $add('towels', $n('towels', 7), (int)setting('towels'));
     $add('cleaning', 1, (int)setting('cleaning'));

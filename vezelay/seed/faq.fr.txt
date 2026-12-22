@@ -54,10 +54,10 @@ Oui, chaque maison a un lave-linge, une planche à repasser et de quoi faire sé
 @huis| Les maisons conviennent-elles aux personnes à mobilité réduite ?
 Non, malheureusement. Il y a des escaliers dans les deux maisons et autour. À la Maison de la Rivière, les toilettes sont en bas. À la Maison du Pêcheur, le plus simple depuis la cuisine est de passer par dehors sur quelques mètres.
 @bed| Quels lits y a-t-il ?
-- Maison de la Rivière : un lit double (190 x 140 cm) sur la mezzanine et cinq lits simples, dont deux réunis dans un même cadre
+- Maison de la Rivière : un lit double (190 x 140 cm) sur la mezzanine, un autre lit double (160 cm de large) et trois lits simples
 - Maison du Pêcheur : un lit double (200 x 160 cm) et cinq lits simples, répartis dans quatre chambres
 @bed| Faut-il apporter des draps et des serviettes ?
-Oui, ou vous les louez avec votre demande. Les draps coûtent {sheets_single} par lit simple et {sheets_double} pour le lit double. Les serviettes sont à {towels} par personne, les torchons à {kitchen} le lot. Les couettes et les oreillers sont sur place.
+Oui, ou vous les louez avec votre demande. Les draps coûtent {sheets_single} par lit simple et {sheets_double} par lit double. Les serviettes sont à {towels} par personne, les torchons à {kitchen} le lot. Les couettes et les oreillers sont sur place.
 @bed| Que faut-il apporter d’autre ?
 Des chaussures d’eau, de bonnes chaussures de marche et une lampe de poche. La liste complète est sous [Pratique](page:practical#pack).
 @gezin| Est-ce bien avec des enfants ?

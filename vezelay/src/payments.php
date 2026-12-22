@@ -112,10 +112,10 @@ function after_payment(int $id, int $cents, string $via): void {
 
 /** Hoeveel krijgt de gast terug volgens de annuleringsregels in het contract? */
 function cancel_refund(array $b, ?string $day = null): int {
-    $day ??= today(); $got = received((int)$b['id']); $clean = 0;
-    foreach (json_decode($b['quote'], true) as $l) if ($l['k'] === 'cleaning') $clean = (int)$l['cents'];
+    $day ??= today(); $got = received((int)$b['id']); $clean = $tax = 0;
+    foreach (json_decode($b['quote'], true) as $l) if ($l['k'] === 'cleaning') $clean = (int)$l['cents']; elseif ($l['k'] === 'tax') $tax = (int)$l['cents'];
     $months = (new DateTimeImmutable($b['start']))->modify('-4 months')->format('Y-m-d');
-    $cost = match (true) { $day <= $months => 10000, $day <= add_days($b['start'], -42) => (int)$b['down'], $day <= add_days($b['start'], -3) => (int)$b['total'] - $clean, default => (int)$b['total'] };
+    $cost = match (true) { $day <= $months => 10000, $day <= add_days($b['start'], -42) => (int)$b['down'], $day <= add_days($b['start'], -3) => (int)$b['total'] - $tax - $clean, default => (int)$b['total'] - $tax };
     return max(0, $got - $cost);
 }
 /** Deel dat via Stripe terug kan: [[intent, centen], ...] of null als het niet genoeg is. */

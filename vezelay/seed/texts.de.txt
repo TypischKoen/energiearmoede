@@ -21,7 +21,7 @@ Praktisches
 @hero.title
 Zwei alte Häuser am Fluss
 @hero.sub
-Saint-Père, am Fuß von Vézelay, im Herzen von Burgund.
+Saint-Père, am Fuß von Vézelay, im Herzen von Burgund
 @hero.house
 Welches Haus?
 @hero.week
@@ -31,20 +31,20 @@ Diese Woche ansehen
 @home.intro
 Ihr stellt einen Stuhl in die Cure und haltet die Füße ins Wasser. Über euch auf dem Hügel liegt Vézelay mit seiner tausend Jahre alten Kirche. Viel mehr muss an einem Tag eigentlich nicht passieren.
 @home.body
-In der Rue du Colombier stehen zwei Häuser nebeneinander, beide mit der Rückseite zum Fluss. Im einen lebte eine Bauernfamilie, im anderen bewahrte man die Fische aus der Cure auf. Die Böden sind alt, die Balken krumm, und die Öfen brennen mit Holz.
+In der Rue du Colombier stehen zwei Häuser nebeneinander, beide mit der Rückseite zum Fluss. Im einen lebte eine Bauernfamilie, im anderen eine Fischerfamilie, die ihren Fang aus der Cure in Becken im Keller schwimmen ließ. Die Böden sind alt, die Balken krumm, und die Öfen brennen mit Holz.
 
-Kommt zu siebt, zu zweit oder allein. Über alte Pilgerwege lauft ihr von der Haustür direkt in die Natur.
+Kommt zu siebt, zu zweit oder allein. Über alte Pilgerwege lauft ihr direkt in die Natur.
 @home.facts
 - Bis zu 7 Personen pro Haus
 - Zwei Kanus und Fahrräder pro Haus
-- Holzöfen, Holz inklusive
-- Spülmaschine, Waschmaschine und Glasfaser
+- Holzöfen und Elektroheizer
+- Kaffeemaschine, Spülmaschine, Waschmaschine und Glasfaser
 @home.from
 Eine Woche gibt es ab {price}.
 @home.vez.title
 Eine Kirche, die mit der Sonne arbeitet
 @home.vez.t
-Die Erbauer der Basilika spielten mit dem Licht. Um den 24. Juni fallen Sonnenflecken genau auf den Mittelgang, wie Trittsteine zum Chor. Man muss an nichts glauben, um davon still zu werden.
+Die Erbauer der Basilika spielten mit dem Licht. Um den 24. Juni fallen Sonnenflecken genau auf den Mittelgang, wie Trittsteine zum Chor. Man muss an nichts glauben, um das zu genießen.
 @home.vez.cta
 Mehr über Vézelay
 @home.how.title
@@ -84,34 +84,34 @@ Nebel über dem Wasser und Farbe in den Wäldern. Tagsüber wandern, abends den 
 @season.winter
 Winter
 @season.winter.t
-Läden zu, Holz bereit. Die Kirche von Vézelay habt ihr oft für euch allein.
+Abends Läden zu und Holz in den Ofen. Die Kirche von Vézelay habt ihr oft für euch allein.
 @house.26.name
 Flusshaus
 @house.26.title
 Essen, lesen und schlafen über dem Wasser
 @house.26.short
-Ein Bauernhaus mit einer Scheune, die bis an den Fluss reicht. Man isst auf der Terrasse über dem Wasser und schläft unter den Balken, wenn man gern klettert.
+Ein Bauernhaus mit einer Scheune, die bis an den Fluss reicht. Ihr esst auf der Terrasse am Wasser. Lasst nachts das Fenster offen (Mücken gibt es hier nicht), dann schlaft ihr mit dem Plätschern des Flusses unter euch.
 @house.26.body
-Von der Terrasse schaut ihr auf die Cure, die hier seit Millionen Jahren vorbeifließt. In diesem Haus lebte einst eine Bauernfamilie. Es ist groß genug für sieben, aber auch zu zweit oder allein lebt es sich hier gut.
+Von der Terrasse schaut ihr auf die Cure, die hier seit Millionen Jahren vorbeifließt. Das Haus ist groß genug für sieben, aber auch zu zweit oder allein lebt es sich hier gut.
 
-Die Grange, die alte Kornscheune, gehört jetzt zum Haus und steht am Wasser. Auf der anderen Seite des Weges liegt eine Wassermühle, die seit Menschengedenken stillsteht. Früher kamen und gingen hier die Bauern, um ihr Korn mahlen zu lassen.
+Die Grange, die alte Kornscheune, gehört jetzt zum Haus und hat zwei schöne, große Räume. Auf der anderen Seite des Weges liegt eine Wassermühle, die seit Menschengedenken stillsteht. Früher kamen und gingen hier die Bauern, um ihr Korn mahlen zu lassen.
 
-Außerhalb der Saison setzt ihr euch an den Holzofen, mit einer LP aus dem Schrank und einem Buch aus dem Regal.
+Außerhalb der Saison setzt ihr euch an den Holzofen, hört LPs aus dem Schrank und nehmt euch ein Buch aus dem Regal.
 @house.26.facts
 - Bis zu 7 Personen
 - Terrasse über dem Fluss
 - Zwei Küchen, Spülmaschine und Kaffeemaschine
 - Waschmaschine, Wäscheleine, Bügelbrett
-- Holzöfen, Holz inklusive
+- Holzöfen, Holz inklusive (Fair Use)
 - Elektroheizer in den kalten Monaten
-- Glasfaser-WLAN, Fernseher mit Netflix und YouTube
-- Zwei stabile Kanus, Schwimmweste und wasserdichte Tonne
+- Glasfaser-WLAN, Fernseher mit Netflix und YouTube (eigenes Konto)
+- Zwei stabile Sit-on-top-Kanus, Schwimmweste und wasserdichte Tonne
 - Fahrräder, Boule und Spiele
 @house.26.know
 - Die Toilette ist unten. Vom Schlafboden aus ist das mitten in der Nacht fast eine Wanderung.
-- Ein kleines Auto passt in den Vorgarten, die Einfahrt ist gut 2,40 Meter breit. Mit einem großen Auto parkt ihr besser an der kleinen Brücke oder am Rathaus. Dort gibt es auch eine Ladesäule.
+- Ein kleines Auto passt in den Vorgarten, die Einfahrt ist gut 2,40 Meter breit. Mit einem großen Auto parkt ihr besser an der kleinen Brücke schräg gegenüber vom Haus oder am Rathaus. Dort gibt es auch eine Ladesäule.
 - Es gibt Treppen. Wer schlecht zu Fuß ist, hat es in diesem Haus schwer.
-- Die Bodenfliesen im kleinen Wohnzimmer liegen seit Jahrhunderten lose im Kalk. Also fegen, nie staubsaugen.
+- Die Bodenfliesen im kleinen Wohnzimmer liegen seit Jahrhunderten lose im Kalk. Also bitte fegen, nicht staubsaugen.
 @house.28.name
 Fischerhaus
 @house.28.title
@@ -177,12 +177,12 @@ Ein Doppelbett (190 x 140 cm) auf der offenen Empore über dem großen Wohnzimme
 Hunderte LPs: unten Klassik, darüber Pop und Jazz. Dazu Bücher, Spiele und ein Fernseher mit Netflix und YouTube, mit eigenem Konto.
 
 ## Die Schlafzimmer
-Fünf Einzelbetten. Zwei davon stehen zusammen in einem Doppelrahmen.
+Ein Doppelbett (160 cm breit) und drei Einzelbetten.
 
 ## Der Keller
 Kanus, Fahrräder, Gartenmöbel, Boule, Waschmaschine und Bügelbrett.
 @house.26.beds
-Fünf Einzelbetten und ein Doppelbett (190 x 140 cm) auf dem Schlafboden
+Ein Doppelbett (190 x 140 cm) auf dem Schlafboden, ein weiteres Doppelbett (160 cm breit) und drei Einzelbetten
 @house.28.rooms
 ## Die Wohnküche
 Langer Tisch, Holzofen, Backofen, Spülmaschine und eine Kaffeemaschine für Bohnen. Die Türen gehen zum Hof auf.
@@ -219,7 +219,7 @@ Draußen
 @cmp.out.26
 Terrasse direkt am Wasser
 @cmp.out.28
-Tiefer Garten am Fluss und ein Hof
+Tiefer Garten am Fluss und ein großer Hof
 @cmp.car
 Auto
 @cmp.car.26
@@ -251,15 +251,15 @@ Bis zu {max_people}
 @cmp.beds
 Betten
 @cmp.beds.26
-1 Doppelbett, 5 Einzelbetten
+2 Doppelbetten, 3 Einzelbetten
 @cmp.beds.28
 1 Doppelbett, 5 Einzelbetten
 @cmp.kitchen
 Küche
 @cmp.kitchen.26
-Zwei: mit Gas und mit Induktion
+Zwei Küchen: mit Induktion und mit Gas
 @cmp.kitchen.28
-Eine große Wohnküche mit Backofen
+Eine Küche mit Induktion
 @cmp.toilet
 Toilette
 @cmp.toilet.26
@@ -269,9 +269,9 @@ Im Anbau an der Treppe
 @cmp.kids
 Für Kinder
 @cmp.kids.26
-Fluss, Kanus, Spiele
+Fluss, Kanus, Spiele, Kinderbett, Hochstuhl
 @cmp.kids.28
-Auch Reisebett, Hochstuhl, Schaukel und Tischtennisplatte
+Auch Schaukel und Tischtennisplatte
 @cmp.price
 Preis
 @cmp.price.x
@@ -327,7 +327,7 @@ Koert etwas fragen
 @book.title
 Preise und freie Wochen
 @book.intro
-Wählt eine Woche und tippt auf die Hausnummer. Der Gesamtpreis erscheint sofort. Eine Anfrage kostet nichts: Die Woche bleibt {hours} Stunden reserviert und Koert meldet sich.
+Wählt eine Woche und tippt auf die Hausnummer. Der Gesamtpreis erscheint sofort. Die Woche bleibt {hours} Stunden für euch reserviert, und Koert meldet sich, ob es klappt.
 @book.legend.free
 Frei
 @book.legend.taken
@@ -357,7 +357,7 @@ Was kommt dazu?
 - Kurtaxe: {tax} pro Erwachsenem und Nacht
 - Weiterer Erwachsener: {extra_adult} pro Woche, weiteres Kind: {extra_child} pro Woche
 - Hund, nur nach Absprache: {dog} pro Woche
-- Wäsche, wenn ihr keine mitbringt: {sheets_single} pro Einzelbett, {sheets_double} für das Doppelbett, {kitchen} für Geschirrtücher, {towels} pro Person für Handtücher
+- Wäsche, wenn ihr keine mitbringt: {sheets_single} pro Einzelbett, {sheets_double} pro Doppelbett, {kitchen} für Geschirrtücher, {towels} pro Person für Handtücher
 - Strom über {kwh_free} kWh pro Woche, zum Beispiel für Heizkörper oder ein Auto: {kwh} pro kWh
 - Zusätzlicher Korb Holz: {wood}
 - Kaution: {borg}, in der Heizperiode {borg_heating} pro Woche zusätzlich
@@ -550,7 +550,7 @@ Eine Woche für sich
 @vez.quiet.t
 Manche Gäste kommen, um zu schreiben, nachzudenken oder einfach still zu sein. Spaziergänge enden wie von selbst bei der Kirche. Gleich außerhalb von Vézelay, am Hang Richtung Asquins, steht die mittelalterliche Kapelle der Franziskaner. Am Kreuz daneben sammelten sich einst die Kreuzfahrer.
 
-Und dann ist da noch König Artus. Manche sagen, sein Avalon lag nicht in England, sondern hier in der Nähe, bei Avallon. Beweisen kann es niemand, aber es ist ein guter Grund für eine Spurensuche.
+Und dann ist da noch König Artus. Manche sagen, sein Avalon lag nicht in England, sondern hier in der Nähe, bei Avallon. Beweisen kann es niemand, aber es ist ein guter Grund für eine Spurensuche. Ein Buch mit den Hinweisen liegt im Haus.
 @vez.plan.choir
 Chor
 @vez.plan.nave
@@ -804,7 +804,7 @@ Stornieren
 @terms.cancel
 - Bis vier Monate vor Anreise: Die Anzahlung wird erstattet, abzüglich 100 Euro.
 - Bis sechs Wochen vor Anreise: Die Anzahlung wird einbehalten.
-- Weniger als sechs Wochen vor Anreise: Die Stornierung kostet den ganzen Betrag, abzüglich Kaution und Reinigung.
+- Weniger als sechs Wochen vor Anreise: Die Stornierung kostet den ganzen Betrag, abzüglich Kaution, Kurtaxe und Reinigung.
 - Weniger als drei Tage vor Anreise: Auch die Reinigungskosten werden einbehalten.
 
 @privacy.title

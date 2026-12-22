@@ -21,7 +21,7 @@ Practical
 @hero.title
 Two old houses on the river
 @hero.sub
-Saint-Père, at the foot of Vézelay, in the heart of Burgundy.
+Saint-Père, at the foot of Vézelay, in the heart of Burgundy
 @hero.house
 Which house?
 @hero.week
@@ -31,20 +31,20 @@ See this week
 @home.intro
 You put a chair in the Cure and your feet in the water. Above you, on the hill, is Vézelay with its thousand-year-old church. Not much more needs to happen in a day.
 @home.body
-Two houses stand side by side on the Rue du Colombier, both with their backs to the river. A farming family lived in one, the other was where they kept the fish from the Cure. The floors are old, the beams are crooked and the stoves burn wood.
+Two houses stand side by side on the Rue du Colombier, both with their backs to the river. A farming family lived in one, a fishing family in the other. They kept their catch from the Cure swimming in basins in the cellar. The floors are old, the beams are crooked and the stoves burn wood.
 
-Come with seven, with two, or on your own. Old pilgrim paths take you from the front door straight into the countryside.
+Come with seven, with two, or on your own. Old pilgrim paths take you straight into the countryside.
 @home.facts
 - Up to 7 people per house
 - Two canoes and bikes with each house
-- Wood stoves, firewood included
-- Dishwasher, washing machine and fibre internet
+- Wood stoves and electric heaters
+- Coffee machine, dishwasher, washing machine and fibre internet
 @home.from
 A week starts at {price}.
 @home.vez.title
 A church that works with the sun
 @home.vez.t
-The builders of the basilica played with light. Around 24 June, patches of sun fall exactly along the middle of the nave, like stepping stones to the choir. You don't have to believe in anything to go quiet at that.
+The builders of the basilica played with light. Around 24 June, patches of sun fall exactly along the middle of the nave, like stepping stones to the choir. You don't have to believe in anything to enjoy that.
 @home.vez.cta
 Read about Vézelay
 @home.how.title
@@ -84,34 +84,34 @@ Mist over the water and colour in the woods. Walk by day, light the stove at nig
 @season.winter
 Winter
 @season.winter.t
-Shutters closed, logs within reach. You often have the church of Vézelay to yourself.
+In the evening you close the shutters and put a log on the fire. You often have the church of Vézelay to yourself.
 @house.26.name
 Riverhouse
 @house.26.title
 Eat, read and sleep above the water
 @house.26.short
-A farmhouse with a barn that reaches down to the river. You eat on the terrace above the water and sleep under the beams, if you don't mind the climb.
+A farmhouse with a barn that reaches down to the river. You eat on the terrace by the water. Leave the window open at night (there are no mosquitoes here) and you sleep with the river murmuring below.
 @house.26.body
-From the terrace you look out over the Cure, which has been flowing past here for millions of years. A farming family once lived in this house. It is big enough for seven, but it works just as well for two, or for one.
+From the terrace you look out over the Cure, which has been flowing past here for millions of years. The house is big enough for seven, but it works just as well for two, or for one.
 
-The grange, the old grain barn, was joined to the house and stands on the water. Across the path is a watermill that nobody alive has seen turning. Farmers used to come and go here to have their grain milled.
+The grange, the old grain barn, was joined to the house and has two beautiful, large rooms. Across the path is a watermill that nobody alive has seen turning. Farmers used to come and go here to have their grain milled.
 
-Out of season you settle by the wood stove, with an LP from the cabinet and a book from the shelf.
+Out of season you settle by the wood stove, put on an LP from the cabinet and take a book from the shelf.
 @house.26.facts
 - Up to 7 people
 - Terrace above the river
 - Two kitchens, dishwasher and coffee machine
 - Washing machine, clothes line, ironing board
-- Wood stoves, firewood included
+- Wood stoves, firewood included (fair use)
 - Electric heaters in the cold months
-- Fibre wifi, TV with Netflix and YouTube
-- Two stable canoes, a life vest and a waterproof barrel
+- Fibre wifi, TV with Netflix and YouTube (your own account)
+- Two stable sit-on-top canoes, a life vest and a waterproof barrel
 - Bikes, boules and games
 @house.26.know
 - The toilet is downstairs. From the sleeping loft, that is almost a hike in the middle of the night.
-- A small car fits in the front garden, the entrance is just over 2.40 metres wide. With a big car, park by the little bridge or at the town hall, where there is also a charging point.
+- A small car fits in the front garden, the entrance is just over 2.40 metres wide. With a big car, park by the little bridge diagonally opposite the house, or at the town hall, where there is also a charging point.
 - There are stairs. If you have trouble walking, this house won't suit you.
-- The floor tiles in the small living room have been lying loose in the lime for centuries. So sweep, never vacuum.
+- The floor tiles in the small living room have been lying loose in the lime for centuries. So please sweep, don't vacuum.
 @house.28.name
 Fisherhouse
 @house.28.title
@@ -177,12 +177,12 @@ A double bed (190 x 140 cm) on the open loft above the large living room. The be
 Hundreds of LPs: classical at the bottom, pop and jazz above. Also books, games and a TV with Netflix and YouTube, using your own account.
 
 ## The bedrooms
-Five single beds. Two of them stand together in one double frame.
+A double bed (160 cm wide) and three single beds.
 
 ## The cellar
 Canoes, bikes, garden furniture, boules, the washing machine and an ironing board.
 @house.26.beds
-Five single beds and a double bed (190 x 140 cm) in the loft
+A double bed (190 x 140 cm) in the loft, another double bed (160 cm wide) and three single beds
 @house.28.rooms
 ## The kitchen
 A long table, wood stove, oven, dishwasher and a bean-to-cup coffee machine. The doors open onto the courtyard.
@@ -219,7 +219,7 @@ Outside
 @cmp.out.26
 Terrace right on the water
 @cmp.out.28
-Deep riverside garden and a courtyard
+Deep riverside garden and a spacious courtyard
 @cmp.car
 Car
 @cmp.car.26
@@ -251,15 +251,15 @@ Up to {max_people}
 @cmp.beds
 Beds
 @cmp.beds.26
-1 double, 5 single
+2 double, 3 single
 @cmp.beds.28
 1 double, 5 single
 @cmp.kitchen
 Kitchen
 @cmp.kitchen.26
-Two: one gas, one induction
+Two kitchens: one induction, one gas
 @cmp.kitchen.28
-One large kitchen-diner with oven
+One kitchen with induction
 @cmp.toilet
 Toilet
 @cmp.toilet.26
@@ -269,9 +269,9 @@ In the extension by the stairs
 @cmp.kids
 For children
 @cmp.kids.26
-River, canoes, games
+River, canoes, games, cot, high chair
 @cmp.kids.28
-Also a cot, high chair, swing and ping-pong table
+Also a swing and ping-pong table
 @cmp.price
 Price
 @cmp.price.x
@@ -327,7 +327,7 @@ Ask Koert a question
 @book.title
 Prices and free weeks
 @book.intro
-Choose a week and tap the house number. You see the total price straight away. A request is free: the week is held for you for {hours} hours while Koert gets back to you.
+Choose a week and tap the house number. You see the total price straight away. The week is held for you for {hours} hours while Koert lets you know whether it can go ahead.
 @book.legend.free
 Free
 @book.legend.taken
@@ -357,7 +357,7 @@ What comes on top?
 - Tourist tax: {tax} per adult per night
 - Extra adult: {extra_adult} per week, extra child: {extra_child} per week
 - Dog, by arrangement only: {dog} per week
-- Linen, if you don't bring your own: {sheets_single} per single bed, {sheets_double} for the double bed, {kitchen} for kitchen towels, {towels} per person for bath towels
+- Linen, if you don't bring your own: {sheets_single} per single bed, {sheets_double} per double bed, {kitchen} for kitchen towels, {towels} per person for bath towels
 - Electricity above {kwh_free} kWh per week, for example for electric heaters or a car: {kwh} per kWh
 - Extra basket of firewood: {wood}
 - Deposit: {borg}, plus {borg_heating} per week in the heating season
@@ -550,7 +550,7 @@ A week to yourself
 @vez.quiet.t
 Some guests come to write, to think or simply to be quiet. Walks tend to end up at the church. Just outside Vézelay, on the slope towards Asquins, is the medieval chapel of the Franciscans. The crusaders once gathered at the cross beside it.
 
-And then there is King Arthur. Some say his Avalon was not in England but near here, at Avallon. Nobody can prove it, but it is a good excuse for a quest.
+And then there is King Arthur. Some say his Avalon was not in England but near here, at Avallon. Nobody can prove it, but it is a good excuse for a quest. There is a book with the clues in the house.
 @vez.plan.choir
 Choir
 @vez.plan.nave
@@ -804,7 +804,7 @@ Cancelling
 @terms.cancel
 - Up to four months before arrival: you get your down payment back, minus 100 euros.
 - Up to six weeks before arrival: the down payment is kept.
-- Less than six weeks before arrival: cancelling costs the full amount, minus the deposit and the cleaning.
+- Less than six weeks before arrival: cancelling costs the full amount, minus the deposit, the tourist tax and the cleaning.
 - Less than three days before arrival: the cleaning costs are kept as well.
 
 @privacy.title

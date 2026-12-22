@@ -21,7 +21,7 @@ Praktisch
 @hero.title
 Twee oude huizen aan de rivier
 @hero.sub
-Saint-Père, aan de voet van Vézelay, in het hart van Bourgondië.
+Saint-Père, aan de voet van Vézelay, in het hart van Bourgondië
 @hero.house
 Welk huis?
 @hero.week
@@ -31,20 +31,20 @@ Bekijk deze week
 @home.intro
 Je zet een stoel in de Cure en steekt je voeten in het water. Boven je, op de heuvel, ligt Vézelay met zijn duizend jaar oude kerk. Meer hoeft er op een dag eigenlijk niet te gebeuren.
 @home.body
-Aan de Rue du Colombier staan twee huizen naast elkaar, allebei met hun achterkant aan de rivier. In het ene woonde een boerengezin, in het andere bewaarde men de vis die uit de Cure kwam. De vloeren zijn oud, de balken krom en de kachels branden op hout.
+Aan de Rue du Colombier staan twee huizen naast elkaar, allebei met hun achterkant aan de rivier. In het ene woonde een boerengezin, in het andere een vissersfamilie, die de vis uit de Cure lieten zwemmen in de bassins in de kelder.
 
-Kom met z'n zevenen, met z'n tweeën of alleen. Over oude pelgrimswegen loop je vanaf de voordeur de natuur in.
+Kom met z'n zevenen, met z'n tweeën of alleen. Over oude pelgrimswegen loop je zo de natuur in.
 @home.facts
 - Tot 7 personen per huis
 - Per huis twee kano's en fietsen
-- Houtkachels, hout inbegrepen
-- Vaatwasser, wasmachine en glasvezel
+- Houtkachels en elektrische kachels
+- Koffiemachine, vaatwasser, wasmachine en glasvezel
 @home.from
 Een week huren kan vanaf {price}.
 @home.vez.title
 Een kerk die met de zon meedoet
 @home.vez.t
-De bouwers van de basiliek speelden met licht. Rond 24 juni vallen er zonnevlekken precies op het middenpad, als stapstenen naar het koor. Je hoeft niets te geloven om daar stil van te worden.
+De bouwers van de basiliek speelden met licht. Rond 24 juni vallen er zonnevlekken precies op het middenpad, als stapstenen naar het koor. Je hoeft niets te geloven om daar van te genieten.
 @home.vez.cta
 Lees over Vézelay
 @home.how.title
@@ -84,34 +84,34 @@ Mist boven het water en kleur in de bossen. Overdag wandelen, 's avonds de kache
 @season.winter
 Winter
 @season.winter.t
-Luiken dicht, hout erbij. De kerk van Vézelay heb je vaak voor jou alleen.
+'s Avonds luiken dicht, hout in de kachel. De kerk van Vézelay heb je vaak voor jou alleen.
 @house.26.name
 Rivierhuis
 @house.26.title
 Eten, lezen en slapen boven het water
 @house.26.short
-Een boerenhuis met een graanschuur die tot aan de rivier loopt. Je eet op het terras boven het water en slaapt, als je durft te klimmen, onder de balken.
+Een boerenhuis met een graanschuur die tot aan de rivier loopt. Je eet op het terras bij het water en slaapt, als je het raam open laat (er zijn hier geen muggen), met het kabbelende water beneden je.
 @house.26.body
-Vanaf het terras kijk je op de Cure, die hier al miljoenen jaren langs stroomt. In dit huis woonde ooit een boerengezin. Het is groot genoeg voor zeven mensen, maar ook met z'n tweeën of alleen is het er prima leven.
+Vanaf het terras kijk je op de Cure, die hier al miljoenen jaren langs stroomt. Het huis is groot genoeg voor zeven mensen, maar ook met z'n tweeën of alleen is het er prima leven.
 
-De grange, de oude graanschuur, is bij het huis getrokken en staat aan het water. Aan de overkant van het pad ligt een watermolen die al sinds mensenheugenis stilstaat. Vroeger was het hier een komen en gaan van boeren die er hun graan lieten malen.
+De grange, de oude graanschuur, is bij het huis getrokken en heeft twee mooie, grote ruimtes. Aan de overkant van het pad ligt een watermolen die al sinds mensenheugenis stilstaat. Vroeger was het hier een komen en gaan van boeren die er hun graan lieten malen.
 
-Buiten het seizoen kruip je bij de houtkachel, met een lp uit de kast en een boek van de plank.
+Buiten het seizoen kruip je bij de houtkachel, luister je naar lp's uit de kast en pak je eens een boek van de plank.
 @house.26.facts
 - Tot 7 personen
 - Terras boven de rivier
 - Twee keukens, vaatwasser en koffieapparaat
 - Wasmachine, waslijn, strijkplank
-- Houtkachels, hout inbegrepen
+- Houtkachels, hout inbegrepen (fair use)
 - Elektrische kachels in de koude maanden
-- Glasvezel met wifi, tv met Netflix en YouTube
-- Twee stabiele kano's, zwemvest en waterdichte ton
+- Glasvezel met wifi, tv met (je eigen) Netflix en YouTube
+- Twee stabiele sit on top kano's, zwemvest en een waterdichte ton
 - Fietsen, jeu de boules en spelletjes
 @house.26.know
 - Het toilet is beneden. Vanaf de slaapzolder is dat midden in de nacht bijna een wandeling.
-- Een kleine auto past in de voortuin, de doorgang is ruim 2,40 meter. Met een grote auto sta je beter bij het bruggetje of bij het gemeentehuis. Daar is ook een laadpaal.
+- Een kleine auto past in de voortuin, de doorgang is ruim 2,40 meter. Met een grote auto sta je beter bij het bruggetje schuin tegenover het huis, of bij het gemeentehuis. Daar is ook een laadpaal.
 - Er zijn trappen. Loop je slecht, dan is dit huis niet handig.
-- De vloer van de kleine huiskamer ligt al eeuwen los in de kalk. Vegen dus, nooit stofzuigen.
+- De vloer van de kleine huiskamer ligt al eeuwen los in de kalk. Vegen dus, niet stofzuigen.
 @house.28.name
 Vissershuis
 @house.28.title
@@ -177,12 +177,12 @@ Een tweepersoonsbed (190 x 140 cm) op de vide boven de grote huiskamer. De moois
 Honderden lp's: klassiek onderop, pop en jazz erboven. Ook boeken, spelletjes en een tv met Netflix en YouTube, met je eigen account.
 
 ## De slaapkamers
-Vijf eenpersoonsbedden. Twee daarvan staan samen in één tweepersoons frame.
+Een tweepersoonsbed (160 cm breed) en drie eenpersoonsbedden.
 
 ## De kelder
 Kano's, fietsen, tuinmeubels, jeu de boules, wasmachine en strijkplank.
 @house.26.beds
-Vijf eenpersoonsbedden en een tweepersoonsbed (190 x 140 cm) op de slaapzolder
+Een tweepersoonsbed (190 x 140 cm) op de slaapzolder, nog een tweepersoonsbed (160 cm breed) en drie eenpersoonsbedden
 @house.28.rooms
 ## De eetkeuken
 Lange tafel, houtkachel, oven, vaatwasser en een koffieapparaat voor bonen. De deuren gaan open naar het erf.
@@ -219,7 +219,7 @@ Buiten
 @cmp.out.26
 Terras pal aan het water
 @cmp.out.28
-Diepe tuin aan de rivier, plus een erf
+Diepe tuin aan de rivier, plus een ruim erf
 @cmp.car
 Auto
 @cmp.car.26
@@ -251,15 +251,15 @@ Tot {max_people}
 @cmp.beds
 Bedden
 @cmp.beds.26
-1 tweepersoons, 5 eenpersoons
+2 tweepersoons, 3 eenpersoons
 @cmp.beds.28
 1 tweepersoons, 5 eenpersoons
 @cmp.kitchen
 Keuken
 @cmp.kitchen.26
-Twee: op gas en op inductie
+Twee keukens: op inductie en op gas
 @cmp.kitchen.28
-Eén grote eetkeuken met oven
+Eén keuken met inductie
 @cmp.toilet
 Toilet
 @cmp.toilet.26
@@ -269,9 +269,9 @@ In de uitbouw bij de trap
 @cmp.kids
 Voor kinderen
 @cmp.kids.26
-Rivier, kano's, spelletjes
+Rivier, kano's, spelletjes, bedje, kinderstoel
 @cmp.kids.28
-Ook een bedje, kinderstoel, schommel en pingpongtafel
+Ook een schommel en pingpongtafel
 @cmp.price
 Prijs
 @cmp.price.x
@@ -327,7 +327,7 @@ Stel Koert een vraag
 @book.title
 Prijzen en vrije weken
 @book.intro
-Kies een week en tik op het huisnummer. Je ziet meteen de totaalprijs. Een aanvraag kost niets: de week blijft {hours} uur voor je vast en Koert laat weten of het doorgaat.
+Kies een week en tik op het huisnummer. Je ziet meteen de totaalprijs. De week blijft {hours} uur voor je vast en Koert laat weten of het kan doorgaan.
 @book.legend.free
 Vrij
 @book.legend.taken
@@ -357,7 +357,7 @@ Wat komt erbij?
 - Toeristenbelasting: {tax} per volwassene per nacht
 - Extra volwassene: {extra_adult} per week, extra kind: {extra_child} per week
 - Hond, alleen in overleg: {dog} per week
-- Linnen, als je het niet zelf meeneemt: {sheets_single} per eenpersoonsbed, {sheets_double} voor het tweepersoonsbed, {kitchen} voor keukendoeken, {towels} per persoon voor handdoeken
+- Linnen, als je het niet zelf meeneemt: {sheets_single} per eenpersoonsbed, {sheets_double} per tweepersoonsbed, {kitchen} voor keukendoeken, {towels} per persoon voor handdoeken
 - Meer stroom dan {kwh_free} kWh per week, bijvoorbeeld door elektrische kachels of een auto: {kwh} per kWh
 - Extra mand hout: {wood}
 - Borg: {borg}, in de stookperiode {borg_heating} per week extra
@@ -550,7 +550,7 @@ Een week voor jezelf
 @vez.quiet.t
 Sommige gasten komen om te schrijven, na te denken of gewoon stil te zijn. Wandelingen komen vanzelf uit bij de kerk. Net buiten Vézelay, op de helling naar Asquins, staat de middeleeuwse kapel van de franciscanen. Bij het kruis daarnaast verzamelden zich ooit de kruisvaarders.
 
-En dan is er nog koning Arthur. Volgens sommigen lag zijn Avalon niet in Engeland, maar hier in de buurt, bij Avallon. Bewijzen kan niemand het, maar het is een goede reden voor een speurtocht.
+En dan is er nog koning Arthur. Volgens sommigen lag zijn Avalon niet in Engeland, maar hier in de buurt, bij Avallon. Bewijzen kan niemand het, maar het is een goede reden voor een speurtocht. Een boek met de aanwijzingen vind je in het huis.
 @vez.plan.choir
 Koor
 @vez.plan.nave
@@ -804,7 +804,7 @@ Annuleren
 @terms.cancel
 - Tot vier maanden voor aankomst: u ontvangt het voorschot terug, minus 100 euro.
 - Tot zes weken voor aankomst: het voorschot wordt ingehouden.
-- Korter dan zes weken voor aankomst: annuleren kost het hele bedrag, minus de borg en de schoonmaak.
+- Korter dan zes weken voor aankomst: annuleren kost het hele bedrag, minus de borg, toeristenbelasting en de schoonmaak.
 - Korter dan drie dagen voor aankomst: ook de schoonmaakkosten worden ingehouden.
 
 @privacy.title

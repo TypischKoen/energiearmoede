@@ -16,6 +16,7 @@ ok('2 weken telt op', quote('26', $sat, 2, ['adults' => 2])['total'], 130000 + 7
 foreach ([[2, 2, [0, 0]], [3, 0, [0, 0]], [4, 0, [1, 0]], [3, 1, [0, 1]], [2, 3, [0, 1]], [4, 2, [2, 0]], [5, 0, [2, 0]]] as [$a, $c, $x]) ok("extra bij $a+$c", extra_people($a, $c), $x);
 ok('alleen in rustige week', quote('26', $w(2), 1, ['adults' => 1])['lines'][0]['cents'], 35000);
 ok('alleen in drukke week', quote('26', $sat, 1, ['adults' => 1])['lines'][0]['cents'], 60000);
+ok('tweede tweepersoonsbed alleen in 26', array_map(fn($h) => array_sum(array_map(fn($l) => $l['k'] === 'sheets_double' ? $l['n'] : 0, quote($h, $sat, 1, ['adults' => 2, 'sheets_double' => 3])['lines'])), ['26', '28']), [2, 1]);
 ok('linnen', quote('26', $sat, 1, ['adults' => 2, 'sheets_single' => 2, 'sheets_double' => 1, 'kitchen' => 1, 'towels' => 2])['total'], 60000 + 7400 + 1232 + 2000 + 2000 + 700 + 2000);
 ok('negatief linnen telt niet', quote('26', $sat, 1, ['adults' => 2, 'towels' => -5])['total'], 68632);
 ok('borg zomer', quote('26', $sat, 1, ['adults' => 2])['borg'], 10000);
@@ -83,7 +84,7 @@ ok('te veel terug', is_string(refund($c, 99999999, 'a', true, 'x')), true); ok('
 $pay("http://127.0.0.1:$port/aan/wero"); set_setting('stripe_day', ''); q("UPDATE channels SET url=''"); tick(); ok('dure Wero komt er niet bij', [stripe_methods(), setting('stripe_day')], [['ideal', 'bancontact'], today()]);
 // Annuleren volgens het contract: 100 euro, de aanbetaling, alles min schoonmaak en borg, alles min borg
 $x = create_booking('28', $w(2), 1, $who)['booking']; update_offer($x, 2, 0, 60000, 7400, 10000, ''); set_status($x['id'], 'accepted'); bank_payment($x['id'], grand($get($x['id'])), 'n2'); $x = $get($x['id']);
-ok('terug bij annuleren', array_map(fn($d) => received($x['id']) - cancel_refund($x, $d), [add_days($x['start'], -200), add_days($x['start'], -60), add_days($x['start'], -20), add_days($x['start'], -1)]), [10000, (int)$x['down'], 61232, 68632]);
+ok('terug bij annuleren', array_map(fn($d) => received($x['id']) - cancel_refund($x, $d), [add_days($x['start'], -200), add_days($x['start'], -60), add_days($x['start'], -20), add_days($x['start'], -1)]), [10000, (int)$x['down'], 60000, 67400]);
 // Kort voor aankomst: alles ineens, daarna herinneringen
 $y = create_custom('28', add_days(today(), 10), add_days(today(), 13), 20000, $who)['booking']; set_status($y['id'], 'accepted'); $y = $get($y['id']); ok('kort dag: alles ineens', [next_payment($y)['cents'], next_payment($y)['by']], [grand($y), today()]);
 bank_payment($y['id'], (int)$y['down'], 'n3'); q('DELETE FROM mails'); set_setting('live', '1'); q("UPDATE channels SET url=''"); tick(); tick(); ok('één herinnering bij te laat', [$mails(), $mails(setting('email'))], [1, 1]); ok('seintje één keer aangemeld', $st()['h'], 1);

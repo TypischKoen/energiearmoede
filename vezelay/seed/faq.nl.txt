@@ -54,10 +54,10 @@ Ja, elk huis heeft een wasmachine, een strijkplank en een plek om de was te drog
 @huis| Zijn de huizen geschikt voor iemand die slecht loopt?
 Nee, helaas niet. Er zijn trappen in en rond beide huizen. In het Rivierhuis is het toilet beneden. In het Vissershuis loop je er vanuit de keuken het makkelijkst een paar meter buitenom naartoe.
 @bed| Hoe zijn de bedden verdeeld?
-- Rivierhuis: een tweepersoonsbed (190 x 140 cm) op de slaapzolder en vijf eenpersoonsbedden. Twee daarvan staan samen in één frame
+- Rivierhuis: een tweepersoonsbed (190 x 140 cm) op de slaapzolder, nog een tweepersoonsbed (160 cm breed) en drie eenpersoonsbedden
 - Vissershuis: een tweepersoonsbed (200 x 160 cm) en vijf eenpersoonsbedden, verdeeld over vier kamers
 @bed| Moet ik lakens en handdoeken meenemen?
-Ja, of je huurt ze bij je aanvraag. Lakens kosten {sheets_single} per eenpersoonsbed en {sheets_double} voor het tweepersoonsbed. Handdoeken zijn {towels} per persoon, keukendoeken {kitchen} per pakket. Dekbedden en kussens liggen er al.
+Ja, of je huurt ze bij je aanvraag. Lakens kosten {sheets_single} per eenpersoonsbed en {sheets_double} per tweepersoonsbed. Handdoeken zijn {towels} per persoon, keukendoeken {kitchen} per pakket. Dekbedden en kussens liggen er al.
 @bed| Wat neem ik verder mee?
 Waterschoenen, stevige wandelschoenen en een zaklamp. De hele lijst staat bij [Praktisch](page:practical#pack).
 @gezin| Is het leuk met kinderen?

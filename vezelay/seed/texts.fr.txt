@@ -21,7 +21,7 @@ Pratique
 @hero.title
 Deux vieilles maisons au bord de la rivière
 @hero.sub
-Saint-Père, au pied de Vézelay, au cœur de la Bourgogne.
+Saint-Père, au pied de Vézelay, au cœur de la Bourgogne
 @hero.house
 Quelle maison ?
 @hero.week
@@ -31,20 +31,20 @@ Voir cette semaine
 @home.intro
 Vous posez une chaise dans la Cure et les pieds dans l’eau. Au-dessus de vous, sur la colline, Vézelay et son église millénaire. Une journée n’a pas besoin de beaucoup plus.
 @home.body
-Rue du Colombier, deux maisons se tiennent côte à côte, toutes deux dos à la rivière. Dans l’une vivait une famille de paysans, dans l’autre on gardait le poisson de la Cure. Les sols sont anciens, les poutres tordues, et les poêles marchent au bois.
+Rue du Colombier, deux maisons se tiennent côte à côte, toutes deux dos à la rivière. Dans l’une vivait une famille de paysans, dans l’autre une famille de pêcheurs, qui gardait le poisson de la Cure vivant dans des bassins à la cave. Les sols sont anciens, les poutres tordues, et les poêles marchent au bois.
 
-Venez à sept, à deux ou seul. De vieux chemins de pèlerins partent de la porte et mènent droit dans la nature.
+Venez à sept, à deux ou seul. De vieux chemins de pèlerins mènent droit dans la nature.
 @home.facts
 - Jusqu’à 7 personnes par maison
 - Deux canoës et des vélos par maison
-- Poêles à bois, bois compris
-- Lave-vaisselle, lave-linge et fibre
+- Poêles à bois et radiateurs électriques
+- Machine à café, lave-vaisselle, lave-linge et fibre
 @home.from
 La semaine commence à {price}.
 @home.vez.title
 Une église qui joue avec le soleil
 @home.vez.t
-Les bâtisseurs de la basilique ont joué avec la lumière. Vers le 24 juin, des taches de soleil tombent exactement dans l’axe de la nef, comme des pierres de gué vers le chœur. Pas besoin de croire à quoi que ce soit pour en rester muet.
+Les bâtisseurs de la basilique ont joué avec la lumière. Vers le 24 juin, des taches de soleil tombent exactement dans l’axe de la nef, comme des pierres de gué vers le chœur. Pas besoin de croire à quoi que ce soit pour en profiter.
 @home.vez.cta
 En savoir plus sur Vézelay
 @home.how.title
@@ -84,34 +84,34 @@ De la brume sur l’eau et des couleurs dans les bois. On marche le jour, on all
 @season.winter
 Hiver
 @season.winter.t
-Volets fermés, bûches à portée de main. L’église de Vézelay est souvent à vous seuls.
+Le soir, on ferme les volets et on remet une bûche dans le poêle. L’église de Vézelay est souvent à vous seuls.
 @house.26.name
 Maison de la Rivière
 @house.26.title
 Manger, lire et dormir au-dessus de l’eau
 @house.26.short
-Une ferme dont la grange descend jusqu’à la rivière. On mange sur la terrasse au-dessus de l’eau et on dort sous les poutres, si l’on aime grimper.
+Une ferme dont la grange descend jusqu’à la rivière. On mange sur la terrasse au bord de l’eau. Laissez la fenêtre ouverte la nuit (il n’y a pas de moustiques ici) et vous dormez avec le murmure de la rivière en dessous.
 @house.26.body
-De la terrasse, vous regardez la Cure, qui passe ici depuis des millions d’années. Une famille de paysans vivait autrefois dans cette maison. Elle est assez grande pour sept, mais on y est tout aussi bien à deux ou seul.
+De la terrasse, vous regardez la Cure, qui passe ici depuis des millions d’années. La maison est assez grande pour sept, mais on y est tout aussi bien à deux ou seul.
 
-La grange a été rattachée à la maison et donne sur l’eau. De l’autre côté du chemin se trouve un moulin arrêté de mémoire d’homme. Autrefois, les paysans allaient et venaient ici pour faire moudre leur grain.
+La grange a été rattachée à la maison et compte deux belles et grandes pièces. De l’autre côté du chemin se trouve un moulin arrêté de mémoire d’homme. Autrefois, les paysans allaient et venaient ici pour faire moudre leur grain.
 
-Hors saison, on s’installe près du poêle, avec un vinyle du meuble et un livre de l’étagère.
+Hors saison, on s’installe près du poêle, on écoute un vinyle du meuble et on prend un livre sur l’étagère.
 @house.26.facts
 - Jusqu’à 7 personnes
 - Terrasse au-dessus de la rivière
 - Deux cuisines, lave-vaisselle et machine à café
 - Lave-linge, corde à linge, planche à repasser
-- Poêles à bois, bois compris
+- Poêles à bois, bois compris (usage raisonnable)
 - Radiateurs électriques pendant les mois froids
-- Wifi par fibre, télé avec Netflix et YouTube
-- Deux canoës stables, un gilet et un bidon étanche
+- Wifi par fibre, télé avec Netflix et YouTube (votre propre compte)
+- Deux canoës sit-on-top stables, un gilet et un bidon étanche
 - Vélos, pétanque et jeux
 @house.26.know
 - Les toilettes sont en bas. Depuis la mezzanine, en pleine nuit, c’est presque une randonnée.
-- Une petite voiture tient dans le jardin de devant, le passage fait un peu plus de 2,40 mètres. Avec une grande voiture, garez-vous près du petit pont ou de la mairie. Il y a aussi une borne de recharge.
+- Une petite voiture tient dans le jardin de devant, le passage fait un peu plus de 2,40 mètres. Avec une grande voiture, garez-vous près du petit pont, presque en face de la maison, ou à la mairie. Il y a aussi une borne de recharge.
 - Il y a des escaliers. Si vous marchez difficilement, cette maison ne convient pas.
-- Les carreaux du petit salon sont posés sans joint dans la chaux depuis des siècles. On balaie, on n’aspire jamais.
+- Les carreaux du petit salon sont posés sans joint dans la chaux depuis des siècles. Merci de balayer et de ne pas passer l’aspirateur.
 @house.28.name
 Maison du Pêcheur
 @house.28.title
@@ -177,12 +177,12 @@ Un lit double (190 x 140 cm) au-dessus du grand salon. Le plus bel endroit pour 
 Des centaines de vinyles : le classique en bas, la pop et le jazz au-dessus. Des livres, des jeux et une télé avec Netflix et YouTube, avec votre propre compte.
 
 ## Les chambres
-Cinq lits simples. Deux d’entre eux sont réunis dans un même cadre double.
+Un lit double (160 cm de large) et trois lits simples.
 
 ## La cave
 Canoës, vélos, meubles de jardin, pétanque, lave-linge et planche à repasser.
 @house.26.beds
-Cinq lits simples et un lit double (190 x 140 cm) sur la mezzanine
+Un lit double (190 x 140 cm) sur la mezzanine, un autre lit double (160 cm de large) et trois lits simples
 @house.28.rooms
 ## La cuisine
 Longue table, poêle à bois, four, lave-vaisselle et machine à café à grains. Les portes ouvrent sur la cour.
@@ -219,7 +219,7 @@ Dehors
 @cmp.out.26
 Terrasse juste au bord de l’eau
 @cmp.out.28
-Grand jardin sur la rivière, et une cour
+Grand jardin sur la rivière, et une vaste cour
 @cmp.car
 Voiture
 @cmp.car.26
@@ -251,15 +251,15 @@ Jusqu’à {max_people}
 @cmp.beds
 Lits
 @cmp.beds.26
-1 double, 5 simples
+2 doubles, 3 simples
 @cmp.beds.28
 1 double, 5 simples
 @cmp.kitchen
 Cuisine
 @cmp.kitchen.26
-Deux : au gaz et à l’induction
+Deux cuisines : à l’induction et au gaz
 @cmp.kitchen.28
-Une grande cuisine avec four
+Une cuisine à l’induction
 @cmp.toilet
 Toilettes
 @cmp.toilet.26
@@ -269,9 +269,9 @@ Dans l’annexe près de l’escalier
 @cmp.kids
 Pour les enfants
 @cmp.kids.26
-Rivière, canoës, jeux
+Rivière, canoës, jeux, lit bébé, chaise haute
 @cmp.kids.28
-Aussi un lit pliant, une chaise haute, une balançoire et une table de ping-pong
+Aussi une balançoire et une table de ping-pong
 @cmp.price
 Prix
 @cmp.price.x
@@ -327,7 +327,7 @@ Poser une question à Koert
 @book.title
 Prix et semaines libres
 @book.intro
-Choisissez une semaine et touchez le numéro de la maison. Le prix total s’affiche aussitôt. La demande est gratuite : la semaine vous est réservée pendant {hours} heures, le temps que Koert vous réponde.
+Choisissez une semaine et touchez le numéro de la maison. Le prix total s’affiche aussitôt. La semaine vous est réservée pendant {hours} heures, le temps que Koert vous dise si c’est possible.
 @book.legend.free
 Libre
 @book.legend.taken
@@ -357,7 +357,7 @@ Qu’est-ce qui s’ajoute ?
 - Taxe de séjour : {tax} par adulte et par nuit
 - Adulte supplémentaire : {extra_adult} par semaine, enfant supplémentaire : {extra_child} par semaine
 - Chien, seulement avec accord : {dog} par semaine
-- Linge, si vous n’apportez pas le vôtre : {sheets_single} par lit simple, {sheets_double} pour le lit double, {kitchen} pour les torchons, {towels} par personne pour les serviettes
+- Linge, si vous n’apportez pas le vôtre : {sheets_single} par lit simple, {sheets_double} par lit double, {kitchen} pour les torchons, {towels} par personne pour les serviettes
 - Électricité au-delà de {kwh_free} kWh par semaine, par exemple pour les radiateurs ou une voiture : {kwh} par kWh
 - Panier de bois supplémentaire : {wood}
 - Caution : {borg}, plus {borg_heating} par semaine en période de chauffage
@@ -550,7 +550,7 @@ Une semaine pour soi
 @vez.quiet.t
 Certains viennent pour écrire, réfléchir ou simplement se taire. Les promenades finissent d’elles-mêmes à l’église. Juste à la sortie de Vézelay, sur la pente vers Asquins, se trouve la chapelle médiévale des franciscains. Près de la croix voisine se rassemblaient autrefois les croisés.
 
-Et puis il y a le roi Arthur. Selon certains, son Avalon n’était pas en Angleterre mais tout près d’ici, à Avallon. Personne ne peut le prouver, mais c’est une bonne raison de partir en quête.
+Et puis il y a le roi Arthur. Selon certains, son Avalon n’était pas en Angleterre mais tout près d’ici, à Avallon. Personne ne peut le prouver, mais c’est une bonne raison de partir en quête. Un livre avec les indices vous attend dans la maison.
 @vez.plan.choir
 Chœur
 @vez.plan.nave
@@ -804,7 +804,7 @@ Annuler
 @terms.cancel
 - Jusqu’à quatre mois avant l’arrivée : votre acompte vous est rendu, moins 100 euros.
 - Jusqu’à six semaines avant l’arrivée : l’acompte est retenu.
-- Moins de six semaines avant l’arrivée : l’annulation coûte la totalité, moins la caution et le ménage.
+- Moins de six semaines avant l’arrivée : l’annulation coûte la totalité, moins la caution, la taxe de séjour et le ménage.
 - Moins de trois jours avant l’arrivée : les frais de ménage sont retenus aussi.
 
 @privacy.title

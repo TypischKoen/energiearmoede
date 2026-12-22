@@ -54,10 +54,10 @@ Yes, each house has a washing machine, an ironing board and somewhere to dry you
 @huis| Are the houses suitable for people with reduced mobility?
 No, unfortunately not. There are stairs in and around both houses. In the Riverhouse the toilet is downstairs. In the Fisherhouse the easiest way to it from the kitchen is a few metres outside.
 @bed| What beds are there?
-- Riverhouse: a double bed (190 x 140 cm) in the sleeping loft and five single beds. Two of those share one frame
+- Riverhouse: a double bed (190 x 140 cm) in the sleeping loft, another double bed (160 cm wide) and three single beds
 - Fisherhouse: a double bed (200 x 160 cm) and five single beds, across four rooms
 @bed| Do I need to bring sheets and towels?
-Yes, or you rent them with your request. Sheets cost {sheets_single} per single bed and {sheets_double} for the double bed. Towels are {towels} per person, kitchen towels {kitchen} per set. Duvets and pillows are already there.
+Yes, or you rent them with your request. Sheets cost {sheets_single} per single bed and {sheets_double} per double bed. Towels are {towels} per person, kitchen towels {kitchen} per set. Duvets and pillows are already there.
 @bed| What else should I bring?
 Water shoes, sturdy walking shoes and a torch. The full list is under [Practical](page:practical#pack).
 @gezin| Is it fun with children?

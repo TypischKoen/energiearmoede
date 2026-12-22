@@ -27,7 +27,7 @@ $f = fn(string $k, $d = '') => e((string)($g[$k] ?? $d)); $num = function (strin
         <?php $num('adults', 1, 7, 2); $num('children', 0, 6, 0) ?>
       </div>
       <p class="hint"><?= e(t('form.times')) ?></p>
-      <fieldset><legend><?= e(t('form.linen')) ?></legend><div class="grid"><?php $num('sheets_single', 0, 5, 0); $num('sheets_double', 0, 1, 0); $num('kitchen', 0, 5, 0); $num('towels', 0, 7, 0) ?></div></fieldset>
+      <fieldset><legend><?= e(t('form.linen')) ?></legend><div class="grid"><?php $num('sheets_single', 0, 5, 0); $num('sheets_double', 0, 2, 0); $num('kitchen', 0, 5, 0); $num('towels', 0, 7, 0) ?></div></fieldset>
       <label class="check"><input type="checkbox" name="dog" value="1"<?= empty($g['dog']) ? '' : ' checked' ?>> <?= e(t('form.dog')) ?></label>
       <div class="grid wide">
         <label><?= e(t('form.name')) ?><input name="name" autocomplete="name" required maxlength="120" value="<?= $f('name') ?>"></label>
