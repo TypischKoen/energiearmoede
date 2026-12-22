@@ -482,6 +482,9 @@ Cette demande n’est malheureusement pas possible. Regardez une autre semaine.
 Cette demande a expiré. La semaine ne vous est plus réservée. Contactez Koert si vous souhaitez toujours venir.
 @status.cancelled
 Cette réservation est annulée.
+@status.nights
+Encore {n} {n|nuit|nuits} et vous y êtes.
+
 @status.keep
 Gardez cette page. Le lien est aussi dans votre e-mail.
 @guide.title

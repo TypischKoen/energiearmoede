@@ -482,6 +482,9 @@ Deze aanvraag kan helaas niet doorgaan. Kijk gerust naar een andere week.
 Deze aanvraag is verlopen. De week wordt niet meer voor je vastgehouden. Neem contact op met Koert als je toch wilt komen.
 @status.cancelled
 Deze boeking is geannuleerd.
+@status.nights
+Nog {n} {n|nachtje|nachtjes} slapen, dan zit je hier.
+
 @status.keep
 Bewaar deze pagina. Je vindt de link ook in je mail.
 @guide.title

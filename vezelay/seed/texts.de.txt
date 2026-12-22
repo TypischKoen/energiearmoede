@@ -482,6 +482,9 @@ Diese Anfrage klappt leider nicht. Schaut gern nach einer anderen Woche.
 Diese Anfrage ist abgelaufen. Die Woche ist nicht mehr reserviert. Meldet euch bei Koert, wenn ihr trotzdem kommen möchtet.
 @status.cancelled
 Diese Buchung wurde storniert.
+@status.nights
+Noch {n} Mal schlafen, dann seid ihr hier.
+
 @status.keep
 Bitte diese Seite aufbewahren. Der Link steht auch in der E-Mail.
 @guide.title

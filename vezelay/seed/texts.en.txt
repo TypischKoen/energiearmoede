@@ -482,6 +482,9 @@ Unfortunately this request can't go ahead. Have a look at another week.
 This request has expired. The week is no longer held for you. Contact Koert if you would still like to come.
 @status.cancelled
 This booking has been cancelled.
+@status.nights
+{n} more {n|night|nights} and you will be here.
+
 @status.keep
 Keep this page. The link is also in your email.
 @guide.title

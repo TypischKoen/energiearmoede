@@ -1,6 +1,9 @@
 <?php $s = $b['status']; $h = $b['house']; $own = in_array($b['source'], OWN, true); $got = received((int)$b['id']); $due = next_payment($b); $here = url(lang() . "/b/{$b['token']}"); $busy = $back === '1' && $due && val("SELECT 1 FROM payments WHERE booking_id=? AND status='open'", [$b['id']]); $failed = $due && !$busy && ($back === '0' || ($back === '1' && val('SELECT status FROM payments WHERE booking_id=? ORDER BY id DESC LIMIT 1', [$b['id']]) === 'expired'));
 $p = ['methods' => implode(['nl' => ' of ', 'en' => ' or ', 'de' => ' oder ', 'fr' => ' ou '][lang()], array_map(fn($m) => PAY_METHODS[$m], stripe_methods())), 'paydate' => $b['expires'] ? fmt_date(date('Y-m-d', (int)$b['expires'])) : '', 'hours' => setting('hold_hours'), 'iban' => setting('iban') . (setting('bic') !== '' ? ' (BIC ' . setting('bic') . ')' : ''), 'holder' => setting('iban_name'), 'ref' => booking_ref($b), 'amount' => $due ? money($due['cents']) : '', 'date' => $due && $due['by'] ? fmt_date($due['by']) : '']; ?>
-<section class="wrap status s-<?= e($s) ?>">
+<?php $live = in_array($s, ['requested', 'accepted', 'paid'], true); $m = (int)substr($b['start'], 5, 2); $nights = (int)round((strtotime($b['start']) - strtotime(today())) / 86400); ?>
+<section class="wrap status s-<?= e($s) ?><?= $live ? ' withpic' : '' ?>">
+  <?php if ($live): ?><figure class="side"><?php if ($s === 'paid') echo pic($m < 3 || $m > 11 ? 'winter' : ($m < 6 ? 'lente' : ($m < 9 ? 'zomer' : 'rivier-herfst')), '', '(max-width:1000px) 100vw, 40vw', true); elseif ($f = photos($h)[0] ?? null) echo img($f['file'], $f['alt'], '(max-width:1000px) 100vw, 40vw', true, (int)$f['w'], (int)$f['h']) ?>
+    <?php if ($s === 'paid' && $nights > 0): ?><figcaption><?= e(t('status.nights', ['n' => $nights])) ?></figcaption><?php endif ?></figure><?php endif ?>
   <?= plate($h, 'big') ?>
   <h1><?= e(t('status.title', ['house' => house_name($h)])) ?></h1>
   <p class="lead"><?= e(t("status.$s", $p)) ?></p>

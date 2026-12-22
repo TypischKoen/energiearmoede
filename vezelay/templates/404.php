@@ -1,1 +1,2 @@
-<section class="wrap narrow"><h1><?= e(t('404.title')) ?></h1><p class="lead"><?= e(t('404.body')) ?></p><a class="more" href="<?= e(page_url('home')) ?>"><?= e(t('404.home')) ?></a></section>
+<section class="wrap split lost"><div><h1><?= e(t('404.title')) ?></h1><p class="lead"><?= e(t('404.body')) ?></p>
+<p><?php foreach (['home' => t('404.home'), '26' => house_name('26'), '28' => house_name('28'), 'area' => t('nav.area'), 'book' => t('nav.book')] as $p => $n): ?><a class="more" href="<?= e(page_url((string)$p)) ?>"><?= e($n) ?></a><br><?php endforeach ?></p></div><?= pic('kano', '', '(max-width:860px) 100vw, 45vw') ?></section>
