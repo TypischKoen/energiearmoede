@@ -315,6 +315,8 @@ More about the surroundings
 What guests say
 @reviews.src
 Excerpts from Google reviews, in the original Dutch
+@reviews.src.tr
+Excerpts from Google reviews, translated from Dutch
 @reviews.all
 Read all reviews on Google
 @koert.title

@@ -315,6 +315,8 @@ En savoir plus sur les alentours
 Ce qu’en disent les hôtes
 @reviews.src
 Extraits d’avis Google, en néerlandais
+@reviews.src.tr
+Extraits d’avis Google, traduits du néerlandais
 @reviews.all
 Lire tous les avis sur Google
 @koert.title

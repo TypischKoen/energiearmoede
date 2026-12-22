@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Ophogen bij elke nieuwe stap in migrate(). */
-const DB_VERSION = 13;
+const DB_VERSION = 14;
 function db(): PDO {
     static $db = null;
     if ($db) return $db;
@@ -70,6 +70,12 @@ function migrate(PDO $db): void {
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 11) $db->exec("ALTER TABLE bookings ADD COLUMN auto TEXT NOT NULL DEFAULT ''; INSERT OR IGNORE INTO settings(k,v) VALUES('backup_dir',''),('last_backup','0'); PRAGMA user_version=11;");
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 12) $db->exec('ALTER TABLE bookings ADD COLUMN channel_id INTEGER; PRAGMA user_version=12;');
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 13) $db->exec("INSERT OR IGNORE INTO settings(k,v) VALUES('google_verify',''),('geo_26',''),('geo_28',''); PRAGMA user_version=13;");
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 14) {
+        $db->exec("ALTER TABLE reviews ADD COLUMN tr TEXT NOT NULL DEFAULT '{}'");
+        $s = $db->prepare('UPDATE reviews SET tr=? WHERE body=?'); // alleen reviews waarvan de tekst nog precies zo is
+        foreach ((require ROOT . '/seed/data.php')['reviews'] as $r) $s->execute([json_encode($r[3], JSON_UNESCAPED_UNICODE), $r[2]]);
+        $db->exec('PRAGMA user_version=14;');
+    }
     $db->exec('COMMIT');
 }
 
@@ -78,7 +84,7 @@ function seed(PDO $db): void {
     $ins = fn(string $sql, array $p) => $db->prepare($sql)->execute($p);
     foreach ($s['settings'] + ['secret' => bin2hex(random_bytes(32)), 'cron_key' => bin2hex(random_bytes(12))] as $k => $v) $ins('INSERT INTO settings VALUES(?,?)', [$k, (string)$v]);
     foreach ($s['prices'] as $d => $eur) $ins('INSERT INTO prices VALUES(?,?)', [$d, $eur * 100]);
-    foreach ($s['reviews'] as $i => $r) $ins('INSERT INTO reviews(sort,name,date,body) VALUES(?,?,?,?)', [$i, ...$r]);
+    foreach ($s['reviews'] as $i => $r) $ins('INSERT INTO reviews(sort,name,date,body) VALUES(?,?,?,?)', [$i, ...array_slice($r, 0, 3)]);
     foreach ($s['photos'] as $i => $p) {
         [$house, $file, $alt] = $p;
         [$w, $h] = getimagesize(ROOT . "/public/assets/img/$file-1800.webp");

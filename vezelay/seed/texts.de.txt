@@ -315,6 +315,8 @@ Mehr über die Umgebung
 Was Gäste sagen
 @reviews.src
 Auszüge aus Google-Bewertungen, im niederländischen Original
+@reviews.src.tr
+Auszüge aus Google-Bewertungen, aus dem Niederländischen übersetzt
 @reviews.all
 Alle Bewertungen auf Google lesen
 @koert.title

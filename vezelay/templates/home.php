@@ -40,11 +40,13 @@
   <?php endforeach ?></tbody></table>
 </section>
 
-<?php $rv = rows('SELECT * FROM reviews WHERE visible=1 ORDER BY sort,id LIMIT 4'); if ($rv): ?>
+<?php $rv = rows('SELECT * FROM reviews WHERE visible=1 ORDER BY sort,id LIMIT 4');
+// Een vertaling als die er is, anders het Nederlands
+$rv = array_map(fn($r) => $r + ['own' => lang() === 'nl' ? '' : (json_decode($r['tr'], true)[lang()] ?? '')], $rv); if ($rv): ?>
 <section class="reviews"><div class="wrap">
   <h2><?= e(t('reviews.title')) ?></h2>
-  <div class="cols"><?php foreach ($rv as $r): ?><figure><blockquote<?= lang() !== 'nl' ? ' lang="nl"' : '' ?>><?= e($r['body']) ?></blockquote><figcaption><?= e($r['name']) ?>, <?= e(month_name($r['date']) . ' ' . substr($r['date'], 0, 4)) ?></figcaption></figure><?php endforeach ?></div>
-  <p class="src"><?= e(t('reviews.src')) ?>. <a href="https://search.google.com/local/reviews?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M" rel="noopener"><?= e(t('reviews.all')) ?></a></p>
+  <div class="cols"><?php foreach ($rv as $r): ?><figure><blockquote<?= lang() !== 'nl' && $r['own'] === '' ? ' lang="nl"' : '' ?>><?= e($r['own'] ?: $r['body']) ?></blockquote><figcaption><?= e($r['name']) ?>, <?= e(month_name($r['date']) . ' ' . substr($r['date'], 0, 4)) ?></figcaption></figure><?php endforeach ?></div>
+  <p class="src"><?= e(t(array_filter(array_column($rv, 'own')) ? 'reviews.src.tr' : 'reviews.src')) ?>. <a href="https://search.google.com/local/reviews?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M" rel="noopener"><?= e(t('reviews.all')) ?></a></p>
 </div></section>
 <?php endif ?>
 

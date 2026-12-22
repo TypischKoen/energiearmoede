@@ -315,6 +315,8 @@ Meer over de omgeving
 Wat gasten erover zeggen
 @reviews.src
 Fragmenten uit reviews op Google
+@reviews.src.tr
+Fragmenten uit reviews op Google, vertaald uit het Nederlands
 @reviews.all
 Lees alle reviews op Google
 @koert.title
