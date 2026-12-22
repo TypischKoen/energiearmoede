@@ -53,7 +53,8 @@ Comment réserver
 Choisissez votre semaine | Vous voyez pour chaque maison les semaines libres et leur prix.
 Envoyez une demande | C’est gratuit. La semaine vous est réservée pendant {hours} heures.
 Koert répond | Il loue lui-même et vérifie que tout convient.
-Versez {down_pct} % d’acompte | La réservation est alors confirmée et vous recevez le guide avec la clé et le wifi.
+Versez {down_pct} % d’acompte | La réservation est alors confirmée. Vous réglez le reste {rest_weeks} semaines avant l’arrivée.
+
 @home.example
 Exemple de prix
 @home.example.t
@@ -344,9 +345,11 @@ Demander à Koert
 @book.incl.title
 Qu’est-ce qui est compris ?
 @book.incl
-- Gaz, eau, électricité, wifi et bois pour un usage normal
+- Gaz, eau, wifi et {kwh_free} kWh d’électricité par semaine
+- Un grand panier de bois par jour
 - Canoës et vélos
 - Deux adultes et deux enfants, ou trois adultes
+
 @book.excl.title
 Qu’est-ce qui s’ajoute ?
 @book.excl
@@ -355,8 +358,10 @@ Qu’est-ce qui s’ajoute ?
 - Adulte supplémentaire : {extra_adult} par semaine, enfant supplémentaire : {extra_child} par semaine
 - Chien, seulement avec accord : {dog} par semaine
 - Linge, si vous n’apportez pas le vôtre : {sheets_single} par lit simple, {sheets_double} pour le lit double, {kitchen} pour les torchons, {towels} par personne pour les serviettes
-- Électricité des radiateurs : {kwh} par kWh
+- Électricité au-delà de {kwh_free} kWh par semaine, par exemple pour les radiateurs ou une voiture : {kwh} par kWh
+- Panier de bois supplémentaire : {wood}
 - Caution : {borg}, plus {borg_heating} par semaine en période de chauffage
+
 @book.solo
 Vous venez seul ? Pendant les semaines les plus calmes, le loyer est de {solo_price} par semaine.
 @form.title
@@ -456,17 +461,17 @@ Votre réservation : {house}
 @status.requested
 Votre demande est arrivée. Koert répond dans les {hours} heures. D’ici là, il vous garde la semaine et vous ne payez rien.
 @status.accepted
-Koert a accepté votre demande. Versez l’acompte et votre réservation sera confirmée.
+Koert a accepté votre demande. Lisez le contrat, donnez votre accord et payez. Votre réservation sera alors confirmée.
+
 @status.paid
-Votre acompte est arrivé. La réservation est confirmée. Vous trouverez ci-dessous tout ce qu’il faut pour votre séjour.
+Votre réservation est confirmée. Vous trouverez ci-dessous tout ce qu’il faut pour votre séjour.
+
 @status.declined
 Cette demande n’est malheureusement pas possible. Regardez une autre semaine.
 @status.expired
 Cette demande a expiré. La semaine ne vous est plus réservée. Contactez Koert si vous souhaitez toujours venir.
 @status.cancelled
 Cette réservation est annulée.
-@status.pay
-Versez {down} sur le compte {iban} au nom de {holder}. Indiquez la référence {ref}.
 @status.keep
 Gardez cette page. Le lien est aussi dans votre e-mail.
 @guide.title
@@ -480,7 +485,7 @@ Clé
 Le Vival de Vézelay est ouvert du lundi au samedi de 8 h à 13 h et de 15 h à 20 h, et le dimanche jusqu’à 13 h. En hiver, il est fermé le lundi. Les grands supermarchés sont à Avallon, où il y a aussi un marché chaque samedi matin.
 
 ## Chauffage
-Le bois est compris. Si vous utilisez plus d’un poêle à la fois, nous demandons 5 euros par panier supplémentaire. Les cendres et le charbon vont dans la poubelle rouge, pas dans le jardin.
+Un grand panier de bois par jour est compris. Au-delà, nous demandons {wood} par panier. Merci de les compter. Les cendres et le charbon vont dans la poubelle rouge, pas dans le jardin.
 
 ## Déchets
 Sortez les poubelles au coin de la ruelle le lundi en fin d’après-midi. Rouge : ordures ménagères. Jaune : plastique, papier et boîtes. Le verre va dans les conteneurs de l’autre côté du pont.
@@ -490,6 +495,7 @@ Regardez d’abord le niveau d’eau sur Vigicrues, à Foissy-lès-Vézelay. En 
 
 ## En cas de problème
 Le numéro d’urgence est le 112. L’hôpital d’Avallon est au 03 86 34 66 00. Après une balade en forêt, vérifiez que vous n’avez pas de tiques.
+
 @guide.26
 ## Arrivée
 Le chemin à côté de la maison sert seulement à charger et décharger. La clé du portail est sur le tableau dans la cuisine. Si le courant était coupé, il faut environ cinq heures pour avoir de l’eau chaude.
@@ -691,9 +697,10 @@ Les horaires sont donnés à titre indicatif : appelez ou vérifiez en ligne si 
 @prac.heat
 Se chauffer pendant les mois froids
 @prac.heat.t
-Du bois est prêt pour les poêles. Un poêle allumé est compris dans le prix. Si vous en voulez plusieurs en même temps, un panier de bois en plus coûte 5 euros.
+Du bois est prêt pour les poêles. Un grand panier par jour est compris dans le prix. Au-delà, un panier supplémentaire coûte {wood}.
 
 Les radiateurs électriques sont pratiques pour chauffer vite une pièce. Tout laisser allumé toute la journée finit par coûter cher. Un radiateur consomme environ 2 kilowatts, comptez donc à peu près {kwh2} par heure et par radiateur.
+
 @prac.health
 Malade ou piqué
 @prac.health.t
@@ -711,7 +718,8 @@ Dans la maison et autour
 - Réparez votre pneu crevé. Il y a des rustines, et le prochain hôte veut rouler aussi
 - Quelque chose est cassé ? Appelez Koert
 
-Après votre acompte, vous recevez un guide complet avec la clé, le wifi et les déchets.
+Quand tout est payé, vous recevez un guide complet avec la clé, le wifi et les déchets.
+
 @prac.faq
 Une autre question ?
 @prac.faq.cta
@@ -780,33 +788,36 @@ Voir sur la carte
 Conditions
 @terms.body
 ## Réserver
-Votre demande n’est pas encore une réservation. Koert l’accepte ou la refuse. Après son accord, vous versez {down_pct} % du total. La réservation est confirmée dès réception.
+Votre demande n’est pas encore une réservation. Koert l’accepte ou la refuse. Après son accord, vous recevez un contrat. Vous l’acceptez et versez {down_pct} % d’acompte. La réservation est confirmée dès réception. Vous réglez le reste au plus tard {rest_weeks} semaines avant l’arrivée. Si vous réservez plus tard, vous payez tout en une fois.
 
 ## Séjour
-La location va du samedi 15 h au samedi 10 h. Une maison accueille {max_people} personnes au maximum. Un chien n’est possible qu’avec l’accord préalable de Koert.
+La location va du samedi 15 h au samedi 10 h, sauf si votre contrat indique d’autres jours. Une maison accueille {max_people} personnes au maximum. Un chien n’est possible qu’avec l’accord préalable de Koert.
 
 ## Caution
-La caution est de {borg}. Les semaines où vous utiliserez sans doute le chauffage électrique, {borg_heating} par semaine s’ajoutent. L’électricité de ces radiateurs coûte {kwh} par kWh.
+La caution est de {borg}. Les semaines où vous utiliserez sans doute le chauffage électrique, {borg_heating} par semaine s’ajoutent. Le prix comprend {kwh_free} kWh d’électricité par semaine, puis {kwh} par kWh. Un panier de bois par jour est compris, un panier supplémentaire coûte {wood}. Nous réglons cela avec la caution.
 
 ## Dégâts
 Si quelque chose casse, dites-le tout de suite à Koert.
+
 @terms.cancel.title
 Annuler
 @terms.cancel
-- Jusqu’à 8 semaines avant l’arrivée : votre acompte vous est rendu.
-- Entre 8 et 4 semaines avant l’arrivée : Koert garde l’acompte.
-- Moins de 4 semaines avant l’arrivée : vous payez tout le loyer, sauf si la semaine est relouée.
-- Si Koert annule, tout vous est rendu.
-@terms.cancel.pending
-Koert vous envoie les conditions d’annulation avant tout paiement.
+- Jusqu’à quatre mois avant l’arrivée : votre acompte vous est rendu, moins 100 euros.
+- Jusqu’à six semaines avant l’arrivée : l’acompte est retenu.
+- Moins de six semaines avant l’arrivée : l’annulation coûte la totalité, moins la caution et le ménage.
+- Moins de trois jours avant l’arrivée : les frais de ménage sont retenus aussi.
+
 @privacy.title
 Confidentialité
 @privacy.body
-Quand vous envoyez une demande ou un message, nous gardons votre nom, votre e-mail, votre téléphone et votre texte. C’est nécessaire pour vous répondre et gérer la réservation. Nous ne les transmettons à personne et n’envoyons pas de publicité.
+Quand vous envoyez une demande ou un message, nous gardons votre nom, votre e-mail, votre téléphone et votre texte. C’est nécessaire pour vous répondre et gérer la réservation. Nous n’envoyons pas de publicité.
+
+Si vous payez en ligne, le paiement passe par Stripe. Stripe reçoit votre e-mail et le montant. Nous ne voyons jamais vos données bancaires. Nous ne transmettons rien d’autre.
 
 Les autres plateformes où figurent les maisons voient seulement quels jours sont pris. Elles ne voient pas qui vient.
 
 Ce site ne dépose aucun cookie de suivi et n’utilise pas de statistiques de tiers. Vous voulez consulter ou effacer vos données ? Écrivez à Koert : {email}.
+
 @footer.legal
 Conditions
 @footer.privacy
@@ -829,28 +840,30 @@ Votre demande ({house}, du {from} au {to}) est bien arrivée. La semaine vous es
 Suivez votre demande ici :
 {link}
 @mail.accepted.subject
-Accepté : {house} à partir du {from}
+Votre contrat ({house}) à partir du {from}
+
 @mail.accepted.body
 Bonjour {name},
 
-Vous pouvez venir ! Versez {down} sur le compte {iban} au nom de {holder}, avec la référence {ref}. Votre réservation sera confirmée dès réception. Je vous contacterai pour le solde et la caution.
+Vous pouvez venir ! Votre contrat se trouve ci-dessous. Lisez-le, puis ouvrez votre page de réservation pour donner votre accord et payer. Votre réservation sera confirmée dès réception du paiement.
 
-{quote}
-
-Annuler :
-{cancel}
-
-Votre réservation :
+Accepter et payer :
 {link}
+
+{contract}
+
 @mail.paid.subject
 Votre réservation est confirmée : {house}
 @mail.paid.body
 Bonjour {name},
 
-Votre acompte est arrivé. Vous êtes les bienvenus ({house}) du {from} (à partir de 15 h) au {to} (avant 10 h).
+Votre acompte de {got} est arrivé. Vous êtes les bienvenus ({house}) du {from} (à partir de 15 h) au {to} (avant 10 h).
 
-Tout pour votre séjour se trouve ici :
+Il reste {left} à payer, au plus tard le {restdate}. Vous recevrez un rappel. Vous aurez ensuite les informations sur la clé et le wifi.
+
+Votre réservation et votre contrat :
 {link}
+
 @mail.declined.subject
 Votre demande : {house}
 @mail.declined.body
@@ -867,3 +880,181 @@ Votre réservation ({house}, du {from} au {to}) est annulée. Pour toute questio
 Cordialement,
 Koert van der Velde
 {phone}
+
+@contract.title
+Confirmation de réservation
+
+@contract.body
+{city}, le {date}
+
+Bonjour {name},
+
+Merci de votre réservation ({house}). Nous vous confirmons votre séjour du {from} au {to} pour {people}.
+
+{extra}
+
+L’adresse est : {number}, rue du Colombier à Saint-Père ({house}). Toutes les informations pratiques se trouvent sur votre page de réservation : {link}
+
+Vous recevrez le code de la boîte à clés et toutes les informations sur la maison par e-mail dès que tout sera payé. Le jour de l’arrivée, la maison est à votre disposition à partir de 15 h. Le jour du départ, merci de laisser l’accès aux personnes chargées du ménage à partir de 10 h.
+
+## Coûts
+{costs}
+
+Total : {total}
+
+## Paiement
+{plan}
+
+## Annulation
+{cancel}
+
+Il peut être prudent de souscrire une assurance annulation.
+
+## Séjour
+L’utilisation des vélos et des canoës se fait à vos risques. Les animaux ne sont pas admis, sauf accord contraire. Merci d’apporter vos draps et votre linge, sauf si vous les louez ci-dessus. Lits : {beds}. Il y a des couettes pour une et pour deux personnes.
+
+Une maison laissée très sale peut entraîner des frais de ménage supplémentaires, retenus sur la caution. Merci de signaler tout dégât, qui sera réglé raisonnablement avec la caution.
+
+L’électricité pour le chauffage ou la recharge d’une voiture est réglée ensuite avec la caution : {kwh_free} kWh par semaine compris, puis {kwh} par kWh. Bois : 1 grand panier par jour, puis {wood} par panier, à compter vous-même. Après le séjour, (le reste de) la caution vous est rendu.
+
+Nous vous souhaitons un agréable séjour,
+
+{holder}
+{address}
+{phone}
+{email}
+
+@contract.plan.split
+Pour confirmer cet accord, merci de payer {down_pct} % du total, arrondi à {down}, sur votre page de réservation ou par virement sur le compte {iban}, au nom de {holder}. Merci de régler le solde de {rest} au plus tard {rest_weeks} semaines avant l’arrivée, soit le {restdate}. Pour un virement, indiquez toujours : {ref}.
+
+@contract.plan.full
+Votre séjour commence dans moins de {rest_weeks} semaines. Pour confirmer cet accord, merci de payer la totalité, soit {total}, sur votre page de réservation ou par virement sur le compte {iban}, au nom de {holder}. Pour un virement, indiquez : {ref}.
+
+@contract.people
+{a} {a|adulte|adultes}
+
+@contract.children
+et {c} {c|enfant|enfants}
+
+@contract.rent
+Loyer, y compris l’électricité ({kwh_day} kWh par jour), le gaz, l’eau et le bois
+
+@contract.borg
+Caution pour le chauffage électrique et les dégâts éventuels
+
+@contract.agree
+J’ai lu le contrat et je suis d’accord
+
+@contract.name
+Votre nom, en guise de signature
+
+@contract.print
+Enregistrer ou imprimer
+
+@contract.signed
+Accord donné par {name} le {date}.
+
+@contract.show
+Voir le contrat
+
+@line.rent_nights
+Loyer, {n} {n|nuit|nuits}
+
+@quote.grand
+Ensemble, avec la caution
+
+@pay.title
+Paiement
+
+@pay.down
+Acompte : {amount}
+
+@pay.rest
+Reste à payer : {amount}, au plus tard le {date}
+
+@pay.sign_pay
+J’accepte et je paie {amount}
+
+@pay.sign_bank
+J’accepte et je fais un virement
+
+@pay.button
+Payer {amount}
+
+@pay.note
+Vous payez en toute sécurité par Stripe, par exemple par carte bancaire.
+
+@pay.bank
+Vous pouvez aussi faire un virement : {amount} sur le compte {iban} au nom de {holder}, avec la référence {ref}.
+
+@pay.got
+Reçu : {amount}
+
+@pay.done
+Tout est payé.
+
+@pay.wait
+Votre paiement est en cours de traitement. Vous recevrez un e-mail dès qu’il sera arrivé.
+
+@pay.fail
+Le paiement n’a pas abouti. Rien n’a été débité. Réessayez ou faites un virement.
+
+@err.sign
+Indiquez votre nom et cochez la case pour accepter.
+
+@guide.later
+Les informations sur la clé et le wifi apparaîtront ici dès que tout sera payé.
+
+@mail.complete.subject
+Tout est payé ({house})
+
+@mail.complete.body
+Bonjour {name},
+
+Tout est payé, merci. Vous êtes les bienvenus ({house}) du {from} (à partir de 15 h) au {to} (avant 10 h).
+
+La clé, le wifi et tout ce qui concerne la maison se trouvent ici :
+{link}
+
+@mail.rest.subject
+Le solde de votre séjour ({house})
+
+@mail.rest.body
+Bonjour {name},
+
+Votre séjour ({house}) à partir du {from} approche. Il reste {left} à payer, au plus tard le {restdate}.
+
+Payer :
+{link}
+
+Dès que tout est payé, vous recevez les informations sur la clé et le wifi.
+
+@mail.late.subject
+Il reste un montant à payer ({house})
+
+@mail.late.body
+Bonjour {name},
+
+Je n’ai pas encore reçu le dernier paiement pour votre séjour ({house}) à partir du {from}. Il s’agit de {left}. Pouvez-vous le régler dès que possible ?
+
+{link}
+
+Si vous venez de payer, vous n’avez rien à faire. En cas de problème, appelez-moi.
+
+@mail.refund.subject
+{amount} vous sont remboursés
+
+@mail.refund.body
+Bonjour {name},
+
+Nous vous remboursons {amount} pour votre réservation ({house}, du {from} au {to}).
+
+{reason}
+
+Le montant arrive en général sur votre compte sous cinq à dix jours ouvrés.
+
+@refund.lines
+Caution | Électricité en plus ({kwh} kWh) | Bois en plus ({wood} x) | Autre : {why}
+
+@refund.cancel
+Ce montant découle des conditions d’annulation de votre contrat.

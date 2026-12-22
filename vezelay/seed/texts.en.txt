@@ -53,7 +53,8 @@ How to book
 Choose your week | You see which weeks are free for each house and what they cost.
 Send a request | It is free. The week is held for you for {hours} hours.
 Koert replies | He rents the houses out himself and checks if it works.
-Pay {down_pct}% down | Your booking is then final and you get the guide with the key and the wifi.
+Pay {down_pct}% down | Your booking is then final. You pay the rest {rest_weeks} weeks before arrival.
+
 @home.example
 Example
 @home.example.t
@@ -344,9 +345,11 @@ Ask Koert
 @book.incl.title
 What is included?
 @book.incl
-- Gas, water, electricity, wifi and firewood, with normal use
+- Gas, water, wifi and {kwh_free} kWh of electricity per week
+- One large basket of firewood per day
 - Canoes and bicycles
 - Two adults and two children, or three adults
+
 @book.excl.title
 What comes on top?
 @book.excl
@@ -355,8 +358,10 @@ What comes on top?
 - Extra adult: {extra_adult} per week, extra child: {extra_child} per week
 - Dog, by arrangement only: {dog} per week
 - Linen, if you don't bring your own: {sheets_single} per single bed, {sheets_double} for the double bed, {kitchen} for kitchen towels, {towels} per person for bath towels
-- Electricity for electric heaters: {kwh} per kWh
+- Electricity above {kwh_free} kWh per week, for example for electric heaters or a car: {kwh} per kWh
+- Extra basket of firewood: {wood}
 - Deposit: {borg}, plus {borg_heating} per week in the heating season
+
 @book.solo
 Coming alone? In the quietest weeks the rent is {solo_price} per week.
 @form.title
@@ -456,17 +461,17 @@ Your booking of the {house}
 @status.requested
 Your request has arrived. Koert replies within {hours} hours. Until then he holds the week for you and you don't pay anything.
 @status.accepted
-Koert has approved your request. Transfer the down payment and your booking is final.
+Koert has approved your request. Read the contract, agree and pay. Your booking is then final.
+
 @status.paid
-Your down payment has arrived. The booking is final. Below is everything you need for your stay.
+Your booking is final. Below is everything you need for your stay.
+
 @status.declined
 Unfortunately this request can't go ahead. Have a look at another week.
 @status.expired
 This request has expired. The week is no longer held for you. Contact Koert if you would still like to come.
 @status.cancelled
 This booking has been cancelled.
-@status.pay
-Transfer {down} to {iban} in the name of {holder}. Add this reference: {ref}.
 @status.keep
 Keep this page. The link is also in your email.
 @guide.title
@@ -480,7 +485,7 @@ Key
 The Vival in Vézelay is open Monday to Saturday from 8:00 to 13:00 and from 15:00 to 20:00, and on Sunday until 13:00. In winter it is closed on Mondays. The large supermarkets are in Avallon, which also has a market every Saturday morning.
 
 ## Heating
-Firewood is included. If you burn more than one stove at a time, we charge 5 euros per extra basket. Ash and charcoal go in the red bin, not in the garden.
+One large basket of firewood per day is included. After that we charge {wood} per basket. Please keep count. Ash and charcoal go in the red bin, not in the garden.
 
 ## Waste
 Put the bins on the corner of the lane late on Monday afternoon. Red is general waste, yellow is plastic, paper and cans. Take glass to the bottle banks across the bridge.
@@ -490,6 +495,7 @@ Check the water level on Vigicrues first, at Foissy-lès-Vézelay. Below 33 cm y
 
 ## If something happens
 The emergency number is 112. The hospital in Avallon is on +33 3 86 34 66 00. Check for ticks after a walk in the woods.
+
 @guide.26
 ## Arrival
 The lane beside the house is for loading and unloading only. The key to the garden gate is on the key board in the kitchen. If the power was off, hot water takes about five hours.
@@ -691,9 +697,10 @@ French opening hours are a guideline, so call or look online if it matters. And 
 @prac.heat
 Heating in the cold months
 @prac.heat.t
-There is wood ready for the stoves. Burning one stove is included in the price. If you want more than one going at a time, an extra basket of wood costs 5 euros.
+There is wood ready for the stoves. One large basket per day is included in the price. If you burn more, an extra basket costs {wood}.
 
 The electric heaters are handy for warming up a room quickly. Leaving them all on all day gets expensive. One heater uses about 2 kilowatts, so count on around {kwh2} per hour per heater.
+
 @prac.health
 Ill or bitten
 @prac.health.t
@@ -711,7 +718,8 @@ In and around the house
 - Fix your flat tyre. There is a repair kit, and the next guest wants to cycle too
 - Something broken? Call Koert
 
-After your deposit you get a full guide with details on the key, wifi and rubbish.
+Once everything has been paid you get a full guide with details on the key, wifi and rubbish.
+
 @prac.faq
 Another question?
 @prac.faq.cta
@@ -780,33 +788,36 @@ View on the map
 Terms
 @terms.body
 ## Booking
-Your request is not a booking yet. Koert approves or declines it. After approval you transfer {down_pct}% of the total. The booking is final once that has arrived.
+Your request is not a booking yet. Koert approves or declines it. After approval you receive a contract. You agree and pay {down_pct}% down. The booking is final once that has arrived. You pay the rest at least {rest_weeks} weeks before arrival. If you book later than that, you pay everything at once.
 
 ## Stay
-You rent from Saturday 15:00 to Saturday 10:00. A house sleeps {max_people} people at most. A dog is only possible if Koert agrees in advance.
+You rent from Saturday 15:00 to Saturday 10:00, unless your contract states other days. A house sleeps {max_people} people at most. A dog is only possible if Koert agrees in advance.
 
 ## Deposit
-The deposit is {borg}. In weeks when you are likely to use electric heating, {borg_heating} per week is added. Electricity for those heaters costs {kwh} per kWh.
+The deposit is {borg}. In weeks when you are likely to use electric heating, {borg_heating} per week is added. The price includes {kwh_free} kWh of electricity per week; after that it costs {kwh} per kWh. One basket of firewood per day is included, an extra basket costs {wood}. We settle this with the deposit.
 
 ## Damage
 If something breaks, tell Koert right away.
+
 @terms.cancel.title
 Cancelling
 @terms.cancel
-- Up to 8 weeks before arrival: you get your down payment back.
-- Between 8 and 4 weeks before arrival: Koert keeps the down payment.
-- Less than 4 weeks before arrival: you pay the full rent, unless the week is rented to someone else.
-- If Koert cancels, you get everything back.
-@terms.cancel.pending
-Koert sends you the cancellation terms before you pay anything.
+- Up to four months before arrival: you get your down payment back, minus 100 euros.
+- Up to six weeks before arrival: the down payment is kept.
+- Less than six weeks before arrival: cancelling costs the full amount, minus the deposit and the cleaning.
+- Less than three days before arrival: the cleaning costs are kept as well.
+
 @privacy.title
 Privacy
 @privacy.body
-When you send a request or message, we keep your name, email address, phone number and what you write. We need this to answer you and arrange your booking. We don't share it with others and we don't send advertising.
+When you send a request or message, we keep your name, email address, phone number and what you write. We need this to answer you and arrange your booking. We don't send advertising.
+
+If you pay online, the payment goes through Stripe. Stripe receives your email address and the amount. We never see your card or bank details. We share nothing else with others.
 
 Other platforms that list the houses only see which days are taken. They don't see who is coming.
 
 This site sets no tracking cookies and uses no third-party statistics. Want to see or delete your data? Email Koert at {email}.
+
 @footer.legal
 Terms
 @footer.privacy
@@ -829,28 +840,30 @@ Your request for the {house} from {from} to {to} has arrived. The week is held f
 Follow your request here:
 {link}
 @mail.accepted.subject
-Approved: the {house} from {from}
+Your contract for the {house} from {from}
+
 @mail.accepted.body
 Dear {name},
 
-You can come! Please transfer {down} to {iban} in the name of {holder} and add this reference: {ref}. Your booking is final once it has arrived. I will contact you about the rest of the amount and the deposit.
+You can come! Your contract is below. Please read it and then open your booking page, where you can agree and pay. Your booking is final once the money has arrived.
 
-{quote}
-
-Cancelling:
-{cancel}
-
-Your booking:
+Agree and pay:
 {link}
+
+{contract}
+
 @mail.paid.subject
 Your booking of the {house} is final
 @mail.paid.body
 Dear {name},
 
-Your down payment has arrived. You are welcome at the {house} from {from} (after 15:00) to {to} (before 10:00).
+Your down payment of {got} has arrived. You are welcome at the {house} from {from} (after 15:00) to {to} (before 10:00).
 
-Everything for your stay is here:
+There is {left} still to pay. Please do so by {restdate}. You will get a reminder. After that you receive the key details and the wifi.
+
+Your booking and contract:
 {link}
+
 @mail.declined.subject
 Your request for the {house}
 @mail.declined.body
@@ -867,3 +880,181 @@ Your booking of the {house} from {from} to {to} has been cancelled. If you have 
 Kind regards,
 Koert van der Velde
 {phone}
+
+@contract.title
+Booking confirmation
+
+@contract.body
+{city}, {date}
+
+Dear {name},
+
+Thank you for renting the {house}. This confirms your booking from {from} to {to} for {people}.
+
+{extra}
+
+The address of the {house} is {number}, rue du Colombier in Saint-Père. All practical information is on your own booking page: {link}
+
+You will receive the code of the key safe and everything you need to know about the house by email once everything has been paid. On the day of arrival the house is ready for you from 15:00. On the day of departure, please have the house accessible to the cleaners from 10:00.
+
+## Costs
+{costs}
+
+Total: {total}
+
+## Payment
+{plan}
+
+## Cancellation
+{cancel}
+
+It may be wise to take out cancellation insurance.
+
+## Your stay
+Use of the bicycles and canoes is at your own risk. Pets are not allowed unless agreed otherwise. Please bring your own bed linen and towels, unless you rent them above. Beds: {beds}. There are both single and double duvets.
+
+If the house is left very dirty, extra cleaning costs may be deducted from the deposit. Please report any damage; it will be settled reasonably with the deposit.
+
+Electricity for heating or for charging a car is settled with the deposit afterwards: {kwh_free} kWh per week free, then {kwh} per kWh. Firewood: 1 large basket per day, then {wood} per basket; please keep count yourself. After your stay the (rest of the) deposit is refunded.
+
+Wishing you a pleasant stay,
+
+{holder}
+{address}
+{phone}
+{email}
+
+@contract.plan.split
+To confirm this agreement, please pay {down_pct}% of the total, rounded to {down}, on your booking page or by transfer to account {iban} in the name of {holder}. Please pay the remaining {rest} at least {rest_weeks} weeks before arrival, so by {restdate}. For transfers, always state: {ref}.
+
+@contract.plan.full
+Your stay starts within {rest_weeks} weeks. To confirm this agreement, please pay the full amount of {total} on your booking page or by transfer to account {iban} in the name of {holder}. For transfers, state: {ref}.
+
+@contract.people
+{a} {a|adult|adults}
+
+@contract.children
+and {c} {c|child|children}
+
+@contract.rent
+Rent including electricity ({kwh_day} kWh per day), gas, water and firewood
+
+@contract.borg
+Deposit for electric heating and possible damage
+
+@contract.agree
+I have read the contract and I agree
+
+@contract.name
+Your name, as a signature
+
+@contract.print
+Save or print
+
+@contract.signed
+{name} agreed on {date}.
+
+@contract.show
+View the contract
+
+@line.rent_nights
+Rent, {n} {n|night|nights}
+
+@quote.grand
+Together, with deposit
+
+@pay.title
+Payment
+
+@pay.down
+Down payment: {amount}
+
+@pay.rest
+Still to pay: {amount}, by {date}
+
+@pay.sign_pay
+Agree and pay {amount}
+
+@pay.sign_bank
+Agree, I will transfer it myself
+
+@pay.button
+Pay {amount}
+
+@pay.note
+You pay securely through Stripe, for example by card or iDEAL.
+
+@pay.bank
+You can also transfer it yourself: {amount} to {iban} in the name of {holder}. Add this reference: {ref}.
+
+@pay.got
+Received: {amount}
+
+@pay.done
+Everything has been paid.
+
+@pay.wait
+Your payment is still being processed. You will get an email once it has arrived.
+
+@pay.fail
+The payment did not go through. Nothing has been charged. Try again or transfer the amount yourself.
+
+@err.sign
+Enter your name and tick the box to agree.
+
+@guide.later
+The key details and wifi will appear here once everything has been paid.
+
+@mail.complete.subject
+All paid: the {house} is ready for you
+
+@mail.complete.body
+Dear {name},
+
+Everything has been paid, thank you. You are welcome at the {house} from {from} (after 15:00) to {to} (before 10:00).
+
+The key details, the wifi and everything about the house are here:
+{link}
+
+@mail.rest.subject
+The remaining payment for the {house}
+
+@mail.rest.body
+Dear {name},
+
+Your stay at the {house} from {from} is getting closer. There is {left} still to pay. Please do so by {restdate}.
+
+Pay here:
+{link}
+
+Once everything has been paid, you receive the key details and the wifi.
+
+@mail.late.subject
+There is still an amount open for the {house}
+
+@mail.late.body
+Dear {name},
+
+I have not seen the last payment for the {house} from {from} yet. It is {left}. Could you pay it as soon as possible?
+
+{link}
+
+If you have just paid, you don't need to do anything. If there is a problem, please call me.
+
+@mail.refund.subject
+You are getting {amount} back
+
+@mail.refund.body
+Dear {name},
+
+You are getting {amount} back for your booking of the {house} ({from} to {to}).
+
+{reason}
+
+It usually arrives in your account within five to ten working days.
+
+@refund.lines
+Deposit | Extra electricity ({kwh} kWh) | Extra firewood ({wood} x) | Other: {why}
+
+@refund.cancel
+This amount follows from the cancellation terms in your contract.

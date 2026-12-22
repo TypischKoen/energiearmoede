@@ -4,7 +4,7 @@ date_default_timezone_set('Europe/Amsterdam');
 const ROOT = __DIR__ . '/..';
 const LANGS = ['nl' => 'Nederlands', 'en' => 'English', 'de' => 'Deutsch', 'fr' => 'Français'];
 const HOUSES = ['26' => 'r', '28' => 'v'];
-foreach (['db', 'i18n', 'pricing', 'bookings', 'channels', 'mail', 'auth', 'photos'] as $f) require __DIR__ . "/$f.php";
+foreach (['db', 'i18n', 'pricing', 'bookings', 'contract', 'payments', 'channels', 'mail', 'auth', 'photos'] as $f) require __DIR__ . "/$f.php";
 
 function e(string|int|null $s): string { return htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
 
@@ -27,12 +27,12 @@ function add_days(string $d, int $n): string { return (new DateTimeImmutable($d)
 function nights(string $a, string $b): int { return (int)(new DateTimeImmutable($a))->diff(new DateTimeImmutable($b))->format('%r%a'); }
 function today(): string { return date('Y-m-d'); }
 
-/** Eenvoudige opmaak: lege regel = alinea, "- " = lijst, "## " = kop. Alles wordt eerst ontsnapt. */
 /** Tekst met [linktekst](https://adres) of [linktekst](page:practical#shop) voor een pagina van de site zelf. */
 function inline(string $s): string {
     $s = preg_replace('~\[([^\]]+)\]\((https://[^\s()]+)\)~', '<a href="$2" rel="noopener">$1</a>', e($s));
     return preg_replace_callback('~\[([^\]]+)\]\(page:(\w+)(#[\w-]+)?\)~', fn($m) => isset(SLUGS['nl'][$m[2]]) ? '<a href="' . e(page_url($m[2]) . ($m[3] ?? '')) . "\">$m[1]</a>" : $m[1], $s);
 }
+/** Eenvoudige opmaak: lege regel = alinea, "- " = lijst, "## " = kop. Alles wordt eerst ontsnapt. */
 function rich(string $s): string {
     $out = '';
     foreach (preg_split('/\R\s*\R/', trim($s)) as $block) {

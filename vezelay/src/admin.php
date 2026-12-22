@@ -3,23 +3,26 @@ declare(strict_types=1);
 // Beheer. $seg en $method komen uit public/index.php
 session(); lang('nl');
 header('Cache-Control: no-store'); header('X-Robots-Tag: noindex');
-const ST = ['requested' => 'Aangevraagd', 'accepted' => 'Goedgekeurd, wacht op aanbetaling', 'paid' => 'Vast', 'declined' => 'Afgewezen', 'expired' => 'Verlopen', 'cancelled' => 'Geannuleerd'];
-const NAV = ['' => 'Boekingen', 'agenda' => 'Agenda', 'prijzen' => 'Prijzen', 'teksten' => 'Teksten', 'vragen' => 'Vragen', 'reviews' => 'Reviews', 'fotos' => "Foto's", 'koppelingen' => 'Koppelingen', 'instellingen' => 'Instellingen'];
-const GROUPS = ['hero' => 'Voorpagina, bovenaan', 'home' => 'Voorpagina, verder', 'season' => 'Seizoenen', 'vez' => 'Vézelay', 'prac' => 'Praktisch', 'house' => 'Huizen', 'cmp' => 'Vergelijking', 'river' => 'De rivier', 'reviews' => 'Reviews', 'koert' => 'Over Koert', 'book' => 'Prijzen en boeken', 'form' => 'Aanvraagformulier', 'quote' => 'Prijsoverzicht', 'line' => 'Regels in de prijs', 'err' => 'Foutmeldingen', 'status' => 'Boekingspagina van de gast', 'guide' => 'Handleiding (na betaling)', 'area' => 'Omgeving', 'faq' => 'Vragen, kopjes', 'contact' => 'Contact', 'terms' => 'Voorwaarden en annuleren', 'privacy' => 'Privacy', 'mail' => 'Mails aan gasten', 'site' => 'Naam en omschrijving', 'nav' => 'Menu', 'footer' => 'Onderaan', '404' => 'Pagina niet gevonden'];
+const NAV = ['' => 'Start', 'agenda' => 'Agenda', 'prijzen' => 'Prijzen', 'site' => 'Website aanpassen', 'instellingen' => 'Instellingen'];
+const PARENT = ['boeking' => '', 'nieuw' => '', 'oud' => '', 'teksten' => 'site', 'vragen' => 'site', 'reviews' => 'site', 'fotos' => 'site', 'koppelingen' => 'instellingen'];
+const GROUPS = [
+    'Pagina\'s' => ['hero' => 'Voorpagina, bovenaan', 'home' => 'Voorpagina, verder', 'season' => 'Voorpagina, seizoenen', 'cmp' => 'Voorpagina, huizen vergelijken', 'koert' => 'Voorpagina, over Koert', 'reviews' => 'Voorpagina, kop bij reviews', 'house' => 'De twee huizen', 'vez' => 'Vézelay', 'area' => 'Omgeving', 'river' => 'De rivier', 'prac' => 'Praktisch', 'book' => 'Prijzen en boeken', 'faq' => 'Vragen, kopjes', 'contact' => 'Contact', 'privacy' => 'Privacy'],
+    'Boeken en betalen' => ['contract' => 'Contract', 'terms' => 'Voorwaarden en annuleren', 'mail' => 'Mails aan gasten', 'guide' => 'Handleiding voor gasten', 'status' => 'Boekingspagina van de gast', 'pay' => 'Betalen', 'form' => 'Aanvraagformulier', 'quote' => 'Prijsoverzicht', 'line' => 'Regels in de prijs', 'refund' => 'Geld terug'],
+    'Kleine teksten' => ['nav' => 'Menu', 'footer' => 'Onderaan elke pagina', 'site' => 'Naam en omschrijving voor Google', 'err' => 'Foutmeldingen', '404' => 'Pagina niet gevonden']];
 $sec = $seg[1] ?? ''; $id = (int)($seg[2] ?? 0); $to = fn(string $p = '') => url(rtrim("beheer/$p", '/'));
 $post = $method === 'POST'; if ($post) check_csrf();
 $in = fn(string $k, string $d = '') => is_scalar($_POST[$k] ?? null) ? trim((string)$_POST[$k]) : $d;
 $flash = function (string $m, string $where, bool $bad = false) use ($to): never { $_SESSION['flash'] = [$m, $bad]; redirect($to($where)); };
 $cents = fn(string $s) => (int)round((float)str_replace(',', '.', preg_replace('/[^\d,.]/', '', $s)) * 100);
-$eur = fn(int|string $c) => rtrim(rtrim(number_format($c / 100, 2, ',', ''), '0'), ',');
+$eur = fn(int|string $c) => preg_replace('/,00$/', '', number_format($c / 100, 2, ',', ''));
 
 function page(string $title, string $html, bool $nav = true): never {
     global $sec, $to; $f = $_SESSION['flash'] ?? null; unset($_SESSION['flash']); ?>
 <!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= e($title) ?> | Beheer</title><meta name="robots" content="noindex">
 <link rel="stylesheet" href="<?= asset('site.css') ?>"><link rel="stylesheet" href="<?= asset('admin.css') ?>"><link rel="icon" href="<?= asset('img/icon.svg') ?>"></head><body class="admin">
-<?php if ($nav): ?><header class="bar"><a class="brand" href="<?= e($to()) ?>">Beheer</a><nav><?php foreach (NAV as $k => $n): ?><a href="<?= e($to($k)) ?>"<?= $sec === $k || ($k === '' && $sec === 'boeking') ? ' aria-current="page"' : '' ?>><?= e($n) ?></a><?php endforeach ?></nav>
-<form method="post" action="<?= e($to('uit')) ?>"><?= csrf() ?><button class="plain">Uitloggen</button></form></header><?php endif ?>
-<main><?php if ($f): ?><p class="<?= $f[1] ? 'err' : 'ok' ?>" role="status"><?= e($f[0]) ?></p><?php endif ?><h1><?= e($title) ?></h1><?= $html ?></main></body></html><?php exit;
+<?php if ($nav): $cur = PARENT[$sec] ?? $sec; ?><header class="bar"><nav><?php foreach (NAV as $k => $n): ?><a href="<?= e($to($k)) ?>"<?= $cur === $k ? ' aria-current="page"' : '' ?>><?= e($n) ?></a><?php endforeach ?></nav>
+<a href="<?= e(url('nl/')) ?>" target="_blank" rel="noopener">Bekijk de website</a><form method="post" action="<?= e($to('uit')) ?>"><?= csrf() ?><button class="plain">Uitloggen</button></form></header><?php endif ?>
+<main><?php if ($f): ?><p class="<?= $f[1] ? 'err' : 'ok' ?>" role="status"><?= e($f[0]) ?></p><?php endif ?><h1><?= e($title) ?></h1><?= $html ?></main><script src="<?= asset('admin.js') ?>" defer></script></body></html><?php exit;
 }
 
 // Eerste keer: wachtwoord kiezen met de code uit data/instelcode.txt
@@ -32,57 +35,157 @@ if (setting('password') === '' || is_file(setup_file())) {
         set_setting('password', password_hash((string)$_POST['pw'], PASSWORD_DEFAULT)); unlink(setup_file()); login((string)$_POST['pw']); $flash('Je wachtwoord is ingesteld.', '');
     }
     if ($sec !== 'instellen') redirect($to('instellen'));
-    page('Wachtwoord instellen', '<p>Open op je hosting het bestand <code>data/instelcode.txt</code> en neem de code over.</p><form method="post" class="small">' . csrf() . '<label>Code<input name="code" required autocomplete="off"></label><label>Nieuw wachtwoord (minstens 12 tekens)<input type="password" name="pw" minlength="12" required autocomplete="new-password"></label><button class="btn">Wachtwoord instellen</button></form>', false);
+    page('Wachtwoord instellen', '<p>Open op je hosting het bestand <code>data/instelcode.txt</code> en neem de code over.</p><form method="post" class="small">' . csrf() . '<label>Code<input name="code" required autocomplete="off"></label><label>Nieuw wachtwoord (minstens 12 tekens, bijvoorbeeld drie losse woorden)<input type="password" name="pw" minlength="12" required autocomplete="new-password"></label><button class="btn">Wachtwoord instellen</button></form>', false);
 }
 if (!logged_in()) {
+    if ($sec === 'vergeten') {
+        if ($post) {
+            if (!rate_ok('reset', 3, 3600)) $flash('Je hebt net al een paar mails gevraagd. Wacht een uur.', 'login', true);
+            $tok = bin2hex(random_bytes(20)); set_setting('reset', hash('sha256', $tok) . '|' . (time() + 3600));
+            $ok = send_mail(setting('email'), 'Nieuw wachtwoord voor het beheer', "Klik op deze link om een nieuw wachtwoord te kiezen. Hij werkt een uur.\n\n" . abs_url("beheer/herstel/$tok") . "\n\nHeb je dit niet zelf gevraagd? Dan hoef je niets te doen.", '', false);
+            $flash($ok ? 'Er is een mail gestuurd naar ' . setting('email') . '. Klik op de link in die mail.' : 'De mail kon niet worden verstuurd.', 'login', !$ok);
+        }
+        page('Wachtwoord vergeten', '<p>We sturen een link naar ' . e(setting('email')) . '. Daarmee kies je een nieuw wachtwoord.</p><form method="post">' . csrf() . '<button class="btn">Stuur mij de link</button></form><p><a href="' . e($to('login')) . '">Terug naar inloggen</a></p>', false);
+    }
+    if ($sec === 'herstel') {
+        header('Referrer-Policy: no-referrer'); [$hash, $until] = explode('|', setting('reset')) + ['', '0'];
+        if ($hash === '' || (int)$until < time() || !rate_ok('herstel', 20, 3600) || !hash_equals($hash, hash('sha256', $seg[2] ?? ''))) $flash('Deze link werkt niet meer. Vraag een nieuwe aan.', 'login', true);
+        if ($post) {
+            if (strlen((string)($_POST['pw'] ?? '')) < 12) $flash('Kies een wachtwoord van minstens 12 tekens.', 'herstel/' . $seg[2], true);
+            set_setting('password', password_hash((string)$_POST['pw'], PASSWORD_DEFAULT)); set_setting('reset', ''); login((string)$_POST['pw']); $flash('Je nieuwe wachtwoord werkt.', '');
+        }
+        page('Nieuw wachtwoord', '<form method="post" class="small">' . csrf() . '<label>Nieuw wachtwoord (minstens 12 tekens, bijvoorbeeld drie losse woorden)<input type="password" name="pw" minlength="12" required autofocus autocomplete="new-password"></label><button class="btn">Opslaan en inloggen</button></form>', false);
+    }
     if ($post && $sec === 'login') {
         if (!rate_ok('login', 8, 900)) $flash('Te veel pogingen. Wacht een kwartier.', 'login', true);
         if (login((string)($_POST['pw'] ?? ''))) redirect($to());
         $flash('Dit wachtwoord klopt niet.', 'login', true);
     }
     if ($sec !== 'login') redirect($to('login'));
-    page('Inloggen', '<form method="post" class="small">' . csrf() . '<label>Wachtwoord<input type="password" name="pw" required autofocus autocomplete="current-password"></label><button class="btn">Inloggen</button></form>', false);
+    page('Inloggen', '<form method="post" class="small">' . csrf() . '<label>Wachtwoord<input type="password" name="pw" required autofocus autocomplete="current-password"></label><button class="btn">Inloggen</button></form><p><a href="' . e($to('vergeten')) . '">Wachtwoord vergeten?</a></p>', false);
 }
 if ($sec === 'uit' && $post) { $_SESSION = []; session_destroy(); redirect($to('login')); }
-if (in_array($sec, ['login', 'instellen'], true)) redirect($to());
+if (in_array($sec, ['login', 'instellen', 'vergeten', 'herstel'], true)) redirect($to());
 
 $range = fn(string $a, string $b) => e(fmt_date($a, false) . ' - ' . fmt_date($b));
+$dag = fn(string $d) => DAYS['nl'][(int)date('N', strtotime($d)) - 1] . ' ' . fmt_date($d);
+$huis = fn(array $b) => plate($b['house']) . ' ' . e(house_name($b['house'], 'nl'));
+$err_nl = ['dates' => 'Kies een aankomst vanaf vandaag en een latere vertrekdag.', 'rent' => 'Vul de huurprijs in.'];
 ob_start();
 switch ($sec) {
 case '':
     expire_requests();
+    echo '<p class="acts"><a class="btn" href="' . e($to('nieuw')) . '">Nieuwe boeking invoeren</a></p>';
+    foreach (conflicts() as $c) echo '<p class="err">Let op, dubbel geboekt: ' . plate($c['house']) . ' ' . e($c['name']) . ' (' . $range($c['start'], $c['end']) . ') botst met ' . e($c['channel'] ?? 'een blokkade') . ' (' . $range($c['kstart'], $c['kend']) . '). Bel een van de gasten.</p>';
+    $card = function (array $b, string $what, string $btn) use ($to, $huis, $range) { echo '<li><div><strong>' . e($b['name']) . '</strong><span>' . $huis($b) . ', ' . $range($b['start'], $b['end']) . '</span><p>' . e($what) . '</p></div><a class="btn" href="' . e($to("boeking/{$b['id']}")) . '">' . e($btn) . '</a></li>'; };
+    ob_start();
+    foreach (rows("SELECT * FROM bookings WHERE status='requested' ORDER BY created") as $b) $b['source'] === 'beheer' ? $card($b, 'Je hebt deze boeking ingevoerd. Het contract is nog niet verstuurd.', 'Contract nakijken') : $card($b, 'Wil graag komen. Beslis voor ' . date('j-n', (int)$b['expires']) . ' om ' . date('H:i', (int)$b['expires']) . ' uur, daarna komt de week weer vrij.', 'Bekijken en beslissen');
+    foreach (rows("SELECT * FROM bookings WHERE status='accepted' ORDER BY start") as $b) $card($b, $b['signed'] ? 'Is akkoord met het contract, maar het geld is nog niet binnen.' : 'Heeft het contract gekregen, maar is nog niet akkoord.', 'Openen');
+    foreach (rows("SELECT * FROM bookings WHERE status='paid' AND end>=? ORDER BY start", [today()]) as $b) if (($n = next_payment($b)) && rest_date($b) < today()) $card($b, 'Moet nog ' . money($n['cents']) . ' betalen. Dat had al binnen moeten zijn.', 'Openen');
+    foreach (rows("SELECT * FROM bookings WHERE settled=0 AND ((status='paid' AND end<=?) OR status='cancelled') AND EXISTS(SELECT 1 FROM payments p WHERE p.booking_id=bookings.id AND p.status='paid') ORDER BY end", [today()]) as $b) $card($b, $b['status'] === 'paid' ? 'Is vertrokken. Betaal de borg terug.' : 'Heeft geannuleerd. Kijk of er geld terug moet.', 'Afhandelen');
+    $x = ob_get_clean(); echo '<h2>Wat moet je doen?</h2>' . ($x !== '' ? "<ul class=\"cards\">$x</ul>" : '<p class="allok">Niets. Alles is bijgewerkt.</p>');
     $todo = [];
-    if (setting('iban') === '') $todo[] = ['Vul je IBAN in. Zonder kun je geen aanvraag goedkeuren.', 'instellingen'];
-    if (setting('cancel_published') !== '1') $todo[] = ['Lees de annuleringsvoorwaarden (nu een voorstel) en publiceer ze.', 'instellingen'];
-    if (setting('wifi_name') === '') $todo[] = ['Vul de wifi-gegevens in. Gasten zien ze pas na betaling.', 'instellingen'];
-    if (!val("SELECT 1 FROM channels WHERE url<>''")) $todo[] = ['Koppel je andere platformen, anders kun je dubbel geboekt worden.', 'koppelingen'];
-    if (val("SELECT 1 FROM channels WHERE error<>''")) $todo[] = ['Een koppeling geeft een fout. De oude blokkades staan er nog, maar nieuwe boekingen mis je.', 'koppelingen'];
-    if (val('SELECT ok FROM mails ORDER BY id DESC LIMIT 1') === 0) $todo[] = ['De laatste mail kon niet worden verstuurd.', 'instellingen'];
-    if (setting('live') !== '1') $todo[] = ['De site is nog verborgen voor Google.', 'instellingen'];
-    if ($todo) { echo '<section class="todo"><h2>Nog doen</h2><ul>'; foreach ($todo as [$m, $w]) echo '<li><a href="' . e($to($w)) . '">' . e($m) . '</a></li>'; echo '</ul></section>'; }
-    foreach (conflicts() as $c) echo '<p class="err">Dubbel: huis ' . e($c['house']) . ', ' . e($c['name']) . ' (' . $range($c['start'], $c['end']) . ') botst met ' . e($c['channel'] ?? 'een blokkade') . ' (' . $range($c['kstart'], $c['kend']) . ').</p>';
-    $lists = ['Wacht op jou' => "status='requested' ORDER BY created", 'Wacht op aanbetaling' => "status='accepted' ORDER BY start", 'Komt eraan' => "status='paid' AND end>='" . today() . "' ORDER BY start", 'Eerder of niet doorgegaan' => "(status IN ('declined','expired','cancelled') OR (status='paid' AND end<'" . today() . "')) ORDER BY start DESC LIMIT 100"];
-    foreach ($lists as $n => $w) { $r = rows("SELECT * FROM bookings WHERE $w"); echo '<h2>' . e($n) . '</h2>'; if (!$r) { echo '<p class="hint">Geen boekingen.</p>'; continue; }
-        echo '<table class="list"><tbody>'; foreach ($r as $b) echo '<tr><td>' . plate($b['house']) . '</td><td><a href="' . e($to("boeking/{$b['id']}")) . '">' . e($b['name']) . '</a></td><td>' . $range($b['start'], $b['end']) . '</td><td>' . e(money((int)$b['total'])) . '</td><td>' . e(ST[$b['status']]) . ($b['source'] !== 'website' ? ', via ' . e($b['source']) : '') . '</td></tr>'; echo '</tbody></table>'; }
-    $title = 'Boekingen'; break;
+    if (setting('iban') === '') $todo[] = ['Vul je rekeningnummer in. Zonder kun je geen contract versturen.', 'instellingen/betalen'];
+    if (setting('address') === '') $todo[] = ['Vul je adres in. Dat staat onder het contract.', 'instellingen/gegevens'];
+    if (!stripe_on()) $todo[] = ['Koppel Stripe, dan kunnen gasten online betalen.', 'instellingen/betalen'];
+    elseif (preg_match('/^[sr]k_test_/', setting('stripe_key'))) $todo[] = ['Stripe staat in de proefstand. Er komt nog geen echt geld binnen.', 'instellingen/betalen'];
+    if (setting('key_info') === '' || setting('wifi_name') === '') $todo[] = ['Vul in waar de sleutel ligt en wat de wifi is.', 'instellingen/sleutel'];
+    if (!val("SELECT 1 FROM channels WHERE url<>''")) $todo[] = ['Koppel Airbnb en andere platforms, anders kun je dubbel geboekt worden.', 'koppelingen'];
+    if (val("SELECT 1 FROM channels WHERE error<>''")) $todo[] = ['Een platform geeft een fout. Nieuwe boekingen van daar kun je nu missen.', 'koppelingen'];
+    if (val('SELECT ok FROM mails ORDER BY id DESC LIMIT 1') === 0) $todo[] = ['De laatste mail is niet verstuurd. Kijk welke dat was.', 'instellingen/mails'];
+    if (setting('live') !== '1') $todo[] = ['De site is nog verborgen voor Google.', 'instellingen/google'];
+    if ($todo) { echo '<section class="todo"><h2>Nog regelen</h2><ul>'; foreach ($todo as [$m, $w]) echo '<li><a href="' . e($to($w)) . '">' . e($m) . '</a></li>'; echo '</ul></section>'; }
+    echo '<h2>Wie komt er?</h2>'; $r = rows("SELECT * FROM bookings WHERE status='paid' AND end>=? ORDER BY start", [today()]);
+    if (!$r) echo '<p class="hint">Nog geen vaste boekingen.</p>';
+    else { echo '<table class="list"><thead><tr><th>Wanneer</th><th>Huis</th><th>Gast</th><th>Betaald</th></tr></thead><tbody>'; foreach ($r as $b) echo '<tr><td>' . $range($b['start'], $b['end']) . '</td><td>' . $huis($b) . '</td><td><a href="' . e($to("boeking/{$b['id']}")) . '">' . e($b['name']) . '</a>, ' . ((int)$b['adults'] + (int)$b['children']) . ' pers.</td><td>' . (!in_array($b['source'], OWN, true) ? 'via ' . e($b['source']) : (($n = next_payment($b)) ? 'nog ' . e(money($n['cents'])) . ' voor ' . e(fmt_date($n['by'], false)) : 'alles')) . '</td></tr>'; echo '</tbody></table>'; }
+    echo '<p><a href="' . e($to('oud')) . '">Oude en afgewezen boekingen</a></p>';
+    $title = 'Hallo Koert'; break;
+
+case 'oud':
+    $r = rows("SELECT * FROM bookings WHERE status IN ('declined','expired','cancelled') OR (status='paid' AND end<?) ORDER BY start DESC LIMIT 200", [today()]);
+    echo $r ? '<table class="list"><tbody>' : '<p class="hint">Geen boekingen.</p>'; foreach ($r as $b) echo '<tr><td>' . $range($b['start'], $b['end']) . '</td><td>' . $huis($b) . '</td><td><a href="' . e($to("boeking/{$b['id']}")) . '">' . e($b['name']) . '</a></td><td>' . e($b['status'] === 'paid' ? 'Geweest' : ST[$b['status']]) . '</td></tr>'; if ($r) echo '</tbody></table>';
+    $title = 'Oude en afgewezen boekingen'; break;
+
+case 'nieuw':
+    $g = $post ? array_filter($_POST, 'is_scalar') : ['adults' => 2, 'children' => 0]; $bad = null;
+    if ($post) {
+        if (isset(HOUSES[$in('house')])) sync_all(60, $in('house'));
+        $x = create_custom($in('house'), $in('from'), $in('to'), $cents($in('rent')), $g);
+        if (isset($x['booking'])) { q('UPDATE bookings SET extra=? WHERE id=?', [mb_substr($in('extra'), 0, 1000), $x['booking']['id']]); $flash('De boeking staat erin. Kijk het contract na en verstuur het.', "boeking/{$x['booking']['id']}"); }
+        $bad = $err_nl[$x['error']] ?? t('err.' . $x['error'], [], 'nl');
+    }
+    $f = fn(string $k) => e((string)($g[$k] ?? ''));
+    echo '<p>Voor gasten die bellen of mailen, of die andere dagen komen dan zaterdag tot zaterdag. Er wordt nog niets verstuurd.</p>' . ($bad ? '<p class="err" role="alert">' . e($bad) . '</p>' : '') . '<form method="post" class="form">' . csrf() . '<h2>Wie?</h2><label>Naam<input name="name" required value="' . $f('name') . '"></label><label>Mailadres<input type="email" name="email" required value="' . $f('email') . '"></label><label>Telefoon (mag leeg)<input name="phone" value="' . $f('phone') . '"></label><label>Taal van het contract en de mails<select name="lang">'; foreach (LANGS as $l => $n) echo '<option value="' . $l . '"' . (($g['lang'] ?? 'nl') === $l ? ' selected' : '') . '>' . e($n) . '</option>';
+    echo '</select></label><h2>Waar en wanneer?</h2><label>Huis<select name="house">'; foreach (HOUSES as $h => $_) echo '<option value="' . $h . '"' . ((string)($g['house'] ?? '') === (string)$h ? ' selected' : '') . '>' . $h . ', ' . e(house_name((string)$h)) . '</option>';
+    echo '</select></label><div class="grid"><label>Aankomst<input type="date" name="from" required min="' . today() . '" value="' . $f('from') . '"></label><label>Vertrek<input type="date" name="to" required value="' . $f('to') . '"></label><label>Volwassenen<input type="number" name="adults" min="1" max="7" required value="' . $f('adults') . '"></label><label>Kinderen<input type="number" name="children" min="0" max="6" value="' . $f('children') . '"></label></div><h2>Wat kost het?</h2><label>Huur voor het hele verblijf, in euro<input name="rent" inputmode="decimal" required value="' . $f('rent') . '"></label><p class="hint">Schoonmaak, toeristenbelasting en borg komen er vanzelf bij. Die kun je zo nog aanpassen.</p><label>Extra afspraak in het contract (mag leeg)<textarea name="extra" rows="3" placeholder="Mocht de derde persoon niet komen, dan krijgt u het teveel betaalde met de borg terug.">' . $f('extra') . '</textarea></label><button class="btn">Verder naar het contract</button></form>';
+    $title = 'Nieuwe boeking'; break;
 
 case 'boeking':
-    $b = row('SELECT * FROM bookings WHERE id=?', [$id]) ?? redirect($to());
+    $b = row('SELECT * FROM bookings WHERE id=?', [$id]) ?? redirect($to()); $own = in_array($b['source'], OWN, true);
     if ($post) {
-        if ($in('do') === 'note') { q('UPDATE bookings SET note=? WHERE id=?', [$in('note'), $id]); $flash('Notitie opgeslagen.', "boeking/$id"); }
-        if ($in('do') === 'wis' && !in_array($b['status'], ['requested', 'accepted', 'paid'], true)) { q('DELETE FROM bookings WHERE id=?', [$id]); q('DELETE FROM mails WHERE rcpt=?', [$b['email']]); $flash('Boeking en gastgegevens gewist.', ''); }
-        if ($in('do') === 'accepted') sync_all(60, $b['house']);
-        $x = set_status($id, $in('do'));
-        $flash(match ($x) { null => 'Opgeslagen. De gast krijgt een mail.', 'setup' => 'Vul eerst je IBAN in en publiceer de annuleringsvoorwaarden bij Instellingen.', 'taken' => 'Deze week is intussen bezet. Goedkeuren kan niet meer.', default => 'Dit kan niet bij de huidige status.' }, "boeking/$id", $x !== null);
+        $do = $in('do'); $here = "boeking/$id";
+        if ($do === 'note') { q('UPDATE bookings SET note=? WHERE id=?', [$in('note'), $id]); $flash('Notitie opgeslagen.', $here); }
+        if ($do === 'wis' && !in_array($b['status'], ['requested', 'accepted', 'paid'], true)) {
+            if (received($id) > 0 && !$b['settled']) $flash('Er staat nog geld van deze gast. Handel dat eerst af.', $here, true);
+            q('DELETE FROM bookings WHERE id=?', [$id]); q('DELETE FROM mails WHERE rcpt=?', [$b['email']]); $flash('Boeking en gastgegevens gewist.', '');
+        }
+        if (in_array($do, ['offer', 'send'], true)) {
+            $bad = update_offer($b, (int)$in('adults'), (int)$in('children'), $cents($in('rent')), $cents($in('cleaning')), $cents($in('borg')), $in('extra')); if ($bad) $flash($bad, $here, true);
+            if ($do === 'offer') { if ($b['status'] === 'accepted') q('UPDATE bookings SET contract=? WHERE id=?', [make_contract(row('SELECT * FROM bookings WHERE id=?', [$id])), $id]); $flash('Aangepast. Kijk het contract hieronder na.', $here); }
+            if ($b['status'] === 'accepted') { q('UPDATE bookings SET contract=? WHERE id=?', [make_contract(row('SELECT * FROM bookings WHERE id=?', [$id])), $id]); $ok = mail_guest(row('SELECT * FROM bookings WHERE id=?', [$id]), 'accepted'); $flash($ok ? 'Het nieuwe contract is verstuurd.' : 'Het contract is aangepast, maar de mail is niet verstuurd.', $here, !$ok); }
+            sync_all(60, $b['house']); $do = 'accepted';
+        }
+        if ($do === 'bank') { $c = $cents($in('amount')); $flash(($ok = $c > 0 && in_array($b['status'], ['accepted', 'paid'], true) && bank_payment($id, $c, $in('nonce'))) ? money($c) . ' genoteerd. De gast krijgt een mail als de boeking vast is of alles betaald is.' : 'Vul een bedrag in.', $here, !$ok); }
+        if ($do === 'remind') { $ok = next_payment($b) && mail_guest($b, $b['status'] === 'accepted' ? 'accepted' : (rest_date($b) < today() ? 'late' : 'rest')); $flash($ok ? 'De herinnering is verstuurd.' : 'De mail is niet verstuurd.', $here, !$ok); }
+        if ($do === 'check') { try { check_payments($id); $flash('Nagekeken bij Stripe.', $here); } catch (RuntimeException $x) { $flash($x->getMessage(), $here, true); } }
+        if (in_array($do, ['refund', 'refund_bank'], true)) { $c = $cents($in('amount')); $bad = refund($b, $c, $in('nonce'), $do === 'refund', $in('reason')); $flash($bad ?? money($c) . ($do === 'refund' ? ' is teruggestort via Stripe.' : ' genoteerd als teruggestort.') . ' De gast krijgt een mail.', $here, $bad !== null); }
+        if ($do === 'settle') { q('UPDATE bookings SET settled=1 WHERE id=?', [$id]); $flash('Afgehandeld.', $here); }
+        $x = in_array($do, ['accepted', 'declined', 'cancelled'], true) ? set_status($id, $do) : 'state';
+        $flash(match ($x) { null => ['accepted' => 'Het contract is verstuurd.', 'declined' => 'Afgewezen. De gast krijgt een mail.', 'cancelled' => 'Geannuleerd. De gast krijgt een mail.'][$do], 'setup' => 'Vul eerst je rekeningnummer in bij Instellingen, Betalen.', 'taken' => 'Deze dagen zijn intussen bezet. Goedkeuren kan niet meer.', default => 'Dit kan nu niet.' }, $here, $x !== null);
     }
-    echo '<p>' . plate($b['house'], 'big') . '</p><p class="lead">' . $range($b['start'], $b['end']) . '<br><strong>' . e(ST[$b['status']]) . '</strong></p>';
-    if ($b['expires']) echo '<p>De week blijft vastgehouden tot ' . date('j-n-Y H:i', (int)$b['expires']) . '.</p>';
-    $acts = ['requested' => ['accepted' => 'Goedkeuren', 'declined' => 'Afwijzen'], 'expired' => ['accepted' => 'Alsnog goedkeuren', 'declined' => 'Afwijzen'], 'accepted' => ['paid' => 'Aanbetaling is binnen', 'cancelled' => 'Annuleren'], 'paid' => ['cancelled' => 'Annuleren'], 'declined' => ['wis' => 'Gegevens wissen'], 'cancelled' => ['wis' => 'Gegevens wissen']][$b['status']] ?? [];
-    echo '<form method="post" class="acts">' . csrf(); foreach ($acts as $k => $n) echo '<button name="do" value="' . $k . '" class="' . (in_array($k, ['accepted', 'paid'], true) ? 'btn' : 'plain') . '">' . $n . '</button>'; echo '</form>';
-    echo '<p>' . (int)$b['adults'] . ' volwassenen, ' . (int)$b['children'] . ' kinderen, taal ' . e(LANGS[$b['lang']]) . '<br><a href="mailto:' . e($b['email']) . '">' . e($b['email']) . '</a><br>' . e($b['phone']) . '</p>';
-    if ($b['message'] !== '') echo '<blockquote>' . nl2br(e($b['message'])) . '</blockquote>';
-    echo quote_html(['lines' => json_decode($b['quote'], true), 'total' => (int)$b['total'], 'down' => (int)$b['down'], 'borg' => (int)$b['borg']]) . '<p>Kenmerk bij de betaling: <strong>V' . $id . '</strong><br><a href="' . e(url("{$b['lang']}/b/{$b['token']}")) . '">Pagina van de gast</a></p>';
-    echo '<form method="post">' . csrf() . '<label>Notitie, alleen voor jou<textarea name="note" rows="3">' . e($b['note']) . '</textarea></label><button class="plain" name="do" value="note">Notitie opslaan</button></form>';
+    $got = received($id); $due = next_payment($b); $st = $b['status']; $edit = !$b['signed'] && !$got && in_array($st, ['requested', 'expired', 'accepted'], true); $nonce = '<input type="hidden" name="nonce" value="' . bin2hex(random_bytes(8)) . '">';
+    echo '<p class="lead">' . $huis($b) . '<br>' . e($dag($b['start'])) . ' tot ' . e($dag($b['end'])) . '<br>' . (int)$b['adults'] . ' volwassenen' . ((int)$b['children'] ? ' en ' . (int)$b['children'] . ' kinderen' : '') . '</p>';
+    if ($own && in_array($st, ['requested', 'accepted', 'paid'], true)) {
+        $step = $st === 'requested' ? 0 : ($st === 'accepted' ? ($b['signed'] ? 2 : 1) : (fully_paid($b) ? ($b['settled'] ? 5 : 4) : 3)); echo '<ol class="steps">';
+        foreach (['Aanvraag', 'Contract akkoord', 'Aanbetaald', 'Alles betaald', 'Borg terug'] as $i => $n) echo '<li' . ($i < $step ? ' class="done"' : ($i === $step ? ' aria-current="step"' : '')) . '>' . $n . '</li>'; echo '</ol>';
+    } else echo '<p><strong>' . e(ST[$st]) . '</strong>' . ($own ? '' : ', via ' . e($b['source'])) . '</p>';
+    if ($b['message'] !== '') echo '<h2>Bericht van de gast</h2><blockquote>' . nl2br(e($b['message'])) . '</blockquote>';
+
+    echo '<section class="now"><h2>Wat nu?</h2>';
+    if ($edit) {
+        $l = array_column(json_decode($b['quote'], true), 'cents', 'k'); $rent = $l['rent'] ?? $l['rent_nights'] ?? 0;
+        echo '<p>' . ($st === 'accepted' ? 'De gast heeft het contract, maar is nog niet akkoord. Je kunt het nog aanpassen en opnieuw versturen.' : 'Kijk of dit klopt. Het contract hieronder vult zich vanzelf. Wat rood is, hoort bij deze gast.') . '</p>';
+        if ($b['expires']) echo '<p class="hint">Beslis voor ' . date('j-n H:i', (int)$b['expires']) . ' uur, daarna komt de week weer vrij.</p>';
+        echo '<form method="post" class="form">' . csrf() . '<div class="grid"><label>Huur in euro<input name="rent" inputmode="decimal" value="' . e($eur($rent)) . '"></label><label>Schoonmaak<input name="cleaning" inputmode="decimal" value="' . e($eur($l['cleaning'] ?? 0)) . '"></label><label>Borg<input name="borg" inputmode="decimal" value="' . e($eur($b['borg'])) . '"></label><label>Volwassenen<input type="number" name="adults" min="1" max="7" value="' . (int)$b['adults'] . '"></label><label>Kinderen<input type="number" name="children" min="0" max="6" value="' . (int)$b['children'] . '"></label></div><label>Extra afspraak in het contract (mag leeg)<textarea name="extra" rows="2">' . e($b['extra']) . '</textarea></label><button class="plain" name="do" value="offer">Contract bijwerken</button><div class="contract prose">' . contract_preview($b) . '</div>';
+        if ($b['lang'] !== 'nl') echo '<details class="item"><summary>Hetzelfde contract in het Nederlands</summary><div class="contract prose">' . contract_preview($b, 'nl') . '</div></details>';
+        echo '<p class="acts"><button class="btn" name="do" value="send" data-confirm="Het contract nu naar ' . e($b['email']) . ' sturen?">' . ($st === 'accepted' ? 'Opnieuw versturen' : 'Goedkeuren en contract versturen') . '</button></p></form>';
+    } elseif ($due && $b['end'] > today()) {
+        echo '<p>' . ($st === 'accepted' ? e($b['signed_name'] ?: 'De gast') . ' is akkoord. We wachten op ' . e(money($due['cents'])) . '.' : 'De boeking staat vast. Er moet nog ' . e(money($due['cents'])) . ' binnenkomen, uiterlijk ' . e(fmt_date($due['by'])) . '. De gast krijgt een week van tevoren vanzelf een herinnering.') . '</p>';
+    } elseif ($st === 'paid' && $b['end'] > today()) echo '<p>Niets. ' . ($own ? 'Alles is betaald en de gast heeft de sleutelinformatie.' : 'Deze boeking loopt via ' . e($b['source']) . '.') . '</p>';
+    elseif ($got > 0 && !$b['settled']) {
+        $txt = ''; $sum = 0;
+        if ($st === 'cancelled') { $back = cancel_refund($b); $txt = t('refund.cancel', [], $b['lang']); echo '<p>De gast heeft ' . e(money($got)) . ' betaald. Volgens de regels in het contract krijgt hij of zij ' . e(money($back)) . ' terug. Je mag het bedrag aanpassen.</p>'; }
+        else {
+            $k = max(0, (int)($_GET['kwh'] ?? 0)); $w = max(0, (int)($_GET['wood'] ?? 0)); $o = $cents((string)(is_scalar($_GET['other'] ?? null) ? $_GET['other'] : '')); $why = clean_line((string)(is_scalar($_GET['why'] ?? null) ? $_GET['why'] : ''));
+            $n = max(1, (int)round(nights($b['start'], $b['end']) / 7 * (int)setting('kwh_free'))); $xk = max(0, $k - $n); $ck = $xk * (int)setting('kwh'); $cw = $w * (int)setting('wood'); $back = max(0, $got - (int)$b['total'] - $ck - $cw - $o);
+            $names = array_map('trim', explode('|', t('refund.lines', ['kwh' => $xk, 'wood' => $w, 'why' => $why ?: '-'], $b['lang']))); $m = fn(int $c) => money($c, $b['lang']);
+            $txt = $names[0] . ': ' . $m((int)$b['borg']); foreach ([[1, $ck], [2, $cw], [3, $o]] as [$i, $c]) if ($c) $txt .= "\n" . ($names[$i] ?? '') . ': - ' . $m($c);
+            if ($due) echo '<p class="err">Van de huur en borg is ' . e(money($due['cents'])) . ' nooit binnengekomen. Dat is hieronder al van het bedrag af.</p>'; echo '<p>De gast is vertrokken. Vul in wat er van de borg af moet. Niets? Laat het leeg.</p><form class="form" method="get"><div class="grid"><label>Stroom verbruikt, in kWh<input type="number" min="0" name="kwh" value="' . ($k ?: '') . '"></label><label>Extra manden hout<input type="number" min="0" name="wood" value="' . ($w ?: '') . '"></label><label>Schade of extra schoonmaak, in euro<input name="other" inputmode="decimal" value="' . ($o ? e($eur($o)) : '') . '"></label><label>Waarvoor?<input name="why" value="' . e($why) . '"></label></div><p class="hint">Bij dit verblijf zijn ' . $n . ' kWh inbegrepen.</p><button class="plain">Uitrekenen</button></form>';
+        }
+        $can = stripe_on() && $back > 0 && stripe_refundable($id, $back) !== null;
+        echo '<form method="post" class="form refund">' . csrf() . $nonce . '<label>Terug naar de gast, in euro<input name="amount" inputmode="decimal" value="' . e($eur($back)) . '"></label><label>Uitleg in de mail<textarea name="reason" rows="4">' . e($txt) . '</textarea></label><p class="acts">' . ($can ? '<button class="btn" name="do" value="refund" data-confirm="Dit bedrag nu terugstorten? Dat kun je niet terugdraaien.">Terugstorten via Stripe</button> ' : '') . '<button class="' . ($can ? 'plain' : 'btn') . '" name="do" value="refund_bank" data-confirm="Heb je dit bedrag echt zelf overgemaakt? De gast krijgt een mail.">Ik heb het zelf overgemaakt</button> <button class="plain" name="do" value="settle" data-confirm="Afsluiten zonder iets terug te betalen?">Er gaat niets terug</button></p></form>';
+    } else echo '<p>Niets. Dit is afgehandeld.</p>';
+    if (in_array($st, ['accepted', 'paid'], true) && $due) echo '<div class="acts"><form method="post">' . csrf() . '<button class="plain" name="do" value="remind">Stuur een herinnering</button> ' . (val("SELECT 1 FROM payments WHERE booking_id=? AND status='open'", [$id]) ? '<button class="plain" name="do" value="check">Kijk of er via Stripe betaald is</button>' : '') . '</form></div><details class="item"><summary>Het geld staat op mijn bankrekening</summary><form method="post" class="row">' . csrf() . $nonce . '<label>Bedrag in euro<input name="amount" inputmode="decimal" value="' . e($eur($due['cents'])) . '"></label><button class="btn" name="do" value="bank">Geld is binnen</button></form></details>';
+    if ($st === 'requested') echo '<form method="post">' . csrf() . '<button class="plain" name="do" value="declined" data-confirm="De aanvraag afwijzen? De gast krijgt een mail.">Afwijzen</button></form>';
+    if (in_array($st, ['accepted', 'paid'], true) && $b['end'] > today()) echo '<form method="post">' . csrf() . '<button class="plain" name="do" value="cancelled" data-confirm="Deze boeking echt annuleren? De gast krijgt een mail en de week komt weer vrij.">Boeking annuleren</button></form>';
+    echo '</section>';
+
+    echo '<h2>Gast</h2><p><a href="mailto:' . e($b['email']) . '">' . e($b['email']) . '</a>' . ($b['phone'] !== '' ? '<br><a href="tel:' . e(preg_replace('/[^+\d]/', '', $b['phone'])) . '">' . e($b['phone']) . '</a>' : '') . '<br>Taal: ' . e(LANGS[$b['lang']]) . '<br><a href="' . e(url("{$b['lang']}/b/{$b['token']}")) . '" target="_blank" rel="noopener">Bekijk wat de gast ziet</a></p>';
+    if (!$edit) { echo '<h2>Geld</h2>' . quote_html(['lines' => json_decode($b['quote'], true), 'total' => (int)$b['total'], 'down' => (int)$b['down'], 'borg' => (int)$b['borg']]); $r = rows("SELECT * FROM payments WHERE booking_id=? AND status='paid' ORDER BY paid", [$id]);
+        if ($r) { echo '<table class="list"><tbody>'; foreach ($r as $x) echo '<tr><td>' . date('j-n-Y', (int)$x['paid']) . '</td><td>' . ($x['kind'] === 'refund' ? 'Terugbetaald' : 'Ontvangen') . ($x['method'] === 'stripe' ? ' via Stripe' : ' via de bank') . '</td><td>' . e(money((int)$x['cents'])) . '</td></tr>'; echo '</tbody></table>'; } }
+    if ($b['contract'] !== '' && !$edit) echo '<details class="item"><summary>Contract' . ($b['signed'] ? ', akkoord op ' . date('j-n-Y H:i', (int)$b['signed']) . ' door ' . e($b['signed_name']) : '') . '</summary><div class="contract prose">' . rich($b['contract']) . '</div></details>';
+    echo '<p>Kenmerk: <strong>' . e(booking_ref($b)) . '</strong></p><form method="post" class="form">' . csrf() . '<label>Notitie, alleen voor jou<textarea name="note" rows="3">' . e($b['note']) . '</textarea></label><button class="plain" name="do" value="note">Notitie opslaan</button></form>';
+    if (in_array($st, ['declined', 'cancelled', 'expired'], true)) echo '<form method="post">' . csrf() . '<button class="plain" name="do" value="wis" data-confirm="Alle gegevens van deze gast wissen?">Gegevens van deze gast wissen</button></form>';
     $title = $b['name']; break;
 
 case 'agenda':
@@ -93,7 +196,18 @@ case 'agenda':
         if (!is_free($h, $a, $z)) $flash('In die periode is het huis al bezet.', 'agenda', true);
         q('INSERT INTO blocks(house,start,end,label) VALUES(?,?,?,?)', [$h, $a, $z, clean_line($in('label', 'Geblokkeerd'))]); $flash('Periode geblokkeerd.', 'agenda');
     }
-    echo '<form method="post" class="row">' . csrf() . '<label>Huis<select name="house"><option>26</option><option>28</option></select></label><label>Van<input type="date" name="from" required></label><label>Tot (vertrekdag)<input type="date" name="to" required></label><label>Reden<input name="label" placeholder="Eigen gebruik"></label><button class="btn">Blokkeren</button></form>';
+    echo '<p>Ga je zelf naar een huis, of is het bezet? Blokkeer dan die dagen.</p><form method="post" class="row">' . csrf() . '<label>Huis<select name="house"><option>26</option><option>28</option></select></label><label>Van<input type="date" name="from" required></label><label>Tot (vertrekdag)<input type="date" name="to" required></label><label>Reden<input name="label" placeholder="Eigen gebruik"></label><button class="btn">Blokkeren</button></form>';
+    $occ = []; $z = (new DateTimeImmutable('first day of this month'))->modify('+12 months')->format('Y-m-d'); $first = date('Y-m-01');
+    foreach (rows("SELECT id,house,start,end,name label,status st FROM bookings WHERE start<? AND end>? AND status IN " . HOLDING . " UNION ALL SELECT NULL,k.house,k.start,k.end,COALESCE(c.name,k.label),'block' FROM blocks k LEFT JOIN channels c ON c.id=k.channel_id WHERE k.start<? AND k.end>?", [$z, $first, $z, $first]) as $x) for ($d = max($x['start'], $first); $d < min($x['end'], $z); $d = add_days($d, 1)) $occ[$x['house']][$d] = $x;
+    $cal = '<p class="legend"><span><i class="k paid"></i> Vast</span><span><i class="k accepted"></i> Wacht op betaling</span><span><i class="k requested"></i> Aanvraag</span><span><i class="k block"></i> Geblokkeerd of ander platform</span></p><div class="cals">';
+    for ($m = new DateTimeImmutable($first); $m->format('Y-m-d') < $z; $m = $m->modify('+1 month')) {
+        $cal .= '<section><h3>' . e(ucfirst(month_name($m->format('Y-m-d'))) . $m->format(' Y')) . '</h3><table class="cal"><thead><tr>'; foreach (['ma', 'di', 'wo', 'do', 'vr', 'za', 'zo'] as $n) $cal .= "<th scope=\"col\">$n</th>"; $cal .= '</tr></thead><tbody><tr>' . str_repeat('<td></td>', (int)$m->format('N') - 1);
+        for ($i = 1, $n = (int)$m->format('t'); $i <= $n; $i++) { $d = $m->format('Y-m-') . sprintf('%02d', $i); $cal .= '<td' . ($d === today() ? ' class="today"' : '') . "><b>$i</b>";
+            foreach (HOUSES as $h => $_) { $x = $occ[(string)$h][$d] ?? null; $cal .= !$x ? '<span class="k free">' . $h . '</span>' : ($x['id'] ? '<a class="k ' . $x['st'] . '" href="' . e($to("boeking/{$x['id']}")) . '" title="' . e($x['label']) . '">' . $h . '</a>' : '<span class="k block" title="' . e($x['label']) . '">' . $h . '</span>'); }
+            $cal .= '</td>' . ((int)date('N', strtotime($d)) === 7 && $i < $n ? '</tr><tr>' : ''); }
+        $cal .= '</tr></tbody></table></section>';
+    }
+    echo '<h2>Overzicht</h2>' . $cal . '</div>';
     foreach (HOUSES as $h => $_) {
         echo '<h2>' . plate((string)$h) . ' ' . e(house_name((string)$h)) . '</h2>';
         $r = rows("SELECT start,end,name label,status,id bid,NULL kid,NULL ch FROM bookings WHERE house=? AND end>=? AND status IN " . HOLDING . " UNION ALL SELECT k.start,k.end,k.label,'',NULL,k.id,c.name FROM blocks k LEFT JOIN channels c ON c.id=k.channel_id WHERE k.house=? AND k.end>=? ORDER BY 1", [(string)$h, today(), (string)$h, today()]);
@@ -119,18 +233,30 @@ case 'prijzen':
     echo '<h2>Volgend jaar</h2><form method="post">' . csrf() . '<input type="hidden" name="year" value="' . $y . '"><button class="plain" name="do" value="jaar">Neem de prijzen van ' . $y . ' over voor ' . ($y + 1) . '</button></form>';
     $title = 'Prijzen'; break;
 
+case 'site':
+    echo '<p>Wat wil je aanpassen? Je ziet het meteen op de website.</p><div class="tiles">';
+    foreach ([['teksten', 'Teksten', 'Alles wat er op de site staat, in vier talen'], ['fotos', "Foto's", 'Toevoegen, weghalen en de volgorde'], ['vragen', 'Vragen en antwoorden', 'De pagina met veelgestelde vragen'], ['reviews', 'Reviews', 'Wat gasten schrijven'], ['teksten/contract/nl', 'Contract', 'De vaste tekst van het contract'], ['teksten/mail/nl', 'Mails aan gasten', 'De mails die vanzelf worden verstuurd']] as [$u, $n, $x]) echo '<a href="' . e($to($u)) . '"><strong>' . e($n) . '</strong><span>' . e($x) . '</span></a>';
+    echo '</div>'; $title = 'Website aanpassen'; break;
+
 case 'teksten':
-    $g = isset(GROUPS[$seg[2] ?? '']) ? $seg[2] : 'hero'; $l = isset(LANGS[$seg[3] ?? '']) ? $seg[3] : 'nl'; $def = default_texts($l);
-    $keys = array_filter(array_keys(default_texts('nl')), fn($k) => explode('.', (string)$k)[0] === $g);
+    $all = array_replace(...array_values(GROUPS)); $g = isset($all[$seg[2] ?? '']) ? $seg[2] : 'hero'; $l = isset(LANGS[$seg[3] ?? '']) ? $seg[3] : 'nl'; $def = default_texts($l); $find = trim((string)(is_string($_GET['zoek'] ?? null) ? $_GET['zoek'] : ''));
+    $keys = array_filter(array_map('strval', array_keys(default_texts('nl'))), fn($k) => $find !== '' ? mb_stripos(t($k, [], $l), $find) !== false : explode('.', $k)[0] === $g);
     if ($post) {
-        foreach ($keys as $k) { $v = $_POST['t'][$k] ?? null; if (!is_string($v)) continue; $v = trim(str_replace("\r\n", "\n", $v));
+        foreach ((array)($_POST['t'] ?? []) as $k => $v) { $k = (string)$k; if (!is_string($v) || !isset($def[$k])) continue; $v = trim(str_replace("\r\n", "\n", $v));
             $v === '' || $v === $def[$k] ? q('DELETE FROM texts WHERE lang=? AND k=?', [$l, $k]) : q('INSERT INTO texts VALUES(?,?,?) ON CONFLICT(lang,k) DO UPDATE SET v=excluded.v', [$l, $k, $v]); }
-        $flash('Teksten opgeslagen.', "teksten/$g/$l");
+        $flash('Opgeslagen. Het staat nu op de site.', "teksten/$g/$l" . ($find !== '' ? '?zoek=' . rawurlencode($find) : ''));
     }
-    echo '<nav class="tabs">'; foreach (LANGS as $x => $n) echo '<a href="' . e($to("teksten/$g/$x")) . '"' . ($x === $l ? ' aria-current="true"' : '') . '>' . e($n) . '</a>'; echo '</nav><div class="split"><nav class="side">'; foreach (GROUPS as $x => $n) echo '<a href="' . e($to("teksten/$x/$l")) . '"' . ((string)$x === $g ? ' aria-current="true"' : '') . '>' . e($n) . '</a>';
-    echo '</nav><form method="post">' . csrf() . '<p class="hint">Een lege regel maakt een nieuwe alinea, een streepje een lijst en ## een kopje. Een link maak je zo: [woorden](https://adres). Bij de wandelingen staat elke route op een eigen regel: naam | afstand | uitleg | link. Laat woorden tussen accolades staan, zoals {house}: daar komt vanzelf de juiste naam of prijs. Maak een veld leeg om de oorspronkelijke tekst terug te halen.</p>';
-    foreach ($keys as $k) { $v = t((string)$k, [], $l); echo '<label><code>' . e($k) . '</code>' . ($l !== 'nl' ? '<small class="ref">' . nl2br(e(t((string)$k, [], 'nl'))) . '</small>' : '') . '<textarea name="t[' . e($k) . ']" rows="' . min(16, max(1, substr_count($v, "\n") + 1 + intdiv(mb_strlen($v), 90))) . '">' . e($v) . '</textarea></label>'; }
-    echo '<button class="btn">Teksten opslaan</button></form></div>'; $title = 'Teksten: ' . GROUPS[$g]; break;
+    $name = ['title' => 'Kop', 't' => 'Tekst', 'body' => 'Tekst', 'subject' => 'Onderwerp van de mail', 'intro' => 'Inleiding', 'cta' => 'Knop of link', 'facts' => 'Lijst "Wat er is"', 'rooms' => 'Kamer voor kamer', 'know' => 'Goed om te weten', 'beds' => 'Bedden', 'name' => 'Naam'];
+    $where = ['mail' => ['requested' => 'Aanvraag ontvangen', 'accepted' => 'Contract', 'paid' => 'Aanbetaling binnen', 'complete' => 'Alles betaald', 'rest' => 'Herinnering restbedrag', 'late' => 'Te laat met betalen', 'refund' => 'Geld terug', 'declined' => 'Afgewezen', 'cancelled' => 'Geannuleerd', 'sign' => 'Ondertekening'], 'house' => ['26' => 'Rivierhuis', '28' => 'Vissershuis'], 'guide' => ['26' => 'Rivierhuis', '28' => 'Vissershuis', 'common' => 'Beide huizen'], 'cmp' => ['26' => 'Rivierhuis', '28' => 'Vissershuis']];
+    $label = function (string $k) use ($name, $where, $all, $find): string { $p = explode('.', $k); $x = []; if ($find !== '') $x[] = $all[$p[0]] ?? ''; foreach (array_slice($p, 1) as $y) if (isset($where[$p[0]][$y])) $x[] = $where[$p[0]][$y]; $z = $name[end($p)] ?? ''; if ($z !== '' && !in_array($z, $x, true)) $x[] = $z; return implode(', ', array_filter($x)) ?: 'Tekst'; };
+    echo '<form method="get" class="row findtext"><label>Zoek een zin die je op de site ziet<input type="search" name="zoek" value="' . e($find) . '" placeholder="bijvoorbeeld: voeten in het water"></label><button class="btn">Zoeken</button></form>';
+    echo '<nav class="tabs" aria-label="Taal">'; foreach (LANGS as $x => $n) echo '<a href="' . e($to("teksten/$g/$x") . ($find !== '' ? '?zoek=' . rawurlencode($find) : '')) . '"' . ($x === $l ? ' aria-current="true"' : '') . '>' . e($n) . '</a>'; echo '</nav><div class="split"><nav class="side" aria-label="Onderdeel">'; foreach (GROUPS as $head => $gs) { echo '<h2>' . e($head) . '</h2>'; foreach ($gs as $x => $n) echo '<a href="' . e($to("teksten/$x/$l")) . '"' . ((string)$x === (string)$g && $find === '' ? ' aria-current="true"' : '') . '>' . e($n) . '</a>'; }
+    echo '</nav><form method="post" data-guard>' . csrf();
+    if (!$keys) echo '<p>Niets gevonden. Probeer één woord uit de zin.</p>';
+    echo '<details class="item"><summary>Hoe werkt dit?</summary><ul><li>Verander de tekst en klik onderaan op Opslaan.</li><li>Sla een regel over voor een nieuwe alinea. Begin met een streepje voor een lijst.</li><li>Woorden tussen { en } laat je staan. Daar komt vanzelf de naam, datum of prijs.</li><li>Iets fout gegaan? Maak het vak leeg en sla op. Dan komt de eerste tekst terug.</li><li>Pas je een taal aan, denk dan ook aan de andere drie.</li></ul></details>';
+    if ($g === 'contract' && $find === '') echo '<p>Dit is de vaste tekst. Naam, data en bedragen vult de site per gast in. Contracten die al verstuurd zijn, veranderen niet mee.</p>';
+    foreach ($keys as $k) { $v = t($k, [], $l); echo '<label title="' . e($k) . '">' . e($label($k)) . ($l !== 'nl' ? '<small class="ref">' . nl2br(e(t($k, [], 'nl'))) . '</small>' : '') . '<textarea name="t[' . e($k) . ']" rows="' . min(24, max(1, substr_count($v, "\n") + 1 + intdiv(mb_strlen($v), 80))) . '">' . e($v) . '</textarea></label>'; }
+    echo '<p class="save"><button class="btn">Opslaan</button></p></form></div>'; $title = $find !== '' ? 'Teksten met "' . $find . '"' : 'Teksten: ' . $all[$g]; break;
 
 case 'vragen':
     if ($post) {
@@ -144,7 +270,7 @@ case 'vragen':
     foreach ($r as $x) { $d = json_decode($x['data'], true); echo '<details class="item"><summary>' . e($d['nl']['q'] ?? 'Nieuwe vraag toevoegen') . '</summary><form method="post">' . csrf() . '<input type="hidden" name="id" value="' . $x['id'] . '">';
         foreach (LANGS as $l => $n) echo '<fieldset><legend>' . e($n) . '</legend><label>Vraag<input name="q[' . $l . ']" value="' . e($d[$l]['q'] ?? '') . '"></label><label>Antwoord<textarea name="a[' . $l . ']" rows="3">' . e($d[$l]['a'] ?? '') . '</textarea></label></fieldset>';
         echo '<label class="num">Rubriek<select name="cat">'; foreach (FAQ_CATS as $c) echo '<option value="' . $c . '"' . ($c === ($d['cat'] ?? '') ? ' selected' : '') . '>' . e(t("faq.cat.$c", [], 'nl')) . '</option>'; echo '</select></label>';
-        echo '<label class="num">Volgorde<input type="number" name="sort" value="' . (int)$x['sort'] . '"></label><button class="btn">Vraag opslaan</button> ' . ($x['id'] ? '<button class="plain" name="del" value="' . $x['id'] . '" formnovalidate>Verwijderen</button>' : '') . '</form></details>'; }
+        echo '<label class="num">Plek in de lijst<input type="number" name="sort" value="' . (int)$x['sort'] . '"></label><button class="btn">Vraag opslaan</button> ' . ($x['id'] ? '<button class="plain" name="del" value="' . $x['id'] . '" formnovalidate data-confirm="Echt verwijderen?">Verwijderen</button>' : '') . '</form></details>'; }
     $title = 'Vragen'; break;
 
 case 'reviews':
@@ -156,7 +282,7 @@ case 'reviews':
     }
     echo '<p>De eerste vijf staan op de voorpagina. Neem reviews letterlijk over en verzin ze nooit: nepreviews zijn in de EU verboden.</p>';
     $r = rows('SELECT * FROM reviews ORDER BY sort,id'); $r[] = ['id' => 0, 'name' => '', 'date' => today(), 'body' => '', 'visible' => 1, 'sort' => count($r)];
-    foreach ($r as $x) echo '<details class="item"><summary>' . e($x['name'] ?: 'Nieuwe review toevoegen') . '</summary><form method="post">' . csrf() . '<input type="hidden" name="id" value="' . $x['id'] . '"><label>Naam<input name="name" value="' . e($x['name']) . '"></label><label>Datum<input type="date" name="date" value="' . e($x['date']) . '"></label><label>Tekst<textarea name="body" rows="5">' . e($x['body']) . '</textarea></label><label class="num">Volgorde<input type="number" name="sort" value="' . (int)$x['sort'] . '"></label><label class="check"><input type="checkbox" name="visible"' . ($x['visible'] ? ' checked' : '') . '> Tonen op de site</label><button class="btn">Review opslaan</button> ' . ($x['id'] ? '<button class="plain" name="del" value="' . $x['id'] . '" formnovalidate>Verwijderen</button>' : '') . '</form></details>';
+    foreach ($r as $x) echo '<details class="item"><summary>' . e($x['name'] ?: 'Nieuwe review toevoegen') . '</summary><form method="post">' . csrf() . '<input type="hidden" name="id" value="' . $x['id'] . '"><label>Naam<input name="name" value="' . e($x['name']) . '"></label><label>Datum<input type="date" name="date" value="' . e($x['date']) . '"></label><label>Tekst<textarea name="body" rows="5">' . e($x['body']) . '</textarea></label><label class="num">Volgorde<input type="number" name="sort" value="' . (int)$x['sort'] . '"></label><label class="check"><input type="checkbox" name="visible"' . ($x['visible'] ? ' checked' : '') . '> Tonen op de site</label><button class="btn">Review opslaan</button> ' . ($x['id'] ? '<button class="plain" name="del" value="' . $x['id'] . '" formnovalidate data-confirm="Echt verwijderen?">Verwijderen</button>' : '') . '</form></details>';
     $title = 'Reviews'; break;
 
 case 'fotos':
@@ -167,7 +293,7 @@ case 'fotos':
         $flash('Er is niets geüpload. Misschien was het bestand te groot.', 'fotos', true);
     }
     echo '<p>De eerste foto staat bovenaan de huispagina, de eerste twee staan op de voorpagina. Gebruik alleen foto\'s die van jou zijn.</p><form method="post" enctype="multipart/form-data" class="row">' . csrf() . '<label>Huis<select name="house"><option>26</option><option>28</option></select></label><label>Foto\'s<input type="file" name="f[]" accept="image/jpeg,image/png,image/webp" multiple required></label><button class="btn">Foto\'s toevoegen</button></form>';
-    foreach (HOUSES as $h => $_) { echo '<h2>' . plate((string)$h) . ' ' . e(house_name((string)$h)) . '</h2><div class="thumbs">'; foreach (photos((string)$h) as $p) { echo '<form method="post"><img src="' . e(url($p['file'] . '-720.webp')) . '" alt="" loading="lazy">' . csrf() . '<input type="hidden" name="id" value="' . $p['id'] . '">'; foreach (LANGS as $l => $n) echo '<label>' . e($n) . '<input name="alt[' . $l . ']" value="' . e($p['alt_all'][$l] ?? '') . '"></label>'; echo '<label>Volgorde<input type="number" name="sort" value="' . (int)$p['sort'] . '"></label><button class="plain">Opslaan</button> <button class="plain" name="del" value="' . $p['id'] . '">Verwijderen</button></form>'; } echo '</div>'; }
+    foreach (HOUSES as $h => $_) { echo '<h2>' . plate((string)$h) . ' ' . e(house_name((string)$h)) . '</h2><div class="thumbs">'; foreach (photos((string)$h) as $p) { echo '<form method="post"><img src="' . e(url($p['file'] . '-720.webp')) . '" alt="" loading="lazy">' . csrf() . '<input type="hidden" name="id" value="' . $p['id'] . '">'; echo '<details><summary>Omschrijving</summary>'; foreach (LANGS as $l => $n) echo '<label>' . e($n) . '<input name="alt[' . $l . ']" value="' . e($p['alt_all'][$l] ?? '') . '"></label>'; echo '</details>'; echo '<label>Plek in de rij<input type="number" name="sort" value="' . (int)$p['sort'] . '"></label><button class="plain">Opslaan</button> <button class="plain" name="del" value="' . $p['id'] . '" data-confirm="Deze foto echt weghalen?">Weghalen</button></form>'; } echo '</div>'; }
     $title = "Foto's"; break;
 
 case 'koppelingen':
@@ -184,33 +310,61 @@ case 'koppelingen':
         }
         redirect($to('koppelingen'));
     }
-    echo '<p>Elk platform met een iCal-agenda kan meedoen, zoals Airbnb, Booking.com, Vrbo, Micazu of Natuurhuisje. Plak hier hun link en zet onze link bij hen. Platformen halen onze agenda op wanneer zij willen, soms pas na uren. Een kleine kans op dubbele boekingen blijft dus bestaan.</p>';
-    foreach (rows('SELECT * FROM channels ORDER BY house,name') as $c) echo '<section class="chan"><h2>' . plate($c['house']) . ' ' . e($c['name']) . '</h2>' . ($c['error'] ? '<p class="err">' . e($c['error']) . '</p>' : '') . '<p class="hint">' . ($c['last_ok'] ? 'Laatst gelukt: ' . date('j-n-Y H:i', (int)$c['last_ok']) . ', ' . (int)val('SELECT COUNT(*) FROM blocks WHERE channel_id=?', [$c['id']]) . ' bezette periodes' : 'Nog niets opgehaald') . '</p><form method="post">' . csrf() . '<input type="hidden" name="id" value="' . $c['id'] . '"><label>iCal-link van ' . e($c['name']) . '<input name="url" value="' . e($c['url']) . '"></label><label>Deze link zet je bij ' . e($c['name']) . '<input readonly value="' . e(abs_url("ical/{$c['token']}.ics")) . '"></label><button class="plain" name="do" value="url">Opslaan en ophalen</button> <button class="plain" name="do" value="del">Platform weghalen</button></form></section>';
+    echo '<p>Zo weten Airbnb, Booking.com en deze site van elkaar welke dagen bezet zijn. Je doet dit één keer per huis en per platform:</p><ol class="uitleg"><li>Zoek bij het platform in de agenda naar "agenda exporteren" of "iCal". Kopieer die link.</li><li>Vul hieronder het huis en de naam in, plak de link en klik op Toevoegen.</li><li>Je krijgt een link van ons terug. Plak die bij het platform onder "agenda importeren".</li></ol><p>De site kijkt elk kwartier. Platforms doen er soms uren over, dus een kleine kans op een dubbele boeking blijft.</p>';
+    foreach (rows('SELECT * FROM channels ORDER BY house,name') as $c) echo '<section class="chan"><h2>' . plate($c['house']) . ' ' . e($c['name']) . '</h2>' . ($c['error'] ? '<p class="err">' . e($c['error']) . '</p>' : '') . '<p class="hint">' . ($c['last_ok'] ? 'Laatst gelukt: ' . date('j-n-Y H:i', (int)$c['last_ok']) . ', ' . (int)val('SELECT COUNT(*) FROM blocks WHERE channel_id=?', [$c['id']]) . ' bezette periodes' : 'Nog niets opgehaald') . '</p><form method="post">' . csrf() . '<input type="hidden" name="id" value="' . $c['id'] . '"><label>iCal-link van ' . e($c['name']) . '<input name="url" value="' . e($c['url']) . '"></label><label>Deze link zet je bij ' . e($c['name']) . '<input readonly value="' . e(abs_url("ical/{$c['token']}.ics")) . '"></label><button class="plain" name="do" value="url">Opslaan en ophalen</button> <button class="plain" name="do" value="del" data-confirm="Dit platform en de bezette dagen daarvan weghalen?">Platform weghalen</button></form></section>';
     echo '<h2>Platform toevoegen</h2><form method="post" class="row">' . csrf() . '<label>Huis<select name="house"><option>26</option><option>28</option></select></label><label>Naam<input name="name" required placeholder="Airbnb"></label><label>iCal-link (mag later)<input name="url" placeholder="https://"></label><button class="btn" name="do" value="add">Toevoegen</button></form><form method="post">' . csrf() . '<button class="plain" name="do" value="sync">Alles nu ophalen</button></form>';
-    echo '<h2>Automatisch ophalen</h2><p>Laat je hosting dit adres elke 15 minuten openen (bij je host heet dat een cronjob):</p><input readonly value="' . e(abs_url('cron/' . setting('cron_key'))) . '">';
-    echo '<h2>API-sleutels</h2><p>Voor een channelmanager of eigen koppeling. De uitleg staat in <code>API.md</code>. Met een sleutel kun je gastgegevens lezen, dus geef hem alleen aan wie je vertrouwt.</p>';
-    foreach (rows('SELECT * FROM api_keys') as $k) echo '<form method="post" class="line">' . csrf() . '<input type="hidden" name="id" value="' . $k['id'] . '">' . e($k['name']) . ', ' . ($k['used'] ? 'laatst gebruikt op ' . date('j-n-Y', (int)$k['used']) : 'nog niet gebruikt') . ' <button class="plain" name="do" value="delkey">Intrekken</button></form>';
-    echo '<form method="post" class="row">' . csrf() . '<label>Waarvoor?<input name="name" required></label><button class="plain" name="do" value="key">Sleutel maken</button></form>';
-    $title = 'Koppelingen'; break;
+    echo '<details class="item"><summary>Voor de techneut: API</summary><p>Voor een channelmanager of eigen koppeling. De uitleg staat in <code>API.md</code>. Met een sleutel kun je gastgegevens lezen, dus geef hem alleen aan wie je vertrouwt.</p>';
+    foreach (rows('SELECT * FROM api_keys') as $k) echo '<form method="post" class="line">' . csrf() . '<input type="hidden" name="id" value="' . $k['id'] . '">' . e($k['name']) . ', ' . ($k['used'] ? 'laatst gebruikt op ' . date('j-n-Y', (int)$k['used']) : 'nog niet gebruikt') . ' <button class="plain" name="do" value="delkey" data-confirm="Deze sleutel intrekken?">Intrekken</button></form>';
+    echo '<form method="post" class="row">' . csrf() . '<label>Waarvoor?<input name="name" required></label><button class="plain" name="do" value="key">Sleutel maken</button></form></details>';
+    $title = 'Andere platforms'; break;
 
 case 'instellingen':
-    $money = ['extra_adult' => 'Extra volwassene per week', 'extra_child' => 'Extra kind per week', 'dog' => 'Hond per week', 'cleaning' => 'Schoonmaak', 'tax' => 'Toeristenbelasting per volwassene per nacht', 'sheets_single' => 'Lakens eenpersoonsbed', 'sheets_double' => 'Lakens tweepersoonsbed', 'kitchen' => 'Keukendoeken', 'towels' => 'Handdoeken per persoon', 'solo_price' => 'Weekprijs voor wie alleen komt', 'solo_max' => 'Die prijs geldt in weken tot en met', 'borg' => 'Borg', 'borg_heating' => 'Extra borg per stookweek', 'kwh' => 'Stroom per kWh'];
-    $text = ['iban' => 'IBAN', 'iban_name' => 'Naam bij de rekening', 'email' => 'Mailadres (hier komen aanvragen binnen)', 'phone' => 'Telefoon', 'site_url' => 'Adres van de site', 'wifi_name' => 'Wifi: netwerk', 'wifi_pass' => 'Wifi: wachtwoord', 'heating_until' => 'Stookperiode tot (maand-dag)', 'heating_from' => 'Stookperiode vanaf (maand-dag)'];
-    $int = ['max_people' => 'Meeste personen per huis', 'down_pct' => 'Aanbetaling in procenten', 'hold_hours' => 'Aanvraag vasthouden, in uren'];
-    if ($post) {
-        if ($in('do') === 'pw') { if (!password_verify((string)$_POST['old'], setting('password')) || strlen((string)$_POST['pw']) < 12) $flash('Je oude wachtwoord klopt niet of het nieuwe is korter dan 12 tekens.', 'instellingen', true); set_setting('password', password_hash((string)$_POST['pw'], PASSWORD_DEFAULT)); login((string)$_POST['pw']); $flash('Wachtwoord gewijzigd.', 'instellingen'); }
-        $iban = strtoupper(str_replace(' ', '', $in('iban')));
-        if ($iban !== '') { $x = substr($iban, 4) . substr($iban, 0, 4); $m = 0; if (preg_match('/^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$/', $iban)) foreach (str_split($x) as $ch) $m = (int)(($m . (ctype_alpha($ch) ? ord($ch) - 55 : $ch)) % 97); if ($m !== 1) $flash('Dit IBAN klopt niet. Er is niets opgeslagen.', 'instellingen', true); }
-        if (!filter_var($in('email'), FILTER_VALIDATE_EMAIL) || !preg_match('#^https?://[^/\s]+(/\S*)?$#', $in('site_url')) || !preg_match('/^\d\d-\d\d$/', $in('heating_until')) || !preg_match('/^\d\d-\d\d$/', $in('heating_from'))) $flash('Controleer het mailadres, het adres van de site en de stookperiode (bijvoorbeeld 04-17). Er is niets opgeslagen.', 'instellingen', true);
-        foreach ($money as $k => $_) set_setting($k, (string)$cents($in($k))); foreach ($text as $k => $_) set_setting($k, $k === 'iban' ? trim(chunk_split($iban, 4, ' ')) : $in($k)); foreach ($int as $k => $_) set_setting($k, (string)max(1, (int)$in($k)));
-        set_setting('key_info', $in('key_info')); set_setting('cancel_published', isset($_POST['cancel_published']) ? '1' : '0'); set_setting('live', isset($_POST['live']) ? '1' : '0'); $flash('Instellingen opgeslagen.', 'instellingen');
+    $T = [ // sleutel => [naam, soort]
+        'betalen' => ['Betalen', 'Je rekeningnummer en Stripe', ['iban' => ['Rekeningnummer (IBAN)', 'iban'], 'iban_name' => ['Naam bij die rekening', 'text'], 'down_pct' => ['Aanbetaling, in procenten', 'int'], 'rest_weeks' => ['De rest betalen gasten zoveel weken voor aankomst', 'int']]],
+        'bedragen' => ['Bedragen', 'Schoonmaak, borg, linnen, stroom en hout', ['cleaning' => ['Schoonmaak', 'eur'], 'borg' => ['Borg', 'eur'], 'borg_heating' => ['Extra borg per week in de stooktijd', 'eur'], 'tax' => ['Toeristenbelasting per volwassene per nacht', 'eur'], 'extra_adult' => ['Extra volwassene per week', 'eur'], 'extra_child' => ['Extra kind per week', 'eur'], 'dog' => ['Hond per week', 'eur'], 'sheets_single' => ['Lakens eenpersoonsbed', 'eur'], 'sheets_double' => ['Lakens tweepersoonsbed', 'eur'], 'kitchen' => ['Keukendoeken', 'eur'], 'towels' => ['Handdoeken per persoon', 'eur'], 'kwh_free' => ['Stroom inbegrepen, kWh per week', 'int'], 'kwh' => ['Extra stroom, per kWh', 'eur'], 'wood' => ['Extra mand hout', 'eur'], 'solo_price' => ['Weekprijs voor wie alleen komt', 'eur'], 'solo_max' => ['Die prijs geldt in weken met een weekprijs tot en met', 'eur'], 'heating_until' => ['Stooktijd tot (maand-dag)', 'md'], 'heating_from' => ['Stooktijd vanaf (maand-dag)', 'md']]],
+        'sleutel' => ['Sleutel en wifi', 'Gasten zien dit pas als alles betaald is', ['key_info' => ['Waar ligt de sleutel en wat is de code?', 'area'], 'wifi_name' => ['Naam van de wifi', 'text'], 'wifi_pass' => ['Wachtwoord van de wifi', 'text']]],
+        'gegevens' => ['Jouw gegevens', 'Adres, telefoon en mail', ['address' => ['Adres onder het contract', 'area'], 'city' => ['Plaats boven het contract', 'text'], 'phone' => ['Telefoon', 'text'], 'email' => ['Mailadres waar alles vandaan komt en binnenkomt', 'mail'], 'mail_name' => ['Naam die gasten als afzender zien', 'text'], 'copy_to' => ['Stuur een kopie van elke mail aan gasten naar', 'mail0'], 'hold_hours' => ['Aanvraag vasthouden, in uren', 'int'], 'max_people' => ['Meeste personen per huis', 'int'], 'site_url' => ['Adres van deze site (alleen aanpassen bij verhuizen)', 'url']]],
+        'google' => ['Google', 'Mag de site gevonden worden?', ['live' => ['Google mag de site vinden', 'check']]],
+        'wachtwoord' => ['Wachtwoord', 'Een nieuw wachtwoord kiezen', []], 'mails' => ['Verstuurde mails', 'Terugkijken wat er is verstuurd', []]];
+    $g = $seg[2] ?? '';
+    if ($post && isset($T[$g])) {
+        $here = "instellingen/$g";
+        if ($g === 'wachtwoord') { if (!password_verify((string)($_POST['old'] ?? ''), setting('password'))) $flash('Je oude wachtwoord klopt niet.', $here, true); if (strlen((string)($_POST['pw'] ?? '')) < 12) $flash('Kies minstens 12 tekens.', $here, true); set_setting('password', password_hash((string)$_POST['pw'], PASSWORD_DEFAULT)); login((string)$_POST['pw']); $flash('Je nieuwe wachtwoord werkt.', $here); }
+        if ($in('do') === 'stripe_off') { set_setting('stripe_key', ''); set_setting('stripe_hook', ''); $flash('Stripe is losgekoppeld.', $here); }
+        if ($in('do') === 'stripe') {
+            $k = preg_replace('/\s+/', '', $in('stripe_key'));
+            if (!preg_match('/^[sr]k_(test|live)_\w{10,}$/', $k)) $flash('Dit is niet de geheime sleutel. Die begint met sk_live_ (of sk_test_ om te proberen).', $here, true);
+            try { stripe('GET', 'checkout/sessions', ['limit' => 1], '', $k); } catch (RuntimeException $x) { $flash('De sleutel werkt niet. ' . $x->getMessage(), $here, true); }
+            set_setting('stripe_key', $k); set_setting('stripe_hook', ''); $flash('Stripe werkt. Gasten kunnen nu online betalen.', $here);
+        }
+        $new = [];
+        foreach ($T[$g][2] as $k => [$n, $kind]) {
+            $v = str_replace("\r\n", "\n", $in($k));
+            if ($kind === 'iban') { $v = strtoupper(str_replace(' ', '', $v)); if ($v !== '') { $x = substr($v, 4) . substr($v, 0, 4); $m = 0; if (preg_match('/^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$/', $v)) foreach (str_split($x) as $ch) $m = (int)(($m . (ctype_alpha($ch) ? ord($ch) - 55 : $ch)) % 97); if ($m !== 1) $flash('Dit rekeningnummer klopt niet. Kijk het nog eens na. Er is niets opgeslagen.', $here, true); } $v = trim(chunk_split($v, 4, ' ')); }
+            $bad = match ($kind) { 'mail' => !filter_var($v, FILTER_VALIDATE_EMAIL), 'mail0' => $v !== '' && !filter_var($v, FILTER_VALIDATE_EMAIL), 'md' => !preg_match('/^(0\d|1[0-2])-[0-3]\d$/', $v), 'url' => !preg_match('#^https?://[^/\s]+(/\S*)?$#', $v), 'int' => !ctype_digit($v) || (int)$v < 1, 'eur' => !preg_match('/\d/', $v), default => false };
+            if ($bad) $flash("\"$n\" klopt niet. Er is niets opgeslagen.", $here, true);
+            $new[$k] = match ($kind) { 'eur' => (string)$cents($v), 'check' => isset($_POST[$k]) ? '1' : '0', default => $v };
+        }
+        foreach ($new as $k => $v) set_setting($k, $v); $flash('Opgeslagen.', $here);
     }
-    echo '<form method="post">' . csrf() . '<h2>Voor je live gaat</h2><blockquote>' . rich(t('terms.cancel')) . '</blockquote><p><a href="' . e($to('teksten/terms/nl')) . '">Pas deze voorwaarden aan</a>, in alle talen.</p><label class="check"><input type="checkbox" name="cancel_published"' . (setting('cancel_published') === '1' ? ' checked' : '') . '> Deze annuleringsvoorwaarden kloppen en mogen op de site</label><label class="check"><input type="checkbox" name="live"' . (setting('live') === '1' ? ' checked' : '') . '> Google mag de site vinden</label><h2>Gegevens</h2><div class="grid wide">';
-    foreach ($text as $k => $n) echo '<label>' . e($n) . '<input name="' . $k . '" value="' . e(setting($k)) . '"></label>';
-    echo '</div><label>Sleutelinformatie (gasten zien dit pas na de aanbetaling)<textarea name="key_info" rows="4">' . e(setting('key_info')) . '</textarea></label><h2>Bedragen in euro</h2><div class="grid wide">'; foreach ($money as $k => $n) echo '<label>' . e($n) . '<input name="' . $k . '" inputmode="decimal" value="' . e($eur(setting($k))) . '"></label>'; foreach ($int as $k => $n) echo '<label>' . e($n) . '<input type="number" min="1" name="' . $k . '" value="' . e(setting($k)) . '"></label>';
-    echo '</div><button class="btn">Instellingen opslaan</button></form><h2>Wachtwoord wijzigen</h2><form method="post" class="row">' . csrf() . '<label>Oud wachtwoord<input type="password" name="old" required autocomplete="current-password"></label><label>Nieuw wachtwoord<input type="password" name="pw" minlength="12" required autocomplete="new-password"></label><button class="plain" name="do" value="pw">Wijzigen</button></form><h2>Laatste mails</h2>';
-    foreach (rows('SELECT * FROM mails ORDER BY id DESC LIMIT 15') as $m) echo '<details class="item"><summary>' . ($m['ok'] ? '' : 'Niet verstuurd: ') . e($m['subject']) . '</summary><p class="hint">Aan ' . e($m['rcpt']) . ', ' . date('j-n-Y H:i', (int)$m['ts']) . '</p><p>' . nl2br(e($m['body'])) . '</p></details>';
-    $title = 'Instellingen'; break;
+    if (!isset($T[$g])) {
+        echo '<div class="tiles">'; foreach ($T as $k => [$n, $x]) echo '<a href="' . e($to("instellingen/$k")) . '"><strong>' . e($n) . '</strong><span>' . e($x) . '</span></a>'; echo '<a href="' . e($to('koppelingen')) . '"><strong>Andere platforms</strong><span>Airbnb, Booking.com en andere agenda\'s</span></a></div>';
+        $title = 'Instellingen'; break;
+    }
+    echo '<p><a href="' . e($to('instellingen')) . '">Terug naar alle instellingen</a></p><p>' . e($T[$g][1]) . '.</p>';
+    if ($T[$g][2]) { echo '<form method="post" class="form" data-guard>' . csrf();
+        foreach ($T[$g][2] as $k => [$n, $kind]) { $v = setting($k);
+            echo match ($kind) { 'area' => '<label>' . e($n) . '<textarea name="' . $k . '" rows="4">' . e($v) . '</textarea></label>', 'check' => '<label class="check"><input type="checkbox" name="' . $k . '"' . ($v === '1' ? ' checked' : '') . '> ' . e($n) . '</label>',
+                default => '<label>' . e($n) . ($kind === 'eur' ? ', in euro' : '') . '<input name="' . $k . '"' . match ($kind) { 'int' => ' type="number" min="1"', 'mail', 'mail0' => ' type="email"', 'eur' => ' inputmode="decimal"', default => '' } . ' value="' . e($kind === 'eur' ? $eur($v) : $v) . '"></label>' }; }
+        echo '<button class="btn">Opslaan</button></form>'; }
+    if ($g === 'betalen') {
+        echo '<h2>Stripe</h2>'; $k = setting('stripe_key');
+        if ($k !== '') echo '<p class="allok">Stripe is gekoppeld' . (str_contains($k, '_test_') ? ' in de proefstand. Er wordt geen echt geld betaald.' : '. Gasten kunnen online betalen.') . '</p><form method="post">' . csrf() . '<button class="plain" name="do" value="stripe_off" data-confirm="Stripe loskoppelen? Gasten kunnen dan alleen nog overmaken.">Stripe loskoppelen</button></form>';
+        echo '<details class="item"' . ($k === '' ? ' open' : '') . '><summary>' . ($k === '' ? 'Zo koppel je Stripe' : 'Een andere sleutel invullen') . '</summary><ol class="uitleg"><li>Maak een account op <a href="https://dashboard.stripe.com/register" target="_blank" rel="noopener">stripe.com</a> en vul daar je gegevens en je bankrekening in.</li><li>Zet in Stripe bij Instellingen, Betaalmethoden iDEAL aan.</li><li>Ga naar <a href="https://dashboard.stripe.com/apikeys" target="_blank" rel="noopener">API-sleutels</a> en kopieer de geheime sleutel. Die begint met sk_live_.</li><li>Plak hem hieronder. Geef hem aan niemand anders en zet hem niet in een mail.</li></ol><form method="post" class="form">' . csrf() . '<label>Geheime sleutel van Stripe<input type="password" name="stripe_key" autocomplete="off" required></label><button class="btn" name="do" value="stripe">Koppelen</button></form></details>';
+    }
+    if ($g === 'wachtwoord') echo '<form method="post" class="small">' . csrf() . '<label>Oud wachtwoord<input type="password" name="old" required autocomplete="current-password"></label><label>Nieuw wachtwoord (minstens 12 tekens)<input type="password" name="pw" minlength="12" required autocomplete="new-password"></label><button class="btn">Wijzigen</button></form>';
+    if ($g === 'mails') foreach (rows('SELECT * FROM mails ORDER BY id DESC LIMIT 50') as $m) echo '<details class="item"><summary>' . ($m['ok'] ? '' : 'Niet verstuurd: ') . e($m['subject']) . '</summary><p class="hint">Aan ' . e($m['rcpt']) . ', ' . date('j-n-Y H:i', (int)$m['ts']) . '</p><p>' . nl2br(e($m['body'])) . '</p></details>';
+    $title = $T[$g][0]; break;
 default: redirect($to());
 }
 page($title, (string)ob_get_clean());

@@ -1,31 +1,33 @@
 <?php
 declare(strict_types=1);
 
-/** Alleen gewone letters en geen komma: Namecheap weigert de mail anders ("Relaying not permitted"). */
-function mail_from(string $address): string { return "Koert van der Velde <$address>"; }
-function send_mail(string $to, string $subject, string $body, string $replyTo = ''): bool {
+/** Afzender met naam tussen aanhalingstekens. Alleen gewone letters en geen komma: Namecheap weigert de mail anders ("Relaying not permitted"). */
+function mail_from(string $address): string { return '"' . trim(preg_replace('/[^A-Za-z0-9 .|&-]/', '', setting('mail_name'))) . "\" <$address>"; }
+/** Alles gaat uit vanaf het adres in de instellingen. Van mail aan gasten gaat een blinde kopie naar copy_to; mail aan onszelf stuurt de mailbox al door. */
+function send_mail(string $to, string $subject, string $body, string $replyTo = '', bool $keep = true): bool {
     $from = setting('email'); $subject = clean_line($subject, 200); $ok = false;
     if (filter_var($to, FILTER_VALIDATE_EMAIL) && filter_var($from, FILTER_VALIDATE_EMAIL) && !getenv('VEZELAY_NO_MAIL')) {
         $h = ['From' => mail_from($from), 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => '8bit'];
         if (filter_var($replyTo, FILTER_VALIDATE_EMAIL)) $h['Reply-To'] = $replyTo;
+        if ($to !== $from && filter_var(setting('copy_to'), FILTER_VALIDATE_EMAIL)) $h['Bcc'] = setting('copy_to');
         $ok = @mail($to, mb_encode_mimeheader($subject, 'UTF-8'), $body, $h, preg_match('/^[\w.+-]+@[\w.-]+$/', $from) ? "-f$from" : '');
     }
-    q('INSERT INTO mails(rcpt,subject,body,ok,ts) VALUES(?,?,?,?,?)', [$to, $subject, $body, $ok ? 1 : 0, time()]);
+    q('INSERT INTO mails(rcpt,subject,body,ok,ts) VALUES(?,?,?,?,?)', [$to, $subject, $keep ? $body : '(niet bewaard)', $ok ? 1 : 0, time()]);
     return $ok;
 }
 function quote_text(array $b, string $l): string {
     $o = '';
     foreach (json_decode($b['quote'], true) as $x) $o .= '- ' . t('line.' . $x['k'], ['n' => $x['n']], $l) . ': ' . money($x['cents'], $l) . "\n";
-    return $o . t('quote.total', [], $l) . ': ' . money((int)$b['total'], $l) . "\n" . t('quote.borg', [], $l) . ': ' . money((int)$b['borg'], $l);
+    return $o . t('quote.total', [], $l) . ': ' . money((int)$b['total'], $l) . "\n" . t('quote.borg', [], $l) . ': ' . money((int)$b['borg'], $l) . "\n" . t('quote.grand', [], $l) . ': ' . money(grand($b), $l);
 }
-/** Mail naar de gast bij elke statuswissel, in de taal van de gast. */
-function mail_status(array $b): void {
-    $l = $b['lang'];
-    $p = ['name' => $b['name'], 'house' => house_name($b['house'], $l), 'from' => fmt_date($b['start'], true, $l), 'to' => fmt_date($b['end'], true, $l), 'quote' => quote_text($b, $l),
-        'down' => money((int)$b['down'], $l), 'iban' => setting('iban'), 'holder' => setting('iban_name'), 'ref' => 'V' . $b['id'], 'hours' => setting('hold_hours'),
-        'link' => abs_url("$l/b/{$b['token']}"), 'cancel' => t('terms.cancel', [], $l), 'phone' => setting('phone')];
-    send_mail($b['email'], t("mail.{$b['status']}.subject", $p, $l), t("mail.{$b['status']}.body", $p, $l) . "\n\n" . t('mail.sign', $p, $l), setting('email'));
+/** Mail naar de gast, in de taal van de gast. $key is de status of complete, rest, late, refund. */
+function mail_guest(array $b, string $key, array $more = []): bool {
+    $l = $b['lang']; $left = max(0, grand($b) - received((int)$b['id']));
+    $p = $more + ['name' => $b['name'], 'house' => house_name($b['house'], $l), 'from' => fmt_date($b['start'], true, $l), 'to' => fmt_date($b['end'], true, $l), 'quote' => quote_text($b, $l), 'left' => money($left, $l),
+        'restdate' => fmt_date(max(rest_date($b), today()), true, $l), 'hours' => setting('hold_hours'), 'link' => abs_url("$l/b/{$b['token']}"), 'contract' => contract_mail($b['contract']), 'phone' => setting('phone')];
+    return send_mail($b['email'], t("mail.$key.subject", $p, $l), t("mail.$key.body", $p, $l) . "\n\n" . t('mail.sign', $p, $l), setting('email'));
 }
-function mail_owner(array $b): void {
-    send_mail(setting('email'), "Nieuwe aanvraag: huis {$b['house']}, {$b['start']}", "{$b['name']} wil huis {$b['house']} van {$b['start']} tot {$b['end']}.\nPersonen: {$b['adults']} volwassenen, {$b['children']} kinderen\nE-mail: {$b['email']}\nTelefoon: {$b['phone']}\n\n{$b['message']}\n\n" . quote_text($b, 'nl') . "\n\nGoedkeuren of afwijzen:\n" . abs_url("beheer/boeking/{$b['id']}"), $b['email']);
+function mail_owner(string $subject, string $body, string $replyTo = ''): bool { return send_mail(setting('email'), $subject, $body, $replyTo); }
+function mail_request(array $b): void {
+    mail_owner("Nieuwe aanvraag: {$b['name']}, huis {$b['house']}, " . fmt_date($b['start'], true, 'nl'), "{$b['name']} wil huis {$b['house']} van " . fmt_date($b['start'], true, 'nl') . ' tot ' . fmt_date($b['end'], true, 'nl') . ".\nPersonen: {$b['adults']} volwassenen, {$b['children']} kinderen\nE-mail: {$b['email']}\nTelefoon: {$b['phone']}\n\n{$b['message']}\n\n" . quote_text($b, 'nl') . "\n\nBekijken en goedkeuren:\n" . abs_url("beheer/boeking/{$b['id']}"), $b['email']);
 }

@@ -61,14 +61,14 @@ function week_label(string $a, string $b): string {
 /** Bedragen uit de instellingen, voor gebruik in teksten. */
 function price_vars(): array {
     $v = [];
-    foreach (['cleaning', 'tax', 'extra_adult', 'extra_child', 'dog', 'sheets_single', 'sheets_double', 'kitchen', 'towels', 'kwh', 'borg', 'borg_heating', 'solo_price'] as $k) $v[$k] = money((int)setting($k));
+    foreach (['cleaning', 'tax', 'extra_adult', 'extra_child', 'dog', 'sheets_single', 'sheets_double', 'kitchen', 'towels', 'kwh', 'borg', 'borg_heating', 'solo_price', 'wood'] as $k) $v[$k] = money((int)setting($k));
     $v['kwh2'] = money(2 * (int)setting('kwh'));
-    return $v + ['down_pct' => setting('down_pct'), 'max_people' => setting('max_people'), 'hours' => setting('hold_hours'), 'email' => setting('email')];
+    return $v + ['down_pct' => setting('down_pct'), 'max_people' => setting('max_people'), 'hours' => setting('hold_hours'), 'kwh_free' => setting('kwh_free'), 'rest_weeks' => setting('rest_weeks'), 'email' => setting('email')];
 }
 function quote_html(array $x): string {
     $h = '<table class="quote"><tbody>';
     foreach ($x['lines'] as $l) $h .= '<tr><th scope="row">' . e(t('line.' . $l['k'], ['n' => $l['n']])) . '</th><td>' . e(money($l['cents'])) . '</td></tr>';
-    return $h . '</tbody><tfoot><tr class="total"><th scope="row">' . e(t('quote.total')) . '</th><td>' . e(money($x['total'])) . '</td></tr><tr><th scope="row">' . e(t('quote.down')) . '</th><td>' . e(money($x['down'])) . '</td></tr><tr><th scope="row">' . e(t('quote.borg')) . '</th><td>' . e(money($x['borg'])) . '</td></tr></tfoot></table>';
+    return $h . '</tbody><tfoot><tr class="total"><th scope="row">' . e(t('quote.total')) . '</th><td>' . e(money($x['total'])) . '</td></tr>' . implode('', array_map(fn($r) => '<tr><th scope="row">' . e(t("quote.$r[0]")) . '</th><td>' . e(money($r[1])) . '</td></tr>', [['borg', $x['borg']], ['grand', $x['total'] + $x['borg']], ['down', $x['down']]])) . '</tfoot></table>';
 }
 /** Laagste en hoogste weekprijs, alles of per seizoen (lente, zomer, herfst, winter). */
 function price_range(?array $months = null): ?array {
@@ -88,7 +88,7 @@ function example_week(): ?array {
 }
 /** Vragen per rubriek in de taal van de bezoeker, met actuele bedragen. */
 function faq_items(): array {
-    $r = price_range(); $x = example_week(); $v = price_vars() + ($r ? ['low' => money($r[0]), 'high' => money($r[1])] : []) + ($x ? ['example' => money($x['quote']['total'])] : []);
+    $r = price_range(); $x = example_week(); $v = ['cancel' => t('terms.cancel')] + price_vars() + ($r ? ['low' => money($r[0]), 'high' => money($r[1])] : []) + ($x ? ['example' => money($x['quote']['total'])] : []);
     $out = array_fill_keys(FAQ_CATS, []);
     foreach (rows('SELECT id,data FROM faq ORDER BY sort,id') as $row) {
         $d = json_decode($row['data'], true); $q = ($d[lang()]['q'] ?? '') !== '' ? $d[lang()] : $d['nl'];

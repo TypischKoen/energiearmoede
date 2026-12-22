@@ -11,7 +11,7 @@ foreach ([0 => 60000, 7 => 70000, 14 => 39500, 21 => 60000] as $d => $c) q('INSE
 $who = ['name' => 'Test', 'email' => 'gast@example.com', 'adults' => 2]; $w = fn(int $i) => add_days($sat, 7 * $i);
 
 ok('2 volwassenen', quote('26', $sat, 1, ['adults' => 2])['total'], 60000 + 7400 + 88 * 14);
-ok('aanbetaling 25%', quote('26', $sat, 1, ['adults' => 2])['down'], (int)round((60000 + 7400 + 1232) * .25));
+ok('aanbetaling 25% met borg, op tientjes', [quote('26', $sat, 1, ['adults' => 2])['down'], down_payment(57484), down_payment(100)], [20000, 14000, 0]);
 ok('2 weken telt op', quote('26', $sat, 2, ['adults' => 2])['total'], 130000 + 7400 + 88 * 28);
 foreach ([[2, 2, [0, 0]], [3, 0, [0, 0]], [4, 0, [1, 0]], [3, 1, [0, 1]], [2, 3, [0, 1]], [4, 2, [2, 0]], [5, 0, [2, 0]]] as [$a, $c, $x]) ok("extra bij $a+$c", extra_people($a, $c), $x);
 ok('alleen in rustige week', quote('26', $w(2), 1, ['adults' => 1])['lines'][0]['cents'], 35000);
@@ -25,7 +25,7 @@ foreach ([['99', $sat, 1, 2, 'house'], ['26', add_days($sat, 1), 1, 2, 'date'], 
 $b = create_booking('26', $sat, 1, $who)['booking'];
 ok('nieuwe aanvraag', $b['status'], 'requested'); ok('week bezet', is_free('26', $sat, $w(1)), false); ok('ander huis vrij', is_free('28', $sat, $w(1)), true); ok('aansluitende week vrij', is_free('26', $w(1), $w(2)), true);
 ok('dubbel geweigerd', create_booking('26', $sat, 1, $who)['error'] ?? null, 'taken');
-ok('goedkeuren kan pas na instellen', set_status($b['id'], 'accepted'), 'setup'); set_setting('iban', 'X'); set_setting('cancel_published', '1');
+ok('goedkeuren kan pas na instellen', set_status($b['id'], 'accepted'), 'setup'); set_setting('iban', 'X');
 q('UPDATE bookings SET expires=1 WHERE id=?', [$b['id']]); ok('verlopen geeft vrij', is_free('26', $sat, $w(1)), true);
 $b2 = create_booking('26', $sat, 1, $who)['booking']; ok('verlopen niet meer goed te keuren als bezet', set_status($b['id'], 'accepted'), 'taken');
 ok('goedkeuren', set_status($b2['id'], 'accepted'), null); ok('niet direct terug', set_status($b2['id'], 'declined'), 'state'); ok('betaald', set_status($b2['id'], 'paid'), null);
@@ -46,8 +46,46 @@ ok('link in tekst', rich('[a](https://x.nl/?a=1&b=2) [b](javascript:x)'), '<p><a
 ok('link naar eigen pagina', [rich('[a](page:practical#shop)'), rich('[a](page:bestaatniet)')], ['<p><a href="' . e(page_url('practical')) . '#shop">a</a></p>', '<p>a</p>']);
 $tk = array_map(fn($l) => array_keys(default_texts($l)), array_keys(LANGS)); ok('zelfde tekstsleutels in alle talen', [array_diff($tk[0], $tk[1]), array_diff($tk[0], $tk[2]), array_diff($tk[0], $tk[3])], [[], [], []]);
 ok('html ontsnapt', rich("<script>x</script>"), '<p>&lt;script&gt;x&lt;/script&gt;</p>');
-ok('afzender zonder komma of accent', preg_match('/^[A-Za-z ]+ <info@vezelay\.eu>$/', mail_from('info@vezelay.eu')), 1);
+ok('afzender', mail_from('info@vezelay.eu'), '"Koert | Vezelay.eu" <info@vezelay.eu>'); set_setting('mail_name', "Koért, \"x\"\r\nBcc: a"); ok('afzender zonder rare tekens', mail_from('a@b.nl'), '"Kort xBcc a" <a@b.nl>'); set_setting('mail_name', 'Koert | Vezelay.eu');
 ok('week en weken', array_map(fn($x) => t('line.rent', ['n' => $x[1]], $x[0]), [['nl', 1], ['nl', 2], ['en', 1], ['en', 3], ['de', 1], ['de', 2], ['fr', 1], ['fr', 2]]), ['Huur, 1 week', 'Huur, 2 weken', 'Rent, 1 week', 'Rent, 3 weeks', 'Miete, 1 Woche', 'Miete, 2 Wochen', 'Loyer, 1 semaine', 'Loyer, 2 semaines']);
 foreach (array_keys(LANGS) as $l) { lang($l); $f = faq_items(); ok("alle vragen gevuld en ingedeeld ($l)", [array_keys($f), array_sum(array_map('count', $f)), preg_match('/page:|\{/', implode('', array_map(fn($x) => rich($x['a']), array_merge(...array_values($f)))))], [FAQ_CATS, count(faq_seed()), 0]); ok("elf beelden met plek ($l)", [count($c = table_rows(t('vez.capitals'), 4)), count(array_filter($c, fn($x) => preg_match('/^[LR][1-9]$/', $x[0]))), count(array_filter($c, fn($x) => $x[1] && $x[2] && $x[3]))], [11, 9, 11]); } lang('nl');
 $s = require __DIR__ . '/../seed/data.php'; ok('alle foto\'s bestaan', array_filter($s['photos'], fn($p) => !is_file(ROOT . "/public/assets/img/$p[1]-1800.webp") || !is_file(ROOT . "/public/assets/img/$p[1]-720.webp") || count($p[2]) !== 4), []); ok('53 prijsweken', count($s['prices']), 53); ok('steekproef prijzen', [$s['prices']['2027-04-24'], $s['prices']['2027-07-17'], $s['prices']['2027-08-21'], $s['prices']['2027-10-30'], $s['prices']['2027-12-25'], $s['prices']['2028-01-01']], [695, 1145, 825, 545, 595, 565]);
+
+// Contract, zelf ingevoerde boeking en betalen via een nagebouwde Stripe
+lang('nl'); $w = fn(int $i) => add_days($sat, 7 * $i); $state = "$tmp/stripe.json"; putenv("STRIPE_STATE=$state"); $port = random_int(20000, 60000); putenv("VEZELAY_STRIPE=http://127.0.0.1:$port");
+$srv = proc_open([PHP_BINARY, '-S', "127.0.0.1:$port", __DIR__ . '/stripe.php'], [1 => ['file', '/dev/null', 'w'], 2 => ['file', '/dev/null', 'w']], $pp); register_shutdown_function(fn() => proc_terminate($srv));
+for ($i = 0; $i < 50 && !@fsockopen('127.0.0.1', $port); $i++) usleep(50000);
+$st = fn() => json_decode(file_get_contents($state), true); $get = fn(int $id) => row('SELECT * FROM bookings WHERE id=?', [$id]); $mails = fn(string $to = 'gast@example.com') => (int)val('SELECT COUNT(*) FROM mails WHERE rcpt=?', [$to]);
+$pay = function (string $u): void { @file_get_contents($u, false, stream_context_create(['http' => ['follow_location' => 0]])); };
+$own = ['name' => 'Jan {iban} Test', 'adults' => 3] + $who; $d1 = add_days($sat, 100); $d2 = add_days($sat, 106);
+$c = create_custom('26', $d1, $d2, 35500, $own)['booking'];
+ok('eigen boeking', [$c['status'], $c['end'], (int)$c['total'], $c['expires']], ['requested', $d2, 35500 + 7400 + 88 * 18, null]);
+foreach ([['26', $d1, $d2, 100, 'taken'], ['26', $d2, $d1, 100, 'dates'], ['28', $d1, $d2, 0, 'rent'], ['30', $d1, $d2, 100, 'house']] as [$h, $a, $z, $r, $e]) ok("eigen boeking fout $e", create_custom($h, $a, $z, $r, $own)['error'] ?? null, $e);
+ok('voorstel aanpassen', update_offer($c, 3, 0, 35500, 7400, 13000, "Regel een.\n\nRegel twee."), null); $c = $get($c['id']); ok('bedragen als in het voorbeeldcontract', [grand($c), (int)$c['down']], [57484, 14000]);
+ok('te veel mensen', is_string(update_offer($c, 9, 0, 100, 0, 0, '')), true); ok('kenmerk', booking_ref(['start' => '2026-11-09', 'end' => '2026-11-15', 'house' => '26']), '0911 1511 2626');
+foreach (array_keys(LANGS) as $l) { $x = make_contract($c, $l, true); ok("contract compleet ($l)", [preg_match_all('/\{(?!iban\})[a-z_|]+/', $x), str_contains($x, 'Jan {iban} Test'), str_contains($x, money(14000, $l)), str_contains($x, money(43484, $l)), substr_count($x, "\x02") === substr_count($x, "\x03")], [0, true, true, true, true]);
+    foreach (default_texts($l) as $k => $v) if (preg_match('/^mail\.\w+\.body$/', $k)) { q('UPDATE bookings SET lang=? WHERE id=?', [$l, $c['id']]); mail_guest($get($c['id']), explode('.', $k)[1], ['got' => 'x', 'amount' => 'x', 'reason' => 'x']); ok("mail $k ($l)", preg_match('/\{[a-z_]+\}/', str_replace('{iban}', '', (string)val('SELECT subject||body FROM mails ORDER BY id DESC LIMIT 1'))), 0); } }
+q("UPDATE bookings SET lang='nl' WHERE id=?", [$c['id']]); q('DELETE FROM mails');
+ok('contract versturen', set_status($c['id'], 'accepted'), null); $c = $get($c['id']); ok('contract bewaard', strlen($c['contract']) > 1500, true);
+ok('eerst aanbetaling', next_payment($c), ['kind' => 'down', 'cents' => 14000, 'by' => '']);
+sign_contract($c['id'], 'Jan'); sign_contract($c['id'], 'Piet'); $c = $get($c['id']); ok('akkoord één keer', [$c['signed_name'], $mails(setting('email'))], ['Jan', 1]); ok('na akkoord niet meer aan te passen', is_string(update_offer($c, 2, 0, 1, 0, 0, '')), true);
+ok('zonder sleutel geen betaalpagina', start_checkout($c), null); set_setting('stripe_key', 'sk_test_fout'); $e = ''; try { start_checkout($c); } catch (RuntimeException $x) { $e = $x->getMessage(); } ok('foute sleutel', $e, 'Stripe: Invalid API Key provided'); set_setting('stripe_key', 'sk_test_goed');
+$u = start_checkout($c); ok('zelfde betaalpagina', start_checkout($c), $u); check_payments(); ok('nog niet betaald', [received($c['id']), $get($c['id'])['status']], [0, 'accepted']);
+$pay($u); check_payments(null, 'cs_bestaatniet'); ok('onbekend seintje doet niets', received($c['id']), 0); q('DELETE FROM mails'); check_payments(null, 'cs_1'); check_payments(); $c = $get($c['id']);
+ok('aanbetaald', [$c['status'], received($c['id']), fully_paid($c), $mails(), $mails(setting('email'))], ['paid', 14000, false, 1, 1]); ok('dan de rest', [next_payment($c)['kind'], next_payment($c)['cents']], ['rest', 43484]);
+$u2 = start_checkout($c); ok('bank erbij', [bank_payment($c['id'], 3484, 'n1'), bank_payment($c['id'], 3484, 'n1')], [true, false]); $u3 = start_checkout($c); ok('nieuw bedrag, oude pagina dicht', [$u3 !== $u2, $st()['s']['cs_2']['status'], $st()['s']['cs_3']['amount_total']], [true, 'expired', 40000]);
+$pay($u3); check_payments(); $c = $get($c['id']); ok('alles betaald', [fully_paid($c), next_payment($c), start_checkout($c)], [true, null, null]);
+ok('te veel terug', is_string(refund($c, 99999999, 'a', true, 'x')), true); ok('borg terug', [refund($c, 45000, 'b', true, 'x'), refund($c, 45000, 'b', true, 'x')], [null, null]); ok('terug in twee delen, één keer', [$st()['r'], received($c['id'])], [['refund-b-0' => 40000, 'refund-b-1' => 5000], 12484]); $c = $get($c['id']); ok('na de borg niets meer te betalen', [next_payment($c), fully_paid($c), start_checkout($c)], [null, true, null]);
+// Annuleren volgens het contract: 100 euro, de aanbetaling, alles min schoonmaak en borg, alles min borg
+$x = create_booking('28', $w(2), 1, $who)['booking']; update_offer($x, 2, 0, 60000, 7400, 10000, ''); set_status($x['id'], 'accepted'); bank_payment($x['id'], grand($get($x['id'])), 'n2'); $x = $get($x['id']);
+ok('terug bij annuleren', array_map(fn($d) => received($x['id']) - cancel_refund($x, $d), [add_days($x['start'], -200), add_days($x['start'], -60), add_days($x['start'], -20), add_days($x['start'], -1)]), [10000, (int)$x['down'], 61232, 68632]);
+// Kort voor aankomst: alles ineens, daarna herinneringen
+$y = create_custom('28', add_days(today(), 10), add_days(today(), 13), 20000, $who)['booking']; set_status($y['id'], 'accepted'); $y = $get($y['id']); ok('kort dag: alles ineens', [next_payment($y)['cents'], next_payment($y)['by']], [grand($y), today()]);
+bank_payment($y['id'], (int)$y['down'], 'n3'); q('DELETE FROM mails'); set_setting('live', '1'); q("UPDATE channels SET url=''"); tick(); tick(); ok('één herinnering bij te laat', [$mails(), $mails(setting('email'))], [1, 1]); ok('seintje één keer aangemeld', $st()['h'], 1);
+q('INSERT INTO bookings(token,house,start,end,adults,children,name,email,status,source,quote,total,down,borg,created) VALUES(?,?,?,?,2,0,?,?,?,?,?,1000,0,0,1)', ['zz', '26', add_days(today(), 2), add_days(today(), 4), 'P', 'p@example.com', 'paid', 'Airbnb', '[]']); $z = row("SELECT * FROM bookings WHERE token='zz'"); ok('platform int zelf', [next_payment($z), fully_paid($z)], [null, true]);
+// Oude database krijgt de nieuwe kolommen en houdt zijn gegevens
+$old = new PDO("sqlite:$tmp/oud.sqlite", null, null, [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]); $old->exec("CREATE TABLE settings(k TEXT PRIMARY KEY, v TEXT); INSERT INTO settings VALUES('wood','999'),('cancel_published','1'); CREATE TABLE bookings(id INTEGER PRIMARY KEY, name TEXT); INSERT INTO bookings VALUES(1,'Oud')"); migrate($old); migrate($old);
+ok('oude database bijgewerkt', [$old->query('SELECT name,contract,settled FROM bookings')->fetch(PDO::FETCH_NUM), $old->query("SELECT v FROM settings WHERE k='wood'")->fetchColumn(), $old->query("SELECT COUNT(*) FROM settings WHERE k='cancel_published'")->fetchColumn()], [['Oud', '', 0], '999', 0]);
+$groups = array_merge(...array_map('array_keys', array_values((function () { $s = file_get_contents(__DIR__ . '/../src/admin.php'); preg_match('/const GROUPS = (\[.*?\]\]);/s', $s, $m); return eval("return $m[1];"); })())));
+ok('alle teksten staan in het beheer', array_values(array_diff(array_unique(array_map(fn($k) => explode('.', (string)$k)[0], array_keys(default_texts('nl')))), array_map('strval', $groups))), []);
 echo $bad ? "$bad van $n fout\n" : "Alle $n tests goed\n"; exit($bad ? 1 : 0);

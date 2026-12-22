@@ -180,3 +180,8 @@ body{font-size:1.22rem}.top{gap:1rem}.brand{font-size:1.35rem}
 .prac nav{position:static}.request aside{position:static}.foot .addr{width:100%}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.contract{background:#fff;border:1px solid var(--line);padding:clamp(1.3rem,4vw,3rem);max-height:36rem;overflow:auto;max-width:52rem;margin:2rem 0 1.2rem}.contract h2{margin-top:0}.contract h3{margin-top:1.6rem}.contract p,.contract li,.contract-page p{overflow-wrap:anywhere}
+.sign,.paybox{background:var(--mist);padding:clamp(1.3rem,3vw,2.2rem);max-width:52rem;margin:1.5rem 0 2.5rem}.sign label{margin-bottom:1.1rem}.sign .btn,.paybox .btn{font-size:1.25rem}.js .sign .recalc,.sign .recalc{display:inline-block;margin:.6rem 0 0 .6rem}.sign .hint{margin-top:1rem}.paybox h2{margin-top:0}.paybox .amount{font-size:1.5rem}.paybox form{margin-bottom:.6rem}
+.signed{border-top:1px solid var(--ink);padding-top:1rem}
+@page{margin:16mm}
+@media print{header,footer,.noprint{display:none!important}body{font-size:11pt;background:#fff}.contract-page{padding:0;max-width:none}.contract-page h1{font-size:20pt}.contract-page h3{font-size:13pt;margin:10pt 0 2pt}.contract-page p,.contract-page li{font-size:10pt;line-height:1.25;max-width:none;margin-block:0 4pt}.contract-page li{margin-block:0}.contract-page ul{max-width:none;margin-block:0 5pt}.contract-page .signed{break-before:avoid}.contract-page p{orphans:3;widows:3}}

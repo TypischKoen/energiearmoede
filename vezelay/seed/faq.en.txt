@@ -5,7 +5,7 @@ Rent is between {low} and {high} a week, depending on the season. Both houses co
 
 For two people in the cheapest week the total is {example}.
 @boek| What is included in the price?
-Gas, water, electricity and wifi with normal use, firewood for one stove, the canoes and the bicycles. The price is for two adults with two children, or for three adults.
+Gas, water, wifi, {kwh_free} kWh of electricity per week, one large basket of firewood per day, the canoes and the bicycles. The price is for two adults with two children, or for three adults.
 @boek| What comes on top?
 - Cleaning: {cleaning}
 - Tourist tax: {tax} per adult per night
@@ -13,15 +13,20 @@ Gas, water, electricity and wifi with normal use, firewood for one stove, the ca
 - Extra child: {extra_child} per week
 - Dog, by arrangement: {dog} per week
 - Linen, if you rent it
-- Electricity for the electric heaters: {kwh} per kWh
+- Electricity above {kwh_free} kWh per week: {kwh} per kWh
+- Extra basket of firewood: {wood}
 
-You see the total before you send your request. Only the electricity for the heaters is not in it, because that depends on how much you use.
+You see the total before you send your request. Only extra electricity and firewood are not in it, because that depends on how much you use.
 @boek| When do I pay?
-Only once Koert has approved your request. You then transfer {down_pct}%. He will arrange the balance and the deposit with you.
+Only once Koert has approved your request. You then receive a contract and pay {down_pct}% down, by card, iDEAL or bank transfer. You pay the rest, with the deposit, at least {rest_weeks} weeks before arrival. You will get a reminder.
 @boek| How does the deposit work?
-The deposit is {borg} and you get it back. In the heating season {borg_heating} per week is added, because you may be using the electric heaters.
+The deposit is {borg} and you get it back. In the heating season {borg_heating} per week is added, because you may be using the electric heaters. We deduct extra electricity and firewood from it.
 @boek| Can I cancel?
-You can withdraw a request that has not been approved yet for free. You receive the rules for after that before you pay anything. See also the [terms](page:terms).
+You can withdraw a request that has not been approved yet for free. After that:
+
+{cancel}
+
+Cancellation insurance may be a good idea. See also the [terms](page:terms).
 @boek| Can I stay for less than a week?
 From mid-April to mid-October you rent by the week, Saturday to Saturday. Outside that period you can arrange other days. [Ask Koert](page:contact).
 @boek| Can we rent both houses at the same time?
@@ -31,7 +36,7 @@ In the quietest weeks you do: the rent is then {solo_price} a week. Enter 1 adul
 @komst| What time can I arrive and when do I have to leave?
 You arrive on Saturday from 15:00 and leave on Saturday before 10:00. That leaves time for cleaning.
 @komst| How do I get the key?
-You pick it up yourself, nobody has to wait for you. Where and how is on your booking page once your down payment has arrived.
+You pick it up yourself, nobody has to wait for you. Where and how is on your booking page once everything has been paid.
 @komst| What do I do when I leave?
 Leave the house tidy and check that there is some coffee and toilet paper for the next guests. Outside the season you also turn off the heaters, close the shutters and switch off the power. The guide takes you through it step by step.
 @komst| Who do I call if something is wrong?
@@ -64,7 +69,7 @@ Only by arrangement. Tick the box in your request and Koert will see if it is po
 @warm| Is it warm in winter?
 Yes, if you keep the fire going. Both houses have wood stoves and electric heaters. They are old houses, so don't expect the warmth of a new-build flat.
 @warm| What does heating cost?
-Firewood for one stove is included. If you burn more than one at a time, you pay 5 euros per extra basket. An electric heater costs about {kwh2} an hour.
+One large basket of firewood per day is included. After that you pay {wood} per basket. An electric heater costs about {kwh2} an hour.
 @water| Can I swim in the river?
 You can always play and splash about. A little way downstream the water comes up to your waist and you can swim. For a small beach, the Lac du Crescent is a fifteen-minute drive.
 @water| Are there canoes, and can I always go out?

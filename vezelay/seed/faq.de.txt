@@ -5,7 +5,7 @@ Die Miete liegt je nach Saison zwischen {low} und {high} pro Woche. Beide Häuse
 
 Zu zweit zahlt ihr in der günstigsten Woche insgesamt {example}.
 @boek| Was ist im Preis enthalten?
-Gas, Wasser, Strom und WLAN bei normalem Verbrauch, Holz für einen Ofen, die Kanus und die Fahrräder. Der Preis gilt für zwei Erwachsene mit zwei Kindern oder für drei Erwachsene.
+Gas, Wasser, WLAN, {kwh_free} kWh Strom pro Woche, ein großer Korb Holz pro Tag, die Kanus und die Fahrräder. Der Preis gilt für zwei Erwachsene mit zwei Kindern oder für drei Erwachsene.
 @boek| Was kommt noch dazu?
 - Reinigung: {cleaning}
 - Kurtaxe: {tax} pro Erwachsenem und Nacht
@@ -13,15 +13,20 @@ Gas, Wasser, Strom und WLAN bei normalem Verbrauch, Holz für einen Ofen, die Ka
 - Weiteres Kind: {extra_child} pro Woche
 - Hund, nach Absprache: {dog} pro Woche
 - Wäsche, wenn ihr sie mietet
-- Strom für die elektrischen Heizkörper: {kwh} pro kWh
+- Strom über {kwh_free} kWh pro Woche: {kwh} pro kWh
+- Zusätzlicher Korb Holz: {wood}
 
-Ihr seht den Gesamtpreis, bevor ihr die Anfrage abschickt. Nur der Heizstrom steht nicht darin, weil er von eurem Verbrauch abhängt.
+Ihr seht den Gesamtpreis, bevor ihr die Anfrage abschickt. Nur zusätzlicher Strom und zusätzliches Holz stehen nicht darin, weil das von eurem Verbrauch abhängt.
 @boek| Wann muss ich zahlen?
-Erst wenn Koert eure Anfrage angenommen hat. Dann überweist ihr {down_pct}%. Den Rest und die Kaution spricht er mit euch ab.
+Erst wenn Koert eure Anfrage angenommen hat. Dann bekommt ihr einen Vertrag und zahlt {down_pct}% an, zum Beispiel per Kreditkarte oder Überweisung. Den Rest mit der Kaution zahlt ihr spätestens {rest_weeks} Wochen vor der Anreise. Ihr bekommt vorher eine Erinnerung.
 @boek| Wie funktioniert die Kaution?
-Die Kaution beträgt {borg} und ihr bekommt sie zurück. In der Heizzeit kommen {borg_heating} pro Woche dazu, weil ihr dann vielleicht elektrisch heizt.
+Die Kaution beträgt {borg} und ihr bekommt sie zurück. In der Heizzeit kommen {borg_heating} pro Woche dazu, weil ihr dann vielleicht elektrisch heizt. Zusätzlichen Strom und zusätzliches Holz ziehen wir davon ab.
 @boek| Kann ich stornieren?
-Eine Anfrage, die noch nicht angenommen ist, zieht ihr kostenlos zurück. Die Regeln für danach bekommt ihr, bevor ihr etwas bezahlt. Lest auch die [Bedingungen](page:terms).
+Eine Anfrage, die noch nicht angenommen ist, zieht ihr kostenlos zurück. Danach gilt:
+
+{cancel}
+
+Eine Reiserücktrittsversicherung kann sinnvoll sein. Lest auch die [Bedingungen](page:terms).
 @boek| Kann ich kürzer als eine Woche bleiben?
 Von Mitte April bis Mitte Oktober wird wochenweise vermietet, von Samstag bis Samstag. Außerhalb dieser Zeit sind andere Tage nach Absprache möglich. [Fragt Koert](page:contact).
 @boek| Können wir beide Häuser gleichzeitig mieten?
@@ -31,7 +36,7 @@ In den ruhigsten Wochen ja: Dann kostet die Miete {solo_price} pro Woche. Gebt i
 @komst| Wann kann ich anreisen und wann muss ich abreisen?
 Ihr kommt am Samstag ab 15 Uhr und fahrt am Samstag vor 10 Uhr. So bleibt Zeit zum Putzen.
 @komst| Wie bekomme ich den Schlüssel?
-Ihr holt ihn selbst, niemand muss auf euch warten. Wo und wie steht auf eurer Buchungsseite, sobald die Anzahlung da ist.
+Ihr holt ihn selbst, niemand muss auf euch warten. Wo und wie steht auf eurer Buchungsseite, sobald alles bezahlt ist.
 @komst| Was muss ich bei der Abreise tun?
 Hinterlasst das Haus ordentlich und schaut, ob für die Nächsten noch Kaffee und Klopapier da sind. Außerhalb der Saison schaltet ihr auch die Heizkörper aus, schließt die Fensterläden und stellt den Strom ab. In der Anleitung steht alles Schritt für Schritt.
 @komst| Wen rufe ich an, wenn etwas ist?
@@ -64,7 +69,7 @@ Nur nach Absprache. Kreuzt es in der Anfrage an, dann schaut Koert, ob es geht. 
 @warm| Ist es im Winter warm?
 Ja, wenn ihr heizt. Beide Häuser haben Holzöfen und elektrische Heizkörper. Es sind alte Häuser, erwartet also nicht die Wärme einer Neubauwohnung.
 @warm| Was kostet das Heizen?
-Holz für einen Ofen ist inklusive. Brennen mehrere gleichzeitig, zahlt ihr 5 Euro pro zusätzlichem Korb. Ein elektrischer Heizkörper kostet etwa {kwh2} pro Stunde.
+Ein großer Korb Holz pro Tag ist inklusive. Danach zahlt ihr {wood} pro Korb. Ein elektrischer Heizkörper kostet etwa {kwh2} pro Stunde.
 @water| Kann man im Fluss schwimmen?
 Spielen und planschen geht immer. Ein Stück flussabwärts reicht das Wasser bis zur Taille, dort kann man schwimmen. Einen kleinen Strand gibt es am Lac du Crescent, eine Viertelstunde mit dem Auto.
 @water| Gibt es Kanus und kann man immer fahren?

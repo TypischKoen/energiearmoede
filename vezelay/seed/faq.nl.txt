@@ -5,7 +5,7 @@ De huur ligt tussen {low} en {high} per week, afhankelijk van het seizoen. Beide
 
 Met z'n tweeën in de goedkoopste week ben je in totaal {example} kwijt.
 @boek| Wat zit er bij de prijs in?
-Gas, water, stroom en wifi bij normaal gebruik, hout voor één kachel, de kano's en de fietsen. De prijs geldt voor twee volwassenen met twee kinderen, of voor drie volwassenen.
+Gas, water, wifi, {kwh_free} kWh stroom per week, één grote mand hout per dag, de kano's en de fietsen. De prijs geldt voor twee volwassenen met twee kinderen, of voor drie volwassenen.
 @boek| Wat komt er nog bij?
 - Schoonmaak: {cleaning}
 - Toeristenbelasting: {tax} per volwassene per nacht
@@ -13,15 +13,20 @@ Gas, water, stroom en wifi bij normaal gebruik, hout voor één kachel, de kano'
 - Extra kind: {extra_child} per week
 - Hond, in overleg: {dog} per week
 - Linnen, als je het huurt
-- Stroom voor de elektrische kachels: {kwh} per kWh
+- Stroom boven {kwh_free} kWh per week: {kwh} per kWh
+- Extra mand hout: {wood}
 
-Bij je aanvraag zie je het totaal voordat je iets verstuurt. Alleen de kachelstroom staat er niet in, want die hangt af van je verbruik.
+Bij je aanvraag zie je het totaal voordat je iets verstuurt. Alleen extra stroom en hout staan er niet in, want die hangen af van je verbruik.
 @boek| Wanneer moet ik betalen?
-Pas als Koert je aanvraag heeft goedgekeurd. Je maakt dan {down_pct}% over. Over de rest en de borg spreekt hij iets met je af.
+Pas als Koert je aanvraag heeft goedgekeurd. Je krijgt dan een contract en betaalt {down_pct}% aan, met iDEAL, creditcard of een overboeking. De rest, met de borg, betaal je uiterlijk {rest_weeks} weken voor aankomst. Je krijgt vooraf een herinnering.
 @boek| Hoe werkt de borg?
-De borg is {borg} en die krijg je terug. In de stookperiode komt er {borg_heating} per week bij, omdat je dan misschien elektrisch bijverwarmt.
+De borg is {borg} en die krijg je terug. In de stookperiode komt er {borg_heating} per week bij, omdat je dan misschien elektrisch bijverwarmt. Extra stroom en hout trekken we ervan af.
 @boek| Kan ik annuleren?
-Een aanvraag die nog niet is goedgekeurd, trek je gratis in. De regels voor daarna krijg je voordat je iets betaalt. Lees ook de [voorwaarden](page:terms).
+Een aanvraag die nog niet is goedgekeurd, trek je gratis in. Daarna geldt:
+
+{cancel}
+
+Een annuleringsverzekering kan slim zijn. Lees ook de [voorwaarden](page:terms).
 @boek| Kan ik korter dan een week komen?
 Van half april tot half oktober huur je per week, van zaterdag tot zaterdag. Daarbuiten kun je in overleg andere dagen kiezen. [Vraag het Koert](page:contact).
 @boek| Kunnen we beide huizen tegelijk huren?
@@ -31,7 +36,7 @@ In de rustigste weken wel: dan is de huur {solo_price} per week. Vul 1 volwassen
 @komst| Hoe laat kan ik komen en wanneer moet ik weg?
 Je komt op zaterdag vanaf 15.00 uur en vertrekt op zaterdag voor 10.00 uur. Zo is er tijd om schoon te maken.
 @komst| Hoe krijg ik de sleutel?
-Die pak je zelf, er hoeft niemand op je te wachten. Waar en hoe lees je op je boekingspagina zodra je aanbetaling binnen is.
+Die pak je zelf, er hoeft niemand op je te wachten. Waar en hoe lees je op je boekingspagina zodra alles betaald is.
 @komst| Wat moet ik doen als ik wegga?
 Laat het huis netjes achter en kijk of er nog koffie en wc-papier is voor de volgende. Buiten het seizoen zet je ook de kachels uit, doe je de luiken dicht en schakel je de stroom uit. In de handleiding staat het stap voor stap.
 @komst| Wie bel ik als er iets is?
@@ -64,7 +69,7 @@ Alleen in overleg. Vink het aan bij je aanvraag, dan kijkt Koert of het kan. Een
 @warm| Is het er in de winter warm?
 Ja, als je stookt. Beide huizen hebben houtkachels en elektrische kachels. Het zijn oude huizen, dus reken niet op de warmte van een nieuwbouwflat.
 @warm| Wat kost het stoken?
-Hout voor één kachel zit bij de prijs in. Brand je er meer tegelijk, dan betaal je 5 euro per extra mand. Een elektrische kachel kost ongeveer {kwh2} per uur.
+Eén grote mand hout per dag zit bij de prijs in. Daarna betaal je {wood} per mand. Een elektrische kachel kost ongeveer {kwh2} per uur.
 @water| Kan ik in de rivier zwemmen?
 Spelen en poedelen kan altijd. Een stukje stroomafwaarts komt het water tot je middel en kun je zwemmen. Voor een strandje rijd je in een kwartier naar het Lac du Crescent.
 @water| Zijn er kano's en kan ik altijd varen?

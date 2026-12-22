@@ -59,3 +59,4 @@ if (find) {
     none.hidden = n > 0;
   });
 }
+for (const b of document.querySelectorAll('[data-print]')) { b.hidden = false; b.addEventListener('click', () => print()); }

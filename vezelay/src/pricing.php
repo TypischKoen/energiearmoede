@@ -38,7 +38,6 @@ function quote(string $house, string $from, int $weeks, array $g): array {
     $add('towels', $n('towels', 7), (int)setting('towels'));
     $add('cleaning', 1, (int)setting('cleaning'));
     $add('tax', $a * 7 * $weeks, (int)setting('tax'));
-    $total = array_sum(array_column($lines, 'cents'));
-    return ['lines' => $lines, 'total' => $total, 'down' => (int)round($total * (int)setting('down_pct') / 100),
-        'borg' => (int)setting('borg') + $heat * (int)setting('borg_heating'), 'end' => $end];
+    $total = array_sum(array_column($lines, 'cents')); $borg = (int)setting('borg') + $heat * (int)setting('borg_heating');
+    return ['lines' => $lines, 'total' => $total, 'down' => down_payment($total + $borg), 'borg' => $borg, 'end' => $end];
 }

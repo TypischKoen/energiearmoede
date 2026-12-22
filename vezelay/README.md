@@ -7,7 +7,7 @@ Boekingssite voor het Rivierhuis (26) en het Vissershuis (28), in vier talen, me
 2. Zet de inhoud van deze map in een submap, bijvoorbeeld `public_html/nieuw`. Neem ook de verborgen `.htaccess`-bestanden mee.
 3. Zorg dat `data/` en `public/uploads/` schrijfbaar zijn.
 4. Open `/nieuw/beheer`. De code om een wachtwoord te kiezen staat in `data/instelcode.txt`.
-5. Zet bij Instellingen het adres van de site op `https://vezelay.eu/nieuw` en werk het lijstje "Nog doen" af.
+5. Zet bij Instellingen, Jouw gegevens het adres van de site op `https://vezelay.eu/nieuw` en werk het lijstje "Nog regelen" op de startpagina af.
 6. Controleer of `https://vezelay.eu/nieuw/data/vezelay.sqlite` een foutpagina geeft en geen bestand.
 7. Doe een proefboeking en kijk of de mails aankomen.
 
@@ -16,8 +16,10 @@ Verplaats WordPress naar een map buiten `public_html`, zet deze bestanden in `pu
 
 ## Goed om te weten
 - **Back-up:** alles staat in `data/vezelay.sqlite` en `public/uploads/`. Bewaar daar regelmatig een kopie van.
-- **Wachtwoord kwijt:** maak een bestand `data/instelcode.txt` met een eigen lange code en open `/beheer`.
-- **Cronjob:** laat elke 15 minuten het adres uit Beheer > Koppelingen openen, of draai `php cron.php`.
+- **Betalen:** Koert vult de geheime sleutel van Stripe in bij Beheer > Instellingen > Betalen. De site vraagt elke betaling zelf na bij Stripe. Het seintje op `/stripe` maakt dat alleen sneller en wordt vanzelf aangemeld zodra de site live staat.
+- **Contract:** de vaste tekst staat bij de teksten onder "Contract". Bij goedkeuren wordt een kopie bij de boeking bewaard, die daarna niet meer verandert.
+- **Wachtwoord kwijt:** klik op "Wachtwoord vergeten?". Komt er geen mail, maak dan een bestand `data/instelcode.txt` met een eigen lange code en open `/beheer`.
+- **Achtergrondklusjes** (agenda's ophalen, herinneringen, betalingen nakijken) lopen mee met bezoek aan de site, hoogstens elk kwartier. Wil je zeker weten dat het ook zonder bezoek gebeurt, laat dan een cronjob elk kwartier `php cron.php` draaien.
 - **Koppelingen:** zie [API.md](API.md).
 
 ## Lokaal

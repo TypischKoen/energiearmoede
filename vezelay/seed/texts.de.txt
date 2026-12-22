@@ -53,7 +53,8 @@ So bucht ihr
 Woche wählen | Ihr seht für jedes Haus, welche Wochen frei sind und was sie kosten.
 Anfrage schicken | Das ist kostenlos. Die Woche bleibt {hours} Stunden für euch reserviert.
 Koert antwortet | Er vermietet selbst und schaut, ob es passt.
-{down_pct}% anzahlen | Danach ist die Buchung fest und ihr bekommt die Anleitung mit Schlüssel und WLAN.
+{down_pct}% anzahlen | Danach ist die Buchung fest. Den Rest zahlt ihr {rest_weeks} Wochen vor der Anreise.
+
 @home.example
 Rechenbeispiel
 @home.example.t
@@ -344,9 +345,11 @@ Koert fragen
 @book.incl.title
 Was ist inklusive?
 @book.incl
-- Gas, Wasser, Strom, WLAN und Brennholz bei normalem Verbrauch
+- Gas, Wasser, WLAN und {kwh_free} kWh Strom pro Woche
+- Ein großer Korb Brennholz pro Tag
 - Kanus und Fahrräder
 - Zwei Erwachsene und zwei Kinder oder drei Erwachsene
+
 @book.excl.title
 Was kommt dazu?
 @book.excl
@@ -355,8 +358,10 @@ Was kommt dazu?
 - Weiterer Erwachsener: {extra_adult} pro Woche, weiteres Kind: {extra_child} pro Woche
 - Hund, nur nach Absprache: {dog} pro Woche
 - Wäsche, wenn ihr keine mitbringt: {sheets_single} pro Einzelbett, {sheets_double} für das Doppelbett, {kitchen} für Geschirrtücher, {towels} pro Person für Handtücher
-- Strom für elektrische Heizkörper: {kwh} pro kWh
+- Strom über {kwh_free} kWh pro Woche, zum Beispiel für Heizkörper oder ein Auto: {kwh} pro kWh
+- Zusätzlicher Korb Holz: {wood}
 - Kaution: {borg}, in der Heizperiode {borg_heating} pro Woche zusätzlich
+
 @book.solo
 Du kommst allein? In den ruhigsten Wochen beträgt die Miete {solo_price} pro Woche.
 @form.title
@@ -456,17 +461,17 @@ Eure Buchung: {house}
 @status.requested
 Die Anfrage ist da. Koert antwortet innerhalb von {hours} Stunden. Bis dahin hält er die Woche frei und es ist nichts zu zahlen.
 @status.accepted
-Koert hat zugesagt. Nach der Anzahlung ist die Buchung fest.
+Koert hat zugesagt. Lest den Vertrag, stimmt zu und bezahlt. Danach ist die Buchung fest.
+
 @status.paid
-Die Anzahlung ist da. Die Buchung ist fest. Hier steht alles für den Aufenthalt.
+Die Buchung ist fest. Hier steht alles für den Aufenthalt.
+
 @status.declined
 Diese Anfrage klappt leider nicht. Schaut gern nach einer anderen Woche.
 @status.expired
 Diese Anfrage ist abgelaufen. Die Woche ist nicht mehr reserviert. Meldet euch bei Koert, wenn ihr trotzdem kommen möchtet.
 @status.cancelled
 Diese Buchung wurde storniert.
-@status.pay
-Bitte {down} an {iban}, Kontoinhaber {holder}, überweisen. Verwendungszweck: {ref}.
 @status.keep
 Bitte diese Seite aufbewahren. Der Link steht auch in der E-Mail.
 @guide.title
@@ -480,7 +485,7 @@ Schlüssel
 Der Vival in Vézelay ist montags bis samstags von 8.00 bis 13.00 und von 15.00 bis 20.00 Uhr geöffnet, sonntags bis 13.00 Uhr. Im Winter ist er montags geschlossen. Große Supermärkte gibt es in Avallon, dort ist auch jeden Samstagvormittag Markt.
 
 ## Heizen
-Brennholz ist inklusive. Brennt mehr als ein Ofen gleichzeitig, berechnen wir 5 Euro pro zusätzlichem Korb. Asche und Holzkohle gehören in die rote Tonne, nicht in den Garten.
+Ein großer Korb Holz pro Tag ist inklusive. Danach berechnen wir {wood} pro Korb. Bitte selbst mitzählen. Asche und Holzkohle gehören in die rote Tonne, nicht in den Garten.
 
 ## Müll
 Die Tonnen am späten Montagnachmittag an die Ecke der Gasse stellen. Rot ist Restmüll, Gelb ist Plastik, Papier und Dosen. Glas kommt in die Container hinter der Brücke.
@@ -490,6 +495,7 @@ Zuerst den Wasserstand auf Vigicrues bei Foissy-lès-Vézelay ansehen. Unter 33 
 
 ## Im Notfall
 Der Notruf ist 112. Das Krankenhaus in Avallon hat die Nummer +33 3 86 34 66 00. Nach einem Waldspaziergang bitte nach Zecken schauen.
+
 @guide.26
 ## Ankunft
 Der Weg neben dem Haus ist nur zum Be- und Entladen. Der Schlüssel zum Gartentor hängt am Schlüsselbrett in der Küche. War der Strom aus, dauert es etwa fünf Stunden bis zum warmen Wasser.
@@ -691,9 +697,10 @@ Französische Öffnungszeiten sind ein Richtwert. Ruft an oder schaut online, we
 @prac.heat
 Heizen in den kalten Monaten
 @prac.heat.t
-Für die Holzöfen liegt Holz bereit. Einen Ofen zu heizen ist im Preis enthalten. Wollt ihr mehrere gleichzeitig brennen lassen, kostet ein zusätzlicher Korb Holz 5 Euro.
+Für die Holzöfen liegt Holz bereit. Ein großer Korb pro Tag ist im Preis enthalten. Heizt ihr mehr, kostet ein zusätzlicher Korb {wood}.
 
 Die Elektroheizer sind praktisch, um ein Zimmer schnell warm zu bekommen. Den ganzen Tag alle an, das wird ein teurer Spaß. Ein Heizer braucht etwa 2 Kilowatt, rechnet also mit rund {kwh2} pro Stunde und Heizer.
+
 @prac.health
 Krank oder gestochen
 @prac.health.t
@@ -711,7 +718,8 @@ Im und um das Haus
 - Flickt euren platten Reifen. Flickzeug ist da, und der nächste Gast will auch radeln
 - Ist etwas kaputt? Ruft Koert an
 
-Nach der Anzahlung bekommt ihr eine ausführliche Anleitung zu Schlüssel, WLAN und Müll.
+Sobald alles bezahlt ist, bekommt ihr eine ausführliche Anleitung zu Schlüssel, WLAN und Müll.
+
 @prac.faq
 Noch eine Frage?
 @prac.faq.cta
@@ -780,33 +788,36 @@ Auf der Karte ansehen
 Bedingungen
 @terms.body
 ## Buchen
-Eine Anfrage ist noch keine Buchung. Koert sagt zu oder ab. Nach der Zusage überweist ihr {down_pct}% des Gesamtpreises. Sobald das Geld da ist, ist die Buchung fest.
+Eine Anfrage ist noch keine Buchung. Koert sagt zu oder ab. Nach der Zusage bekommt ihr einen Vertrag. Ihr stimmt zu und zahlt {down_pct}% an. Sobald das Geld da ist, ist die Buchung fest. Den Rest zahlt ihr spätestens {rest_weeks} Wochen vor der Anreise. Bucht ihr später, zahlt ihr alles auf einmal.
 
 ## Aufenthalt
-Die Miete läuft von Samstag 15.00 Uhr bis Samstag 10.00 Uhr. In einem Haus schlafen höchstens {max_people} Personen. Ein Hund ist nur möglich, wenn Koert vorher zustimmt.
+Die Miete läuft von Samstag 15.00 Uhr bis Samstag 10.00 Uhr, sofern im Vertrag keine anderen Tage stehen. In einem Haus schlafen höchstens {max_people} Personen. Ein Hund ist nur möglich, wenn Koert vorher zustimmt.
 
 ## Kaution
-Die Kaution beträgt {borg}. In Wochen, in denen wahrscheinlich elektrisch geheizt wird, kommen {borg_heating} pro Woche dazu. Der Strom dafür kostet {kwh} pro kWh.
+Die Kaution beträgt {borg}. In Wochen, in denen wahrscheinlich elektrisch geheizt wird, kommen {borg_heating} pro Woche dazu. Pro Woche sind {kwh_free} kWh Strom enthalten, danach kostet er {kwh} pro kWh. Ein Korb Holz pro Tag ist inklusive, ein zusätzlicher kostet {wood}. Das verrechnen wir mit der Kaution.
 
 ## Schäden
 Geht etwas kaputt, sagt Koert bitte sofort Bescheid.
+
 @terms.cancel.title
 Stornieren
 @terms.cancel
-- Bis 8 Wochen vor Anreise: Die Anzahlung wird erstattet.
-- Zwischen 8 und 4 Wochen vor Anreise: Koert behält die Anzahlung.
-- Weniger als 4 Wochen vor Anreise: Die ganze Miete ist fällig, außer die Woche wird noch vermietet.
-- Sagt Koert ab, wird alles erstattet.
-@terms.cancel.pending
-Koert schickt euch die Stornobedingungen, bevor ihr etwas bezahlt.
+- Bis vier Monate vor Anreise: Die Anzahlung wird erstattet, abzüglich 100 Euro.
+- Bis sechs Wochen vor Anreise: Die Anzahlung wird einbehalten.
+- Weniger als sechs Wochen vor Anreise: Die Stornierung kostet den ganzen Betrag, abzüglich Kaution und Reinigung.
+- Weniger als drei Tage vor Anreise: Auch die Reinigungskosten werden einbehalten.
+
 @privacy.title
 Datenschutz
 @privacy.body
-Bei einer Anfrage oder Nachricht speichern wir Name, E-Mail-Adresse, Telefonnummer und den Text. Das brauchen wir, um zu antworten und die Buchung zu regeln. Wir geben nichts an andere weiter und verschicken keine Werbung.
+Bei einer Anfrage oder Nachricht speichern wir Name, E-Mail-Adresse, Telefonnummer und den Text. Das brauchen wir, um zu antworten und die Buchung zu regeln. Wir verschicken keine Werbung.
+
+Online-Zahlungen laufen über Stripe. Stripe erhält dafür die E-Mail-Adresse und den Betrag. Karten- oder Bankdaten sehen wir nicht. Sonst geben wir nichts an andere weiter.
 
 Andere Portale, auf denen die Häuser stehen, sehen nur, welche Tage belegt sind. Sie sehen nicht, wer kommt.
 
 Diese Website setzt keine Tracking-Cookies und nutzt keine Statistik von Dritten. Ihr möchtet eure Daten sehen oder löschen lassen? Schreibt Koert an {email}.
+
 @footer.legal
 Bedingungen
 @footer.privacy
@@ -829,28 +840,30 @@ die Anfrage ({house}, {from} bis {to}) ist angekommen. Die Woche bleibt {hours} 
 Hier steht der aktuelle Stand:
 {link}
 @mail.accepted.subject
-Zusage: {house} ab {from}
+Euer Vertrag: {house} ab {from}
+
 @mail.accepted.body
 Guten Tag {name},
 
-ihr könnt kommen! Bitte {down} an {iban}, Kontoinhaber {holder}, überweisen, Verwendungszweck: {ref}. Sobald das Geld da ist, ist die Buchung fest. Wegen des Restbetrags und der Kaution melde ich mich.
+ihr könnt kommen! Unten steht der Vertrag. Lest ihn bitte durch und öffnet dann eure Buchungsseite. Dort stimmt ihr zu und bezahlt. Sobald das Geld da ist, ist die Buchung fest.
 
-{quote}
-
-Stornieren:
-{cancel}
-
-Die Buchung:
+Zustimmen und bezahlen:
 {link}
+
+{contract}
+
 @mail.paid.subject
 Die Buchung ist fest: {house}
 @mail.paid.body
 Guten Tag {name},
 
-die Anzahlung ist da. Willkommen ({house}) vom {from} (ab 15.00 Uhr) bis {to} (vor 10.00 Uhr).
+die Anzahlung von {got} ist da. Willkommen ({house}) vom {from} (ab 15.00 Uhr) bis {to} (vor 10.00 Uhr).
 
-Alles für den Aufenthalt steht hier:
+Es sind noch {left} offen, bitte bis {restdate} bezahlen. Vorher kommt eine Erinnerung. Danach bekommt ihr die Informationen zu Schlüssel und WLAN.
+
+Buchung und Vertrag:
 {link}
+
 @mail.declined.subject
 Eure Anfrage: {house}
 @mail.declined.body
@@ -867,3 +880,181 @@ die Buchung ({house}, {from} bis {to}) wurde storniert. Bei Fragen einfach auf d
 Viele Grüße
 Koert van der Velde
 {phone}
+
+@contract.title
+Buchungsbestätigung
+
+@contract.body
+{city}, {date}
+
+Guten Tag {name},
+
+vielen Dank für Ihre Buchung ({house}). Hiermit bestätigen wir Ihre Reservierung vom {from} bis {to} für {people}.
+
+{extra}
+
+Die Adresse lautet: {number}, rue du Colombier in Saint-Père ({house}). Alle praktischen Informationen finden Sie auf Ihrer eigenen Buchungsseite: {link}
+
+Den Code für den Schlüsselkasten und alles Wichtige zum Haus erhalten Sie per E-Mail, sobald alles bezahlt ist. Am Anreisetag steht Ihnen das Haus ab 15.00 Uhr zur Verfügung. Am Abreisetag sollte das Haus ab 10.00 Uhr für die Reinigung zugänglich sein.
+
+## Kosten
+{costs}
+
+Gesamt: {total}
+
+## Bezahlung
+{plan}
+
+## Stornierung
+{cancel}
+
+Eine Reiserücktrittsversicherung kann sinnvoll sein.
+
+## Aufenthalt
+Die Nutzung der Fahrräder und Kanus erfolgt auf eigene Gefahr. Haustiere sind nicht erlaubt, sofern nichts anderes vereinbart ist. Bettwäsche und Handtücher bringen Sie bitte selbst mit, es sei denn, Sie mieten sie oben mit. Betten: {beds}. Es gibt Bettdecken für eine und für zwei Personen.
+
+Wird das Haus sehr schmutzig hinterlassen, können zusätzliche Reinigungskosten von der Kaution einbehalten werden. Bitte melden Sie Schäden, sie werden in angemessener Höhe mit der Kaution verrechnet.
+
+Strom zum Heizen oder zum Laden eines Autos wird nachträglich mit der Kaution verrechnet: {kwh_free} kWh pro Woche frei, danach {kwh} pro kWh. Holz: 1 großer Korb pro Tag, danach {wood} pro Korb, bitte selbst mitzählen. Nach dem Aufenthalt wird die (restliche) Kaution erstattet.
+
+Wir wünschen Ihnen einen angenehmen Aufenthalt,
+
+{holder}
+{address}
+{phone}
+{email}
+
+@contract.plan.split
+Bitte zahlen Sie zur Bestätigung dieser Vereinbarung {down_pct}% des Gesamtbetrags, gerundet {down}, über Ihre Buchungsseite oder per Überweisung auf das Konto {iban}, Kontoinhaber {holder}. Den Restbetrag von {rest} zahlen Sie bitte spätestens {rest_weeks} Wochen vor der Anreise, also bis {restdate}. Bei Überweisungen bitte immer angeben: {ref}.
+
+@contract.plan.full
+Ihr Aufenthalt beginnt in weniger als {rest_weeks} Wochen. Bitte zahlen Sie daher zur Bestätigung dieser Vereinbarung den gesamten Betrag von {total} über Ihre Buchungsseite oder per Überweisung auf das Konto {iban}, Kontoinhaber {holder}. Bei Überweisungen bitte angeben: {ref}.
+
+@contract.people
+{a} {a|Erwachsenen|Erwachsene}
+
+@contract.children
+und {c} {c|Kind|Kinder}
+
+@contract.rent
+Miete inklusive Strom ({kwh_day} kWh pro Tag), Gas, Wasser und Holz
+
+@contract.borg
+Kaution für elektrisches Heizen und mögliche Schäden
+
+@contract.agree
+Ich habe den Vertrag gelesen und bin einverstanden
+
+@contract.name
+Name, als Unterschrift
+
+@contract.print
+Speichern oder drucken
+
+@contract.signed
+{name} hat am {date} zugestimmt.
+
+@contract.show
+Vertrag ansehen
+
+@line.rent_nights
+Miete, {n} {n|Nacht|Nächte}
+
+@quote.grand
+Zusammen, mit Kaution
+
+@pay.title
+Bezahlen
+
+@pay.down
+Anzahlung: {amount}
+
+@pay.rest
+Noch zu zahlen: {amount}, spätestens am {date}
+
+@pay.sign_pay
+Zustimmen und {amount} bezahlen
+
+@pay.sign_bank
+Zustimmen, ich überweise selbst
+
+@pay.button
+{amount} bezahlen
+
+@pay.note
+Die Zahlung läuft sicher über Stripe, zum Beispiel per Kreditkarte.
+
+@pay.bank
+Ihr könnt auch selbst überweisen: {amount} an {iban}, Kontoinhaber {holder}. Verwendungszweck: {ref}.
+
+@pay.got
+Erhalten: {amount}
+
+@pay.done
+Alles ist bezahlt.
+
+@pay.wait
+Die Zahlung wird noch verarbeitet. Sobald sie da ist, kommt eine E-Mail.
+
+@pay.fail
+Die Zahlung hat nicht geklappt. Es wurde nichts abgebucht. Versucht es noch einmal oder überweist den Betrag selbst.
+
+@err.sign
+Bitte den Namen eintragen und das Kästchen ankreuzen.
+
+@guide.later
+Schlüssel und WLAN stehen hier, sobald alles bezahlt ist.
+
+@mail.complete.subject
+Alles bezahlt: {house}
+
+@mail.complete.body
+Guten Tag {name},
+
+alles ist bezahlt, vielen Dank. Willkommen ({house}) vom {from} (ab 15.00 Uhr) bis {to} (vor 10.00 Uhr).
+
+Schlüssel, WLAN und alles zum Haus stehen hier:
+{link}
+
+@mail.rest.subject
+Der Restbetrag für eure Buchung ({house})
+
+@mail.rest.body
+Guten Tag {name},
+
+euer Aufenthalt ({house}) ab {from} rückt näher. Es sind noch {left} offen. Bitte bis {restdate} bezahlen.
+
+Bezahlen:
+{link}
+
+Sobald alles bezahlt ist, bekommt ihr die Informationen zu Schlüssel und WLAN.
+
+@mail.late.subject
+Es ist noch ein Betrag offen ({house})
+
+@mail.late.body
+Guten Tag {name},
+
+die letzte Zahlung für euren Aufenthalt ({house}) ab {from} ist noch nicht da. Es geht um {left}. Könnt ihr sie bitte so bald wie möglich bezahlen?
+
+{link}
+
+Wenn ihr gerade bezahlt habt, müsst ihr nichts tun. Falls etwas nicht klappt, ruft mich bitte an.
+
+@mail.refund.subject
+Ihr bekommt {amount} zurück
+
+@mail.refund.body
+Guten Tag {name},
+
+ihr bekommt {amount} für eure Buchung zurück ({house}, {from} bis {to}).
+
+{reason}
+
+Das Geld ist meist nach fünf bis zehn Werktagen auf dem Konto.
+
+@refund.lines
+Kaution | Zusätzlicher Strom ({kwh} kWh) | Zusätzliches Holz ({wood} x) | Sonstiges: {why}
+
+@refund.cancel
+Der Betrag ergibt sich aus den Stornobedingungen im Vertrag.

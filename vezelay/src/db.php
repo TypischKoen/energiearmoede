@@ -12,6 +12,7 @@ function db(): PDO {
         if (!$db->query("SELECT 1 FROM sqlite_master WHERE name='ready'")->fetch()) { schema($db); seed($db); }
         $db->exec('COMMIT');
     }
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 1) migrate($db);
     return $db;
 }
 function q(string $sql, array $p = []): PDOStatement { $s = db()->prepare($sql); $s->execute($p); return $s; }
@@ -41,6 +42,21 @@ function schema(PDO $db): void {
     CREATE TABLE mails(id INTEGER PRIMARY KEY, rcpt TEXT NOT NULL, subject TEXT NOT NULL, body TEXT NOT NULL, ok INTEGER NOT NULL, ts INTEGER NOT NULL);
     CREATE TABLE rate(k TEXT NOT NULL, ts INTEGER NOT NULL);
     CREATE TABLE ready(x);");
+}
+
+/** Uitbreiding voor databases van voor het contract en Stripe. */
+function migrate(PDO $db): void {
+    $db->exec('BEGIN IMMEDIATE');
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 1) {
+        foreach (["contract TEXT NOT NULL DEFAULT ''", "extra TEXT NOT NULL DEFAULT ''", 'signed INTEGER', "signed_name TEXT NOT NULL DEFAULT ''", 'reminded INTEGER NOT NULL DEFAULT 0', 'settled INTEGER NOT NULL DEFAULT 0'] as $c) $db->exec("ALTER TABLE bookings ADD COLUMN $c");
+        $db->exec("CREATE TABLE payments(id INTEGER PRIMARY KEY, booking_id INTEGER NOT NULL REFERENCES bookings(id) ON DELETE CASCADE, kind TEXT NOT NULL, method TEXT NOT NULL, cents INTEGER NOT NULL, status TEXT NOT NULL,
+            ref TEXT UNIQUE NOT NULL, intent TEXT NOT NULL DEFAULT '', created INTEGER NOT NULL, paid INTEGER);
+            CREATE INDEX p_booking ON payments(booking_id);");
+        $s = $db->prepare('INSERT OR IGNORE INTO settings(k,v) VALUES(?,?)');
+        foreach (['mail_name' => 'Koert | Vezelay.eu', 'copy_to' => '', 'address' => '', 'city' => '', 'kwh_free' => '70', 'wood' => '800', 'rest_weeks' => '4', 'stripe_key' => '', 'stripe_hook' => '', 'last_tick' => '0', 'reset' => ''] as $k => $v) $s->execute([$k, $v]);
+        $db->exec("DELETE FROM settings WHERE k='cancel_published'; PRAGMA user_version=1;");
+    }
+    $db->exec('COMMIT');
 }
 
 function seed(PDO $db): void {
