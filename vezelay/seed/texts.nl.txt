@@ -632,7 +632,7 @@ Eten en drinken
 @area.eat.t
 Je zit in het hart van Frankrijk-lekker-eten-land. Probeer jambon persillé, oeufs en meurette, boeuf bourguignon of coq au vin. De visafdeling van de grote supermarkten in Avallon is verrassend goed.
 
-De wijngaarden liggen tegen de heuvel aan. Vraag ook om crémant de Bourgogne, champagne voor een vriendenprijs. In het dorp vind je een café, een ambachtelijke brouwerij en een pizzaboer.
+De wijngaarden liggen tegen de heuvel aan. Vraag ook om crémant de Bourgogne, champagne voor een vriendenprijs. In [het dorp](page:village) vind je een café, een ambachtelijke brouwerij, een pizzaboer en sinds juli 2026 ook weer een bakker.
 
 Op zaterdagochtend is de grote markt in Avallon. Ook leuk: zondagochtend naar Ouroux-en-Morvan voor streekproducten.
 @area.trips
@@ -1555,6 +1555,7 @@ Een klein stukje stroomafwaarts komt het water tot je middel en kun je zwemmen. 
 ## Een hele dag weg
 - [Guédelon](https://www.guedelon.fr/), 62 km. Hier bouwen ze een kasteel met middeleeuws gereedschap. Open van april tot begin november, maar niet elke dag
 - Bazoches, 14 km, met het kasteel van Vauban
+- Klimmen in de bomen of dinosaurussen in het bos, zie [wat te doen](page:do)
 
 Voor kinderen die tien kilometer kunnen lopen, is er een [boswandeling langs de 'kabouterhuisjes'](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
 
@@ -1698,6 +1699,8 @@ Op welke dag waar markt is, wanneer de Vival open is en waar je op zondag nog br
 
 {shop}
 
+In Saint-Père zelf zit sinds juli 2026 weer een bakker. Lees meer over [het dorp](page:village).
+
 ## Wat neem je mee?
 Kijk op de markt uit naar jambon persillé, ham met peterselie in gelei. In Avallon is de visafdeling van de grote supermarkten verrassend goed. En vraag bij de wijn om crémant de Bourgogne, champagne voor een vriendenprijs.
 
@@ -1709,3 +1712,82 @@ Markten en supermarkten bij Vézelay, met openingstijden
 
 @seo.tip-market.desc
 Markt in Vézelay op woensdag, in Avallon op zaterdag. Alle marktdagen in de buurt, en de openingstijden van de Vival, de bakker en de supermarkten.
+
+@tip.do.head
+Wat te doen rond Vézelay
+
+@tip.do.intro
+Klimmen in de bomen, raften, dinosaurussen en een Picasso. En als je durft, ga je de lucht in.
+
+@tip.do.body
+## Klimmen in de bomen
+In een oud eikenbos bij Avallon ligt het [Parc Aventure des Châtelaines](https://www.abloisirs.com/activites/parc-aventure-chatelaines/). Er zijn routes vanaf drie jaar en je bent er ongeveer tweeënhalf uur zoet. Reken op 16 tot 25 euro per persoon. In juli en augustus kun je de hele dag door starten, in het voor- en najaar alleen 's middags. Reserveer vooraf.
+
+## Raften en andere wilde dingen
+De club die het klimpark runt, zit gewoon bij ons in het dorp, aan de Rue du Gravier. Zij gaan ook [raften op de Chalaux](https://www.abloisirs.com/activites/rafting-bourgogne/), een riviertje dat een stuk wilder is dan de Cure. Dat mag vanaf twaalf jaar, je moet kunnen zwemmen en het kost rond de 58 euro. Verder doen ze aan [paintball, mountainbiken en meer](https://www.abloisirs.com/activites-dans-lyonne/).
+
+Rustiger aan? Pak dan de kano's die bij het huis liggen en lees [kanoën op de Cure](page:canoe).
+
+## Met een ballon over de basiliek
+Van april tot eind oktober gaan er [ballonnen de lucht in bij Vézelay](https://www.franceballoons.com/en/to-book/balloon-ride-from-vezelay/), vroeg in de ochtend of aan het eind van de dag. Goedkoop is het niet: ongeveer 200 tot 250 euro voor een volwassene. Kinderen moeten over de rand van de mand kunnen kijken, dus vanaf zo'n 1,20 of 1,30 meter. Bij te veel wind gaat het niet door.
+
+## Dinosaurussen in het bos
+In Chamoux staan ruim negentig levensgrote dinosaurussen en andere oerbeesten tussen de bomen, in [Cardo Land](https://www.tourisme-yonne.com/patrimoine/cardo-land-parc-prehistorique). In juli en augustus is het elke dag open, daarbuiten moet je het even nakijken. Kinderen betalen rond de 12 euro, volwassenen bijna 20.
+
+## Op een pony of paard
+In Lucy-sur-Cure, zo'n 20 kilometer verderop, kun je bij de [Écurie du Désir](https://www.ecuriedudesir.fr/) paardrijden en ponytochtjes maken. Bel eerst.
+
+## Een Picasso als het regent
+Je verwacht het niet in zo'n klein stadje, maar in Vézelay hangt moderne kunst van onder anderen Picasso, Miró en Kandinsky. Het [Musée Zervos](https://www.grandsite-vezelay.com/points-interet/musee-departemental-dart-moderne-collection-zervos/) zit in het huis waar de schrijver Romain Rolland woonde. Open van begin april tot begin november, op dinsdag dicht, behalve in juli en augustus.
+
+## Zingen in de kerk
+Eind augustus zijn de [Rencontres musicales](https://www.lacitedelavoix.net/), vier dagen koren en stemmen in de basiliek en de kerkjes eromheen. In 2027 is dat van 19 tot en met 22 augustus.
+
+## Vissen
+In de Cure zit forel. Je hebt een Franse viskaart nodig, die koop je per dag, per week of per jaar op [cartedepeche.fr](https://www.cartedepeche.fr/). Daar lees je ook wanneer het seizoen open is.
+
+## Gratis en om de hoek
+[Wandelen](page:walk), dammen bouwen, [de markt](page:market), of een biertje bij [de brouwerij in het dorp](page:village). Voor de kleintjes staan er meer ideeën bij [Vézelay met kinderen](page:kids).
+
+Prijzen en tijden hebben we in december 2026 opgezocht. Kijk voor je gaat op de site van de club of het museum.
+
+@seo.tip-do.title
+Wat te doen rond Vézelay: klimmen, raften, ballonvaren
+
+@seo.tip-do.desc
+Boomklimmen bij Avallon, raften, een ballonvaart boven de basiliek, dinosaurussen en Picasso. Tien ideeën rond Vézelay, met leeftijden en prijzen.
+
+@tip.village.head
+Saint-Père, het dorp
+
+@tip.village.intro
+Zo'n driehonderd inwoners, en toch een bakker, een café, een brouwerij en pizza midden in de nacht.
+
+@tip.village.body
+## De bakker is terug
+Bijna vijf jaar had Saint-Père geen bakker. De gemeente kocht het pand en knapte het op, de inwoners richtten een vereniging op, en in juli 2026 ging de deur weer open. Achter de oven staat Adam Jibril, die eerder in Parijse bakkerijen werkte. Op [een gewone dag komen er zo'n 160 klanten](https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/on-a-depasse-les-previsions-les-plus-optimistes-adam-refugie-soudanais-devenu-boulanger-fait-revivre-ce-village-de-l-yonne-3462983.html), in een dorp van driehonderd mensen. Ga vooral 's ochtends, en niet op maandag.
+
+## Bier van hier
+Aan de Rue du Gravier zit de [Brasserie de Vézelay](https://brasseriedevezelay.fr/visiter-la-brasserie/), met een bar en een winkeltje. Je proeft er drie bieren voor 3 euro. Voor 7 euro leidt een brouwer je rond en mag je daarna proeven. Dat moet je vooraf aanvragen. Meestal zijn ze van dinsdag tot en met zaterdag open vanaf twaalf uur.
+
+## Pizza, ook om drie uur 's nachts
+Bij [La Dent Creuse](https://restaurantvezelay.fr/ladentcreuse/), in de Rue de la Mairie, maken ze pizza's om mee te nemen. Is de winkel dicht, dan is er in het dorp een automaat die dag en nacht pizza's geeft. Handig als je laat aankomt na een lange rit.
+
+## Het café
+Aan de Grande Rue zit het dorpscafé. Zanger Serge Gainsbourg kwam er graag, in de tijd dat hij bij [Marc Meneau](page:stories) logeerde. Een koffie op het terras en je weet wat er speelt in het dorp.
+
+## Even rondlopen
+- De Notre-Dame, de gotische kerk van het dorp
+- De ruïne van de oude kerk
+- De brug over de Cure, waar je kinderen niet meer weg wil hebben
+- L'Espérance, ooit een van de beste restaurants van Frankrijk
+
+Wat hier door de eeuwen heen is gebeurd, lees je in [de verhalen](page:stories). Voor de markt en de grote supermarkt kijk je bij [markten en winkels](page:market), en [wat er verder te doen is](page:do) staat op een eigen pagina.
+
+De openingstijden hebben we in december 2026 opgezocht. In een dorp verandert dat nog weleens, dus bel even als je er speciaal voor gaat.
+
+@seo.tip-village.title
+Saint-Père-sous-Vézelay: bakker, café, brouwerij en pizza
+
+@seo.tip-village.desc
+Wat vind je in Saint-Père, het dorp onder Vézelay? Een bakker die terug is van weggeweest, een café, een eigen brouwerij en pizza, dag en nacht.

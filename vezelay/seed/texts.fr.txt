@@ -632,7 +632,7 @@ Manger et boire
 @area.eat.t
 Vous êtes au cœur de la France qui mange bien. Goûtez le jambon persillé, les œufs en meurette, le bœuf bourguignon ou le coq au vin. Le rayon poisson des grands supermarchés d’Avallon est étonnamment bon.
 
-Les vignes montent le long de la colline. Demandez aussi un crémant de Bourgogne, du champagne à prix d’ami. Le village a un café, une brasserie artisanale et une pizzeria.
+Les vignes montent le long de la colline. Demandez aussi un crémant de Bourgogne, du champagne à prix d’ami. [Le village](page:village) a un café, une brasserie artisanale, une pizzeria et, depuis juillet 2026, de nouveau une boulangerie.
 
 Le samedi matin, c’est grand marché à Avallon. À voir aussi : Ouroux-en-Morvan le dimanche matin, pour les produits du coin.
 @area.trips
@@ -1555,6 +1555,7 @@ Un peu en aval, l’eau arrive à la taille et on peut nager. Pour une petite pl
 ## Une journée entière
 - [Guédelon](https://www.guedelon.fr/), 62 km. On y construit un château avec des outils du Moyen Âge. Ouvert d’avril à début novembre, mais pas tous les jours
 - Bazoches, 14 km, avec le château de Vauban
+- L’accrobranche ou les dinosaures dans la forêt, voir [que faire](page:do)
 
 Pour les enfants capables de marcher dix kilomètres, il y a une [balade en forêt le long des « maisons de lutins »](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
 
@@ -1698,6 +1699,8 @@ Quel jour a lieu quel marché, quand le Vival est ouvert et où trouver du pain 
 
 {shop}
 
+Saint-Père a de nouveau sa boulangerie depuis juillet 2026. En savoir plus sur [le village](page:village).
+
 ## Qu’acheter ?
 Au marché, cherchez le jambon persillé. À Avallon, le rayon poisson des grands supermarchés est étonnamment bon. Et côté vin, demandez du crémant de Bourgogne, du champagne à prix d’ami.
 
@@ -1709,3 +1712,82 @@ Marchés et supermarchés près de Vézelay, avec horaires
 
 @seo.tip-market.desc
 Marché à Vézelay le mercredi, à Avallon le samedi. Tous les jours de marché des environs, et les horaires du Vival, de la boulangerie et des supermarchés.
+
+@tip.do.head
+Que faire autour de Vézelay ?
+
+@tip.do.intro
+Grimper dans les arbres, faire du rafting, voir des dinosaures et un Picasso. Et pour les courageux, prendre l’air.
+
+@tip.do.body
+## Grimper dans les arbres
+Dans une vieille forêt de chênes près d’Avallon se trouve le [Parc Aventure des Châtelaines](https://www.abloisirs.com/activites/parc-aventure-chatelaines/). Il y a des parcours dès trois ans, pour environ deux heures et demie d’accrobranche. Comptez de 16 à 25 euros par personne. En juillet et août, on peut partir tout au long de la journée ; au printemps et en automne, seulement l’après-midi. Réservez.
+
+## Rafting et autres sensations
+Le club qui gère le parc est installé dans notre village, rue du Gravier. Il propose aussi du [rafting sur le Chalaux](https://www.abloisirs.com/activites/rafting-bourgogne/), une petite rivière bien plus agitée que la Cure. C’est à partir de douze ans, il faut savoir nager et cela coûte environ 58 euros. On y trouve aussi [paintball, VTT et bien d’autres choses](https://www.abloisirs.com/activites-dans-lyonne/).
+
+Plus tranquille ? Prenez les canoës de la maison et lisez la page [canoë sur la Cure](page:canoe).
+
+## La basilique vue d’un ballon
+D’avril à fin octobre, [des montgolfières décollent près de Vézelay](https://www.franceballoons.com/en/to-book/balloon-ride-from-vezelay/), tôt le matin ou en fin de journée. Ce n’est pas donné : environ 200 à 250 euros pour un adulte. Les enfants doivent pouvoir voir par-dessus la nacelle, donc à partir de 1,20 m ou 1,30 m environ. S’il y a trop de vent, le vol est annulé.
+
+## Des dinosaures dans la forêt
+À Chamoux, plus de quatre-vingt-dix dinosaures et autres bêtes préhistoriques grandeur nature vous attendent entre les arbres, à [Cardo Land](https://www.tourisme-yonne.com/patrimoine/cardo-land-parc-prehistorique). C’est ouvert tous les jours en juillet et août ; le reste de l’année, vérifiez avant. Les enfants paient environ 12 euros, les adultes presque 20.
+
+## À poney ou à cheval
+À Lucy-sur-Cure, à une vingtaine de kilomètres, l’[Écurie du Désir](https://www.ecuriedudesir.fr/) propose de l’équitation et des balades à poney. Appelez avant.
+
+## Un Picasso quand il pleut
+On ne s’y attend pas dans une si petite ville, mais Vézelay abrite de l’art moderne : Picasso, Miró, Kandinsky et d’autres. Le [musée Zervos](https://www.grandsite-vezelay.com/points-interet/musee-departemental-dart-moderne-collection-zervos/) occupe la maison où vivait l’écrivain Romain Rolland. Ouvert de début avril à début novembre, fermé le mardi, sauf en juillet et août.
+
+## Des voix dans l’église
+Fin août ont lieu les [Rencontres musicales](https://www.lacitedelavoix.net/), quatre jours de chœurs et de voix dans la basilique et les petites églises alentour. En 2027, c’est du 19 au 22 août.
+
+## Pêcher
+Il y a des truites dans la Cure. Il faut une carte de pêche, à la journée, à la semaine ou à l’année, sur [cartedepeche.fr](https://www.cartedepeche.fr/). Le site indique aussi les dates d’ouverture.
+
+## Gratuit et tout près
+[Marcher](page:walk), construire des barrages, faire [le marché](page:market) ou boire une bière à [la brasserie du village](page:village). Pour les petits, d’autres idées dans [Vézelay avec des enfants](page:kids).
+
+Nous avons relevé les prix et les horaires en décembre 2026. Avant de partir, regardez le site du club ou du musée.
+
+@seo.tip-do.title
+Que faire autour de Vézelay : accrobranche, rafting, ballon
+
+@seo.tip-do.desc
+Accrobranche près d’Avallon, rafting, montgolfière au-dessus de la basilique, dinosaures et Picasso. Des idées autour de Vézelay, avec âges et prix.
+
+@tip.village.head
+Saint-Père, le village
+
+@tip.village.intro
+Environ trois cents habitants, et pourtant une boulangerie, un café, une brasserie et de la pizza en pleine nuit.
+
+@tip.village.body
+## Le boulanger est revenu
+Pendant près de cinq ans, Saint-Père n’a plus eu de boulangerie. La commune a racheté et rénové les lieux, les habitants ont créé une association et, en juillet 2026, la porte s’est rouverte. Au fournil, Adam Jibril, passé par des boulangeries parisiennes. [Environ 160 clients viennent chaque jour](https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/on-a-depasse-les-previsions-les-plus-optimistes-adam-refugie-soudanais-devenu-boulanger-fait-revivre-ce-village-de-l-yonne-3462983.html), dans un village de trois cents habitants. Allez-y le matin, et pas le lundi.
+
+## La bière d’ici
+Rue du Gravier, la [Brasserie de Vézelay](https://brasseriedevezelay.fr/visiter-la-brasserie/) a un bar et une petite boutique. On y goûte trois bières pour 3 euros. Pour 7 euros, un brasseur vous fait visiter, puis on déguste. Il faut demander à l’avance. C’est ouvert en général du mardi au samedi, à partir de midi.
+
+## De la pizza, même à trois heures du matin
+À [La Dent Creuse](https://restaurantvezelay.fr/ladentcreuse/), rue de la Mairie, on fait des pizzas à emporter. Quand la boutique est fermée, un distributeur dans le village en sert jour et nuit. Pratique si vous arrivez tard après une longue route.
+
+## Le café
+Le café du village est dans la Grande Rue. Serge Gainsbourg aimait y venir, à l’époque où il logeait chez [Marc Meneau](page:stories). Un café en terrasse, et vous saurez ce qui se passe au village.
+
+## Faire un tour
+- Notre-Dame, l’église gothique du village
+- Les ruines de l’ancienne église
+- Le pont sur la Cure, que vos enfants ne voudront plus quitter
+- L’Espérance, autrefois l’un des meilleurs restaurants de France
+
+Ce qui s’est passé ici au fil des siècles est dans [les histoires](page:stories). Pour le marché et le grand supermarché, voyez [marchés et commerces](page:market) ; [les autres activités](page:do) ont leur propre page.
+
+Nous avons relevé les horaires en décembre 2026. Dans un village, cela change parfois, alors appelez si vous venez exprès.
+
+@seo.tip-village.title
+Saint-Père-sous-Vézelay : boulangerie, café, bière, pizza
+
+@seo.tip-village.desc
+Que trouve-t-on à Saint-Père, au pied de Vézelay ? Une boulangerie qui revit, un café, une brasserie artisanale et de la pizza jour et nuit.

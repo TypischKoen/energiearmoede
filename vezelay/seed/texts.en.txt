@@ -632,7 +632,7 @@ Food and drink
 @area.eat.t
 You are in the heart of good-food France. Try jambon persillé, oeufs en meurette, boeuf bourguignon or coq au vin. The fish counter in the big supermarkets in Avallon is surprisingly good.
 
-The vineyards run up the hill. Ask for crémant de Bourgogne too, champagne at a friendly price. The village has a café, a craft brewery and a pizza place.
+The vineyards run up the hill. Ask for crémant de Bourgogne too, champagne at a friendly price. [The village](page:village) has a café, a craft brewery, a pizza place and, since July 2026, a bakery again.
 
 Avallon has its big market on Saturday morning. Also fun: Ouroux-en-Morvan on Sunday morning, for local produce.
 @area.trips
@@ -1555,6 +1555,7 @@ A little way downstream the water comes up to your waist and you can swim. For a
 ## A full day out
 - [Guédelon](https://www.guedelon.fr/), 62 km. They are building a castle here with medieval tools. Open from April to early November, but not every day
 - Bazoches, 14 km, with Vauban's castle
+- Treetop climbing or dinosaurs in the forest, see [things to do](page:do)
 
 For children who can manage ten kilometres there is a [forest walk past the 'gnome houses'](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
 
@@ -1698,6 +1699,8 @@ Which town has a market on which day, when the Vival is open and where to find b
 
 {shop}
 
+Saint-Père itself has had a bakery again since July 2026. Read more about [the village](page:village).
+
 ## What to buy
 At the market, look out for jambon persillé, ham with parsley in jelly. In Avallon the fish counters of the big supermarkets are surprisingly good. And when it comes to wine, ask for crémant de Bourgogne, champagne at a friendly price.
 
@@ -1709,3 +1712,82 @@ Markets and supermarkets near Vézelay, with opening hours
 
 @seo.tip-market.desc
 Market in Vézelay on Wednesday, in Avallon on Saturday. All market days nearby, and opening hours of the Vival, the bakery and the supermarkets.
+
+@tip.do.head
+Things to do around Vézelay
+
+@tip.do.intro
+Treetop climbing, rafting, dinosaurs and a Picasso. And if you dare, up into the air.
+
+@tip.do.body
+## Climbing in the trees
+In an old oak forest near Avallon you will find the [Parc Aventure des Châtelaines](https://www.abloisirs.com/activites/parc-aventure-chatelaines/). There are courses from the age of three and it keeps you busy for about two and a half hours. Expect to pay 16 to 25 euros per person. In July and August you can start throughout the day, in spring and autumn only in the afternoon. Book ahead.
+
+## Rafting and other wild things
+The club that runs the climbing park is based in our own village, on Rue du Gravier. They also go [rafting on the Chalaux](https://www.abloisirs.com/activites/rafting-bourgogne/), a small river that is a lot wilder than the Cure. The minimum age is twelve, you have to be able to swim and it costs about 58 euros. They do [paintball, mountain biking and more](https://www.abloisirs.com/activites-dans-lyonne/) as well.
+
+Something calmer? Take the canoes that come with the house and read about [canoeing on the Cure](page:canoe).
+
+## Over the basilica in a balloon
+From April to the end of October [balloons take off near Vézelay](https://www.franceballoons.com/en/to-book/balloon-ride-from-vezelay/), early in the morning or at the end of the day. It isn't cheap: roughly 200 to 250 euros for an adult. Children have to be able to see over the edge of the basket, so from about 1.20 or 1.30 metres. If there is too much wind it is called off.
+
+## Dinosaurs in the forest
+In Chamoux more than ninety life-size dinosaurs and other prehistoric beasts stand among the trees, at [Cardo Land](https://www.tourisme-yonne.com/patrimoine/cardo-land-parc-prehistorique). It is open every day in July and August; outside those months, check first. Children pay about 12 euros, adults almost 20.
+
+## On a pony or a horse
+In Lucy-sur-Cure, some 20 kilometres away, the [Écurie du Désir](https://www.ecuriedudesir.fr/) offers riding and pony outings. Call first.
+
+## A Picasso when it rains
+You wouldn't expect it in such a small town, but Vézelay has modern art by Picasso, Miró and Kandinsky, among others. The [Musée Zervos](https://www.grandsite-vezelay.com/points-interet/musee-departemental-dart-moderne-collection-zervos/) is in the house where the writer Romain Rolland lived. Open from early April to early November, closed on Tuesdays except in July and August.
+
+## Singing in the church
+At the end of August there are the [Rencontres musicales](https://www.lacitedelavoix.net/), four days of choirs and voices in the basilica and the small churches around it. In 2027 they run from 19 to 22 August.
+
+## Fishing
+There are trout in the Cure. You need a French fishing licence, which you can buy by the day, week or year at [cartedepeche.fr](https://www.cartedepeche.fr/). The site also tells you when the season is open.
+
+## Free and around the corner
+[Walking](page:walk), building dams, [the market](page:market), or a beer at [the village brewery](page:village). There are more ideas for the little ones under [Vézelay with children](page:kids).
+
+We looked up prices and times in December 2026. Check the website of the club or museum before you go.
+
+@seo.tip-do.title
+Things to do around Vézelay: treetops, rafting, balloons
+
+@seo.tip-do.desc
+Treetop climbing near Avallon, rafting, a balloon over the basilica, dinosaurs and Picasso. Ideas around Vézelay, with ages and prices.
+
+@tip.village.head
+Saint-Père, the village
+
+@tip.village.intro
+About three hundred people, and still a bakery, a café, a brewery and pizza in the middle of the night.
+
+@tip.village.body
+## The baker is back
+For almost five years Saint-Père had no bakery. The council bought and restored the building, the villagers set up an association, and in July 2026 the door opened again. At the oven stands Adam Jibril, who worked in bakeries in Paris before. [Some 160 customers come in a day](https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/on-a-depasse-les-previsions-les-plus-optimistes-adam-refugie-soudanais-devenu-boulanger-fait-revivre-ce-village-de-l-yonne-3462983.html), in a village of three hundred people. Go in the morning, and not on a Monday.
+
+## Beer from here
+On Rue du Gravier is the [Brasserie de Vézelay](https://brasseriedevezelay.fr/visiter-la-brasserie/), with a bar and a small shop. You can taste three beers for 3 euros. For 7 euros a brewer shows you round and you taste afterwards. You need to ask in advance. They are usually open Tuesday to Saturday from noon.
+
+## Pizza, even at three in the morning
+At [La Dent Creuse](https://restaurantvezelay.fr/ladentcreuse/), on Rue de la Mairie, they make pizzas to take away. When the shop is closed, a machine in the village serves pizza day and night. Handy if you arrive late after a long drive.
+
+## The café
+The village café is on the Grande Rue. The singer Serge Gainsbourg liked to come here, in the days when he stayed with [Marc Meneau](page:stories). Have a coffee outside and you will know what is going on in the village.
+
+## Have a wander
+- Notre-Dame, the village's Gothic church
+- The ruin of the old church
+- The bridge over the Cure, which your children won't want to leave
+- L'Espérance, once one of the best restaurants in France
+
+What happened here over the centuries is in [the stories](page:stories). For the market and the big supermarket, see [markets and shops](page:market), and [other things to do](page:do) have their own page.
+
+We looked up the opening hours in December 2026. In a village these change now and then, so call if you are making a special trip.
+
+@seo.tip-village.title
+Saint-Père-sous-Vézelay: bakery, café, brewery and pizza
+
+@seo.tip-village.desc
+What is there in Saint-Père, the village below Vézelay? A bakery that came back, a café, its own brewery and pizza, day and night.

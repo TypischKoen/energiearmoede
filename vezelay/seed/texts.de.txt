@@ -632,7 +632,7 @@ Essen und Trinken
 @area.eat.t
 Ihr seid mitten im Frankreich des guten Essens. Probiert Jambon persillé, Oeufs en meurette, Boeuf bourguignon oder Coq au Vin. Die Fischtheke der großen Supermärkte in Avallon ist überraschend gut.
 
-Die Weinberge ziehen sich den Hügel hinauf. Fragt auch nach Crémant de Bourgogne, Champagner zum Freundschaftspreis. Im Dorf gibt es ein Café, eine kleine Brauerei und eine Pizzeria.
+Die Weinberge ziehen sich den Hügel hinauf. Fragt auch nach Crémant de Bourgogne, Champagner zum Freundschaftspreis. Im [Dorf](page:village) gibt es ein Café, eine kleine Brauerei, eine Pizzeria und seit Juli 2026 auch wieder einen Bäcker.
 
 Samstagvormittag ist großer Markt in Avallon. Auch schön: sonntagvormittags nach Ouroux-en-Morvan, für Produkte aus der Region.
 @area.trips
@@ -1555,6 +1555,7 @@ Ein kleines Stück flussabwärts reicht das Wasser bis zur Hüfte und man kann s
 ## Ein ganzer Tag unterwegs
 - [Guédelon](https://www.guedelon.fr/), 62 km. Hier wird mit mittelalterlichem Werkzeug eine Burg gebaut. Geöffnet von April bis Anfang November, aber nicht jeden Tag
 - Bazoches, 14 km, mit dem Schloss von Vauban
+- Klettern in den Bäumen oder Dinosaurier im Wald, siehe [Unternehmungen](page:do)
 
 Für Kinder, die zehn Kilometer schaffen, gibt es eine [Waldwanderung an den 'Zwergenhäuschen' vorbei](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
 
@@ -1698,6 +1699,8 @@ An welchem Tag wo Markt ist, wann der Vival geöffnet hat und wo es sonntags noc
 
 {shop}
 
+In Saint-Père selbst gibt es seit Juli 2026 wieder einen Bäcker. Mehr über [das Dorf](page:village).
+
 ## Was kauft man?
 Haltet auf dem Markt Ausschau nach jambon persillé, Schinken mit Petersilie in Gelee. In Avallon ist die Fischabteilung der großen Supermärkte überraschend gut. Und fragt beim Wein nach Crémant de Bourgogne, Champagner zum Freundschaftspreis.
 
@@ -1709,3 +1712,82 @@ Märkte und Supermärkte bei Vézelay, mit Öffnungszeiten
 
 @seo.tip-market.desc
 Markt in Vézelay am Mittwoch, in Avallon am Samstag. Alle Markttage in der Nähe und die Öffnungszeiten von Vival, Bäcker und Supermärkten.
+
+@tip.do.head
+Unternehmungen rund um Vézelay
+
+@tip.do.intro
+Klettern in den Bäumen, Rafting, Dinosaurier und ein Picasso. Und wer sich traut, geht in die Luft.
+
+@tip.do.body
+## Klettern in den Bäumen
+In einem alten Eichenwald bei Avallon liegt der [Parc Aventure des Châtelaines](https://www.abloisirs.com/activites/parc-aventure-chatelaines/). Es gibt Parcours ab drei Jahren und ihr seid etwa zweieinhalb Stunden beschäftigt. Rechnet mit 16 bis 25 Euro pro Person. Im Juli und August könnt ihr den ganzen Tag über starten, im Frühjahr und Herbst nur nachmittags. Reserviert vorher.
+
+## Rafting und andere wilde Sachen
+Der Verein hinter dem Kletterwald sitzt bei uns im Dorf, in der Rue du Gravier. Er bietet auch [Rafting auf dem Chalaux](https://www.abloisirs.com/activites/rafting-bourgogne/) an, einem Flüsschen, das viel wilder ist als die Cure. Das geht ab zwölf Jahren, man muss schwimmen können und es kostet rund 58 Euro. Außerdem gibt es [Paintball, Mountainbiken und mehr](https://www.abloisirs.com/activites-dans-lyonne/).
+
+Lieber ruhiger? Dann nehmt die Kanus, die zum Haus gehören, und lest [Kanufahren auf der Cure](page:canoe).
+
+## Im Ballon über die Basilika
+Von April bis Ende Oktober [starten bei Vézelay Ballons](https://www.franceballoons.com/en/to-book/balloon-ride-from-vezelay/), früh am Morgen oder am Ende des Tages. Billig ist es nicht: etwa 200 bis 250 Euro für Erwachsene. Kinder müssen über den Korbrand schauen können, also ab ungefähr 1,20 oder 1,30 Meter. Bei zu viel Wind fällt die Fahrt aus.
+
+## Dinosaurier im Wald
+In Chamoux stehen mehr als neunzig lebensgroße Dinosaurier und andere Urzeittiere zwischen den Bäumen, im [Cardo Land](https://www.tourisme-yonne.com/patrimoine/cardo-land-parc-prehistorique). Im Juli und August ist es täglich geöffnet, sonst schaut vorher nach. Kinder zahlen rund 12 Euro, Erwachsene fast 20.
+
+## Auf dem Pony oder Pferd
+In Lucy-sur-Cure, etwa 20 Kilometer entfernt, könnt ihr bei der [Écurie du Désir](https://www.ecuriedudesir.fr/) reiten und Ponyausflüge machen. Ruft vorher an.
+
+## Ein Picasso bei Regen
+Man erwartet es nicht in so einem kleinen Städtchen, aber in Vézelay hängt moderne Kunst, unter anderem von Picasso, Miró und Kandinsky. Das [Musée Zervos](https://www.grandsite-vezelay.com/points-interet/musee-departemental-dart-moderne-collection-zervos/) ist in dem Haus, in dem der Schriftsteller Romain Rolland wohnte. Geöffnet von Anfang April bis Anfang November, dienstags geschlossen, außer im Juli und August.
+
+## Gesang in der Kirche
+Ende August sind die [Rencontres musicales](https://www.lacitedelavoix.net/), vier Tage Chöre und Stimmen in der Basilika und den kleinen Kirchen ringsum. 2027 finden sie vom 19. bis 22. August statt.
+
+## Angeln
+In der Cure gibt es Forellen. Ihr braucht eine französische Angelkarte, die ihr für einen Tag, eine Woche oder ein Jahr auf [cartedepeche.fr](https://www.cartedepeche.fr/) kauft. Dort steht auch, wann Saison ist.
+
+## Gratis und um die Ecke
+[Wandern](page:walk), Dämme bauen, [der Markt](page:market) oder ein Bier bei [der Brauerei im Dorf](page:village). Für die Kleinen gibt es mehr Ideen unter [Vézelay mit Kindern](page:kids).
+
+Preise und Zeiten haben wir im Dezember 2026 nachgesehen. Schaut vor dem Losfahren auf die Website des Vereins oder Museums.
+
+@seo.tip-do.title
+Was tun rund um Vézelay: Klettern, Rafting, Ballonfahrt
+
+@seo.tip-do.desc
+Kletterwald bei Avallon, Rafting, eine Ballonfahrt über die Basilika, Dinosaurier und Picasso. Ideen rund um Vézelay, mit Alter und Preisen.
+
+@tip.village.head
+Saint-Père, das Dorf
+
+@tip.village.intro
+Rund dreihundert Einwohner, und trotzdem ein Bäcker, ein Café, eine Brauerei und Pizza mitten in der Nacht.
+
+@tip.village.body
+## Der Bäcker ist wieder da
+Fast fünf Jahre lang hatte Saint-Père keinen Bäcker. Die Gemeinde kaufte das Haus und richtete es her, die Einwohner gründeten einen Verein, und im Juli 2026 ging die Tür wieder auf. Am Ofen steht Adam Jibril, der vorher in Pariser Bäckereien gearbeitet hat. [Rund 160 Kunden kommen am Tag](https://france3-regions.franceinfo.fr/bourgogne-franche-comte/yonne/on-a-depasse-les-previsions-les-plus-optimistes-adam-refugie-soudanais-devenu-boulanger-fait-revivre-ce-village-de-l-yonne-3462983.html), in einem Dorf mit dreihundert Menschen. Geht am besten morgens, und nicht montags.
+
+## Bier von hier
+In der Rue du Gravier ist die [Brasserie de Vézelay](https://brasseriedevezelay.fr/visiter-la-brasserie/), mit einer Bar und einem kleinen Laden. Für 3 Euro probiert ihr drei Biere. Für 7 Euro führt euch ein Brauer herum, danach wird probiert. Das müsst ihr vorher anfragen. Meistens ist dienstags bis samstags ab zwölf Uhr geöffnet.
+
+## Pizza, auch um drei Uhr nachts
+Bei [La Dent Creuse](https://restaurantvezelay.fr/ladentcreuse/), in der Rue de la Mairie, gibt es Pizza zum Mitnehmen. Hat der Laden zu, gibt es im Dorf einen Automaten, der Tag und Nacht Pizza ausgibt. Praktisch, wenn ihr nach langer Fahrt spät ankommt.
+
+## Das Café
+An der Grande Rue ist das Dorfcafé. Der Sänger Serge Gainsbourg kam gern hierher, als er bei [Marc Meneau](page:stories) wohnte. Ein Kaffee draußen und ihr wisst, was im Dorf los ist.
+
+## Ein kleiner Rundgang
+- Notre-Dame, die gotische Dorfkirche
+- Die Ruine der alten Kirche
+- Die Brücke über die Cure, von der eure Kinder nicht mehr wegwollen
+- L'Espérance, einst eines der besten Restaurants Frankreichs
+
+Was hier im Lauf der Jahrhunderte passiert ist, steht in [den Geschichten](page:stories). Für den Markt und den großen Supermarkt gibt es [Märkte und Läden](page:market), und [was man sonst unternehmen kann](page:do), steht auf einer eigenen Seite.
+
+Die Öffnungszeiten haben wir im Dezember 2026 nachgesehen. In einem Dorf ändert sich das manchmal, also ruft an, wenn ihr extra dafür hinfahrt.
+
+@seo.tip-village.title
+Saint-Père-sous-Vézelay: Bäcker, Café, Brauerei und Pizza
+
+@seo.tip-village.desc
+Was gibt es in Saint-Père, dem Dorf unterhalb von Vézelay? Einen Bäcker, der wieder da ist, ein Café, eine eigene Brauerei und Pizza rund um die Uhr.
