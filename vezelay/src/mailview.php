@@ -18,19 +18,19 @@ function mail_hero(string $key, array $b): ?string {
 function mail_button(string $url, string $label): string {
     return '<table role="presentation" cellpadding="0" cellspacing="0" style="margin:26px 0"><tr><td bgcolor="#5B2E31" style="background:#5B2E31"><a href="' . e($url) . '" style="display:inline-block;padding:16px 30px;color:#ffffff;text-decoration:none;font-size:18px;font-weight:bold;' . MAIL_SANS . '">' . e($label) . '</a></td></tr></table>';
 }
-/** Een verhaal kan foto's hebben ("foto: naam | onderschrift") en tussenkoppen ("## Kop"). In de platte tekst vallen die weg. */
-const MAIL_FIG = '/^foto: *([\w-]+) *(?:\| *(.*))?$/';
+/** Een verhaal kan foto's hebben ("foto: naam | onderschrift | link", zonder link opent de foto groot) en tussenkoppen ("## Kop"). In de platte tekst vallen die weg. */
+const MAIL_FIG = '/^foto: *([\w-]+) *(?:\| *([^|]*?) *)?(?:\| *(https?:\/\/\S+))?$/';
 function mail_plain(string $s): string { return trim(preg_replace(['/^foto: *[\w-]+ *(\|.*)?\R+/m', '/^## +/m'], '', $s . "\n")); }
-function mail_figure(string $f, string $x): string {
+function mail_figure(string $f, string $x, string $u = ''): string {
     if (!is_file(ROOT . "/public/assets/mail/$f.jpg")) return '';
-    return '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:8px 0 28px"><tr><td><img src="' . e(mail_img($f)) . '" width="520" alt="' . e($x) . '" style="display:block;width:100%;height:auto;border:0">' . ($x !== '' ? '<span style="display:block;padding:8px 0 0;font-size:15px;line-height:1.4;color:#56625F">' . e($x) . '</span>' : '') . '</td></tr></table>';
+    return '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:8px 0 28px"><tr><td><a href="' . e($u ?: mail_img($f)) . '"><img src="' . e(mail_img($f)) . '" width="520" alt="' . e($x) . '" style="display:block;width:100%;height:auto;border:0"></a>' . ($x !== '' ? '<span style="display:block;padding:8px 0 0;font-size:15px;line-height:1.4;color:#56625F">' . e($x) . '</span>' : '') . '</td></tr></table>';
 }
 /** Gewone tekst naar opgemaakte alinea's. Een regel met alleen een link wordt een knop. */
 function mail_blocks(string $s, array $own = [], string $label = ''): string {
     $o = ''; $p = fn(string $x) => '<p style="margin:0 0 18px">' . $x . '</p>';
     foreach (preg_split('/\R\s*\R/', trim($s)) as $block) {
         if (isset($own[$block])) { $o .= $own[$block]; continue; }
-        if (preg_match(MAIL_FIG, trim($block), $m)) { $o .= mail_figure($m[1], $m[2] ?? ''); continue; }
+        if (preg_match(MAIL_FIG, trim($block), $m)) { $o .= mail_figure($m[1], $m[2] ?? '', $m[3] ?? ''); continue; }
         if (preg_match('/^## +(.+)$/', trim($block), $m)) { $o .= '<h2 style="margin:36px 0 14px;font-weight:normal;font-size:27px;line-height:1.2;' . MAIL_SERIF . '">' . e($m[1]) . '</h2>'; continue; }
         $text = [];
         foreach (preg_split('/\R/', trim($block)) as $line) {
