@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 
+/** Ophogen bij elke nieuwe stap in migrate(). */
+const DB_VERSION = 12;
 function db(): PDO {
     static $db = null;
     if ($db) return $db;
@@ -12,7 +14,7 @@ function db(): PDO {
         if (!$db->query("SELECT 1 FROM sqlite_master WHERE name='ready'")->fetch()) { schema($db); seed($db); }
         $db->exec('COMMIT');
     }
-    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 11) migrate($db);
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < DB_VERSION) migrate($db);
     return $db;
 }
 function q(string $sql, array $p = []): PDOStatement { $s = db()->prepare($sql); $s->execute($p); return $s; }
