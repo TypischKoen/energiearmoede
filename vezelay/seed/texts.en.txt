@@ -90,7 +90,7 @@ Riverhouse
 @house.26.title
 Eat, read and sleep above the water
 @house.26.short
-A farmhouse with a barn that reaches down to the river. You eat on the terrace by the water. Leave the window open at night (there are no mosquitoes here) and you sleep with the river murmuring below.
+A farmhouse with a barn that reaches down to the river. You eat on the terrace by the water. Leave the window open at night (there are hardly any mosquitoes here) and you sleep with the river murmuring below.
 @house.26.body
 From the terrace you look out over the Cure, which has been flowing past here for millions of years. The house is big enough for seven, but it works just as well for two, or for one.
 

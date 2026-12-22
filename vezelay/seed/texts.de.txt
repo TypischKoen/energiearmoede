@@ -90,7 +90,7 @@ Flusshaus
 @house.26.title
 Essen, lesen und schlafen über dem Wasser
 @house.26.short
-Ein Bauernhaus mit einer Scheune, die bis an den Fluss reicht. Ihr esst auf der Terrasse am Wasser. Lasst nachts das Fenster offen (Mücken gibt es hier nicht), dann schlaft ihr mit dem Plätschern des Flusses unter euch.
+Ein Bauernhaus mit einer Scheune, die bis an den Fluss reicht. Ihr esst auf der Terrasse am Wasser. Lasst nachts das Fenster offen (Mücken gibt es hier kaum), dann schlaft ihr mit dem Plätschern des Flusses unter euch.
 @house.26.body
 Von der Terrasse schaut ihr auf die Cure, die hier seit Millionen Jahren vorbeifließt. Das Haus ist groß genug für sieben, aber auch zu zweit oder allein lebt es sich hier gut.
 

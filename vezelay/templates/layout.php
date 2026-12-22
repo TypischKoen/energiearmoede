@@ -37,7 +37,7 @@ $og = full(url('assets/mail/' . ($story ? (is_int($story) ? STORY_PAGES[$story][
   <a class="brand" href="<?= e(page_url('home')) ?>"><?= e(t('site.name')) ?></a>
   <details class="menu"><summary><?= e(t('nav.menu')) ?></summary>
   <nav>
-    <?php foreach (['26' => house_name('26'), '28' => house_name('28'), 'vezelay' => t('nav.vezelay'), 'area' => t('nav.area'), 'practical' => t('nav.practical'), 'faq' => t('nav.faq'), 'contact' => t('nav.contact')] as $p => $n): ?>
+    <?php foreach (['26' => house_name('26'), '28' => house_name('28'), 'area' => t('nav.area'), 'practical' => t('nav.practical'), 'contact' => t('nav.contact')] as $p => $n): ?>
     <a href="<?= e(page_url((string)$p)) ?>"<?= (string)$p === $page ? ' aria-current="page"' : '' ?>><?= e($n) ?></a>
     <?php endforeach ?>
     <a class="btn" href="<?= e(page_url('book')) ?>"<?= $page === 'book' ? ' aria-current="page"' : '' ?>><?= e(t('nav.book')) ?></a>
@@ -48,7 +48,7 @@ $og = full(url('assets/mail/' . ($story ? (is_int($story) ? STORY_PAGES[$story][
 <footer class="foot"><div class="wrap">
   <p class="addr">26 &amp; 28, Rue du Colombier<br>89450 Saint-Père<br>France<button class="x" type="button" aria-label="<?= e(t('sky.map')) ?>" data-map="<?= e(url('assets/mail/nb-schatkaart.jpg')) ?>" data-to="<?= e(story_url(3)) ?>" data-more="<?= e(t('story.3.head')) ?>">×</button><br><small><?= e(t('footer.what')) ?></small></p>
   <p>Koert van der Velde<br><a href="tel:<?= e(preg_replace('/[^+\d]/', '', setting('phone'))) ?>"><?= e(setting('phone')) ?></a><br><a href="mailto:<?= e(setting('email')) ?>"><?= e(setting('email')) ?></a><?php if (setting('siret') !== ''): ?><br>SIRET <?= e(preg_replace('/^(\d{3})(\d{3})(\d{3})(\d{5})$/', '$1 $2 $3 $4', setting('siret'))) ?><?php endif ?></p>
-  <p><a href="<?= e(page_url('book')) ?>"><?= e(t('nav.book')) ?></a><br><a href="<?= e(page_url('faq')) ?>"><?= e(t('nav.faq')) ?></a><br><a href="<?= e(page_url('practical')) ?>"><?= e(t('nav.practical')) ?></a><br><a href="<?= e(page_url('stories')) ?>"><?= e(t('stories.title')) ?></a></p>
+  <p><a href="<?= e(page_url('book')) ?>"><?= e(t('nav.book')) ?></a><br><a href="<?= e(page_url('vezelay')) ?>"><?= e(t('nav.vezelay')) ?></a><br><a href="<?= e(page_url('faq')) ?>"><?= e(t('nav.faq')) ?></a><br><a href="<?= e(page_url('practical')) ?>"><?= e(t('nav.practical')) ?></a><br><a href="<?= e(page_url('stories')) ?>"><?= e(t('stories.title')) ?></a></p>
   <p><a href="<?= e(page_url('terms')) ?>"><?= e(t('footer.legal')) ?></a><br><a href="<?= e(page_url('privacy')) ?>"><?= e(t('footer.privacy')) ?></a></p>
   <?php if ($page !== null): ?><p class="zon"><?= e(sky_line()) ?></p><?php endif ?>
 </div></footer>

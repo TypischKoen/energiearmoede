@@ -90,7 +90,7 @@ Maison de la Rivière
 @house.26.title
 Manger, lire et dormir au-dessus de l’eau
 @house.26.short
-Une ferme dont la grange descend jusqu’à la rivière. On mange sur la terrasse au bord de l’eau. Laissez la fenêtre ouverte la nuit (il n’y a pas de moustiques ici) et vous dormez avec le murmure de la rivière en dessous.
+Une ferme dont la grange descend jusqu’à la rivière. On mange sur la terrasse au bord de l’eau. Laissez la fenêtre ouverte la nuit (il n’y a presque pas de moustiques ici) et vous dormez avec le murmure de la rivière en dessous.
 @house.26.body
 De la terrasse, vous regardez la Cure, qui passe ici depuis des millions d’années. La maison est assez grande pour sept, mais on y est tout aussi bien à deux ou seul.
 

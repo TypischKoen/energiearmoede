@@ -90,7 +90,7 @@ Rivierhuis
 @house.26.title
 Eten, lezen en slapen boven het water
 @house.26.short
-Een boerenhuis met een graanschuur die tot aan de rivier loopt. Je eet op het terras bij het water en slaapt, als je het raam open laat (er zijn hier geen muggen), met het kabbelende water beneden je.
+Een boerenhuis met een graanschuur die tot aan de rivier loopt. Je eet op het terras bij het water en slaapt, als je het raam open laat (er zijn hier bijna geen muggen), met het kabbelende water beneden je.
 @house.26.body
 Vanaf het terras kijk je op de Cure, die hier al miljoenen jaren langs stroomt. Het huis is groot genoeg voor zeven mensen, maar ook met z'n tweeën of alleen is het er prima leven.
 

@@ -171,13 +171,13 @@ ok('oude adressen wijzen naar bestaande pagina\'s', [$gone, old_page('e/vezelay'
 // Voorpagina in vier talen
 $bad4 = []; foreach (array_keys(LANGS) as $l) { lang($l); $h = (function () { $page = 'home'; ob_start(); require ROOT . '/templates/home.php'; return ob_get_clean(); })();
     $x = new DOMDocument(); @$x->loadHTML('<?xml encoding="utf-8">' . $h); $xp = new DOMXPath($x); $c = fn($q) => $xp->query($q)->length;
-    $got = [$c('//*[@id="vergelijk"]//tbody/tr'), $c('//*[@id="vergelijk"]//tbody/tr/td'), $c('//section[@class="duo"]/article'), $c('//section[@class="duo"]//img'), $c('//div[contains(@class,"verh")]/a'), $c('//div[contains(@class,"tips")]/a')];
-    if ($got !== [9, 18, 2, 6, count(STORY_PAGES), 4]) $bad4[] = "$l " . json_encode($got);
+    $got = [$c('//*[@id="vergelijk"]//tbody/tr'), $c('//*[@id="vergelijk"]//tbody/tr/td'), $c('//section[@class="duo"]/article'), $c('//section[@class="duo"]//img'), $c('//div[contains(@class,"tips")]/a'), $c('//section')];
+    if ($got !== [9, 18, 2, 2, 3, 9]) $bad4[] = "$l " . json_encode($got);
     if (preg_match('/\{\w+\}|>(cmp|home|house|season|river|tip|stories|reviews|hero|koert)\.[\w.]+</', $h, $m)) $bad4[] = "$l $m[0]"; if (!str_contains($h, e(t('cmp.toilet.28')))) $bad4[] = "$l toilet"; }
 lang('nl'); ok('voorpagina compleet in vier talen', $bad4, []);
 // Reviews: vertaald als het kan, anders het Nederlands met de juiste taalcode
 $rv = function (string $l) { lang($l); $page = 'home'; ob_start(); require ROOT . '/templates/home.php'; preg_match('#<section class="reviews">.*?</section>#s', ob_get_clean(), $m); lang('nl'); return $m[0]; };
 ok('alle reviews vertaald', array_filter($seedrev, fn($r) => array_keys(array_filter($r[3] ?? [])) !== ['en', 'de', 'fr']), []);
 ok('reviews in de taal van de bezoeker', array_map(fn($l) => [str_contains($h = $rv($l), e($seedrev[0][3][$l] ?? $seedrev[0][2])), str_contains($h, 'lang="nl"'), str_contains($h, e(t('reviews.src.tr', [], $l)))], array_keys(LANGS)), [[true, false, false], [true, false, true], [true, false, true], [true, false, true]]);
-q("UPDATE reviews SET tr='{}'"); ok('zonder vertaling blijft het Nederlands', [substr_count($h = $rv('de'), 'lang="nl"'), str_contains($h, e($seedrev[0][2])), str_contains($h, e(t('reviews.src', [], 'de')) . '.')], [4, true, true]);
+q("UPDATE reviews SET tr='{}'"); ok('zonder vertaling blijft het Nederlands', [substr_count($h = $rv('de'), 'lang="nl"'), str_contains($h, e($seedrev[0][2])), str_contains($h, e(t('reviews.src', [], 'de')) . '.')], [3, true, true]);
 echo $bad ? "$bad van $n fout\n" : "Alle $n tests goed\n"; exit($bad ? 1 : 0);

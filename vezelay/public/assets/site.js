@@ -101,3 +101,7 @@ if (x && window.HTMLDialogElement) {
   x.addEventListener('click', open); let typed = '';
   addEventListener('keydown', e => { if (e.target.matches('input,textarea,select') || e.key.length > 1) return; typed = (typed + e.key.toLowerCase()).slice(-5); if (/(graal|grail|gral)$/.test(typed)) open(); });
 }
+
+// Een link naar de vergelijking klapt hem ook open
+const openCmp = () => { const d = document.getElementById('vergelijk'); if (d && location.hash === '#vergelijk') { d.open = true; d.scrollIntoView(); } };
+openCmp(); addEventListener('hashchange', openCmp);

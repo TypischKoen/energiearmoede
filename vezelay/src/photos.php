@@ -1,9 +1,6 @@
 <?php
 declare(strict_types=1);
 
-/** Vaste derde foto per huis op de voorpagina. De eerste twee bepaal je met de volgorde in het beheer. */
-const HOME_PHOTO = ['26' => 'assets/img/r-vide', '28' => 'assets/img/v-achtertuin'];
-
 function photos(string $house): array {
     return array_map(function ($p) { $a = json_decode($p['alt'], true) ?: []; $p['alt_all'] = $a; $p['alt'] = ($a[lang()] ?? '') ?: ($a['nl'] ?? ''); return $p; }, rows('SELECT * FROM photos WHERE house=? ORDER BY sort,id', [$house]));
 }
