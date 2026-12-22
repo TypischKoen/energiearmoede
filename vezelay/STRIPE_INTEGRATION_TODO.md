@@ -1,6 +1,6 @@
 # Stripe: wat er nog moet gebeuren
 
-De site gebruikt Stripe Checkout op een pagina van Stripe (hosted), op de Nederlandse en Franse pagina's, met iDEAL en Bancontact. De aanroep stond er al en is bijgewerkt volgens Checkout Studio.
+De site gebruikt Stripe Checkout op een pagina van Stripe (hosted), in alle talen, met iDEAL en Bancontact. De aanroep stond er al en is bijgewerkt volgens Checkout Studio.
 
 ## Values to Replace
 

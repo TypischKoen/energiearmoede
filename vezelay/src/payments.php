@@ -54,8 +54,6 @@ function connect_stripe(string $k): void {
     if ($old !== '' && str_contains($old, '_test_') !== str_contains($k, '_test_')) q("UPDATE payments SET status='expired' WHERE status='open' AND method='stripe'");
 }
 function stripe_on(): bool { return setting('stripe_key') !== '' && stripe_methods(); }
-/** Online betalen heeft alleen zin met een Nederlandse of Belgische bank. Franstalige gasten zien de knop dus alleen als Bancontact aan staat. */
-function pay_online(string $lang): bool { return stripe_on() && ($lang === 'nl' || ($lang === 'fr' && in_array('bancontact', stripe_methods(), true))); }
 /** Maakt een betaalpagina bij Stripe en geeft het adres. Een open betaling wordt hergebruikt, zodat niemand dubbel betaalt. */
 function start_checkout(array $b): ?string {
     check_payments((int)$b['id']);

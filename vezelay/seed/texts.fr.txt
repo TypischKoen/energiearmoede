@@ -991,7 +991,7 @@ J’accepte le contrat
 Payer {amount}
 
 @pay.note
-Vous payez par {methods}, en toute sécurité via Stripe.
+Vous avez un compte dans une banque néerlandaise ou belge ? Vous pouvez aussi payer en ligne par {methods}, en toute sécurité via Stripe.
 
 @pay.bank
 Par virement : {amount} sur le compte {iban} au nom de {holder}. Référence : {ref}.

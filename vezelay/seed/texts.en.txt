@@ -991,7 +991,7 @@ I agree to the contract
 Pay {amount}
 
 @pay.note
-iDEAL works with Dutch banks only, securely through Stripe.
+Do you have a Dutch or Belgian bank account? Then you can also pay online by {methods}, securely through Stripe.
 
 @pay.bank
 Please transfer {amount} to {iban} in the name of {holder}. Reference: {ref}.

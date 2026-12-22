@@ -70,9 +70,9 @@ ok('contract versturen', set_status($c['id'], 'accepted'), null); $c = $get($c['
 ok('eerst aanbetaling', next_payment($c), ['kind' => 'down', 'cents' => 14000, 'by' => '']);
 sign_contract($c['id'], 'Jan'); sign_contract($c['id'], 'Piet'); $c = $get($c['id']); ok('akkoord één keer', [$c['signed_name'], $mails(setting('email'))], ['Jan', 1]); ok('na akkoord niet meer aan te passen', is_string(update_offer($c, 2, 0, 1, 0, 0, '')), true);
 ok('zonder sleutel geen betaalpagina', start_checkout($c), null); $e = ''; try { refresh_methods('sk_test_fout'); } catch (RuntimeException $x) { $e = $x->getMessage(); } ok('foute sleutel', $e, 'Stripe: Invalid API Key provided');
-set_setting('stripe_key', 'sk_test_goed'); refresh_methods(); ok('iDEAL staat nog uit', [stripe_methods(), pay_online('fr')], [['bancontact'], true]);
+set_setting('stripe_key', 'sk_test_goed'); refresh_methods(); ok('iDEAL staat nog uit', stripe_methods(), ['bancontact']);
 enable_methods('sk_test_goed'); enable_methods('sk_test_goed'); refresh_methods(); ok('zelf aangezet, geen creditcard', [stripe_methods(), $st()['aan']], [['ideal', 'bancontact'], ['card', 'bancontact', 'ideal']]);
-ok('knop per taal', array_map('pay_online', ['nl', 'fr', 'en', 'de']), [true, true, false, false]); set_setting('stripe_methods', 'ideal'); ok('Frans zonder Bancontact', [pay_online('nl'), pay_online('fr')], [true, false]); refresh_methods(); $go = fn(string $do, string $u) => $pay(str_replace('betaal', $do, $u)); $B = '?met=traag';
+$go = fn(string $do, string $u) => $pay(str_replace('betaal', $do, $u)); $B = '?met=traag';
 $u = start_checkout($c); ok('zelfde betaalpagina', start_checkout($c), $u); check_payments(); ok('nog niet betaald', [received($c['id']), $get($c['id'])['status'], $st()['s']['cs_1']['types'], $st()['s']['cs_1']['amount_total']], [0, 'accepted', ['ideal', 'bancontact'], 14000]);
 $pay($u); check_payments(null, 'cs_bestaatniet'); ok('onbekend seintje doet niets', received($c['id']), 0); q('DELETE FROM mails'); check_payments(null, 'cs_1'); check_payments(); $c = $get($c['id']);
 ok('aanbetaald', [$c['status'], received($c['id']), fully_paid($c), $mails(), $mails(setting('email'))], ['paid', 14000, false, 1, 1]); ok('dan de rest', [next_payment($c)['kind'], next_payment($c)['cents']], ['rest', 43484]);

@@ -991,7 +991,7 @@ Dem Vertrag zustimmen
 {amount} bezahlen
 
 @pay.note
-iDEAL funktioniert nur mit niederländischen Banken, sicher über Stripe.
+Habt ihr ein niederländisches oder belgisches Konto? Dann könnt ihr auch online mit {methods} bezahlen, sicher über Stripe.
 
 @pay.bank
 Bitte überweist {amount} an {iban}, Kontoinhaber {holder}. Verwendungszweck: {ref}.

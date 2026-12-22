@@ -991,7 +991,7 @@ Akkoord, ik maak het zelf over
 Betaal {amount}
 
 @pay.note
-Je betaalt met {methods}, veilig via Stripe.
+{methods} werkt met een Nederlandse of Belgische bank en loopt veilig via Stripe.
 
 @pay.bank
 Zelf overmaken: {amount} naar {iban} op naam van {holder}. Zet erbij: {ref}.
