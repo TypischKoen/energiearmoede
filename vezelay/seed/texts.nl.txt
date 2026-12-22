@@ -812,7 +812,7 @@ Privacy
 @privacy.body
 Als je een aanvraag of bericht stuurt, bewaren we je naam, mailadres, telefoonnummer en wat je schrijft. Dat is nodig om je te antwoorden en je boeking te regelen. We sturen geen reclame.
 
-We geven niets door aan anderen.
+Betaal je online, dan gaat dat via Stripe. Stripe krijgt daarvoor je mailadres en het bedrag. Je bankgegevens zien wij niet. Verder geven we niets door aan anderen.
 
 Platforms waar de huizen ook op staan, zien alleen welke dagen bezet zijn. Ze zien niet wie er komt.
 
@@ -981,11 +981,20 @@ Aanbetaling: {amount}
 @pay.rest
 Nog te betalen: {amount}, uiterlijk {date}
 
-@pay.sign
-Akkoord met het contract
+@pay.sign_pay
+Akkoord en betaal {amount}
+
+@pay.sign_bank
+Akkoord, ik maak het zelf over
+
+@pay.button
+Betaal {amount}
+
+@pay.note
+Je betaalt met iDEAL, veilig via Stripe.
 
 @pay.bank
-Maak {amount} over naar {iban} op naam van {holder}. Zet erbij: {ref}.
+Zelf overmaken kan ook: {amount} naar {iban} op naam van {holder}. Zet erbij: {ref}.
 
 @pay.got
 Ontvangen: {amount}
@@ -994,7 +1003,10 @@ Ontvangen: {amount}
 Alles is betaald.
 
 @pay.wait
-Een overboeking duurt meestal een of twee werkdagen. Je krijgt een mail zodra Koert het geld heeft ontvangen.
+Je betaling wordt nog verwerkt. Je krijgt een mail zodra die binnen is.
+
+@pay.fail
+De betaling is niet gelukt. Er is niets afgeschreven. Probeer het nog eens of maak het bedrag zelf over.
 
 @err.sign
 Vul je naam in en vink aan dat je akkoord gaat.

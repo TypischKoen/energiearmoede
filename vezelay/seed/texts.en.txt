@@ -812,7 +812,7 @@ Privacy
 @privacy.body
 When you send a request or message, we keep your name, email address, phone number and what you write. We need this to answer you and arrange your booking. We don't send advertising.
 
-We share nothing with others.
+If you pay online, the payment goes through Stripe. Stripe receives your email address and the amount. We never see your bank details. We share nothing else with others.
 
 Other platforms that list the houses only see which days are taken. They don't see who is coming.
 
@@ -981,8 +981,17 @@ Down payment: {amount}
 @pay.rest
 Still to pay: {amount}, by {date}
 
-@pay.sign
+@pay.sign_pay
+Agree and pay {amount}
+
+@pay.sign_bank
 I agree to the contract
+
+@pay.button
+Pay {amount}
+
+@pay.note
+iDEAL works with Dutch banks only, securely through Stripe.
 
 @pay.bank
 Please transfer {amount} to {iban} in the name of {holder}. Reference: {ref}.
@@ -994,7 +1003,10 @@ Received: {amount}
 Everything has been paid.
 
 @pay.wait
-A bank transfer usually takes one or two working days. You will get an email once Koert has received the money.
+Your payment is still being processed. You will get an email once it has arrived.
+
+@pay.fail
+The payment did not go through. Nothing has been charged. Try again or transfer the amount yourself.
 
 @err.sign
 Enter your name and tick the box to agree.

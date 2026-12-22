@@ -16,7 +16,7 @@ Verplaats WordPress naar een map buiten `public_html`, zet deze bestanden in `pu
 
 ## Goed om te weten
 - **Back-up:** alles staat in `data/vezelay.sqlite` en `public/uploads/`. Bewaar daar regelmatig een kopie van.
-- **Betalen:** gasten maken over naar de rekening van Koert (Beheer > Instellingen > Betalen). Hij klikt bij de boeking op "Geld is binnen". Terugbetalen doet hij ook zelf en noteert hij bij de boeking.
+- **Betalen:** Nederlandse gasten betalen met iDEAL via Stripe (sleutel in Beheer > Instellingen > Betalen) of maken over. Andere gasten maken altijd over naar de rekening van Koert, en dan klikt hij op "Geld is binnen". De site vraagt elke iDEAL-betaling zelf na bij Stripe. Het seintje op `/stripe` maakt dat alleen sneller en wordt vanzelf aangemeld zodra de site live staat.
 - **Contract:** de vaste tekst staat bij de teksten onder "Contract". Bij goedkeuren wordt een kopie bij de boeking bewaard, die daarna niet meer verandert.
 - **Niet betaald:** een goedgekeurde boeking vervalt vanzelf na 7 dagen zonder betaling (Instellingen > Betalen). Koert krijgt een dag eerder een mail om op zijn bank te kijken.
 - **Wachtwoord kwijt:** klik op "Wachtwoord vergeten?". Komt er geen mail, maak dan een bestand `data/instelcode.txt` met een eigen lange code en open `/beheer`.

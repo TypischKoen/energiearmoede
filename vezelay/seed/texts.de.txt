@@ -812,7 +812,7 @@ Datenschutz
 @privacy.body
 Bei einer Anfrage oder Nachricht speichern wir Name, E-Mail-Adresse, Telefonnummer und den Text. Das brauchen wir, um zu antworten und die Buchung zu regeln. Wir verschicken keine Werbung.
 
-Wir geben nichts an andere weiter.
+Online-Zahlungen laufen über Stripe. Stripe erhält dafür die E-Mail-Adresse und den Betrag. Bankdaten sehen wir nicht. Sonst geben wir nichts an andere weiter.
 
 Andere Portale, auf denen die Häuser stehen, sehen nur, welche Tage belegt sind. Sie sehen nicht, wer kommt.
 
@@ -981,8 +981,17 @@ Anzahlung: {amount}
 @pay.rest
 Noch zu zahlen: {amount}, spätestens am {date}
 
-@pay.sign
+@pay.sign_pay
+Zustimmen und {amount} bezahlen
+
+@pay.sign_bank
 Dem Vertrag zustimmen
+
+@pay.button
+{amount} bezahlen
+
+@pay.note
+iDEAL funktioniert nur mit niederländischen Banken, sicher über Stripe.
 
 @pay.bank
 Bitte überweist {amount} an {iban}, Kontoinhaber {holder}. Verwendungszweck: {ref}.
@@ -994,7 +1003,10 @@ Erhalten: {amount}
 Alles ist bezahlt.
 
 @pay.wait
-Eine Überweisung dauert meist ein bis zwei Werktage. Sobald Koert das Geld erhalten hat, bekommt ihr eine E-Mail.
+Die Zahlung wird noch verarbeitet. Sobald sie da ist, kommt eine E-Mail.
+
+@pay.fail
+Die Zahlung hat nicht geklappt. Es wurde nichts abgebucht. Versucht es noch einmal oder überweist den Betrag selbst.
 
 @err.sign
 Bitte den Namen eintragen und das Kästchen ankreuzen.
