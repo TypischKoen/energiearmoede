@@ -111,7 +111,7 @@ function after_payment(int $id, int $cents, string $via): void {
     if (fully_paid($b)) mail_guest($b, 'complete');
     elseif ($was === 'nu vast') mail_guest($b, 'paid', ['got' => money(received($id), $b['lang'])]);
     if (!in_array($b['status'], ['accepted', 'paid'], true)) $extra = "\n\nLet op: deze boeking staat op \"" . ST[$b['status']] . '". Betaal het geld terug of neem contact op met de gast.';
-    mail_owner("Betaald: {$b['name']}, " . money($cents, 'nl'), "{$b['name']} heeft " . money($cents, 'nl') . " betaald via $via voor huis {$b['house']} ({$b['start']} tot {$b['end']}).\nNog open: " . money(max(0, grand($b) - received($id)), 'nl') . ".$extra\n\n" . abs_url("beheer/boeking/$id"));
+    mail_owner("Betaald: {$b['name']}, " . money($cents, 'nl'), "{$b['name']} heeft " . money($cents, 'nl') . " betaald via $via voor huis {$b['house']} (" . fmt_date($b['start'], true, 'nl') . ' tot ' . fmt_date($b['end'], true, 'nl') . ").\nNog open: " . money(max(0, grand($b) - received($id)), 'nl') . ".$extra\n\n" . abs_url("beheer/boeking/$id"));
 }
 
 /** Hoeveel krijgt de gast terug volgens de annuleringsregels in het contract? */
@@ -153,7 +153,7 @@ function cancel_unpaid(): void {
     foreach (rows("SELECT * FROM bookings WHERE status='accepted' AND expires IS NOT NULL AND expires<?", [time() + 86400]) as $b) {
         $id = (int)$b['id']; if (received($id) > 0) continue;
         if ((int)$b['expires'] >= time()) {
-            if (q('UPDATE bookings SET reminded=1 WHERE id=? AND reminded=0', [$id])->rowCount()) mail_owner("Kijk op je bank: {$b['name']}", "{$b['name']} heeft nog niet betaald voor huis {$b['house']} vanaf {$b['start']}. Na " . fmt_date(date('Y-m-d', (int)$b['expires']), true, 'nl') . " annuleert de site de boeking vanzelf.\n\nStaat het geld al op je bankrekening? Klik dan bij de boeking op \"Geld is binnen\"." . $url($b));
+            if (q('UPDATE bookings SET reminded=1 WHERE id=? AND reminded=0', [$id])->rowCount()) mail_owner("Kijk op je bank: {$b['name']}", "{$b['name']} heeft nog niet betaald voor huis {$b['house']} vanaf " . fmt_date($b['start'], true, 'nl') . ". Na " . fmt_date(date('Y-m-d', (int)$b['expires']), true, 'nl') . " annuleert de site de boeking vanzelf.\n\nStaat het geld al op je bankrekening? Klik dan bij de boeking op \"Geld is binnen\"." . $url($b));
             continue;
         }
         try {
@@ -164,7 +164,7 @@ function cancel_unpaid(): void {
             }
         } catch (RuntimeException $x) { error_log((string)$x); continue; } // Stripe onbereikbaar: volgende keer opnieuw
         if (!q("UPDATE bookings SET status='cancelled',expires=NULL WHERE id=? AND status='accepted' AND expires<? AND NOT EXISTS(SELECT 1 FROM payments WHERE booking_id=bookings.id AND status='paid')", [$id, time()])->rowCount()) continue;
-        mail_guest($b, 'unpaid'); mail_owner("Vervallen: {$b['name']}", "{$b['name']} heeft niet op tijd betaald voor huis {$b['house']} ({$b['start']} tot {$b['end']}). De boeking is geannuleerd en de dagen zijn weer vrij. De gast heeft een mail gekregen." . $url($b));
+        mail_guest($b, 'unpaid'); mail_owner("Vervallen: {$b['name']}", "{$b['name']} heeft niet op tijd betaald voor huis {$b['house']} (" . fmt_date($b['start'], true, 'nl') . ' tot ' . fmt_date($b['end'], true, 'nl') . "). De boeking is geannuleerd en de dagen zijn weer vrij. De gast heeft een mail gekregen." . $url($b));
     }
 }
 /** Klusjes op de achtergrond: agenda's ophalen, betalingen nakijken, herinneringen sturen. */
@@ -178,7 +178,7 @@ function tick(): void {
         $n = next_payment($b); if (!$n) continue; $rest = rest_date($b);
         if ((int)$b['reminded'] === 0 && today() >= add_days($rest, -7) && today() <= $rest && q('UPDATE bookings SET reminded=1 WHERE id=? AND reminded=0', [$b['id']])->rowCount()) mail_guest($b, 'rest');
         elseif (today() >= add_days($rest, 3) && q('UPDATE bookings SET reminded=2 WHERE id=? AND reminded<2', [$b['id']])->rowCount()) {
-            mail_guest($b, 'late'); mail_owner("Nog niet betaald: {$b['name']}", "{$b['name']} moet nog " . money($n['cents'], 'nl') . " betalen voor huis {$b['house']} vanaf {$b['start']}. De gast heeft net een herinnering gekregen. Bel eventueel: {$b['phone']}\n\n" . abs_url("beheer/boeking/{$b['id']}"));
+            mail_guest($b, 'late'); mail_owner("Nog niet betaald: {$b['name']}", "{$b['name']} moet nog " . money($n['cents'], 'nl') . " betalen voor huis {$b['house']} vanaf " . fmt_date($b['start'], true, 'nl') . ". De gast heeft net een herinnering gekregen. Bel eventueel: {$b['phone']}\n\n" . abs_url("beheer/boeking/{$b['id']}"));
         }
     }
     send_stories();
