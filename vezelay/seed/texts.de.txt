@@ -613,8 +613,8 @@ Radfahren
 @area.bike.t
 Mountainbikes stehen bereit, ihr könnt also auch die Wanderwege fahren. Dazu gibt es zwei schöne Touren auf ruhigen Asphaltstraßen:
 
-- [26 km südwestlich von Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
-- [43 km nordöstlich von Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
+- [43 km südwestlich von Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [26 km nordöstlich von Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
 @area.eat
 Essen und Trinken
 @area.eat.t
@@ -631,7 +631,7 @@ Die Entfernungen gelten für die Straße, ab Vézelay. Eine Viertelstunde mehr o
 Route
 @area.walks
 Nach Vézelay | kurz | Ein paar Wege hinauf. Verlängern geht endlos. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
-Zu Les Fontaines Salées | kurz | Am Fluss entlang zur römischen Ausgrabung. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+Zu Les Fontaines Salées | 8 km | Am Fluss entlang zur römischen Ausgrabung. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
 Von Sermizelles nach Saint-Père | 12 km | Über alte Pilgerwege, ab dem Bahnhof. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
 Runde bei Arcy-sur-Cure | 9 km | Vorbei an der Mammuthöhle und der Höhle von Père Leleu, dem Einsiedler mit den Schlangen. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
 Östlich von Vézelay | 10 km | Durch den großen Wald, vorbei an den 'Zwergenhäuschen'. | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD

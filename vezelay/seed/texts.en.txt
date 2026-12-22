@@ -613,8 +613,8 @@ Cycling
 @area.bike.t
 There are mountain bikes ready for you, so you can ride the walking paths too. There are also two good rides on quiet tarmac roads:
 
-- [26 km south-west of Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
-- [43 km north-east of Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
+- [43 km south-west of Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [26 km north-east of Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
 @area.eat
 Food and drink
 @area.eat.t
@@ -631,7 +631,7 @@ Distances are by road, from Vézelay. On these lanes, fifteen minutes more or le
 Route
 @area.walks
 To Vézelay | short | A few ways up. You can make them as long as you like. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
-To Les Fontaines Salées | short | Along the river to the Roman excavation. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+To Les Fontaines Salées | 8 km | Along the river to the Roman excavation. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
 From Sermizelles to Saint-Père | 12 km | Along old pilgrim paths, starting at the train station. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
 Loop at Arcy-sur-Cure | 9 km | Past the mammoth cave and the cave of Père Leleu, the hermit with the snakes. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
 East of Vézelay | 10 km | Through the big forest, past the 'gnome houses'. | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD

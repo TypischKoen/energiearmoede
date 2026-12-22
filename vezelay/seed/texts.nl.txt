@@ -613,8 +613,8 @@ Fietsen
 @area.bike.t
 Er staan mountainbikes klaar, dus de wandelpaden kun je ook fietsen. Verder zijn er twee mooie ritten over stille asfaltweggetjes:
 
-- [26 km ten zuidwesten van Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
-- [43 km ten noordoosten van Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
+- [43 km ten zuidwesten van Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [26 km ten noordoosten van Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
 @area.eat
 Eten en drinken
 @area.eat.t
@@ -631,7 +631,7 @@ Afstanden zijn over de weg, vanaf Vézelay. Vijftien minuten meer of minder is o
 Route
 @area.walks
 Naar Vézelay | kort | Een paar routes omhoog. Verlengen kan tot in het oneindige. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
-Naar Les Fontaines Salées | kort | Langs de rivier naar de Romeinse opgraving. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+Naar Les Fontaines Salées | 8 km | Langs de rivier naar de Romeinse opgraving. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
 Van Sermizelles naar Saint-Père | 12 km | Over oude pelgrimswegen, vanaf het treinstation. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
 Rondje bij Arcy-sur-Cure | 9 km | Langs de grot met de mammoeten en die van de slangenkluizenaar Père Leleu. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
 Ten oosten van Vézelay | 10 km | Door het grote bos, langs de 'kabouterhuisjes'. | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD

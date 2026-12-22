@@ -613,8 +613,8 @@ Vélo
 @area.bike.t
 Des VTT vous attendent, vous pouvez donc aussi rouler sur les sentiers. Il y a en plus deux belles boucles sur de petites routes tranquilles :
 
-- [26 km au sud-ouest de Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
-- [43 km au nord-est de Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
+- [43 km au sud-ouest de Vézelay](https://drive.google.com/open?id=1poeNmZTm6t8YKSOmf3qGbWbVyXX4MGDc)
+- [26 km au nord-est de Vézelay](https://drive.google.com/open?id=1EXha22KheE4WIRiO1oo2MafHSRuvmZU9)
 @area.eat
 Manger et boire
 @area.eat.t
@@ -631,7 +631,7 @@ Les distances sont par la route, depuis Vézelay. Sur ces petites routes, un qua
 Itinéraire
 @area.walks
 Vers Vézelay | court | Plusieurs façons de monter. On peut allonger à l’infini. | https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA
-Vers Les Fontaines Salées | court | Le long de la rivière jusqu’aux fouilles romaines. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
+Vers Les Fontaines Salées | 8 km | Le long de la rivière jusqu’aux fouilles romaines. | https://drive.google.com/open?id=1zDofcfNTDx1zwLNwz-C8Ev3D-rj8B7GI
 De Sermizelles à Saint-Père | 12 km | Par de vieux chemins de pèlerins, depuis la gare. | https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY
 Boucle à Arcy-sur-Cure | 9 km | Par la grotte aux mammouths et celle du père Leleu, l’ermite aux serpents. | https://drive.google.com/open?id=1KzKHKTkn1n63htap0AonGpIyTDsOkNJX
 À l’est de Vézelay | 10 km | Par la grande forêt, en passant devant les « maisons de lutins ». | https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD
