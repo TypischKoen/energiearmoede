@@ -1078,7 +1078,7 @@ Nous vous remboursons {amount} pour votre réservation ({house}, du {from} au {t
 Le montant arrive en général sur votre compte sous cinq à dix jours ouvrés.
 
 @refund.stripe
-Vous recevrez aussi un e-mail de Stripe, notre service de paiement. Indiquez-y votre numéro de compte pour recevoir l’argent.
+Le remboursement passe par Stripe, notre service de paiement. Si Stripe vous demande votre numéro de compte par e-mail, indiquez-le dans les 45 jours.
 
 @refund.lines
 Caution | Électricité en plus ({kwh} kWh) | Bois en plus ({wood} x) | Autre : {why}

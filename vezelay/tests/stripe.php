@@ -15,7 +15,7 @@ if (preg_match('#^/(betaal|binnen|deel|aan|kies)/(\w*)$#', $path, $x)) { // wat 
 if (!str_starts_with($_SERVER['HTTP_AUTHORIZATION'] ?? '', 'Bearer sk_test_goed')) $no('Invalid API Key provided', 401);
 if ($path === '/v1/payment_method_configurations') { $a = ['id' => 'pmc_1', 'is_default' => true, 'active' => true, 'application' => null]; foreach (['card', 'ideal', 'wero', 'customer_balance'] as $k) $a[$k] = ['available' => in_array($k, $s['aan'], true)]; $out(['data' => [['is_default' => false, 'active' => true, 'application' => null, 'wero' => ['available' => true]], $a]]); }
 if ($path === '/v1/customers') { $s['c'][] = $_POST['email']; $out(['id' => 'cus_' . count($s['c'])]); }
-if ($path === '/v1/checkout/sessions' && $m === 'POST') { $t = $_POST['payment_method_types'] ?? []; $o = $_POST['payment_method_options']['customer_balance'] ?? null;
+if ($path === '/v1/checkout/sessions' && $m === 'POST') { if (isset($_POST['payment_method_types'])) $no('payment_method_types is no longer supported'); $t = $_POST['allowed_payment_method_types'] ?? []; $o = $_POST['payment_method_options']['customer_balance'] ?? null;
     if (!$t || array_diff($t, $s['aan'])) $no('The payment method type provided is invalid.');
     if (in_array('customer_balance', $t, true) && (empty($_POST['customer']) || $o !== ['funding_type' => 'bank_transfer', 'bank_transfer' => ['type' => 'eu_bank_transfer', 'eu_bank_transfer' => ['country' => 'NL']]])) $no('Missing bank transfer details');
     $id = 'cs_' . ++$s['n'];

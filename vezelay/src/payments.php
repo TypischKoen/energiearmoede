@@ -25,7 +25,7 @@ const PAY_METHODS = ['ideal' => 'iDEAL | Wero', 'wero' => 'Wero voor andere land
 function stripe(string $method, string $path, array $p = [], string $idem = '', ?string $key = null): array {
     $c = curl_init((getenv('VEZELAY_STRIPE') ?: 'https://api.stripe.com') . "/v1/$path" . ($method === 'GET' && $p ? '?' . http_build_query($p) : ''));
     curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_CONNECTTIMEOUT => 8, CURLOPT_CUSTOMREQUEST => $method,
-        CURLOPT_HTTPHEADER => array_merge(['Authorization: Bearer ' . ($key ?? setting('stripe_key'))], $idem !== '' ? ["Idempotency-Key: $idem"] : [])]);
+        CURLOPT_HTTPHEADER => array_merge(['Authorization: Bearer ' . ($key ?? setting('stripe_key')), 'Stripe-Version: 2026-09-30.endive'], $idem !== '' ? ["Idempotency-Key: $idem"] : [])]);
     if ($method === 'POST') curl_setopt($c, CURLOPT_POSTFIELDS, http_build_query($p));
     $r = curl_exec($c); $code = curl_getinfo($c, CURLINFO_HTTP_CODE);
     if ($r === false) throw new RuntimeException('Stripe is niet bereikbaar: ' . curl_error($c));
@@ -63,15 +63,17 @@ function start_checkout(array $b): ?string {
     }
     // Eén klant bij Stripe per boeking: die houdt dan steeds hetzelfde rekeningnummer om naar over te maken
     $old = val("SELECT ref FROM payments WHERE booking_id=? AND method='stripe' AND kind<>'refund' ORDER BY id LIMIT 1", [$b['id']]);
-    $l = $b['lang']; $u = abs_url("$l/b/{$b['token']}"); $who = $old ? stripe('GET', "checkout/sessions/$old")['customer'] : stripe('POST', 'customers', ['email' => $b['email'], 'preferred_locales' => [$l], 'description' => 'Boeking ' . booking_ref($b)])['id'];
-    $new = fn() => stripe('POST', 'checkout/sessions', ['mode' => 'payment', 'locale' => $l, 'customer' => $who, 'client_reference_id' => booking_ref($b), 'payment_method_types' => stripe_methods(),
+    $l = $b['lang']; $u = abs_url("$l/b/{$b['token']}"); $who = $old ? stripe('GET', "checkout/sessions/$old")['customer'] : stripe('POST', 'customers', ['email' => $b['email'], 'preferred_locales' => [$l], 'description' => 'Boeking ' . booking_ref($b)], 'klant-' . md5($b['token']))['id'];
+    $make = fn() => ['mode' => 'payment', 'locale' => $l, 'customer' => $who, 'client_reference_id' => booking_ref($b), 'allowed_payment_method_types' => stripe_methods(), 'adaptive_pricing' => ['enabled' => 'false'],
         'line_items' => [['quantity' => 1, 'price_data' => ['currency' => 'eur', 'unit_amount' => $n['cents'], 'product_data' => ['name' => house_name($b['house'], $l) . ', ' . fmt_date($b['start'], true, $l) . ' - ' . fmt_date($b['end'], true, $l)]]]],
         'payment_intent_data' => ['description' => 'Boeking ' . booking_ref($b)], 'success_url' => "$u?betaald=1", 'cancel_url' => "$u?betaald=0"]
-        + (in_array('customer_balance', stripe_methods(), true) ? ['payment_method_options' => ['customer_balance' => ['funding_type' => 'bank_transfer', 'bank_transfer' => ['type' => 'eu_bank_transfer', 'eu_bank_transfer' => ['country' => 'NL']]]]] : []));
+        + (in_array('customer_balance', stripe_methods(), true) ? ['payment_method_options' => ['customer_balance' => ['funding_type' => 'bank_transfer', 'bank_transfer' => ['type' => 'eu_bank_transfer', 'eu_bank_transfer' => ['country' => 'NL']]]]] : []);
+    // Twee keer klikken geeft bij Stripe dezelfde betaalpagina, want de sleutel is dan gelijk
+    $nr = val('SELECT COUNT(*) FROM payments WHERE booking_id=?', [$b['id']]); $new = function () use ($make, $b, $nr) { $x = $make(); return stripe('POST', 'checkout/sessions', $x, 'betaling-' . md5($b['token'] . $nr . json_encode($x))); };
     try { $s = $new(); } catch (RuntimeException $x) { // staat er intussen een betaalwijze uit?
         $was = stripe_methods(); refresh_methods(); if (!stripe_methods() || $was === stripe_methods()) throw $x; $s = $new();
     }
-    q("INSERT INTO payments(booking_id,kind,method,cents,status,ref,created) VALUES(?,?,'stripe',?,'open',?,?)", [$b['id'], $n['kind'], $n['cents'], $s['id'], time()]);
+    q("INSERT OR IGNORE INTO payments(booking_id,kind,method,cents,status,ref,created) VALUES(?,?,'stripe',?,'open',?,?)", [$b['id'], $n['kind'], $n['cents'], $s['id'], time()]);
     return $s['url'];
 }
 /** Trekt een open betaling in als dat kan. Is er al (een deel) betaald, dan blijven we hem volgen. */
@@ -139,7 +141,7 @@ function refund(array $b, int $cents, string $nonce, bool $viaStripe, string $re
     foreach ($parts as $i => [$intent, $c]) {
         if ($viaStripe) try {
             $bank = stripe('GET', "payment_intents/$intent", ['expand' => ['payment_method']])['payment_method']['type'] === 'customer_balance'; $mail = $mail || $bank;
-            stripe('POST', 'refunds', ['payment_intent' => $intent, 'amount' => $c] + ($bank ? ['instructions_email' => $b['email']] : []), "refund-$nonce-$i"); // bij een overboeking vraagt Stripe de gast om het rekeningnummer
+            stripe('POST', 'refunds', ['payment_intent' => $intent, 'amount' => $c] + ($bank ? ['instructions_email' => $b['email']] : []), "refund-$nonce-$i"); // weet Stripe het rekeningnummer niet, dan vraagt Stripe dat aan de gast
         } catch (RuntimeException $x) { return $x->getMessage(); }
         q("INSERT OR IGNORE INTO payments(booking_id,kind,method,cents,status,ref,intent,created,paid) VALUES(?,'refund',?,?,'paid',?,?,?,?)", [$id, $viaStripe ? 'stripe' : 'bank', $c, "refund-$nonce-$i", $intent, time(), time()]);
     }

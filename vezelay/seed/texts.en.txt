@@ -1078,7 +1078,7 @@ You are getting {amount} back for your booking of the {house} ({from} to {to}).
 It usually arrives in your account within five to ten working days.
 
 @refund.stripe
-You will also get an email from Stripe, our payment service. Enter your bank account number there to receive the money.
+The money comes through Stripe, our payment service. If Stripe emails you to ask for your bank account number, please enter it within 45 days.
 
 @refund.lines
 Deposit | Extra electricity ({kwh} kWh) | Extra firewood ({wood} x) | Other: {why}

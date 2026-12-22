@@ -1078,7 +1078,7 @@ ihr bekommt {amount} für eure Buchung zurück ({house}, {from} bis {to}).
 Das Geld ist meist nach fünf bis zehn Werktagen auf dem Konto.
 
 @refund.stripe
-Ihr bekommt noch eine E-Mail von Stripe, unserem Zahlungsdienst. Tragt dort eure Kontonummer ein, damit das Geld bei euch ankommt.
+Das Geld kommt über Stripe, unseren Zahlungsdienst. Falls Stripe euch per E-Mail nach eurer Kontonummer fragt, tragt sie bitte innerhalb von 45 Tagen ein.
 
 @refund.lines
 Kaution | Zusätzlicher Strom ({kwh} kWh) | Zusätzliches Holz ({wood} x) | Sonstiges: {why}

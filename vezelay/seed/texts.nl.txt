@@ -1078,7 +1078,7 @@ Je krijgt {amount} terug voor je boeking van het {house} ({from} tot {to}).
 Het staat meestal binnen vijf tot tien werkdagen op je rekening.
 
 @refund.stripe
-Je krijgt nog een mail van Stripe, onze betaaldienst. Vul daar je rekeningnummer in, dan komt het geld naar je toe.
+Het geld komt via Stripe, onze betaaldienst. Vraagt Stripe je per mail om je rekeningnummer? Vul dat dan binnen 45 dagen in.
 
 @refund.lines
 Borg | Extra stroom ({kwh} kWh) | Extra hout ({wood} x) | Overig: {why}
