@@ -5,7 +5,7 @@ declare(strict_types=1);
 const MAIL_SERIF = "font-family:Garamond26,'EB Garamond',Garamond,Georgia,'Times New Roman',serif;";
 const MAIL_SANS = "font-family:Ysabeau,'Gill Sans','Trebuchet MS',Arial,sans-serif;";
 /** Grote foto per mail: voor huis 26 en 28. Mails met slecht nieuws hebben er geen. */
-const MAIL_HERO = ['requested' => ['r-rivierzijde', 'v-achtertuin'], 'accepted' => ['r-terras', 'v-eetkamer'], 'complete' => ['r-uitzicht', 'v-rivier'], 'rest' => ['pad', 'pad'], 'arrive' => ['luchtfoto', 'luchtfoto'], 'story.1' => ['nb-opgraving', 'nb-opgraving'], 'story.2' => ['nb-koolzaad', 'nb-koolzaad'], 'story.3' => ['nb-arthur', 'nb-arthur'], 'story.4' => ['nb-hout', 'nb-hout'], 'story.5' => ['pad', 'pad'], 'after' => ['ochtend', 'ochtend']];
+const MAIL_HERO = ['requested' => ['r-rivierzijde', 'v-achtertuin'], 'accepted' => ['r-terras', 'v-eetkamer'], 'complete' => ['r-uitzicht', 'v-rivier'], 'rest' => ['pad', 'pad'], 'arrive' => ['luchtfoto', 'luchtfoto'], 'story.1' => ['nb-grot', 'nb-grot'], 'story.2' => ['nb-dorp', 'nb-dorp'], 'story.3' => ['nb-arthur', 'nb-arthur'], 'story.4' => ['nb-hout', 'nb-hout'], 'story.5' => ['nb-magdalena', 'nb-magdalena'], 'after' => ['ochtend', 'ochtend']];
 const MAIL_FUN = ['paid' => ['kano', 'koor', 'wijngaard'], 'complete' => ['bospad', 'dammen', 'r-tafel']];
 
 /** De nieuwsbrieven staan in de teksten als story.1 tot en met story.5. */
