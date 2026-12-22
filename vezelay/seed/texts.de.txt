@@ -484,6 +484,18 @@ Für den Aufenthalt
 WLAN
 @guide.key
 Schlüssel
+@guide.wifi.how
+Netzwerk: {name}
+Passwort: {pass}
+
+@guide.key.how
+Der Schlüssel liegt in einem Schlüsseltresor, niemand muss auf euch warten.
+
+Der Code ist {code}. Nehmt nur die Schlüssel mit der Nummer {number}. Hängt sie bei der Abreise wieder zurück.
+
+@guide.key.photo
+Foto vom Schlüsseltresor
+
 @guide.common
 ## Einkaufen
 Der Vival in Vézelay ist montags bis samstags von 8.00 bis 13.00 und von 15.00 bis 20.00 Uhr geöffnet, sonntags bis 13.00 Uhr. Im Winter ist er montags geschlossen. Große Supermärkte gibt es in Avallon, dort ist auch jeden Samstagvormittag Markt.

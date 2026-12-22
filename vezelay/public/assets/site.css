@@ -186,3 +186,4 @@ body{font-size:1.22rem}.top{gap:1rem}.brand{font-size:1.35rem}
 @page{margin:16mm}
 @media print{header,footer,.noprint{display:none!important}body{font-size:11pt;background:#fff}.contract-page{padding:0;max-width:none}.contract-page h1{font-size:20pt}.contract-page h3{font-size:13pt;margin:10pt 0 2pt}.contract-page p,.contract-page li{font-size:10pt;line-height:1.25;max-width:none;margin-block:0 4pt}.contract-page li{margin-block:0}.contract-page ul{max-width:none;margin-block:0 5pt}.contract-page .signed{break-before:avoid}.contract-page p{orphans:3;widows:3}}
 .js .paybox .recalc,.js .sign .recalc{display:inline-block}
+.kluis{display:block;width:100%;max-width:38rem;height:auto;margin:1rem 0}

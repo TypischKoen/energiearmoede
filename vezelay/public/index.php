@@ -82,6 +82,7 @@ if (($seg[1] ?? '') === 'b' && ($b = row('SELECT * FROM bookings WHERE token=?',
         }
     } catch (RuntimeException $x) { error_log((string)$x); if ($method === 'POST') redirect("$here?betaald=0"); }
     $b = row('SELECT * FROM bookings WHERE id=?', [$id]);
+    if (preg_match('/^sleutel-(\d)$/', $seg[3] ?? '', $m)) { $f = key_photos()[(int)$m[1] - 1] ?? null; if (!$f || !key_visible($b)) render('404', ['page' => null, 'title' => t('404.title')], 404); header('Content-Type: image/webp'); header('Content-Length: ' . filesize($f)); readfile($f); exit; }
     if (($seg[3] ?? '') === 'contract' && $b['contract'] !== '') render('contract-page', ['page' => null, 'b' => $b, 'title' => t('contract.title')]);
     render('status', ['page' => null, 'b' => $b, 'err' => $err, 'back' => $back, 'title' => t('status.title', ['house' => house_name($b['house'])])]);
 }

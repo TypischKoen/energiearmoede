@@ -484,6 +484,18 @@ For your stay
 Wifi
 @guide.key
 Key
+@guide.wifi.how
+Network: {name}
+Password: {pass}
+
+@guide.key.how
+The key is in a key safe, so nobody has to wait for you.
+
+The code is {code}. Only take the keys labelled {number}. Please put them back when you leave.
+
+@guide.key.photo
+Photo of the key safe
+
 @guide.common
 ## Groceries
 The Vival in Vézelay is open Monday to Saturday from 8:00 to 13:00 and from 15:00 to 20:00, and on Sunday until 13:00. In winter it is closed on Mondays. The large supermarkets are in Avallon, which also has a market every Saturday morning.

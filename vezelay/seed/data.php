@@ -6,7 +6,7 @@ return [
         'site_url' => 'https://vezelay.eu', 'live' => '0', 'email' => 'info@vezelay.eu', 'phone' => '+31 6 43019053', 'iban' => '', 'iban_name' => 'Koert van der Velde',
         'max_people' => 7, 'extra_adult' => 5000, 'extra_child' => 2500, 'dog' => 2500, 'cleaning' => 7400, 'tax' => 88, 'sheets_single' => 1000, 'sheets_double' => 2000, 'kitchen' => 700, 'towels' => 1000,
         'solo_price' => 35000, 'solo_max' => 39500, 'borg' => 10000, 'borg_heating' => 5000, 'heating_until' => '04-17', 'heating_from' => '09-18', 'kwh' => 28, 'down_pct' => 25, 'hold_hours' => 48,
-        'wifi_name' => '', 'wifi_pass' => '', 'key_info' => '', 'password' => '',
+        'wifi_name' => '', 'wifi_pass' => '', 'key_code' => '', 'password' => '',
     ],
     // Prijzen 2027 van vezelay.eu, alle weken zaterdag t/m zaterdag
     'prices' => $w('2027-01-02', [490, 395, 395, 395, 395, 395, 445, 445, 445, 445, 565, 565, 565, 565, 565, 585, 695, 585, 595, 595, 595, 595, 595, 595, 595, 665,

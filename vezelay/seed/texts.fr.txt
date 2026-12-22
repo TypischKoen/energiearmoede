@@ -484,6 +484,18 @@ Pour votre séjour
 Wifi
 @guide.key
 Clé
+@guide.wifi.how
+Réseau : {name}
+Mot de passe : {pass}
+
+@guide.key.how
+La clé est dans une boîte à clés, personne n’a besoin de vous attendre.
+
+Le code est {code}. Prenez seulement les clés marquées {number}. Remettez-les en place en partant.
+
+@guide.key.photo
+Photo de la boîte à clés
+
 @guide.common
 ## Courses
 Le Vival de Vézelay est ouvert du lundi au samedi de 8 h à 13 h et de 15 h à 20 h, et le dimanche jusqu’à 13 h. En hiver, il est fermé le lundi. Les grands supermarchés sont à Avallon, où il y a aussi un marché chaque samedi matin.

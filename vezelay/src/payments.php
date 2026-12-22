@@ -11,6 +11,10 @@ function rest_date(array $b): string { return add_days($b['start'], -7 * (int)se
 /** Netto ontvangen: betalingen min terugbetalingen. */
 function received(int $id): int { return (int)val("SELECT COALESCE(SUM(CASE kind WHEN 'refund' THEN -cents ELSE cents END),0) FROM payments WHERE booking_id=? AND status='paid'", [$id]); }
 function fully_paid(array $b): bool { return $b['status'] === 'paid' && ($b['settled'] || !in_array($b['source'], OWN, true) || received((int)$b['id']) >= grand($b)); }
+/** Sleutel en wifi: pas als alles betaald is, en niet meer na het verblijf. */
+function key_visible(array $b): bool { return fully_paid($b) && $b['end'] >= today(); }
+/** Foto's van het kluisje staan in data/, dus niet openbaar. */
+function key_photos(): array { return glob(dirname(getenv('VEZELAY_DB') ?: ROOT . '/data/x') . '/sleutel-*.webp') ?: []; }
 /** Wat moet de gast nu betalen? @return array{kind:string,cents:int,by:string}|null */
 function next_payment(array $b): ?array {
     if ($b['settled'] || !in_array($b['status'], ['accepted', 'paid'], true) || !in_array($b['source'], OWN, true)) return null;

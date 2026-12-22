@@ -484,6 +484,18 @@ Voor je verblijf
 Wifi
 @guide.key
 Sleutel
+@guide.wifi.how
+Netwerk: {name}
+Wachtwoord: {pass}
+
+@guide.key.how
+De sleutel ligt in een sleutelkluisje, er hoeft niemand op je te wachten.
+
+De code is {code}. Pak alleen de sleutels met {number} op het label. Hang ze bij vertrek weer terug.
+
+@guide.key.photo
+Foto van het sleutelkluisje
+
 @guide.common
 ## Boodschappen
 De Vival in Vézelay is open van maandag tot en met zaterdag van 8.00 tot 13.00 en van 15.00 tot 20.00 uur, op zondag tot 13.00 uur. In de winter is hij op maandag dicht. Grote supermarkten vind je in Avallon. Daar is elke zaterdagochtend markt.

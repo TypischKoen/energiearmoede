@@ -34,9 +34,10 @@ $p = ['methods' => implode(['nl' => ' of ', 'en' => ' or ', 'de' => ' oder ', 'f
   <?php endif ?>
   <?php if ($s === 'paid'): ?><div class="guide"><h2><?= e(t('guide.title')) ?></h2>
     <p>Rue du Colombier <?= e($h) ?>, 89450 Saint-Père<br>Koert: <?= e(setting('phone')) ?></p>
-    <?php if (!fully_paid($b)): ?><p><strong><?= e(t('guide.later')) ?></strong></p><?php else: ?>
-    <?php if (setting('key_info') !== ''): ?><h3><?= e(t('guide.key')) ?></h3><?= rich(setting('key_info')) ?><?php endif ?>
-    <?php if (setting('wifi_name') !== ''): ?><h3><?= e(t('guide.wifi')) ?></h3><p><?= e(setting('wifi_name')) ?> / <?= e(setting('wifi_pass')) ?></p><?php endif; endif ?>
+    <?php if (!fully_paid($b)): ?><p><strong><?= e(t('guide.later')) ?></strong></p><?php elseif (key_visible($b)): ?>
+    <?php if (setting('key_code') !== ''): ?><h3><?= e(t('guide.key')) ?></h3><?= rich(t('guide.key.how', ['code' => setting('key_code'), 'number' => $h])) ?>
+    <?php foreach (key_photos() as $i => $_): ?><img class="kluis" src="<?= e("$here/sleutel-" . ($i + 1)) ?>" alt="<?= e(t('guide.key.photo')) ?>" width="1000" height="562" loading="lazy"><?php endforeach; endif ?>
+    <?php if (setting('wifi_name') !== ''): ?><h3><?= e(t('guide.wifi')) ?></h3><p><?= nl2br(e(t('guide.wifi.how', ['name' => setting('wifi_name'), 'pass' => setting('wifi_pass')]))) ?></p><?php endif; endif ?>
     <?= rich(t("guide.$h", price_vars())) . rich(t('guide.common', price_vars())) ?></div><?php endif ?>
   <p><a class="more" href="<?= e(page_url('contact')) ?>"><?= e(t('koert.cta')) ?></a></p>
 </section>
