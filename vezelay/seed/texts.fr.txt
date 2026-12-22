@@ -31,7 +31,7 @@ Voir cette semaine
 @home.intro
 Vous posez une chaise dans la Cure et les pieds dans l’eau. Au-dessus de vous, sur la colline, Vézelay et son église millénaire. Une journée n’a pas besoin de beaucoup plus.
 @home.body
-Rue du Colombier, deux maisons se tiennent côte à côte, toutes deux dos à la rivière. Dans l’une vivait une famille de paysans, dans l’autre une famille de pêcheurs, qui gardait le poisson de la Cure vivant dans des bassins à la cave. Les sols sont anciens, les poutres tordues, et les poêles marchent au bois.
+Rue du Colombier, deux maisons se tiennent côte à côte, toutes deux dos à la rivière. Dans l’une vivait une famille de paysans, dans l’autre une famille de pêcheurs, qui gardait le poisson de la Cure vivant dans des bassins à la cave.
 
 Venez à sept, à deux ou seul. De vieux chemins de pèlerins mènent droit dans la nature.
 @home.facts
@@ -58,7 +58,7 @@ Versez {down_pct} % d’acompte | La réservation est alors confirmée. Vous ré
 @home.example
 Exemple de prix
 @home.example.t
-Deux adultes, {week} {year}
+Deux adultes, {week}
 @home.faq
 Ce que les hôtes demandent le plus
 @home.faq.all
@@ -140,7 +140,7 @@ La maison a de vieux carrelages, de solides poutres, des placards muraux et une 
 - La salle de bains et les toilettes sont dans l’annexe près de l’escalier. Depuis la cuisine, le plus simple est de passer quelques mètres par l’extérieur.
 - Le style est simple et les meubles sont vieux. Si vous cherchez du neuf et du lisse, ce n’est pas ici.
 - Il y a des escaliers. Si vous marchez difficilement, cette maison ne convient pas.
-- Le poêle du salon est un défi quand il est resté longtemps éteint. Commencez petit, avec beaucoup de feu et peu de bois.
+- Le poêle du salon est un défi quand il est resté longtemps éteint. Commencez doucement, avec beaucoup de feu et peu de bois.
 @house.facts
 Ce qu’il y a
 @house.know
@@ -505,7 +505,7 @@ Le numéro d’urgence est le 112. L’hôpital d’Avallon est au 03 86 34 66 0
 Le chemin à côté de la maison sert seulement à charger et décharger. La clé du portail est sur le tableau dans la cuisine. Si le courant était coupé, il faut environ cinq heures pour avoir de l’eau chaude.
 
 ## Cuisines
-Les assiettes bleues et les casseroles à induction restent dans la grange, le reste dans la cuisine de devant. N’allumez pas le grand poêle du bas de la grange quand celui du dessus brûle : ils partagent le même conduit.
+Les assiettes bleues et les casseroles à induction restent dans la grange, le reste dans la cuisine de campagne. N’allumez pas le grand poêle du bas de la grange quand celui du dessus brûle : ils partagent le même conduit.
 @guide.28
 ## Arrivée
 Vous pouvez garer la voiture dans la cour. Si le courant était coupé, il faut environ cinq heures pour avoir de l’eau chaude. Le compteur est dans la cage d’escalier, près de la salle de bains.
@@ -607,7 +607,7 @@ Nager
 @area.swim.t
 Barboter derrière la maison, c’est toujours possible. Un peu en aval, l’eau arrive à la taille et on peut vraiment nager. À un quart d’heure de route se trouve le lac du Crescent, avec une petite plage près du barrage. Avallon a une piscine.
 
-Construire des barrages est très amusant, mais défaites-les ensuite. Les feuilles s’y accumulent, et certains voisins y tiennent.
+Construire des barrages est très amusant, mais défaites-les ensuite. Les feuilles s’y accumulent, et certains voisins y sont très attentifs.
 @area.bike
 Vélo
 @area.bike.t
@@ -657,7 +657,7 @@ Grottes d’Arcy-sur-Cure | 19 km | Des mammouths vieux de presque 30 000 ans. O
 Noyers-sur-Serein | 40 km | Remparts et maisons à colombages. |
 Chablis | 48 km | Le pays du vin blanc. Beaucoup de vignerons proposent des dégustations. |
 Abbaye de Fontenay | 60 km | Une abbaye dans les bois, comme si les moines venaient de sortir. | https://www.abbayedefontenay.com/
-Guédelon | 62 km | On y construit un château fort avec des outils du Moyen Âge. En 2026, ouvert du 2 avril au 1er novembre, adultes à partir de 19 €. | https://www.guedelon.fr/
+Guédelon | 62 km | On y construit un château fort avec des outils du Moyen Âge. Ouvert d’avril à début novembre. Jours et tarifs sur le site. | https://www.guedelon.fr/
 Tonnerre | plus loin | Une source profonde, bleu-vert, où venaient déjà les Celtes. |
 @prac.title
 Pratique
@@ -666,7 +666,7 @@ Comment venir, où acheter du pain et quoi mettre dans le sac.
 @prac.car
 En voiture
 @prac.car.t
-Comptez environ 6 h 30 depuis la frontière néerlandaise à Breda et 5 heures depuis Maastricht. Koert a mis [ses itinéraires, avec des conseils pour l’essence, le déjeuner et la nuit](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT) sur une carte.
+Comptez environ 6 h 30 depuis la frontière néerlandaise à Breda et 5 heures depuis Maastricht. Koert a mis [ses itinéraires, avec des conseils pour l’essence, le déjeuner et la nuit](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT), sur une carte.
 
 À la Maison du Pêcheur, on se gare dans la cour. À la Maison de la Rivière, une petite voiture tient dans le jardin de devant. En face de la mairie, il y a un parking avec une borne de recharge.
 @prac.train

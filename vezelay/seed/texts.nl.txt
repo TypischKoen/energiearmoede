@@ -31,7 +31,7 @@ Bekijk deze week
 @home.intro
 Je zet een stoel in de Cure en steekt je voeten in het water. Boven je, op de heuvel, ligt Vézelay met zijn duizend jaar oude kerk. Meer hoeft er op een dag eigenlijk niet te gebeuren.
 @home.body
-Aan de Rue du Colombier staan twee huizen naast elkaar, allebei met hun achterkant aan de rivier. In het ene woonde een boerengezin, in het andere een vissersfamilie, die de vis uit de Cure lieten zwemmen in de bassins in de kelder.
+Aan de Rue du Colombier staan twee huizen naast elkaar, allebei met hun achterkant aan de rivier. In het ene woonde een boerengezin, in het andere een vissersfamilie, die de vis uit de Cure liet zwemmen in de bassins in de kelder.
 
 Kom met z'n zevenen, met z'n tweeën of alleen. Over oude pelgrimswegen loop je zo de natuur in.
 @home.facts
@@ -58,7 +58,7 @@ Betaal {down_pct}% aan | Daarna staat je boeking vast. De rest betaal je {rest_w
 @home.example
 Rekenvoorbeeld
 @home.example.t
-Twee volwassenen, {week} {year}
+Twee volwassenen, {week}
 @home.faq
 Wat gasten het vaakst willen weten
 @home.faq.all
@@ -105,7 +105,7 @@ Buiten het seizoen kruip je bij de houtkachel, luister je naar lp's uit de kast 
 - Houtkachels, hout inbegrepen (fair use)
 - Elektrische kachels in de koude maanden
 - Glasvezel met wifi, tv met (je eigen) Netflix en YouTube
-- Twee stabiele sit on top kano's, zwemvest en een waterdichte ton
+- Twee stabiele sit-on-top-kano's, zwemvest en een waterdichte ton
 - Fietsen, jeu de boules en spelletjes
 - Campingbedje en kinderstoel
 @house.26.know
@@ -657,7 +657,7 @@ Grotten van Arcy-sur-Cure | 19 km | Mammoeten van bijna 30.000 jaar oud. Open va
 Noyers-sur-Serein | 40 km | Stadsmuren en vakwerkhuizen. |
 Chablis | 48 km | Van de witte wijn. Proeven kan bij veel wijnboeren. |
 Abdij van Fontenay | 60 km | Een klooster in het bos dat erbij ligt alsof de monniken even weg zijn. | https://www.abbayedefontenay.com/
-Guédelon | 62 km | Hier bouwen ze een kasteel met middeleeuws gereedschap. In 2026 open van 2 april tot en met 1 november, volwassenen vanaf € 19. | https://www.guedelon.fr/
+Guédelon | 62 km | Hier bouwen ze een kasteel met middeleeuws gereedschap. Open van april tot begin november. Kijk vooraf op de site voor de dagen en prijzen. | https://www.guedelon.fr/
 Tonnerre | verder weg | Een diepe, blauwgroene bron waar de Kelten al kwamen. |
 @prac.title
 Praktisch

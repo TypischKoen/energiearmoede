@@ -6,7 +6,7 @@
 <?php if ($free): ?>
 <form class="pickbar" action="<?= e(page_url('book')) ?>#aanvraag" method="get">
   <label><?= e(t('hero.house')) ?><select name="house"><?php foreach (HOUSES as $h => $_): ?><option value="<?= $h ?>"><?= $h ?>, <?= e(house_name((string)$h)) ?></option><?php endforeach ?></select></label>
-  <label><?= e(t('hero.week')) ?><select name="from"><?php foreach ($free as $w): ?><option value="<?= $w['start'] ?>" data-free="<?= implode(' ', array_keys(array_filter($w['free']))) ?>"><?= e(week_label($w['start'], $w['end']) . ' ' . substr($w['start'], 0, 4) . ', ' . money((int)$w['cents'])) ?></option><?php endforeach ?></select></label>
+  <label><?= e(t('hero.week')) ?><select name="from"><?php foreach ($free as $w): ?><option value="<?= $w['start'] ?>" data-free="<?= implode(' ', array_keys(array_filter($w['free']))) ?>"><?= e(week_label($w['start'], $w['end'], true) . ', ' . money((int)$w['cents'])) ?></option><?php endforeach ?></select></label>
   <button class="btn"><?= e(t('hero.go')) ?></button>
 </form>
 <?php endif ?>
@@ -38,7 +38,7 @@
 <section class="how"><div class="wrap">
   <div><h2><?= e(t('home.how.title')) ?></h2>
   <ol><?php foreach (table_rows(t('home.how', price_vars()), 2) as [$a, $b]): ?><li><h3><?= e($a) ?></h3><p><?= e($b) ?></p></li><?php endforeach ?></ol></div>
-  <?php if ($x = example_week()): ?><aside><h3><?= e(t('home.example')) ?></h3><p><?= e(t('home.example.t', ['week' => week_label($x['start'], $x['end']), 'year' => substr($x['start'], 0, 4)])) ?></p><?= quote_html($x['quote']) ?>
+  <?php if ($x = example_week()): ?><aside><h3><?= e(t('home.example')) ?></h3><p><?= e(t('home.example.t', ['week' => week_label($x['start'], $x['end'], true)])) ?></p><?= quote_html($x['quote']) ?>
   <a class="btn" href="<?= e(page_url('book')) ?>"><?= e(t('nav.book')) ?></a></aside><?php endif ?>
 </div></section>
 

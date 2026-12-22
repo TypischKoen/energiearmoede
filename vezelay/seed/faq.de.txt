@@ -1,5 +1,5 @@
 @boek| Wie buche ich?
-Wählt unter [Preise und Buchen](page:book) eine Woche und ein Haus und schickt eure Anfrage ab. Das kostet nichts. Koert antwortet innerhalb von {hours} Stunden. Sagt er zu, überweist ihr {down_pct}% des Gesamtpreises, dann ist die Buchung fest.
+Wählt unter [Preise und Buchen](page:book) eine Woche und ein Haus und schickt eure Anfrage ab. Das kostet nichts. Koert antwortet innerhalb von {hours} Stunden. Sagt er zu, überweist ihr {down_pct} % des Gesamtpreises, dann ist die Buchung fest.
 @boek| Was kostet eine Woche?
 Die Miete liegt je nach Saison zwischen {low} und {high} pro Woche. Beide Häuser kosten gleich viel. Dazu kommen die Reinigung ({cleaning}) und die Kurtaxe ({tax} pro Erwachsenem und Nacht).
 
@@ -18,7 +18,7 @@ Gas, Wasser, WLAN, {kwh_free} kWh Strom pro Woche, ein großer Korb Holz pro Tag
 
 Ihr seht den Gesamtpreis, bevor ihr die Anfrage abschickt. Nur zusätzlicher Strom und zusätzliches Holz stehen nicht darin, weil das von eurem Verbrauch abhängt.
 @boek| Wann muss ich zahlen?
-Erst wenn Koert eure Anfrage angenommen hat. Dann bekommt ihr einen Vertrag und zahlt {down_pct}% an. Das geht per Überweisung, iDEAL oder Bancontact. Kreditkarten nehmen wir nicht an. Den Rest mit der Kaution zahlt ihr spätestens {rest_weeks} Wochen vor der Anreise. Ihr bekommt vorher eine Erinnerung.
+Erst wenn Koert eure Anfrage angenommen hat. Dann bekommt ihr einen Vertrag und zahlt {down_pct} % an. Das geht per Überweisung, iDEAL oder Bancontact. Kreditkarten nehmen wir nicht an. Den Rest mit der Kaution zahlt ihr spätestens {rest_weeks} Wochen vor der Anreise. Ihr bekommt vorher eine Erinnerung.
 @boek| Wie funktioniert die Kaution?
 Die Kaution beträgt {borg} und ihr bekommt sie zurück. In der Heizzeit kommen {borg_heating} pro Woche dazu, weil ihr dann vielleicht elektrisch heizt. Zusätzlichen Strom und zusätzliches Holz ziehen wir davon ab.
 @boek| Kann ich stornieren?

@@ -31,7 +31,7 @@ Diese Woche ansehen
 @home.intro
 Ihr stellt einen Stuhl in die Cure und haltet die Füße ins Wasser. Über euch auf dem Hügel liegt Vézelay mit seiner tausend Jahre alten Kirche. Viel mehr muss an einem Tag eigentlich nicht passieren.
 @home.body
-In der Rue du Colombier stehen zwei Häuser nebeneinander, beide mit der Rückseite zum Fluss. Im einen lebte eine Bauernfamilie, im anderen eine Fischerfamilie, die ihren Fang aus der Cure in Becken im Keller schwimmen ließ. Die Böden sind alt, die Balken krumm, und die Öfen brennen mit Holz.
+In der Rue du Colombier stehen zwei Häuser nebeneinander, beide mit der Rückseite zum Fluss. Im einen lebte eine Bauernfamilie, im anderen eine Fischerfamilie, die ihren Fang aus der Cure in Becken im Keller schwimmen ließ.
 
 Kommt zu siebt, zu zweit oder allein. Über alte Pilgerwege lauft ihr direkt in die Natur.
 @home.facts
@@ -53,12 +53,12 @@ So bucht ihr
 Woche wählen | Ihr seht für jedes Haus, welche Wochen frei sind und was sie kosten.
 Anfrage schicken | Das ist kostenlos. Die Woche bleibt {hours} Stunden für euch reserviert.
 Koert antwortet | Er vermietet selbst und schaut, ob es passt.
-{down_pct}% anzahlen | Danach ist die Buchung fest. Den Rest zahlt ihr {rest_weeks} Wochen vor der Anreise.
+{down_pct} % anzahlen | Danach ist die Buchung fest. Den Rest zahlt ihr {rest_weeks} Wochen vor der Anreise.
 
 @home.example
 Rechenbeispiel
 @home.example.t
-Zwei Erwachsene, {week} {year}
+Zwei Erwachsene, {week}
 @home.faq
 Was Gäste am häufigsten fragen
 @home.faq.all
@@ -323,7 +323,7 @@ Alle Bewertungen auf Google lesen
 @koert.title
 Ihr mietet von Koert
 @koert.body
-"Vézelay finde ich einen wunderschönen Ort. Ich komme seit 30 Jahren hierher. Die Natur, die Geschichte und die Religion sind überwältigend."
+"Ich finde Vézelay wunderschön. Ich komme seit 30 Jahren hierher. Die Natur, die Geschichte und die Religion sind überwältigend."
 
 Koert van der Velde hat aus den beiden Häusern Ferienhäuser gemacht und vermietet sie selbst. Eine Agentur gibt es nicht. Ist während eures Aufenthalts etwas, ruft ihr ihn einfach an.
 @koert.cta
@@ -505,7 +505,7 @@ Der Notruf ist 112. Das Krankenhaus in Avallon hat die Nummer +33 3 86 34 66 00.
 Der Weg neben dem Haus ist nur zum Be- und Entladen. Der Schlüssel zum Gartentor hängt am Schlüsselbrett in der Küche. War der Strom aus, dauert es etwa fünf Stunden bis zum warmen Wasser.
 
 ## Küchen
-Die blauen Teller und die Induktionstöpfe gehören in die Scheune, der Rest in die vordere Küche. Den großen Ofen unten in der Scheune nicht anzünden, wenn der Ofen darüber brennt: Sie teilen sich einen Schornstein.
+Die blauen Teller und die Induktionstöpfe gehören in die Scheune, der Rest in die Landküche. Den großen Ofen unten in der Scheune nicht anzünden, wenn der Ofen darüber brennt: Sie teilen sich einen Schornstein.
 @guide.28
 ## Ankunft
 Das Auto kann im Hof stehen. War der Strom aus, dauert es etwa fünf Stunden bis zum warmen Wasser. Der Zählerkasten hängt im Treppenhaus beim Bad.
@@ -657,7 +657,7 @@ Höhlen von Arcy-sur-Cure | 19 km | Fast 30.000 Jahre alte Mammuts. Geöffnet vo
 Noyers-sur-Serein | 40 km | Stadtmauern und Fachwerkhäuser. |
 Chablis | 48 km | Bekannt vom Weißwein. Viele Winzer bieten Proben an. |
 Abtei Fontenay | 60 km | Ein Kloster im Wald, das aussieht, als wären die Mönche nur kurz weg. | https://www.abbayedefontenay.com/
-Guédelon | 62 km | Hier wird mit mittelalterlichem Werkzeug eine Burg gebaut. 2026 geöffnet vom 2. April bis 1. November, Erwachsene ab 19 €. | https://www.guedelon.fr/
+Guédelon | 62 km | Hier wird mit mittelalterlichem Werkzeug eine Burg gebaut. Geöffnet von April bis Anfang November. Tage und Preise stehen auf der Website. | https://www.guedelon.fr/
 Tonnerre | weiter weg | Eine tiefe, blaugrüne Quelle, zu der schon die Kelten kamen. |
 @prac.title
 Praktisches
@@ -792,7 +792,7 @@ Auf der Karte ansehen
 Bedingungen
 @terms.body
 ## Buchen
-Eine Anfrage ist noch keine Buchung. Koert sagt zu oder ab. Nach der Zusage bekommt ihr einen Vertrag. Ihr stimmt zu und zahlt {down_pct}% an. Sobald das Geld da ist, ist die Buchung fest. Geht innerhalb von {pay_days} Tagen nichts ein, verfällt die Buchung. Den Rest zahlt ihr spätestens {rest_weeks} Wochen vor der Anreise. Bucht ihr später, zahlt ihr alles auf einmal.
+Eine Anfrage ist noch keine Buchung. Koert sagt zu oder ab. Nach der Zusage bekommt ihr einen Vertrag. Ihr stimmt zu und zahlt {down_pct} % an. Sobald das Geld da ist, ist die Buchung fest. Geht innerhalb von {pay_days} Tagen nichts ein, verfällt die Buchung. Den Rest zahlt ihr spätestens {rest_weeks} Wochen vor der Anreise. Bucht ihr später, zahlt ihr alles auf einmal.
 
 ## Aufenthalt
 Die Miete läuft von Samstag 15.00 Uhr bis Samstag 10.00 Uhr, sofern im Vertrag keine anderen Tage stehen. In einem Haus schlafen höchstens {max_people} Personen. Ein Hund ist nur möglich, wenn Koert vorher zustimmt.
@@ -938,7 +938,7 @@ Wir wünschen Ihnen einen angenehmen Aufenthalt,
 {email}
 
 @contract.plan.split
-Bitte zahlen Sie zur Bestätigung dieser Vereinbarung {down_pct}% des Gesamtbetrags, gerundet {down}, über Ihre Buchungsseite oder per Überweisung auf das Konto {iban}, Kontoinhaber {holder}. Den Restbetrag von {rest} zahlen Sie bitte spätestens {rest_weeks} Wochen vor der Anreise, also bis {restdate}. Bei Überweisungen bitte immer angeben: {ref}.
+Bitte zahlen Sie zur Bestätigung dieser Vereinbarung {down_pct} % des Gesamtbetrags, gerundet {down}, über Ihre Buchungsseite oder per Überweisung auf das Konto {iban}, Kontoinhaber {holder}. Den Restbetrag von {rest} zahlen Sie bitte spätestens {rest_weeks} Wochen vor der Anreise, also bis {restdate}. Bei Überweisungen bitte immer angeben: {ref}.
 
 @contract.plan.full
 Ihr Aufenthalt beginnt in weniger als {rest_weeks} Wochen. Bitte zahlen Sie daher zur Bestätigung dieser Vereinbarung den gesamten Betrag von {total} über Ihre Buchungsseite oder per Überweisung auf das Konto {iban}, Kontoinhaber {holder}. Bei Überweisungen bitte angeben: {ref}.

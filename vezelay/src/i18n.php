@@ -38,7 +38,7 @@ function t(string $k, array $p = [], ?string $l = null): string {
 function page_url(string $page, ?string $l = null): string { $l ??= lang(); return url("$l/" . SLUGS[$l][$page]); }
 function money(int $c, ?string $l = null): string {
     $l ??= lang(); $dec = $c % 100 ? 2 : 0; $n = $c / 100;
-    return match ($l) { 'en' => '€' . number_format($n, $dec), 'fr' => number_format($n, $dec, ',', "\u{202f}") . ' €', 'de' => number_format($n, $dec, ',', '.') . ' €', default => '€ ' . number_format($n, $dec, ',', '.') };
+    return match ($l) { 'en' => '€' . number_format($n, $dec), 'fr' => number_format($n, $dec, ',', "\u{202f}") . ' €', 'de' => number_format($n, $dec, ',', '.') . ' €', default => '€ ' . number_format($n, $dec, ',', '.') };
 }
 function fmt_date(string $d, bool $year = true, ?string $l = null): string {
     $l ??= lang(); $x = new DateTimeImmutable($d); $day = $x->format('j'); $m = MONTHS[$l][(int)$x->format('n') - 1];
@@ -54,9 +54,10 @@ const MONTHS_SHORT = [
     'fr' => ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'],
 ];
 /** "30 jan - 6 feb" */
-function week_label(string $a, string $b): string {
-    $f = function (string $d) { $x = new DateTimeImmutable($d); return $x->format('j') . (lang() === 'de' ? '. ' : ' ') . MONTHS_SHORT[lang()][(int)$x->format('n') - 1]; };
-    return $f($a) . ' - ' . $f($b);
+function week_label(string $a, string $b, bool $year = false): string {
+    $f = function (string $d) { $x = new DateTimeImmutable($d); $j = $x->format('j'); return (lang() === 'fr' && $j === '1' ? '1er' : $j) . (lang() === 'de' ? '. ' : ' ') . MONTHS_SHORT[lang()][(int)$x->format('n') - 1]; };
+    [$ya, $yb] = [substr($a, 0, 4), substr($b, 0, 4)];
+    return $f($a) . ($year && $ya !== $yb ? " $ya" : '') . ' - ' . $f($b) . ($year ? " $yb" : '');
 }
 /** Bedragen uit de instellingen, voor gebruik in teksten. */
 function price_vars(): array {

@@ -29,7 +29,7 @@ return [
         ['26', 'r-zithoek', ['Werkplek en zithoek met uitzicht op de brug', 'Desk and seating area, looking out on the bridge', 'Arbeitsplatz und Sitzecke mit Blick auf die Brücke', 'Bureau et coin salon, avec vue sur le pont']],
         ['26', 'r-vide', ['De grote huiskamer met de slaapzolder', 'The large living room with the sleeping loft', 'Das große Wohnzimmer mit dem Schlafboden', 'Le grand salon avec la mezzanine']],
         ['26', 'r-zomerkeuken', ['De keuken in de grange, met de deur naar het terras', 'The kitchen in the barn, with the door to the terrace', 'Die Küche in der Scheune, mit der Tür zur Terrasse', 'La cuisine de la grange, avec la porte vers la terrasse']],
-        ['26', 'r-voorkeuken', ['De voorkeuken: hier kook je op gas', 'The front kitchen, where you cook on gas', 'Die vordere Küche: hier kocht ihr mit Gas', 'La cuisine de devant, au gaz']],
+        ['26', 'r-voorkeuken', ['De voorkeuken: hier kook je op gas', 'The country kitchen, where you cook on gas', 'Die Landküche: hier kocht ihr mit Gas', 'La cuisine de campagne, au gaz']],
         ['26', 'r-keuken', ['De voorkeuken met houtkachel', 'The country kitchen with wood stove', 'Die Landküche mit Holzofen', 'La cuisine de campagne et son poêle']],
         ['26', 'r-tafel', ['Tafel gedekt, kachel ernaast', 'Table set, stove beside it', 'Gedeckter Tisch, daneben der Ofen', 'Table mise, poêle à côté']],
         ['26', 'r-platen', ['De kleine huiskamer met lp’s, boeken en een bed', 'The small living room with LPs, books and a bed', 'Das kleine Wohnzimmer mit LPs, Büchern und einem Bett', 'Le petit salon avec vinyles, livres et un lit']],
@@ -53,6 +53,6 @@ return [
         ['28', 'v-raam', ['Uitzicht op de tuin', 'View of the garden', 'Blick in den Garten', 'Vue sur le jardin']],
         ['28', 'v-achtergevel', ['De achterkant, gezien vanaf de rivier', 'The back of the house, seen from the river', 'Die Rückseite, vom Fluss aus gesehen', 'L’arrière, vu depuis la rivière']],
         ['28', 'v-erf', ['Het erf aan de straatkant', 'The courtyard on the street side', 'Der Hof zur Straße', 'La cour côté rue']],
-        ['28', 'v-oprit', ['Het erf, met plek voor de auto', 'The yard, with room for the car', 'Der Hof, mit Platz für das Auto', 'La cour, avec place pour la voiture']],
+        ['28', 'v-oprit', ['Het erf, met plek voor de auto', 'The courtyard, with room for the car', 'Der Hof, mit Platz für das Auto', 'La cour, avec place pour la voiture']],
     ],
 ];

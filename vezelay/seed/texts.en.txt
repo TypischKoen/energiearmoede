@@ -31,7 +31,7 @@ See this week
 @home.intro
 You put a chair in the Cure and your feet in the water. Above you, on the hill, is Vézelay with its thousand-year-old church. Not much more needs to happen in a day.
 @home.body
-Two houses stand side by side on the Rue du Colombier, both with their backs to the river. A farming family lived in one, a fishing family in the other. They kept their catch from the Cure swimming in basins in the cellar. The floors are old, the beams are crooked and the stoves burn wood.
+Two houses stand side by side on the Rue du Colombier, both with their backs to the river. A farming family lived in one, a fishing family in the other. They kept their catch from the Cure swimming in basins in the cellar.
 
 Come with seven, with two, or on your own. Old pilgrim paths take you straight into the countryside.
 @home.facts
@@ -58,7 +58,7 @@ Pay {down_pct}% down | Your booking is then final. You pay the rest {rest_weeks}
 @home.example
 Example
 @home.example.t
-Two adults, {week} {year}
+Two adults, {week}
 @home.faq
 What guests ask most
 @home.faq.all
@@ -505,7 +505,7 @@ The emergency number is 112. The hospital in Avallon is on +33 3 86 34 66 00. Ch
 The lane beside the house is for loading and unloading only. The key to the garden gate is on the key board in the kitchen. If the power was off, hot water takes about five hours.
 
 ## Kitchens
-The blue plates and the induction pans belong in the barn, the rest in the front kitchen. Don't light the big stove downstairs in the barn while the one above is burning: they share a flue.
+The blue plates and the induction pans belong in the barn, the rest in the country kitchen. Don't light the big stove downstairs in the barn while the one above is burning: they share a flue.
 @guide.28
 ## Arrival
 You can park in the courtyard. If the power was off, hot water takes about five hours. The fuse box is in the stairwell by the bathroom.
@@ -607,7 +607,7 @@ Swimming
 @area.swim.t
 You can always splash about behind the house. A little way downstream the water comes up to your waist and you can really swim. A quarter of an hour's drive away is the Lac du Crescent, with a small beach by the dam. Avallon has a swimming pool.
 
-Building dams is great fun, but do take them down afterwards. Leaves pile up behind them, and some neighbours are keen on that.
+Building dams is great fun, but do take them down afterwards. Leaves pile up behind them, and some neighbours are strict about it.
 @area.bike
 Cycling
 @area.bike.t
@@ -657,7 +657,7 @@ Caves of Arcy-sur-Cure | 19 km | Mammoths almost 30,000 years old. Open from Apr
 Noyers-sur-Serein | 40 km | Town walls and half-timbered houses. |
 Chablis | 48 km | Home of the white wine. Many growers offer tastings. |
 Fontenay Abbey | 60 km | An abbey in the woods that looks as if the monks have just stepped out. | https://www.abbayedefontenay.com/
-Guédelon | 62 km | Here they are building a castle with medieval tools. In 2026 open from 2 April to 1 November, adults from €19. | https://www.guedelon.fr/
+Guédelon | 62 km | Here they are building a castle with medieval tools. Open from April to early November. Check the website for days and prices. | https://www.guedelon.fr/
 Tonnerre | further away | A deep blue-green spring where the Celts already came. |
 @prac.title
 Practical
@@ -666,7 +666,7 @@ How to get here, where to buy bread and what to pack.
 @prac.car
 By car
 @prac.car.t
-It is about 6.5 hours from the Dutch border at Breda and about 5 hours from Maastricht. Koert put [his routes, with tips for fuel, lunch and sleeping](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT) on a map.
+It is about 6.5 hours from the Dutch border at Breda and about 5 hours from Maastricht. Koert put [his routes, with tips for fuel, lunch and sleeping](https://www.google.com/maps/d/viewer?mid=16SEc46kiO8v6AFWibYhuXjgyN9P7nxfT), on a map.
 
 At the Fisherhouse you park in the courtyard. At the Riverhouse a small car fits in the front garden. Opposite the town hall is a car park with a charging point.
 @prac.train
