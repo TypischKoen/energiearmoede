@@ -1,24 +1,83 @@
-@Comment réserver ?
-Choisissez une semaine et une maison sous Prix et réservation, puis envoyez votre demande. Koert répond dans les 48 heures. S’il accepte, vous versez 25 % du total. La réservation est alors confirmée.
-@Peut-on rester moins d’une semaine ?
-De mi-avril à mi-octobre, la location se fait à la semaine, du samedi au samedi. En dehors de cette période, vous pouvez convenir d’autres jours avec Koert.
-@Faut-il apporter des draps et des serviettes ?
-Oui, ou vous les louez en réservant. Les couettes et les oreillers sont sur place.
-@Mon chien peut-il venir ?
-Seulement avec accord. Indiquez-le dans votre demande et Koert verra si c’est possible. Un chien coûte 25 euros par semaine.
-@Y a-t-il une bonne connexion ?
-Oui, les deux maisons ont la fibre avec wifi.
-@Peut-on nager dans la rivière ?
-On peut toujours jouer et barboter. Un peu en aval, l’eau arrive à la taille et on peut nager. Ne laissez jamais de jeunes enfants seuls au bord de l’eau.
-@Peut-on toujours faire du canoë ?
-Non. Quand l’eau est basse, sous 33 cm, on touche le fond. Après de fortes pluies, le courant est fort. Vérifiez d’abord le niveau d’eau.
-@Fait-il chaud en hiver ?
-Les deux maisons ont des poêles à bois et des radiateurs électriques. Le bois est compris. L’électricité des radiateurs se paie à part.
-@Où se garer ?
-À la Maison du Pêcheur, dans la cour. À la Maison de la Rivière, une petite voiture tient dans le jardin de devant. En face de la mairie, il y a un parking avec une borne de recharge.
-@Peut-on venir sans voiture ?
-Oui. Prenez le train jusqu’à Sermizelles, puis faites les 12 derniers kilomètres en bus, en taxi ou à pied.
-@Les maisons conviennent-elles aux personnes à mobilité réduite ?
-Non, malheureusement. Il y a des escaliers dans les deux maisons et autour.
-@Peut-on louer les deux maisons en même temps ?
-Oui, elles sont voisines. Envoyez une demande pour chaque maison et précisez que vous venez ensemble.
+@boek| Comment réserver ?
+Choisissez une semaine et une maison sous [Prix et réservation](page:book), puis envoyez votre demande. Cela ne coûte rien. Koert répond dans les {hours} heures. S’il accepte, vous versez {down_pct} % du total et la réservation est confirmée.
+@boek| Combien coûte une semaine ?
+Le loyer va de {low} à {high} par semaine, selon la saison. Les deux maisons sont au même prix. S’y ajoutent le ménage ({cleaning}) et la taxe de séjour ({tax} par adulte et par nuit).
+
+À deux, la semaine la moins chère revient à {example} au total.
+@boek| Qu’est-ce qui est compris dans le prix ?
+Le gaz, l’eau, l’électricité et le wifi pour un usage normal, le bois pour un poêle, les canoës et les vélos. Le prix vaut pour deux adultes avec deux enfants, ou pour trois adultes.
+@boek| Qu’est-ce qui s’ajoute ?
+- Ménage : {cleaning}
+- Taxe de séjour : {tax} par adulte et par nuit
+- Adulte supplémentaire : {extra_adult} par semaine
+- Enfant supplémentaire : {extra_child} par semaine
+- Chien, avec accord : {dog} par semaine
+- Linge, si vous le louez
+- Électricité des radiateurs : {kwh} par kWh
+
+Vous voyez le total avant d’envoyer votre demande. Seule l’électricité des radiateurs n’y figure pas, car elle dépend de votre consommation.
+@boek| Quand faut-il payer ?
+Seulement quand Koert a accepté votre demande. Vous versez alors {down_pct} %. Il convient avec vous du solde et de la caution.
+@boek| Comment fonctionne la caution ?
+La caution est de {borg} et elle vous est rendue. En période de chauffage, on ajoute {borg_heating} par semaine, car vous utiliserez peut-être les radiateurs électriques.
+@boek| Peut-on annuler ?
+Une demande qui n’est pas encore acceptée se retire gratuitement. Vous recevez les règles pour la suite avant de payer quoi que ce soit. Lisez aussi les [conditions](page:terms).
+@boek| Peut-on rester moins d’une semaine ?
+De mi-avril à mi-octobre, la location se fait à la semaine, du samedi au samedi. En dehors de cette période, vous pouvez convenir d’autres jours. [Demandez à Koert](page:contact).
+@boek| Peut-on louer les deux maisons en même temps ?
+Oui, elles sont voisines. Ensemble, elles accueillent quatorze personnes. Envoyez une demande pour chaque maison et précisez que vous venez ensemble.
+@boek| Je viens seul. Est-ce moins cher ?
+Pendant les semaines les plus calmes, oui : le loyer est alors de {solo_price} par semaine. Indiquez 1 adulte dans votre demande et vous le verrez tout de suite.
+@komst| À quelle heure arriver et partir ?
+Vous arrivez le samedi à partir de 15 h et vous partez le samedi avant 10 h. Cela laisse le temps de faire le ménage.
+@komst| Comment récupérer la clé ?
+Vous la prenez vous-même, personne n’a besoin de vous attendre. Tout est expliqué sur votre page de réservation dès que l’acompte est arrivé.
+@komst| Que faire en partant ?
+Laissez la maison en ordre et vérifiez qu’il reste du café et du papier toilette pour les suivants. Hors saison, éteignez aussi les radiateurs, fermez les volets et coupez l’électricité. Le guide explique tout pas à pas.
+@komst| Qui appeler en cas de problème ?
+Koert. Il répond au téléphone jour et nuit. En cas d’urgence, faites le 112.
+@huis| Quelle est la différence entre les deux maisons ?
+La [Maison de la Rivière](page:26) a une terrasse juste au-dessus de l’eau, deux cuisines et une mezzanine ouverte pour dormir. La [Maison du Pêcheur](page:28) a quatre chambres séparées, un jardin au bord de la rivière et sa propre cour pour la voiture. [Comparez-les](page:home#vergelijk).
+@huis| Combien de personnes peuvent venir ?
+{max_people} au maximum par maison.
+@huis| Y a-t-il le wifi et la télévision ?
+Oui, les deux. Les maisons ont la fibre. Vous regardez Netflix et YouTube sur la télévision avec votre propre compte.
+@huis| Qu’y a-t-il dans la cuisine ?
+Dans les deux maisons, un lave-vaisselle, une machine à café et assez de casseroles et d’assiettes. À la Maison de la Rivière, on cuisine au gaz, et à l’induction dans la cuisine d’été. La Maison du Pêcheur a des plaques électriques et un four.
+@huis| Peut-on laver son linge ?
+Oui, chaque maison a un lave-linge, une planche à repasser et de quoi faire sécher. L’eau est très calcaire, prenez donc des pastilles anticalcaire.
+@huis| Les maisons conviennent-elles aux personnes à mobilité réduite ?
+Non, malheureusement. Il y a des escaliers dans les deux maisons et autour. À la Maison de la Rivière, les toilettes sont en bas. À la Maison du Pêcheur, le plus simple depuis la cuisine est de passer par dehors sur quelques mètres.
+@bed| Quels lits y a-t-il ?
+- Maison de la Rivière : un lit double (190 x 140 cm) sur la mezzanine et cinq lits simples, dont deux réunis dans un même cadre
+- Maison du Pêcheur : un lit double (200 x 160 cm) et cinq lits simples, répartis dans quatre chambres
+@bed| Faut-il apporter des draps et des serviettes ?
+Oui, ou vous les louez avec votre demande. Les draps coûtent {sheets_single} par lit simple et {sheets_double} pour le lit double. Les serviettes sont à {towels} par personne, les torchons à {kitchen} le lot. Les couettes et les oreillers sont sur place.
+@bed| Que faut-il apporter d’autre ?
+Des chaussures d’eau, de bonnes chaussures de marche et une lampe de poche. La liste complète est sous [Pratique](page:practical#pack).
+@gezin| Est-ce bien avec des enfants ?
+Oui. Ils construisent des barrages dans la rivière, et il y a des balançoires, des jeux et un ballon. À la Maison du Pêcheur, vous trouvez aussi un lit pliant, une chaise haute, une petite baignoire et une table de ping-pong.
+@gezin| La rivière est-elle sûre pour les petits ?
+Pas s’ils sont seuls. Les deux maisons sont juste au bord de l’eau et le courant est fort après la pluie. Restez toujours avec eux.
+@gezin| Mon chien peut-il venir ?
+Seulement avec accord. Cochez la case dans votre demande et Koert verra si c’est possible. Un chien coûte {dog} par semaine.
+@warm| Fait-il chaud en hiver ?
+Oui, si vous faites du feu. Les deux maisons ont des poêles à bois et des radiateurs électriques. Ce sont de vieilles maisons, n’attendez donc pas la chaleur d’un appartement neuf.
+@warm| Combien coûte le chauffage ?
+Le bois pour un poêle est compris. Si vous en allumez plusieurs à la fois, comptez 5 euros par panier supplémentaire. Un radiateur électrique coûte environ {kwh2} par heure.
+@water| Peut-on nager dans la rivière ?
+On peut toujours jouer et barboter. Un peu en aval, l’eau arrive à la taille et on peut nager. Pour une petite plage, le Lac du Crescent est à un quart d’heure en voiture.
+@water| Y a-t-il des canoës, et peut-on toujours sortir ?
+Chaque maison a deux canoës, gratuits. On ne peut pas toujours sortir. Sous 33 cm, on touche le fond, et après de fortes pluies le courant est fort. Vérifiez d’abord [le niveau d’eau](https://www.vigicrues.gouv.fr/) à Foissy-lès-Vézelay.
+@water| Peut-on pêcher ?
+Oui, avec une carte de pêche. Il y a notamment des truites dans la Cure.
+@reis| Combien de temps dure la route ?
+Environ 6 h 30 depuis la frontière néerlandaise à Breda, et 5 h depuis Maastricht. Des conseils pour la route sont sous [Pratique](page:practical#car).
+@reis| Où se garer ?
+À la Maison du Pêcheur, dans la cour. À la Maison de la Rivière, une petite voiture tient dans le jardin de devant ; le passage fait un peu plus de 2,40 mètres. Sinon, il y a de la place près du petit pont ou en face de la mairie, où se trouve aussi une borne de recharge.
+@reis| Peut-on venir sans voiture ?
+Oui. Prenez le train jusqu’à Sermizelles, puis faites les 12 derniers kilomètres en bus, en taxi ou à pied. [Voici comment](page:practical#train).
+@reis| Où faire les courses ?
+Le quotidien à Vézelay, les grandes courses à Avallon, à 15 kilomètres. Les horaires sont sous [Pratique](page:practical#shop).
+@reis| Peut-on aller à pied à la basilique de Vézelay ?
+Oui, depuis la porte de la maison. Vous économisez aussi le parking. Ce qu’il faut chercher à l’intérieur est sur [la page sur Vézelay](page:vezelay).

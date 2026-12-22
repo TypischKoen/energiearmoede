@@ -76,3 +76,28 @@ function price_range(?array $months = null): ?array {
     return $c ? [min($c), max($c)] : null;
 }
 function plate(string $h, string $class = ''): string { return "<span class=\"plate $class\" aria-hidden=\"true\">" . e($h) . '</span>'; }
+
+const FAQ_CATS = ['boek', 'komst', 'huis', 'bed', 'gezin', 'warm', 'water', 'reis'];
+/** Goedkoopste vrije week met de totaalprijs voor twee volwassenen, als rekenvoorbeeld. */
+function example_week(): ?array {
+    static $x = false; if ($x !== false) return $x;
+    $x = null; $best = PHP_INT_MAX;
+    foreach (weeks() as $w) foreach ($w['free'] as $h => $ok) if ($ok && $w['cents'] < $best) { $best = (int)$w['cents']; $x = $w + ['house' => (string)$h]; }
+    if ($x) { $x['quote'] = quote($x['house'], $x['start'], 1, ['adults' => 2]); if (isset($x['quote']['error'])) $x = null; }
+    return $x;
+}
+/** Vragen per rubriek in de taal van de bezoeker, met actuele bedragen. */
+function faq_items(): array {
+    $r = price_range(); $x = example_week(); $v = price_vars() + ($r ? ['low' => money($r[0]), 'high' => money($r[1])] : []) + ($x ? ['example' => money($x['quote']['total'])] : []);
+    $out = array_fill_keys(FAQ_CATS, []);
+    foreach (rows('SELECT id,data FROM faq ORDER BY sort,id') as $row) {
+        $d = json_decode($row['data'], true); $q = ($d[lang()]['q'] ?? '') !== '' ? $d[lang()] : $d['nl'];
+        foreach ($v as $k => $s) $q = str_replace('{' . $k . '}', (string)$s, $q);
+        if (preg_match('/\{\w+\}/', $q['q'] . $q['a'])) continue; // bedrag niet bekend, bijvoorbeeld als er geen weken online staan
+        $c = in_array($d['cat'] ?? '', FAQ_CATS, true) ? $d['cat'] : 'huis';
+        $out[$c][] = ['id' => (int)$row['id'], 'q' => $q['q'], 'a' => $q['a']];
+    }
+    return array_filter($out);
+}
+/** Regels "a | b | c" uit een tekst. */
+function table_rows(string $s, int $n): array { return array_map(fn($l) => array_slice(array_pad(array_map('trim', explode('|', $l)), $n, ''), 0, $n), array_values(array_filter(preg_split('/\R/', $s), fn($l) => trim($l, " |\t") !== ''))); }

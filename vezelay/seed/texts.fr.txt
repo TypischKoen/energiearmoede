@@ -47,6 +47,21 @@ Une église qui joue avec le soleil
 Les bâtisseurs de la basilique ont joué avec la lumière. Vers le 24 juin, des taches de soleil tombent exactement dans l’axe de la nef, comme des pierres de gué vers le chœur. Pas besoin de croire à quoi que ce soit pour en rester muet.
 @home.vez.cta
 En savoir plus sur Vézelay
+@home.how.title
+Comment réserver
+@home.how
+Choisissez votre semaine | Vous voyez pour chaque maison les semaines libres et leur prix.
+Envoyez une demande | C’est gratuit. La semaine vous est réservée pendant {hours} heures.
+Koert répond | Il loue lui-même et vérifie que tout convient.
+Versez {down_pct} % d’acompte | La réservation est alors confirmée et vous recevez le guide avec la clé et le wifi.
+@home.example
+Exemple de prix
+@home.example.t
+Deux adultes, {week} {year}
+@home.faq
+Ce que les hôtes demandent le plus
+@home.faq.all
+Toutes les questions et réponses
 @season.title
 Quelle saison vous ressemble ?
 @season.price
@@ -217,17 +232,49 @@ Des chambres et une mezzanine ouverte
 @cmp.sleep.28
 Quatre chambres séparées
 @cmp.fun
-Dedans
+Musique et lecture
 @cmp.fun.26
-Vinyles, livres et deux cuisines
+Des centaines de vinyles et une bibliothèque
 @cmp.fun.28
-Jukebox, livres et une longue table
+Un juke-box numérique et des livres
 @cmp.best
 Idéal pour
 @cmp.best.26
 Les lecteurs, les cuisiniers et ceux qui veulent entendre la rivière
 @cmp.best.28
 Les familles qui veulent de la place pour jouer
+@cmp.people
+Personnes
+@cmp.people.x
+Jusqu’à {max_people}
+@cmp.beds
+Lits
+@cmp.beds.26
+1 double, 5 simples
+@cmp.beds.28
+1 double, 5 simples
+@cmp.kitchen
+Cuisine
+@cmp.kitchen.26
+Deux : au gaz et à l’induction
+@cmp.kitchen.28
+Une grande cuisine avec four
+@cmp.toilet
+Toilettes
+@cmp.toilet.26
+En bas
+@cmp.toilet.28
+Dans l’annexe près de l’escalier
+@cmp.kids
+Pour les enfants
+@cmp.kids.26
+Rivière, canoës, jeux
+@cmp.kids.28
+Aussi un lit pliant, une chaise haute, une balançoire et une table de ping-pong
+@cmp.price
+Prix
+@cmp.price.x
+{low} à {high} par semaine
 @river.title
 Le cours de la Cure
 @river.intro
@@ -477,18 +524,11 @@ Aller voir
 
 Les horaires changent parfois. Vérifiez sur [le site de la basilique](https://www.basiliquedevezelay.org/les-horaires/).
 @vez.stones
-Des bandes dessinées en pierre
+Onze sculptures à chercher
 @vez.stones.t
-La plupart des pèlerins ne savaient pas lire et n’avaient jamais vu de sculpture. Pour eux, cette église était une sorte de Disney religieux du Moyen Âge. Prenez des jumelles et cherchez ces scènes en haut des colonnes. Le numéro est celui de la colonne.
+La plupart des pèlerins ne savaient pas lire. Pour eux, cette église était une sorte de Disney religieux du Moyen Âge, avec des bandes dessinées en pierre. Elles sont tout en haut des piliers, prenez donc des jumelles.
 
-- 8 : les sources des quatre fleuves du Paradis
-- 11 : le combat mystique, peut-être une scène de l’Apocalypse
-- 15 : la Luxure et le Désespoir, avec un serpent et une femme nue
-- 20 : le moulin mystique. Moïse y verse le grain, Paul recueille la farine
-- 26 : saint Martin abat un arbre sacré
-- 50 : David bat Goliath
-- 59 : Eugénie, qui vécut comme un moine, prouve son innocence
-- 65 : Ève ne cueille pas une pomme mais une grappe de raisin
+Comment lire le plan : entrez dans l’église par le narthex et regardez vers le chœur. Comptez les piliers isolés, à gauche et à droite séparément. Le premier après les portes est le numéro 1. Rien n’est écrit sur les piliers, il faut donc vraiment compter.
 @vez.mary
 Comment Marie-Madeleine a gravi la colline
 @vez.mary.t
@@ -505,6 +545,37 @@ Une semaine pour soi
 Certains viennent pour écrire, réfléchir ou simplement se taire. Les promenades finissent d’elles-mêmes à l’église. Juste à la sortie de Vézelay, sur la pente vers Asquins, se trouve la chapelle médiévale des franciscains. Près de la croix voisine se rassemblaient autrefois les croisés.
 
 Et puis il y a le roi Arthur. Selon certains, son Avalon n’était pas en Angleterre mais tout près d’ici, à Avallon. Personne ne peut le prouver, mais c’est une bonne raison de partir en quête.
+@vez.plan.choir
+Chœur
+@vez.plan.nave
+Nef
+@vez.plan.door
+Vous entrez ici
+@vez.plan.left
+Gauche
+@vez.plan.right
+Droite
+@vez.capitals
+R1 | Le combat mystique | 1er pilier à droite, côté entrée | Des hommes combattent un monstre. Sans doute une scène de l’Apocalypse, mais personne n’en est sûr.
+R1 | Ganymède | 1er pilier à droite, côté bas-côté | Zeus, en aigle, enlève un garçon. Un mythe grec au milieu d’une église.
+R2 | La Luxure et le Désespoir | 2e pilier à droite, côté bas-côté | Des serpents mordent une femme nue. À côté, un démon aux cheveux en feu se transperce.
+R4 | Le moulin mystique | 4e pilier à droite, côté entrée | Moïse verse le grain dans un moulin et Paul recueille la farine. Ainsi l’Ancien Testament devient le Nouveau. Si vous n’avez le temps que pour une sculpture, choisissez celle-ci.
+R4 | La mort de Lazare | 4e pilier à droite, côté bas-côté | Le mendiant et le riche meurent tous les deux. Regardez sous le lit du riche : des serpents rampent sur ses sacs d’argent.
+R5 | Saint Martin et l’arbre | 5e pilier à droite, face arrière | Les païens font tomber leur arbre sacré sur Martin. Il fait un signe de croix et l’arbre tombe de l’autre côté.
+L4 | David et Goliath | 4e pilier à gauche, côté nef | David est petit et Goliath bascule en arrière. Le côté gauche, avec la fronde, a été refait plus tard.
+L7 | Sainte Eugénie | 7e pilier à gauche, côté bas-côté | Elle vivait comme moine dans un monastère. Devant le juge, elle ouvre sa robe pour prouver qu’elle est une femme.
+L8 | Adam et Ève | 8e pilier à gauche, côté bas-côté | Le serpent ne donne pas une pomme à Ève, mais une grappe de raisin. On est en Bourgogne, après tout.
+ | Les quatre fleuves du Paradis | Bas-côté droit, contre le mur | Quatre personnages nus versent de l’eau. Nous n’avons pas pu trouver à quelle demi-colonne exactement.
+ | Un ange libère Pierre | À gauche dans l’église | L’ange tire Pierre par la main devant les gardes endormis. Les sources se contredisent sur l’endroit. Si vous le trouvez, écrivez à Koert.
+@vez.stones.src
+Les emplacements viennent du [catalogue de l’université de Pittsburgh](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). Les guides donnent parfois d’autres numéros, de 1 à 100 environ. Ils viennent d’un livre de l’historien de l’art Francis Salet, paru en 1948. Dans l’église, ils ne servent à rien.
+@vez.practical
+Bon à savoir
+@vez.practical.t
+- Visite guidée de l’église : d’avril à juin le dimanche à 14 h 30, en juillet et août tous les jours à 14 h 30. C’était le programme de 2026
+- Le stationnement à Vézelay est payant de 9 h à 20 h : 2,50 € la première heure, à partir de 7 € la journée. Il est gratuit du 21 décembre au 31 janvier
+- Depuis les maisons, on peut y aller à pied. C’est plus beau, et gratuit
+- Pendant un office, on ne circule pas. Asseyez-vous et écoutez
 @area.title
 Autour de Saint-Père
 @area.intro
@@ -545,12 +616,7 @@ Le samedi matin, c’est grand marché à Avallon. À voir aussi : Ouroux-en-Mor
 @area.trips
 Excursions
 @area.trips.t
-- Pierre-Perthuis : un hameau perché au-dessus de la rivière, avec un vieux pont et la Roche Percée
-- Grottes d’Arcy-sur-Cure : des mammouths vieux de presque 30 000 ans. Ouvertes d’avril à mi-novembre, visite guidée uniquement. [Réservez](https://www.grottes-arcy.net/)
-- Les Fontaines Salées : sources salées et vestiges de thermes romains, tout près de Saint-Père. Fermé l’hiver
-- Noyers-sur-Serein : remparts et maisons à colombages
-- Tonnerre : une source profonde, bleu-vert, où venaient déjà les Celtes
-- Fontenay : une abbaye dans les bois, comme si les moines venaient de sortir
+Les distances sont par la route, depuis Vézelay. Sur ces petites routes, un quart d’heure de plus ou de moins est tout à fait normal.
 @area.route
 Itinéraire
 @area.walks
@@ -572,6 +638,17 @@ Ne laissez jamais de jeunes enfants seuls près de l’eau.
 Ouvrir l’œil
 @area.nature.t
 Il y a des fossiles dans le lit de la rivière et sur les collines. Les paysans les jettent au bord du chemin avec les pierres de leurs champs. La Cure a des truites, mais il faut un permis pour pêcher. Levez parfois les yeux de votre canne : voilà un martin-pêcheur.
+@area.trips.list
+Les Fontaines Salées | à pied | Sources salées et vestiges de thermes romains, tout près de Saint-Père. Ouvert à peu près d’avril à octobre. |
+Pierre-Perthuis | tout près | Un hameau perché au-dessus de la rivière, avec un vieux pont et la Roche Percée. |
+Bazoches | 14 km | Le château de Vauban, l’ingénieur militaire de Louis XIV. |
+Avallon | 15 km | Une vieille ville sur son rocher, avec marché, commerces et piscine. |
+Grottes d’Arcy-sur-Cure | 19 km | Des mammouths vieux de presque 30 000 ans. Ouvertes d’avril à mi-novembre, visite guidée uniquement. Réservez. | https://www.grottes-arcy.net/
+Noyers-sur-Serein | 40 km | Remparts et maisons à colombages. |
+Chablis | 48 km | Le pays du vin blanc. Beaucoup de vignerons proposent des dégustations. |
+Abbaye de Fontenay | 60 km | Une abbaye dans les bois, comme si les moines venaient de sortir. | https://www.abbayedefontenay.com/
+Guédelon | 62 km | On y construit un château fort avec des outils du Moyen Âge. En 2026, ouvert du 2 avril au 1er novembre, adultes à partir de 19 €. | https://www.guedelon.fr/
+Tonnerre | plus loin | Une source profonde, bleu-vert, où venaient déjà les Celtes. |
 @prac.title
 Pratique
 @prac.intro
@@ -606,10 +683,11 @@ Courses
 @prac.shop.t
 - Vival à Vézelay : du lundi au samedi de 8 h à 13 h et de 15 h à 20 h, le dimanche de 8 h à 13 h. Fermé le lundi en hiver
 - Boulangerie à Vézelay : de 7 h 30 à 19 h, fermée le mercredi
-- Grands supermarchés à Avallon : du lundi au samedi à partir de 8 h 30
-- Marché à Avallon : jeudi et samedi matin
+- Supermarché à Asquins : lundi, jeudi, vendredi et samedi de 8 h à 13 h et de 17 h à 20 h, le dimanche à partir de 10 h
+- Grands supermarchés à Avallon : du lundi au samedi à partir de 8 h 30. Le dimanche matin, l’un d’eux est généralement ouvert
+- Poste de Vézelay : du lundi au vendredi de 9 h à 12 h et de 14 h à 15 h 30, le samedi de 8 h 45 à 11 h 45
 
-Les horaires sont donnés à titre indicatif. Faites donc assez de courses le samedi pour tenir le dimanche.
+Les horaires sont donnés à titre indicatif : appelez ou vérifiez en ligne si c’est important. Et faites assez de courses le samedi pour tenir le dimanche.
 @prac.heat
 Se chauffer pendant les mois froids
 @prac.heat.t
@@ -637,11 +715,53 @@ Après votre acompte, vous recevez un guide complet avec la clé, le wifi et les
 @prac.faq
 Une autre question ?
 @prac.faq.cta
-Voir les questions fréquentes
+Voir toutes les questions et réponses
+@prac.market
+Marchés
+@prac.market.t
+- Mardi : Quarré-les-Tombes
+- Mercredi : Vézelay, de mai à octobre sur la place du Champ de Foire, de 8 h à 13 h
+- Jeudi : Avallon, Lormes, Saulieu
+- Vendredi : Corbigny
+- Samedi : Avallon et Saulieu. Celui d’Avallon est le plus grand des environs
+- Dimanche : Ouroux-en-Morvan avec des produits du terroir, Quarré-les-Tombes
+
+Ils ont presque toujours lieu le matin seulement. Venez avant onze heures, tant qu’il reste du pain.
+@prac.waste
+Déchets
+@prac.waste.t
+- Couvercle rouge : ordures ménagères
+- Couvercle jaune : plastique, papier et boîtes
+- Verre : au conteneur de l’autre côté du pont
+- Cendres et charbon : froids, dans le bac rouge, jamais dans le jardin
+
+Le camion passe une semaine sur deux, très tôt le mardi. Sortez les bacs le lundi en fin d’après-midi au coin de la ruelle. Les dates sont dans la maison. Ne sortez le rouge que s’il est plein, car il ne peut être vidé que quinze fois par an.
 @faq.title
-Les questions des hôtes
+Questions et réponses
 @faq.more
 Vous ne trouvez pas votre question ?
+@faq.intro
+Cherchez un mot ou choisissez un sujet.
+@faq.search
+Chercher dans les questions
+@faq.none
+Rien à ce sujet pour l’instant. Demandez à Koert, il vous le dira.
+@faq.cat.boek
+Réserver et payer
+@faq.cat.komst
+Arrivée et départ
+@faq.cat.huis
+Les maisons
+@faq.cat.bed
+Lits et linge
+@faq.cat.gezin
+Enfants et chiens
+@faq.cat.warm
+Chauffage et hiver
+@faq.cat.water
+Rivière et canoës
+@faq.cat.reis
+Transports et courses
 @contact.title
 Demandez à Koert
 @contact.body

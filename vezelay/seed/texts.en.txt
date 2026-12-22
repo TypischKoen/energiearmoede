@@ -47,6 +47,21 @@ A church that works with the sun
 The builders of the basilica played with light. Around 24 June, patches of sun fall exactly along the middle of the nave, like stepping stones to the choir. You don't have to believe in anything to go quiet at that.
 @home.vez.cta
 Read about Vézelay
+@home.how.title
+How to book
+@home.how
+Choose your week | You see which weeks are free for each house and what they cost.
+Send a request | It is free. The week is held for you for {hours} hours.
+Koert replies | He rents the houses out himself and checks if it works.
+Pay {down_pct}% down | Your booking is then final and you get the guide with the key and the wifi.
+@home.example
+Example
+@home.example.t
+Two adults, {week} {year}
+@home.faq
+What guests ask most
+@home.faq.all
+All questions and answers
 @season.title
 Which season suits you?
 @season.price
@@ -217,17 +232,49 @@ Bedrooms and an open sleeping loft
 @cmp.sleep.28
 Four separate bedrooms
 @cmp.fun
-Inside
+Music and reading
 @cmp.fun.26
-LPs, books and two kitchens
+Hundreds of LPs and a bookcase
 @cmp.fun.28
-Jukebox, books and a long table
+Digital jukebox and books
 @cmp.best
 Good for
 @cmp.best.26
 Readers, cooks and anyone who wants to hear the river
 @cmp.best.28
 Families who want space to play
+@cmp.people
+Guests
+@cmp.people.x
+Up to {max_people}
+@cmp.beds
+Beds
+@cmp.beds.26
+1 double, 5 single
+@cmp.beds.28
+1 double, 5 single
+@cmp.kitchen
+Kitchen
+@cmp.kitchen.26
+Two: one gas, one induction
+@cmp.kitchen.28
+One large kitchen-diner with oven
+@cmp.toilet
+Toilet
+@cmp.toilet.26
+Downstairs
+@cmp.toilet.28
+In the extension by the stairs
+@cmp.kids
+For children
+@cmp.kids.26
+River, canoes, games
+@cmp.kids.28
+Also a cot, high chair, swing and ping-pong table
+@cmp.price
+Price
+@cmp.price.x
+{low} to {high} per week
 @river.title
 How the Cure runs
 @river.intro
@@ -477,18 +524,11 @@ Going to see it
 
 Times do change. Check [the basilica's website](https://www.basiliquedevezelay.org/les-horaires/) first.
 @vez.stones
-Comic strips in stone
+Eleven carvings to look for
 @vez.stones.t
-Most pilgrims could not read and had never seen a sculpture. To them this church was a kind of medieval religious Disney. Bring binoculars and look above the columns for these carvings. The number is that of the column.
+Most pilgrims could not read. To them this church was a kind of medieval religious Disney, with comic strips in stone. You find them high up on the piers, so bring binoculars.
 
-- 8: the springs of the four rivers in Paradise
-- 11: the mystical combat, perhaps a scene from the Apocalypse
-- 15: Lust and Despair, with a snake and a naked woman
-- 20: the mystic mill. Moses pours in grain, Paul catches the flour
-- 26: Saint Martin cuts down a sacred tree
-- 50: David defeats Goliath
-- 59: Eugenia, who lived as a monk, proves her innocence
-- 65: Eve picks not an apple but a bunch of grapes
+How the plan works: walk into the church from the entrance hall and face the choir. Count the free-standing piers, left and right separately. The first one after the doors is number 1. Nothing is written on the piers themselves, so you really do have to count.
 @vez.mary
 How Mary Magdalene climbed the hill
 @vez.mary.t
@@ -505,6 +545,37 @@ A week to yourself
 Some guests come to write, to think or simply to be quiet. Walks tend to end up at the church. Just outside Vézelay, on the slope towards Asquins, is the medieval chapel of the Franciscans. The crusaders once gathered at the cross beside it.
 
 And then there is King Arthur. Some say his Avalon was not in England but near here, at Avallon. Nobody can prove it, but it is a good excuse for a quest.
+@vez.plan.choir
+Choir
+@vez.plan.nave
+Nave
+@vez.plan.door
+You come in here
+@vez.plan.left
+Left
+@vez.plan.right
+Right
+@vez.capitals
+R1 | The mystical combat | 1st pier on the right, entrance side | Men fighting a monster. Probably a scene from the Apocalypse, but nobody is sure.
+R1 | Ganymede | 1st pier on the right, aisle side | Zeus, as an eagle, carries off a boy. A Greek myth in the middle of a church.
+R2 | Lust and Despair | 2nd pier on the right, aisle side | Snakes bite a naked woman. Beside her a demon with burning hair stabs himself.
+R4 | The mystic mill | 4th pier on the right, entrance side | Moses pours grain into a mill and Paul catches the flour. That is how the Old Testament becomes the New. If you only have time for one, make it this one.
+R4 | The death of Lazarus | 4th pier on the right, aisle side | The beggar and the rich man both die. Look under the rich man's bed: snakes are crawling over his money bags.
+R5 | Saint Martin and the tree | 5th pier on the right, far side | The pagans let their sacred tree fall on Martin. He makes the sign of the cross and it falls the other way.
+L4 | David and Goliath | 4th pier on the left, nave side | David is small and Goliath topples backwards. The left side, with the sling, was remade later.
+L7 | Saint Eugenia | 7th pier on the left, aisle side | She lived as a monk in a monastery. Before the judge she opens her robe to prove she is a woman.
+L8 | Adam and Eve | 8th pier on the left, aisle side | The serpent gives Eve not an apple but a bunch of grapes. This is Burgundy, after all.
+ | The four rivers of Paradise | Right-hand aisle, against the wall | Four naked figures pour out water. We could not find out which half-column exactly.
+ | An angel frees Peter | On the left of the church | The angel pulls Peter by the hand past the sleeping guards. The sources disagree on the spot. If you find him, email Koert.
+@vez.stones.src
+The locations come from [the University of Pittsburgh's catalogue of the carvings](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). Guidebooks sometimes use other numbers, from 1 to about 100. Those come from a 1948 book by the art historian Francis Salet. Inside the church they are no help.
+@vez.practical
+Good to know
+@vez.practical.t
+- Guided tour of the church: April to June on Sundays at 14:30, in July and August every day at 14:30. That was the 2026 schedule
+- Parking in Vézelay is paid from 9:00 to 20:00: €2.50 for the first hour, a day from €7. From 21 December to 31 January it is free
+- You can walk from the houses. It is prettier, and free
+- Don't walk around during a service. Sit down and listen
 @area.title
 Around Saint-Père
 @area.intro
@@ -545,12 +616,7 @@ Avallon has its big market on Saturday morning. Also fun: Ouroux-en-Morvan on Su
 @area.trips
 Day trips
 @area.trips.t
-- Pierre-Perthuis: a small village high above the river, with an old bridge and the Roche Percée
-- Caves of Arcy-sur-Cure: mammoths almost 30,000 years old. Open from April to mid-November, with a guide only. [Book ahead](https://www.grottes-arcy.net/)
-- Les Fontaines Salées: salt springs and the remains of Roman baths, close to Saint-Père. Closed in winter
-- Noyers-sur-Serein: town walls and half-timbered houses
-- Tonnerre: a deep blue-green spring where the Celts already came
-- Fontenay: an abbey in the woods that looks as if the monks have just stepped out
+Distances are by road, from Vézelay. On these lanes, fifteen minutes more or less is quite normal.
 @area.route
 Route
 @area.walks
@@ -572,6 +638,17 @@ Never leave young children alone near the water.
 Things to look for
 @area.nature.t
 There are fossils in the riverbed and on the hills. Farmers throw them to the side of the path with the other stones from their land. The Cure has trout, but you need a permit to fish. Do look up from your rod now and then: that was a kingfisher.
+@area.trips.list
+Les Fontaines Salées | on foot | Salt springs and the remains of Roman baths, close to Saint-Père. Open roughly April to October. |
+Pierre-Perthuis | nearby | A small village high above the river, with an old bridge and the Roche Percée. |
+Bazoches | 14 km | The castle of Vauban, who built fortresses for Louis XIV. |
+Avallon | 15 km | Old town on a rock, with a market, shops and a swimming pool. |
+Caves of Arcy-sur-Cure | 19 km | Mammoths almost 30,000 years old. Open from April to mid-November, with a guide only. Book ahead. | https://www.grottes-arcy.net/
+Noyers-sur-Serein | 40 km | Town walls and half-timbered houses. |
+Chablis | 48 km | Home of the white wine. Many growers offer tastings. |
+Fontenay Abbey | 60 km | An abbey in the woods that looks as if the monks have just stepped out. | https://www.abbayedefontenay.com/
+Guédelon | 62 km | Here they are building a castle with medieval tools. In 2026 open from 2 April to 1 November, adults from €19. | https://www.guedelon.fr/
+Tonnerre | further away | A deep blue-green spring where the Celts already came. |
 @prac.title
 Practical
 @prac.intro
@@ -606,10 +683,11 @@ Shopping
 @prac.shop.t
 - Vival in Vézelay: Monday to Saturday 8:00 to 13:00 and 15:00 to 20:00, Sunday 8:00 to 13:00. Closed on Mondays in winter
 - Bakery in Vézelay: 7:30 to 19:00, closed on Wednesday
-- Big supermarkets in Avallon: Monday to Saturday from 8:30
-- Market in Avallon: Thursday and Saturday morning
+- Supermarket in Asquins: Monday, Thursday, Friday and Saturday 8:00 to 13:00 and 17:00 to 20:00, Sunday from 10:00
+- Big supermarkets in Avallon: Monday to Saturday from 8:30. On Sunday morning there is usually one open
+- Post office in Vézelay: Monday to Friday 9:00 to 12:00 and 14:00 to 15:30, Saturday 8:45 to 11:45
 
-French opening hours are a guideline. So get enough in on Saturday to last through Sunday.
+French opening hours are a guideline, so call or look online if it matters. And get enough in on Saturday to last through Sunday.
 @prac.heat
 Heating in the cold months
 @prac.heat.t
@@ -637,11 +715,53 @@ After your deposit you get a full guide with details on the key, wifi and rubbis
 @prac.faq
 Another question?
 @prac.faq.cta
-See the frequently asked questions
+See all questions and answers
+@prac.market
+Markets
+@prac.market.t
+- Tuesday: Quarré-les-Tombes
+- Wednesday: Vézelay, May to October on the Place du Champ de Foire, 8:00 to 13:00
+- Thursday: Avallon, Lormes, Saulieu
+- Friday: Corbigny
+- Saturday: Avallon and Saulieu. The one in Avallon is the biggest nearby
+- Sunday: Ouroux-en-Morvan with regional produce, Quarré-les-Tombes
+
+They are nearly always mornings only. Come before eleven, while there is still bread.
+@prac.waste
+Rubbish
+@prac.waste.t
+- Red lid: general waste
+- Yellow lid: plastic, paper and tins
+- Glass: in the bottle bank across the bridge
+- Ash and charcoal: cold, in the red bin, never in the garden
+
+The lorry comes every other week, very early on Tuesday. Put the bins out on the corner of the lane late on Monday afternoon. The dates are in the house. Only put the red one out when it is full, because it may only be emptied fifteen times a year.
 @faq.title
-Questions guests ask
+Questions and answers
 @faq.more
 Is your question not here?
+@faq.intro
+Search for a word or pick a topic.
+@faq.search
+Search the questions
+@faq.none
+Nothing about that yet. Ask Koert and you will know for sure.
+@faq.cat.boek
+Booking and paying
+@faq.cat.komst
+Arriving and leaving
+@faq.cat.huis
+The houses
+@faq.cat.bed
+Beds and linen
+@faq.cat.gezin
+Children and dogs
+@faq.cat.warm
+Heating and winter
+@faq.cat.water
+River and canoes
+@faq.cat.reis
+Transport and shops
 @contact.title
 Ask Koert
 @contact.body

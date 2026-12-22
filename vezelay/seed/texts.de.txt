@@ -47,6 +47,21 @@ Eine Kirche, die mit der Sonne arbeitet
 Die Erbauer der Basilika spielten mit dem Licht. Um den 24. Juni fallen Sonnenflecken genau auf den Mittelgang, wie Trittsteine zum Chor. Man muss an nichts glauben, um davon still zu werden.
 @home.vez.cta
 Mehr über Vézelay
+@home.how.title
+So bucht ihr
+@home.how
+Woche wählen | Ihr seht für jedes Haus, welche Wochen frei sind und was sie kosten.
+Anfrage schicken | Das ist kostenlos. Die Woche bleibt {hours} Stunden für euch reserviert.
+Koert antwortet | Er vermietet selbst und schaut, ob es passt.
+{down_pct}% anzahlen | Danach ist die Buchung fest und ihr bekommt die Anleitung mit Schlüssel und WLAN.
+@home.example
+Rechenbeispiel
+@home.example.t
+Zwei Erwachsene, {week} {year}
+@home.faq
+Was Gäste am häufigsten fragen
+@home.faq.all
+Alle Fragen und Antworten
 @season.title
 Welche Jahreszeit passt zu euch?
 @season.price
@@ -217,17 +232,49 @@ Schlafzimmer und ein offener Schlafboden
 @cmp.sleep.28
 Vier getrennte Schlafzimmer
 @cmp.fun
-Drinnen
+Musik und Bücher
 @cmp.fun.26
-Schallplatten, Bücher und zwei Küchen
+Hunderte LPs und ein Bücherregal
 @cmp.fun.28
-Jukebox, Bücher und ein langer Tisch
+Digitale Jukebox und Bücher
 @cmp.best
 Schön für
 @cmp.best.26
 Leser, Köche und alle, die den Fluss hören wollen
 @cmp.best.28
 Familien, die Platz zum Spielen suchen
+@cmp.people
+Personen
+@cmp.people.x
+Bis zu {max_people}
+@cmp.beds
+Betten
+@cmp.beds.26
+1 Doppelbett, 5 Einzelbetten
+@cmp.beds.28
+1 Doppelbett, 5 Einzelbetten
+@cmp.kitchen
+Küche
+@cmp.kitchen.26
+Zwei: mit Gas und mit Induktion
+@cmp.kitchen.28
+Eine große Wohnküche mit Backofen
+@cmp.toilet
+Toilette
+@cmp.toilet.26
+Unten
+@cmp.toilet.28
+Im Anbau an der Treppe
+@cmp.kids
+Für Kinder
+@cmp.kids.26
+Fluss, Kanus, Spiele
+@cmp.kids.28
+Auch Reisebett, Hochstuhl, Schaukel und Tischtennisplatte
+@cmp.price
+Preis
+@cmp.price.x
+{low} bis {high} pro Woche
 @river.title
 So fließt die Cure
 @river.intro
@@ -477,18 +524,11 @@ Selbst hingehen
 
 Die Zeiten ändern sich manchmal. Schaut vorher auf [die Seite der Basilika](https://www.basiliquedevezelay.org/les-horaires/).
 @vez.stones
-Comics aus Stein
+Elf Bilder zum Suchen
 @vez.stones.t
-Die meisten Pilger konnten nicht lesen und hatten noch nie eine Skulptur gesehen. Für sie war diese Kirche eine Art mittelalterliches Religions-Disney. Nehmt ein Fernglas mit und sucht oben auf den Säulen diese Bilder. Die Nummer gehört zur Säule.
+Die meisten Pilger konnten nicht lesen. Für sie war diese Kirche eine Art mittelalterliches Religions-Disney, mit Comics aus Stein. Ihr findet sie hoch oben an den Pfeilern, nehmt also ein Fernglas mit.
 
-- 8: die Quellen der vier Flüsse im Paradies
-- 11: der mystische Kampf, vielleicht eine Szene aus der Apokalypse
-- 15: Wollust und Verzweiflung, mit einer Schlange und einer nackten Frau
-- 20: die mystische Mühle. Mose schüttet Korn hinein, Paulus fängt das Mehl auf
-- 26: der heilige Martin fällt einen heiligen Baum
-- 50: David besiegt Goliath
-- 59: Eugenia, die als Mönch lebte, beweist ihre Unschuld
-- 65: Eva pflückt keinen Apfel, sondern eine Weintraube
+So funktioniert der Plan: Geht aus der Vorhalle in die Kirche und schaut zum Chor. Zählt die freistehenden Pfeiler, links und rechts getrennt. Der erste nach den Türen ist Nummer 1. An den Pfeilern selbst steht nichts, ihr müsst also wirklich zählen.
 @vez.mary
 Wie Maria Magdalena auf den Berg kam
 @vez.mary.t
@@ -505,6 +545,37 @@ Eine Woche für sich
 Manche Gäste kommen, um zu schreiben, nachzudenken oder einfach still zu sein. Spaziergänge enden wie von selbst bei der Kirche. Gleich außerhalb von Vézelay, am Hang Richtung Asquins, steht die mittelalterliche Kapelle der Franziskaner. Am Kreuz daneben sammelten sich einst die Kreuzfahrer.
 
 Und dann ist da noch König Artus. Manche sagen, sein Avalon lag nicht in England, sondern hier in der Nähe, bei Avallon. Beweisen kann es niemand, aber es ist ein guter Grund für eine Spurensuche.
+@vez.plan.choir
+Chor
+@vez.plan.nave
+Mittelschiff
+@vez.plan.door
+Hier kommt ihr herein
+@vez.plan.left
+Links
+@vez.plan.right
+Rechts
+@vez.capitals
+R1 | Der mystische Kampf | 1. Pfeiler rechts, zum Eingang hin | Männer kämpfen mit einem Ungeheuer. Wahrscheinlich eine Szene aus der Apokalypse, aber sicher ist das nicht.
+R1 | Ganymed | 1. Pfeiler rechts, zum Seitenschiff hin | Zeus entführt als Adler einen Jungen. Ein griechischer Mythos mitten in einer Kirche.
+R2 | Wollust und Verzweiflung | 2. Pfeiler rechts, zum Seitenschiff hin | Schlangen beißen eine nackte Frau. Daneben ersticht sich ein Dämon mit brennendem Haar.
+R4 | Die mystische Mühle | 4. Pfeiler rechts, zum Eingang hin | Mose schüttet Korn in eine Mühle und Paulus fängt das Mehl auf. So wird aus dem Alten Testament das Neue. Habt ihr nur Zeit für ein Bild, nehmt dieses.
+R4 | Der Tod des Lazarus | 4. Pfeiler rechts, zum Seitenschiff hin | Der Bettler und der Reiche sterben beide. Schaut unter das Bett des Reichen: Dort kriechen Schlangen über seine Geldsäcke.
+R5 | Sankt Martin und der Baum | 5. Pfeiler rechts, Rückseite | Die Heiden lassen ihren heiligen Baum auf Martin fallen. Er macht ein Kreuzzeichen und der Baum fällt zur anderen Seite.
+L4 | David und Goliath | 4. Pfeiler links, zum Mittelschiff hin | David ist klein und Goliath kippt nach hinten. Die linke Seite mit der Schleuder wurde später ergänzt.
+L7 | Die heilige Eugenia | 7. Pfeiler links, zum Seitenschiff hin | Sie lebte als Mönch in einem Kloster. Vor dem Richter öffnet sie ihr Gewand, um zu beweisen, dass sie eine Frau ist.
+L8 | Adam und Eva | 8. Pfeiler links, zum Seitenschiff hin | Die Schlange gibt Eva keinen Apfel, sondern eine Weintraube. Wir sind schließlich in Burgund.
+ | Die vier Flüsse des Paradieses | Rechtes Seitenschiff, an der Wand | Vier nackte Figuren gießen Wasser aus. An welcher Halbsäule genau, konnten wir nicht herausfinden.
+ | Ein Engel befreit Petrus | Links in der Kirche | Der Engel zieht Petrus an der Hand an den schlafenden Wachen vorbei. Die Quellen sind sich über die Stelle nicht einig. Findet ihr ihn, schreibt Koert.
+@vez.stones.src
+Die Stellen stammen aus [dem Katalog der Universität Pittsburgh](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). In Reiseführern stehen manchmal andere Nummern, von 1 bis etwa 100. Sie kommen aus einem Buch des Kunsthistorikers Francis Salet von 1948. In der Kirche helfen sie euch nicht.
+@vez.practical
+Gut zu wissen
+@vez.practical.t
+- Führung durch die Kirche: von April bis Juni sonntags um 14.30 Uhr, im Juli und August täglich um 14.30 Uhr. So war es 2026
+- Parken in Vézelay kostet von 9 bis 20 Uhr Geld: 2,50 € für die erste Stunde, ein Tag ab 7 €. Vom 21. Dezember bis 31. Januar ist es gratis
+- Von den Häusern aus könnt ihr laufen. Das ist schöner und kostet nichts
+- Während eines Gottesdienstes geht man nicht herum. Setzt euch und hört zu
 @area.title
 Rund um Saint-Père
 @area.intro
@@ -545,12 +616,7 @@ Samstagvormittag ist großer Markt in Avallon. Auch schön: sonntagvormittags na
 @area.trips
 Ausflüge
 @area.trips.t
-- Pierre-Perthuis: Dörfchen hoch über dem Fluss, mit einer alten Brücke und der Roche Percée
-- Höhlen von Arcy-sur-Cure: fast 30.000 Jahre alte Mammuts. Geöffnet von April bis Mitte November, nur mit Führung. [Vorher reservieren](https://www.grottes-arcy.net/)
-- Les Fontaines Salées: Salzquellen und Reste römischer Bäder, nah bei Saint-Père. Im Winter geschlossen
-- Noyers-sur-Serein: Stadtmauern und Fachwerkhäuser
-- Tonnerre: eine tiefe, blaugrüne Quelle, zu der schon die Kelten kamen
-- Fontenay: ein Kloster im Wald, das aussieht, als wären die Mönche nur kurz weg
+Die Entfernungen gelten für die Straße, ab Vézelay. Eine Viertelstunde mehr oder weniger ist auf diesen Sträßchen ganz normal.
 @area.route
 Route
 @area.walks
@@ -572,6 +638,17 @@ Lasst kleine Kinder nie allein am Wasser.
 Auf Spurensuche
 @area.nature.t
 Im Flussbett und auf den Hügeln liegen Fossilien. Bauern werfen sie mit den Steinen von ihren Feldern an den Wegrand. In der Cure gibt es Forellen, zum Angeln braucht ihr aber eine Erlaubnis. Schaut auch mal von der Angel auf: Da fliegt ein Eisvogel.
+@area.trips.list
+Les Fontaines Salées | zu Fuß | Salzquellen und Reste römischer Bäder, nah bei Saint-Père. Etwa von April bis Oktober geöffnet. |
+Pierre-Perthuis | in der Nähe | Dörfchen hoch über dem Fluss, mit einer alten Brücke und der Roche Percée. |
+Bazoches | 14 km | Das Schloss von Vauban, dem Festungsbauer Ludwigs XIV. |
+Avallon | 15 km | Alte Stadt auf einem Felsen, mit Markt, Geschäften und Schwimmbad. |
+Höhlen von Arcy-sur-Cure | 19 km | Fast 30.000 Jahre alte Mammuts. Geöffnet von April bis Mitte November, nur mit Führung. Vorher reservieren. | https://www.grottes-arcy.net/
+Noyers-sur-Serein | 40 km | Stadtmauern und Fachwerkhäuser. |
+Chablis | 48 km | Bekannt vom Weißwein. Viele Winzer bieten Proben an. |
+Abtei Fontenay | 60 km | Ein Kloster im Wald, das aussieht, als wären die Mönche nur kurz weg. | https://www.abbayedefontenay.com/
+Guédelon | 62 km | Hier wird mit mittelalterlichem Werkzeug eine Burg gebaut. 2026 geöffnet vom 2. April bis 1. November, Erwachsene ab 19 €. | https://www.guedelon.fr/
+Tonnerre | weiter weg | Eine tiefe, blaugrüne Quelle, zu der schon die Kelten kamen. |
 @prac.title
 Praktisches
 @prac.intro
@@ -606,10 +683,11 @@ Einkaufen
 @prac.shop.t
 - Vival in Vézelay: Montag bis Samstag 8 bis 13 und 15 bis 20 Uhr, Sonntag 8 bis 13 Uhr. Im Winter montags geschlossen
 - Bäcker in Vézelay: 7.30 bis 19 Uhr, mittwochs geschlossen
-- Große Supermärkte in Avallon: Montag bis Samstag ab 8.30 Uhr
-- Markt in Avallon: Donnerstag- und Samstagvormittag
+- Supermarkt in Asquins: Montag, Donnerstag, Freitag und Samstag 8 bis 13 und 17 bis 20 Uhr, Sonntag ab 10 Uhr
+- Große Supermärkte in Avallon: Montag bis Samstag ab 8.30 Uhr. Sonntagvormittags hat meistens einer offen
+- Post in Vézelay: Montag bis Freitag 9 bis 12 und 14 bis 15.30 Uhr, Samstag 8.45 bis 11.45 Uhr
 
-Französische Öffnungszeiten sind ein Richtwert. Kauft also am Samstag genug für den Sonntag ein.
+Französische Öffnungszeiten sind ein Richtwert. Ruft an oder schaut online, wenn es darauf ankommt. Und kauft am Samstag genug für den Sonntag ein.
 @prac.heat
 Heizen in den kalten Monaten
 @prac.heat.t
@@ -637,11 +715,53 @@ Nach der Anzahlung bekommt ihr eine ausführliche Anleitung zu Schlüssel, WLAN 
 @prac.faq
 Noch eine Frage?
 @prac.faq.cta
-Zu den häufigen Fragen
+Alle Fragen und Antworten ansehen
+@prac.market
+Märkte
+@prac.market.t
+- Dienstag: Quarré-les-Tombes
+- Mittwoch: Vézelay, von Mai bis Oktober auf der Place du Champ de Foire, 8 bis 13 Uhr
+- Donnerstag: Avallon, Lormes, Saulieu
+- Freitag: Corbigny
+- Samstag: Avallon und Saulieu. Der in Avallon ist der größte in der Nähe
+- Sonntag: Ouroux-en-Morvan mit regionalen Produkten, Quarré-les-Tombes
+
+Sie sind fast immer nur vormittags. Kommt vor elf, dann gibt es noch Brot.
+@prac.waste
+Müll
+@prac.waste.t
+- Roter Deckel: Restmüll
+- Gelber Deckel: Plastik, Papier und Dosen
+- Glas: in den Container jenseits der Brücke
+- Asche und Holzkohle: kalt in die rote Tonne, nie in den Garten
+
+Der Wagen kommt alle zwei Wochen, dienstags sehr früh. Stellt die Tonnen am späten Montagnachmittag an die Ecke der Gasse. Die Termine liegen im Haus. Die rote kommt nur raus, wenn sie voll ist, denn sie darf nur fünfzehnmal im Jahr geleert werden.
 @faq.title
-Was Gäste fragen
+Fragen und Antworten
 @faq.more
 Eure Frage ist nicht dabei?
+@faq.intro
+Sucht nach einem Wort oder wählt ein Thema.
+@faq.search
+In den Fragen suchen
+@faq.none
+Dazu steht hier noch nichts. Fragt Koert, dann wisst ihr es sicher.
+@faq.cat.boek
+Buchen und bezahlen
+@faq.cat.komst
+Anreise und Abreise
+@faq.cat.huis
+Die Häuser
+@faq.cat.bed
+Betten und Wäsche
+@faq.cat.gezin
+Kinder und Hunde
+@faq.cat.warm
+Heizen und Winter
+@faq.cat.water
+Fluss und Kanus
+@faq.cat.reis
+Verkehr und Einkaufen
 @contact.title
 Koert fragen
 @contact.body

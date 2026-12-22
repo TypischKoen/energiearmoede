@@ -45,3 +45,17 @@ if (links.length && window.HTMLDialogElement) {
   prev.onclick = () => show(i - 1); next.onclick = () => show(i + 1); close.onclick = () => d.close();
   d.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1); });
 }
+
+// Zoeken in de vragen
+const find = document.querySelector('.find');
+if (find) {
+  find.hidden = false;
+  const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), none = document.querySelector('.none');
+  const items = [...document.querySelectorAll('.faqs details')].map(d => [d, norm(d.textContent)]), secs = [...document.querySelectorAll('.faqs section')];
+  find.querySelector('input').addEventListener('input', e => {
+    const w = norm(e.target.value).split(/\s+/).filter(Boolean);
+    let n = 0; for (const [d, s] of items) { const hit = w.every(x => s.includes(x)); d.hidden = !hit; d.open = hit && w.length > 0 && norm(e.target.value).length > 2; if (hit) n++; }
+    for (const s of secs) s.hidden = !s.querySelector('details:not([hidden])');
+    none.hidden = n > 0;
+  });
+}

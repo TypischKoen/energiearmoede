@@ -54,10 +54,11 @@ function seed(PDO $db): void {
         [$w, $h] = getimagesize(ROOT . "/public/assets/img/$file-1800.webp");
         $ins('INSERT INTO photos(house,file,w,h,sort,alt) VALUES(?,?,?,?,?,?)', [$house, "assets/img/$file", $w, $h, $i, json_encode(array_combine(array_keys(LANGS), $alt), JSON_UNESCAPED_UNICODE)]);
     }
-    $faq = [];
-    foreach (array_keys(LANGS) as $l) foreach (read_texts(ROOT . "/seed/faq.$l.txt") as $q => $a) $faq[$l][] = [$q, $a];
-    foreach ($faq['nl'] as $i => $_) {
-        $d = []; foreach (array_keys(LANGS) as $l) $d[$l] = ['q' => $faq[$l][$i][0], 'a' => $faq[$l][$i][1]];
-        $ins('INSERT INTO faq(sort,data) VALUES(?,?)', [$i, json_encode($d, JSON_UNESCAPED_UNICODE)]);
-    }
+    foreach (faq_seed() as $i => $d) $ins('INSERT INTO faq(sort,data) VALUES(?,?)', [$i, json_encode($d, JSON_UNESCAPED_UNICODE)]);
+}
+/** Vragen uit seed/faq.*.txt. Een kop is "rubriek| Vraag". */
+function faq_seed(): array {
+    $out = [];
+    foreach (array_keys(LANGS) as $l) { $i = 0; foreach (read_texts(ROOT . "/seed/faq.$l.txt") as $k => $a) { [$c, $q] = array_map('trim', explode('|', (string)$k, 2)); $out[$i]['cat'] ??= $c; $out[$i++][$l] = ['q' => $q, 'a' => $a]; } }
+    return $out;
 }

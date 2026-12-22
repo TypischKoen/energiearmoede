@@ -28,7 +28,7 @@ $desc = ['26' => 'house.26.short', '28' => 'house.28.short', 'vezelay' => 'vez.i
   <a class="brand" href="<?= e(page_url('home')) ?>"><?= e(t('site.name')) ?></a>
   <details class="menu"><summary><?= e(t('nav.menu')) ?></summary>
   <nav>
-    <?php foreach (['26' => house_name('26'), '28' => house_name('28'), 'vezelay' => t('nav.vezelay'), 'area' => t('nav.area'), 'practical' => t('nav.practical'), 'contact' => t('nav.contact')] as $p => $n): ?>
+    <?php foreach (['26' => house_name('26'), '28' => house_name('28'), 'vezelay' => t('nav.vezelay'), 'area' => t('nav.area'), 'practical' => t('nav.practical'), 'faq' => t('nav.faq'), 'contact' => t('nav.contact')] as $p => $n): ?>
     <a href="<?= e(page_url((string)$p)) ?>"<?= (string)$p === $page ? ' aria-current="page"' : '' ?>><?= e($n) ?></a>
     <?php endforeach ?>
     <a class="btn" href="<?= e(page_url('book')) ?>"<?= $page === 'book' ? ' aria-current="page"' : '' ?>><?= e(t('nav.book')) ?></a>

@@ -1,24 +1,83 @@
-@Wie buche ich?
-Unter Preise und Buchen eine Woche und ein Haus wählen und die Anfrage abschicken. Koert antwortet innerhalb von 48 Stunden. Sagt er zu, überweist ihr 25% des Gesamtpreises. Danach ist die Buchung fest.
-@Kann ich kürzer als eine Woche bleiben?
-Von Mitte April bis Mitte Oktober wird wochenweise vermietet, von Samstag bis Samstag. Außerhalb dieser Zeit sind andere Tage nach Absprache möglich.
-@Muss ich Bettwäsche und Handtücher mitbringen?
-Ja, oder ihr mietet sie bei der Buchung dazu. Decken und Kissen sind da.
-@Darf mein Hund mit?
-Nur nach Absprache. Gebt es in der Anfrage an, dann schaut Koert, ob es geht. Ein Hund kostet 25 Euro pro Woche.
-@Gibt es gutes Internet?
-Ja, beide Häuser haben Glasfaser mit WLAN.
-@Kann man im Fluss schwimmen?
-Spielen und planschen geht immer. Ein Stück flussabwärts reicht das Wasser bis zur Taille, dort kann man schwimmen. Kleine Kinder nie allein am Wasser lassen.
-@Kann man immer Kanu fahren?
-Nein. Bei niedrigem Wasser, unter 33 cm, berührt man den Grund. Nach viel Regen ist die Strömung stark. Schaut also zuerst nach dem Wasserstand.
-@Ist es im Winter warm?
-Beide Häuser haben Holzöfen und elektrische Heizkörper. Brennholz ist inklusive. Der Strom für die Heizkörper wird extra berechnet.
-@Wo kann ich parken?
-Beim Fischerhaus im Hof. Beim Flusshaus passt ein kleines Auto in den Vorgarten. Gegenüber dem Rathaus gibt es einen Parkplatz mit Ladestation.
-@Kann ich ohne Auto kommen?
-Ja. Mit dem Zug nach Sermizelles und die letzten 12 Kilometer mit Bus, Taxi oder zu Fuß.
-@Sind die Häuser für Menschen mit eingeschränkter Mobilität geeignet?
-Nein, leider nicht. In und um beide Häuser gibt es Treppen.
-@Können wir beide Häuser gleichzeitig mieten?
-Ja, sie stehen nebeneinander. Schickt für jedes Haus eine Anfrage und schreibt dazu, dass ihr zusammen kommt.
+@boek| Wie buche ich?
+Wählt unter [Preise und Buchen](page:book) eine Woche und ein Haus und schickt eure Anfrage ab. Das kostet nichts. Koert antwortet innerhalb von {hours} Stunden. Sagt er zu, überweist ihr {down_pct}% des Gesamtpreises, dann ist die Buchung fest.
+@boek| Was kostet eine Woche?
+Die Miete liegt je nach Saison zwischen {low} und {high} pro Woche. Beide Häuser kosten gleich viel. Dazu kommen die Reinigung ({cleaning}) und die Kurtaxe ({tax} pro Erwachsenem und Nacht).
+
+Zu zweit zahlt ihr in der günstigsten Woche insgesamt {example}.
+@boek| Was ist im Preis enthalten?
+Gas, Wasser, Strom und WLAN bei normalem Verbrauch, Holz für einen Ofen, die Kanus und die Fahrräder. Der Preis gilt für zwei Erwachsene mit zwei Kindern oder für drei Erwachsene.
+@boek| Was kommt noch dazu?
+- Reinigung: {cleaning}
+- Kurtaxe: {tax} pro Erwachsenem und Nacht
+- Weiterer Erwachsener: {extra_adult} pro Woche
+- Weiteres Kind: {extra_child} pro Woche
+- Hund, nach Absprache: {dog} pro Woche
+- Wäsche, wenn ihr sie mietet
+- Strom für die elektrischen Heizkörper: {kwh} pro kWh
+
+Ihr seht den Gesamtpreis, bevor ihr die Anfrage abschickt. Nur der Heizstrom steht nicht darin, weil er von eurem Verbrauch abhängt.
+@boek| Wann muss ich zahlen?
+Erst wenn Koert eure Anfrage angenommen hat. Dann überweist ihr {down_pct}%. Den Rest und die Kaution spricht er mit euch ab.
+@boek| Wie funktioniert die Kaution?
+Die Kaution beträgt {borg} und ihr bekommt sie zurück. In der Heizzeit kommen {borg_heating} pro Woche dazu, weil ihr dann vielleicht elektrisch heizt.
+@boek| Kann ich stornieren?
+Eine Anfrage, die noch nicht angenommen ist, zieht ihr kostenlos zurück. Die Regeln für danach bekommt ihr, bevor ihr etwas bezahlt. Lest auch die [Bedingungen](page:terms).
+@boek| Kann ich kürzer als eine Woche bleiben?
+Von Mitte April bis Mitte Oktober wird wochenweise vermietet, von Samstag bis Samstag. Außerhalb dieser Zeit sind andere Tage nach Absprache möglich. [Fragt Koert](page:contact).
+@boek| Können wir beide Häuser gleichzeitig mieten?
+Ja, sie stehen nebeneinander. Zusammen ist Platz für vierzehn Personen. Schickt für jedes Haus eine Anfrage und schreibt dazu, dass ihr zusammengehört.
+@boek| Ich komme allein. Zahle ich dann weniger?
+In den ruhigsten Wochen ja: Dann kostet die Miete {solo_price} pro Woche. Gebt in der Anfrage 1 Erwachsenen an und ihr seht es sofort.
+@komst| Wann kann ich anreisen und wann muss ich abreisen?
+Ihr kommt am Samstag ab 15 Uhr und fahrt am Samstag vor 10 Uhr. So bleibt Zeit zum Putzen.
+@komst| Wie bekomme ich den Schlüssel?
+Ihr holt ihn selbst, niemand muss auf euch warten. Wo und wie steht auf eurer Buchungsseite, sobald die Anzahlung da ist.
+@komst| Was muss ich bei der Abreise tun?
+Hinterlasst das Haus ordentlich und schaut, ob für die Nächsten noch Kaffee und Klopapier da sind. Außerhalb der Saison schaltet ihr auch die Heizkörper aus, schließt die Fensterläden und stellt den Strom ab. In der Anleitung steht alles Schritt für Schritt.
+@komst| Wen rufe ich an, wenn etwas ist?
+Koert. Ihr erreicht ihn Tag und Nacht am Telefon. Im Notfall wählt ihr 112.
+@huis| Was ist der Unterschied zwischen den beiden Häusern?
+Das [Flusshaus](page:26) hat eine Terrasse direkt über dem Wasser, zwei Küchen und einen offenen Schlafboden. Das [Fischerhaus](page:28) hat vier getrennte Schlafzimmer, einen Garten am Fluss und einen eigenen Hof fürs Auto. [Vergleicht sie direkt](page:home#vergelijk).
+@huis| Mit wie vielen Personen kann ich kommen?
+Höchstens {max_people} pro Haus.
+@huis| Gibt es WLAN und Fernsehen?
+Ja, beides. Die Häuser haben Glasfaser. Netflix und YouTube laufen auf dem Fernseher mit eurem eigenen Konto.
+@huis| Was gibt es in der Küche?
+In beiden Häusern eine Spülmaschine, eine Kaffeemaschine und genug Töpfe und Teller. Im Flusshaus kocht ihr mit Gas und in der Sommerküche mit Induktion. Im Fischerhaus kocht ihr elektrisch und es gibt einen Backofen.
+@huis| Kann ich Wäsche waschen?
+Ja, jedes Haus hat eine Waschmaschine, ein Bügelbrett und einen Platz zum Trocknen. Das Wasser ist sehr kalkhaltig, bringt also Entkalkungstabs mit.
+@huis| Sind die Häuser für Menschen mit eingeschränkter Mobilität geeignet?
+Nein, leider nicht. In und um beide Häuser gibt es Treppen. Im Flusshaus ist die Toilette unten. Im Fischerhaus geht ihr von der Küche am einfachsten ein paar Meter außen herum.
+@bed| Welche Betten gibt es?
+- Flusshaus: ein Doppelbett (190 x 140 cm) auf dem Schlafboden und fünf Einzelbetten. Zwei davon stehen zusammen in einem Rahmen
+- Fischerhaus: ein Doppelbett (200 x 160 cm) und fünf Einzelbetten, verteilt auf vier Zimmer
+@bed| Muss ich Bettwäsche und Handtücher mitbringen?
+Ja, oder ihr mietet sie mit der Anfrage. Bettwäsche kostet {sheets_single} pro Einzelbett und {sheets_double} für das Doppelbett. Handtücher kosten {towels} pro Person, Küchentücher {kitchen} pro Paket. Decken und Kissen sind da.
+@bed| Was nehme ich sonst noch mit?
+Wasserschuhe, feste Wanderschuhe und eine Taschenlampe. Die ganze Liste steht unter [Praktisches](page:practical#pack).
+@gezin| Ist es mit Kindern schön?
+Ja. Sie bauen Dämme im Fluss und es gibt Schaukeln, Spiele und einen Fußball. Im Fischerhaus findet ihr auch ein Reisebett, einen Hochstuhl, eine Babywanne und eine Tischtennisplatte.
+@gezin| Ist der Fluss für kleine Kinder sicher?
+Nicht, wenn sie allein sind. Beide Häuser liegen direkt am Wasser und nach Regen ist die Strömung stark. Bleibt also immer dabei.
+@gezin| Darf mein Hund mit?
+Nur nach Absprache. Kreuzt es in der Anfrage an, dann schaut Koert, ob es geht. Ein Hund kostet {dog} pro Woche.
+@warm| Ist es im Winter warm?
+Ja, wenn ihr heizt. Beide Häuser haben Holzöfen und elektrische Heizkörper. Es sind alte Häuser, erwartet also nicht die Wärme einer Neubauwohnung.
+@warm| Was kostet das Heizen?
+Holz für einen Ofen ist inklusive. Brennen mehrere gleichzeitig, zahlt ihr 5 Euro pro zusätzlichem Korb. Ein elektrischer Heizkörper kostet etwa {kwh2} pro Stunde.
+@water| Kann man im Fluss schwimmen?
+Spielen und planschen geht immer. Ein Stück flussabwärts reicht das Wasser bis zur Taille, dort kann man schwimmen. Einen kleinen Strand gibt es am Lac du Crescent, eine Viertelstunde mit dem Auto.
+@water| Gibt es Kanus und kann man immer fahren?
+Jedes Haus hat zwei Kanus, die ihr kostenlos nutzt. Immer fahren geht nicht. Unter 33 cm berührt man den Grund und nach viel Regen ist die Strömung stark. Schaut zuerst nach [dem Wasserstand](https://www.vigicrues.gouv.fr/) bei Foissy-lès-Vézelay.
+@water| Darf ich angeln?
+Ja, mit einem französischen Angelschein. In der Cure gibt es unter anderem Forellen.
+@reis| Wie lange fährt man?
+Von der niederländischen Grenze bei Breda etwa 6,5 Stunden, von Maastricht rund 5 Stunden. Tipps für unterwegs stehen unter [Praktisches](page:practical#car).
+@reis| Wo kann ich parken?
+Beim Fischerhaus im Hof. Beim Flusshaus passt ein kleines Auto in den Vorgarten, die Durchfahrt ist gut 2,40 Meter breit. Sonst ist Platz an der kleinen Brücke oder gegenüber dem Rathaus. Dort steht auch eine Ladestation.
+@reis| Kann ich ohne Auto kommen?
+Ja. Mit dem Zug nach Sermizelles und die letzten 12 Kilometer mit Bus, Taxi oder zu Fuß. [So geht es](page:practical#train).
+@reis| Wo kaufe ich ein?
+Alltägliches in Vézelay, den Großeinkauf in Avallon, 15 Kilometer entfernt. Die Zeiten stehen unter [Praktisches](page:practical#shop).
+@reis| Kann ich zur Kirche von Vézelay laufen?
+Ja, direkt ab der Haustür. Das spart auch die Parkgebühr. Was ihr drinnen suchen solltet, steht auf [der Seite über Vézelay](page:vezelay).

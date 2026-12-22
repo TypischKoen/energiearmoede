@@ -135,7 +135,7 @@ case 'teksten':
 case 'vragen':
     if ($post) {
         if ($del = (int)$in('del')) { q('DELETE FROM faq WHERE id=?', [$del]); $flash('Vraag verwijderd.', 'vragen'); }
-        $d = []; foreach (LANGS as $l => $_) $d[$l] = ['q' => trim((string)($_POST['q'][$l] ?? '')), 'a' => trim(str_replace("\r\n", "\n", (string)($_POST['a'][$l] ?? '')))];
+        $d = ['cat' => in_array($in('cat'), FAQ_CATS, true) ? $in('cat') : 'huis']; foreach (LANGS as $l => $_) $d[$l] = ['q' => trim((string)($_POST['q'][$l] ?? '')), 'a' => trim(str_replace("\r\n", "\n", (string)($_POST['a'][$l] ?? '')))];
         if ($d['nl']['q'] === '' || $d['nl']['a'] === '') $flash('Vul minstens de Nederlandse vraag en het antwoord in.', 'vragen', true);
         $j = json_encode($d, JSON_UNESCAPED_UNICODE); $s = (int)$in('sort');
         ($f = (int)$in('id')) ? q('UPDATE faq SET data=?,sort=? WHERE id=?', [$j, $s, $f]) : q('INSERT INTO faq(sort,data) VALUES(?,?)', [$s, $j]); $flash('Vraag opgeslagen.', 'vragen');
@@ -143,6 +143,7 @@ case 'vragen':
     $r = rows('SELECT * FROM faq ORDER BY sort,id'); $r[] = ['id' => 0, 'sort' => count($r), 'data' => '{}'];
     foreach ($r as $x) { $d = json_decode($x['data'], true); echo '<details class="item"><summary>' . e($d['nl']['q'] ?? 'Nieuwe vraag toevoegen') . '</summary><form method="post">' . csrf() . '<input type="hidden" name="id" value="' . $x['id'] . '">';
         foreach (LANGS as $l => $n) echo '<fieldset><legend>' . e($n) . '</legend><label>Vraag<input name="q[' . $l . ']" value="' . e($d[$l]['q'] ?? '') . '"></label><label>Antwoord<textarea name="a[' . $l . ']" rows="3">' . e($d[$l]['a'] ?? '') . '</textarea></label></fieldset>';
+        echo '<label class="num">Rubriek<select name="cat">'; foreach (FAQ_CATS as $c) echo '<option value="' . $c . '"' . ($c === ($d['cat'] ?? '') ? ' selected' : '') . '>' . e(t("faq.cat.$c", [], 'nl')) . '</option>'; echo '</select></label>';
         echo '<label class="num">Volgorde<input type="number" name="sort" value="' . (int)$x['sort'] . '"></label><button class="btn">Vraag opslaan</button> ' . ($x['id'] ? '<button class="plain" name="del" value="' . $x['id'] . '" formnovalidate>Verwijderen</button>' : '') . '</form></details>'; }
     $title = 'Vragen'; break;
 

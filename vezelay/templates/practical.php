@@ -1,4 +1,4 @@
-<?php $ks = ['car', 'train', 'pack', 'shop', 'heat', 'health', 'house']; $v = price_vars(); ?>
+<?php $ks = ['car', 'train', 'pack', 'shop', 'market', 'waste', 'heat', 'health', 'house']; $v = price_vars(); ?>
 <section class="wrap phead"><h1><?= e(t('prac.title')) ?></h1><p class="big"><?= e(t('prac.intro')) ?></p></section>
 <div class="wrap prac">
   <nav aria-label="<?= e(t('prac.title')) ?>"><?php foreach ($ks as $k): ?><a href="#<?= $k ?>"><?= e(t("prac.$k")) ?></a><?php endforeach ?></nav>

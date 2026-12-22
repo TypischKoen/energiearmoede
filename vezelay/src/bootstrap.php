@@ -28,8 +28,11 @@ function nights(string $a, string $b): int { return (int)(new DateTimeImmutable(
 function today(): string { return date('Y-m-d'); }
 
 /** Eenvoudige opmaak: lege regel = alinea, "- " = lijst, "## " = kop. Alles wordt eerst ontsnapt. */
-/** Tekst met [linktekst](https://adres). */
-function inline(string $s): string { return preg_replace('~\[([^\]]+)\]\((https://[^\s()]+)\)~', '<a href="$2" rel="noopener">$1</a>', e($s)); }
+/** Tekst met [linktekst](https://adres) of [linktekst](page:practical#shop) voor een pagina van de site zelf. */
+function inline(string $s): string {
+    $s = preg_replace('~\[([^\]]+)\]\((https://[^\s()]+)\)~', '<a href="$2" rel="noopener">$1</a>', e($s));
+    return preg_replace_callback('~\[([^\]]+)\]\(page:(\w+)(#[\w-]+)?\)~', fn($m) => isset(SLUGS['nl'][$m[2]]) ? '<a href="' . e(page_url($m[2]) . ($m[3] ?? '')) . "\">$m[1]</a>" : $m[1], $s);
+}
 function rich(string $s): string {
     $out = '';
     foreach (preg_split('/\R\s*\R/', trim($s)) as $block) {

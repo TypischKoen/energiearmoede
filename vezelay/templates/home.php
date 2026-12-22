@@ -22,12 +22,25 @@
   <div class="txt">
     <h2><span class="nr"><?= $h ?></span> <?= e(house_name($h)) ?></h2>
     <p><?= e(t("house.$h.short")) ?></p>
-    <dl><?php foreach (['out', 'sleep', 'car', 'best'] as $k): ?><dt><?= e(t("cmp.$k")) ?></dt><dd><?= e(t("cmp.$k.$h")) ?></dd><?php endforeach ?></dl>
     <a class="more" href="<?= e(page_url($h)) ?>"><?= e(t('house.more', ['house' => house_name($h)])) ?></a>
   </div>
 </section>
 <?php endforeach ?>
-<p class="wrap together"><?= e(t('cmp.intro')) ?></p>
+<section class="wrap compare" id="vergelijk">
+  <div><h2><?= e(t('cmp.title')) ?></h2><p><?= e(t('cmp.intro')) ?></p></div>
+  <table><thead><tr><td></td><?php foreach (HOUSES as $h => $_): ?><th scope="col"><a href="<?= e(page_url((string)$h)) ?>"><?= e(house_name((string)$h)) ?></a></th><?php endforeach ?></tr></thead><tbody>
+  <?php $v = price_vars() + ($low ? ['low' => money($low[0]), 'high' => money($low[1])] : []);
+  foreach (['people', 'beds', 'sleep', 'out', 'car', 'kitchen', 'toilet', 'kids', 'fun', 'best', 'price'] as $k): if ($k === 'price' && !$low) continue; ?>
+    <tr><th scope="row"><?= e(t("cmp.$k")) ?></th><?php if (in_array($k, ['people', 'price'], true)): ?><td colspan="2"><?= e(t("cmp.$k.x", $v)) ?></td><?php else: foreach (HOUSES as $h => $_): ?><td><?= e(t("cmp.$k.$h")) ?></td><?php endforeach; endif ?></tr>
+  <?php endforeach ?></tbody></table>
+</section>
+
+<section class="how"><div class="wrap">
+  <div><h2><?= e(t('home.how.title')) ?></h2>
+  <ol><?php foreach (table_rows(t('home.how', price_vars()), 2) as [$a, $b]): ?><li><h3><?= e($a) ?></h3><p><?= e($b) ?></p></li><?php endforeach ?></ol></div>
+  <?php if ($x = example_week()): ?><aside><h3><?= e(t('home.example')) ?></h3><p><?= e(t('home.example.t', ['week' => week_label($x['start'], $x['end']), 'year' => substr($x['start'], 0, 4)])) ?></p><?= quote_html($x['quote']) ?>
+  <a class="btn" href="<?= e(page_url('book')) ?>"><?= e(t('nav.book')) ?></a></aside><?php endif ?>
+</div></section>
 
 <section class="seasons wrap">
   <h2><?= e(t('season.title')) ?></h2>
@@ -50,6 +63,10 @@
   <p class="src"><?= e(t('reviews.src')) ?>. <a href="https://search.google.com/local/reviews?placeid=ChIJWRNbzjMf7kcRgVVFkwyI38M" rel="noopener"><?= e(t('reviews.all')) ?></a></p>
 </section>
 <?php endif ?>
+
+<section class="wrap ask"><div><h2><?= e(t('home.faq')) ?></h2><p><a class="more" href="<?= e(page_url('faq')) ?>"><?= e(t('home.faq.all')) ?></a></p></div>
+  <div class="faq"><?php $qs = faq_items(); foreach ([['boek', 1], ['boek', 7], ['bed', 1], ['gezin', 2], ['water', 0], ['reis', 2]] as [$c, $i]): if (!isset($qs[$c][$i])) continue; ?><details><summary><?= e($qs[$c][$i]['q']) ?></summary><div><?= rich($qs[$c][$i]['a']) ?></div></details><?php endforeach ?></div>
+</section>
 
 <section class="koert">
   <?= pic('ochtend', '', '100vw') ?>

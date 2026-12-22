@@ -47,6 +47,21 @@ Een kerk die met de zon meedoet
 De bouwers van de basiliek speelden met licht. Rond 24 juni vallen er zonnevlekken precies op het middenpad, als stapstenen naar het koor. Je hoeft niets te geloven om daar stil van te worden.
 @home.vez.cta
 Lees over Vézelay
+@home.how.title
+Zo boek je
+@home.how
+Kies je week | Je ziet per huis welke weken vrij zijn en wat ze kosten.
+Stuur een aanvraag | Dat is gratis. De week blijft {hours} uur voor je vast.
+Koert reageert | Hij verhuurt zelf en kijkt of het past.
+Betaal {down_pct}% aan | Daarna staat je boeking vast en krijg je de handleiding met de sleutel en de wifi.
+@home.example
+Rekenvoorbeeld
+@home.example.t
+Twee volwassenen, {week} {year}
+@home.faq
+Wat gasten het vaakst willen weten
+@home.faq.all
+Alle vragen en antwoorden
 @season.title
 Welk seizoen past bij je?
 @season.price
@@ -217,17 +232,49 @@ Slaapkamers en een open slaapzolder
 @cmp.sleep.28
 Vier aparte slaapkamers
 @cmp.fun
-Binnen
+Muziek en lezen
 @cmp.fun.26
-Lp's, boeken en twee keukens
+Honderden lp's en een boekenkast
 @cmp.fun.28
-Jukebox, boeken en een lange tafel
+Digitale jukebox en boeken
 @cmp.best
 Fijn voor
 @cmp.best.26
 Lezers, koks en wie de rivier wil horen
 @cmp.best.28
 Gezinnen die ruimte willen om te spelen
+@cmp.people
+Personen
+@cmp.people.x
+Tot {max_people}
+@cmp.beds
+Bedden
+@cmp.beds.26
+1 tweepersoons, 5 eenpersoons
+@cmp.beds.28
+1 tweepersoons, 5 eenpersoons
+@cmp.kitchen
+Keuken
+@cmp.kitchen.26
+Twee: op gas en op inductie
+@cmp.kitchen.28
+Eén grote eetkeuken met oven
+@cmp.toilet
+Toilet
+@cmp.toilet.26
+Beneden
+@cmp.toilet.28
+In de uitbouw bij de trap
+@cmp.kids
+Voor kinderen
+@cmp.kids.26
+Rivier, kano's, spelletjes
+@cmp.kids.28
+Ook een bedje, kinderstoel, schommel en pingpongtafel
+@cmp.price
+Prijs
+@cmp.price.x
+{low} tot {high} per week
 @river.title
 Zo loopt de Cure
 @river.intro
@@ -477,18 +524,11 @@ Zelf gaan kijken
 
 De tijden veranderen soms. Kijk vooraf op [de site van de basiliek](https://www.basiliquedevezelay.org/les-horaires/).
 @vez.stones
-Stripverhalen in steen
+Elf beelden om te zoeken
 @vez.stones.t
-De meeste pelgrims konden niet lezen en hadden nog nooit een beeldhouwwerk gezien. Voor hen was deze kerk een soort middeleeuws reli-disney. Neem een verrekijker mee en zoek boven de zuilen naar deze beelden. Het nummer hoort bij de zuil.
+De meeste pelgrims konden niet lezen. Voor hen was deze kerk een soort middeleeuws reli-disney, met stripverhalen in steen. Je vindt ze hoog boven op de pijlers, dus neem een verrekijker mee.
 
-- 8: de bronnen van de vier rivieren in het Paradijs
-- 11: het mystieke gevecht, misschien een scène uit de Apocalyps
-- 15: Lust en Wanhoop, met een slang en een naakte vrouw
-- 20: de mystieke molen. Mozes gooit er graan in, Paulus vangt het meel op
-- 26: Sint-Maarten hakt een heilige boom om
-- 50: David verslaat Goliath
-- 59: Eugenia, die als monnik door het leven ging, bewijst haar onschuld
-- 65: Eva plukt geen appel, maar een druiventros
+Zo werkt de plattegrond: loop vanuit het voorportaal de kerk in en kijk naar het koor. Tel de losse pijlers, links en rechts apart. De eerste na de deuren is nummer 1. Op de pijlers zelf staat niets, je moet dus echt tellen.
 @vez.mary
 Hoe Maria Magdalena de berg beklom
 @vez.mary.t
@@ -505,6 +545,37 @@ Een week voor jezelf
 Sommige gasten komen om te schrijven, na te denken of gewoon stil te zijn. Wandelingen komen vanzelf uit bij de kerk. Net buiten Vézelay, op de helling naar Asquins, staat de middeleeuwse kapel van de franciscanen. Bij het kruis daarnaast verzamelden zich ooit de kruisvaarders.
 
 En dan is er nog koning Arthur. Volgens sommigen lag zijn Avalon niet in Engeland, maar hier in de buurt, bij Avallon. Bewijzen kan niemand het, maar het is een goede reden voor een speurtocht.
+@vez.plan.choir
+Koor
+@vez.plan.nave
+Middenschip
+@vez.plan.door
+Hier kom je binnen
+@vez.plan.left
+Links
+@vez.plan.right
+Rechts
+@vez.capitals
+R1 | Het mystieke gevecht | 1e pijler rechts, kant van de ingang | Mannen vechten met een monster. Waarschijnlijk een scène uit de Apocalyps, maar zeker is het niet.
+R1 | Ganymedes | 1e pijler rechts, kant van de zijbeuk | Zeus ontvoert als adelaar een jongen. Een Griekse mythe, midden in een kerk.
+R2 | Lust en Wanhoop | 2e pijler rechts, kant van de zijbeuk | Slangen bijten een naakte vrouw. Ernaast steekt een demon met brandend haar zichzelf neer.
+R4 | De mystieke molen | 4e pijler rechts, kant van de ingang | Mozes giet graan in een molen en Paulus vangt het meel op. Zo wordt het Oude Testament het Nieuwe. Heb je maar tijd voor één beeld, neem dan dit.
+R4 | De dood van Lazarus | 4e pijler rechts, kant van de zijbeuk | De bedelaar en de rijke man sterven allebei. Kijk onder het bed van de rijke: daar kruipen slangen over zijn geldzakken.
+R5 | Sint-Maarten en de boom | 5e pijler rechts, achterkant | De heidenen laten hun heilige boom op Maarten vallen. Hij maakt een kruisteken en de boom valt de andere kant op.
+L4 | David en Goliath | 4e pijler links, kant van het middenschip | David is klein en Goliath kantelt achterover. De linkerkant met de slinger is later nagemaakt.
+L7 | De heilige Eugenia | 7e pijler links, kant van de zijbeuk | Ze leefde als monnik in een klooster. Voor de rechter opent ze haar kleed, om te bewijzen dat ze een vrouw is.
+L8 | Adam en Eva | 8e pijler links, kant van de zijbeuk | De slang geeft Eva geen appel, maar een tros druiven. Je bent tenslotte in Bourgondië.
+ | De vier rivieren van het Paradijs | Rechterzijbeuk, tegen de muur | Vier naakte figuren gieten water uit. Bij welke halve zuil precies, hebben we niet kunnen vinden.
+ | Een engel bevrijdt Petrus | Links in de kerk | De engel trekt Petrus aan zijn hand langs de slapende wachters. De bronnen spreken elkaar tegen over de plek. Zie jij hem hangen, mail Koert dan.
+@vez.stones.src
+De plekken komen uit [de beeldencatalogus van de universiteit van Pittsburgh](https://www.medart.pitt.edu/menufrance/vezelay/capitals/vezcapmain.html). In reisgidsen kom je soms andere nummers tegen, van 1 tot ongeveer 100. Die komen uit een boek van kunsthistoricus Francis Salet uit 1948. In de kerk heb je daar niets aan.
+@vez.practical
+Goed om te weten
+@vez.practical.t
+- Rondleiding in de kerk: van april tot en met juni op zondag om 14.30 uur, in juli en augustus elke dag om 14.30 uur. Dat was het schema van 2026
+- Parkeren in Vézelay kost geld van 9.00 tot 20.00 uur: € 2,50 voor het eerste uur, een dag vanaf € 7. Van 21 december tot en met 31 januari is het gratis
+- Vanaf de huizen kun je lopen. Dat is mooier en gratis
+- Tijdens een dienst loop je niet rond. Ga zitten en luister
 @area.title
 Rond Saint-Père
 @area.intro
@@ -545,12 +616,7 @@ Op zaterdagochtend is de grote markt in Avallon. Ook leuk: zondagochtend naar Ou
 @area.trips
 Dagje weg
 @area.trips.t
-- Pierre-Perthuis: dorpje hoog boven de rivier, met een oude brug en de Roche Percée
-- Grotten van Arcy-sur-Cure: mammoeten van bijna 30.000 jaar oud. Open van april tot half november, alleen met gids. [Reserveer vooraf](https://www.grottes-arcy.net/)
-- Les Fontaines Salées: zoute bronnen en resten van Romeinse baden, vlak bij Saint-Père. In de winter dicht
-- Noyers-sur-Serein: stadsmuren en vakwerkhuizen
-- Tonnerre: een diepe, blauwgroene bron waar de Kelten al kwamen
-- Fontenay: een klooster in het bos dat erbij ligt alsof de monniken even weg zijn
+Afstanden zijn over de weg, vanaf Vézelay. Vijftien minuten meer of minder is op deze weggetjes heel normaal.
 @area.route
 Route
 @area.walks
@@ -572,6 +638,17 @@ Laat jonge kinderen nooit alleen bij het water.
 Speuren
 @area.nature.t
 In de rivierbedding en op de heuvels liggen fossielen. Boeren gooien ze met de stenen van hun land aan de kant van het pad. In de Cure zit forel, maar voor vissen heb je een vergunning nodig. Kijk ook eens op van je hengel: er vliegt een ijsvogel.
+@area.trips.list
+Les Fontaines Salées | te voet | Zoute bronnen en resten van Romeinse baden, vlak bij Saint-Père. Ongeveer april tot en met oktober open. |
+Pierre-Perthuis | dichtbij | Dorpje hoog boven de rivier, met een oude brug en de Roche Percée. |
+Bazoches | 14 km | Het kasteel van Vauban, de vestingbouwer van Lodewijk XIV. |
+Avallon | 15 km | Oud stadje op een rots, met markt, winkels en een zwembad. |
+Grotten van Arcy-sur-Cure | 19 km | Mammoeten van bijna 30.000 jaar oud. Open van april tot half november, alleen met gids. Reserveer vooraf. | https://www.grottes-arcy.net/
+Noyers-sur-Serein | 40 km | Stadsmuren en vakwerkhuizen. |
+Chablis | 48 km | Van de witte wijn. Proeven kan bij veel wijnboeren. |
+Abdij van Fontenay | 60 km | Een klooster in het bos dat erbij ligt alsof de monniken even weg zijn. | https://www.abbayedefontenay.com/
+Guédelon | 62 km | Hier bouwen ze een kasteel met middeleeuws gereedschap. In 2026 open van 2 april tot en met 1 november, volwassenen vanaf € 19. | https://www.guedelon.fr/
+Tonnerre | verder weg | Een diepe, blauwgroene bron waar de Kelten al kwamen. |
 @prac.title
 Praktisch
 @prac.intro
@@ -606,10 +683,11 @@ Boodschappen
 @prac.shop.t
 - Vival in Vézelay: maandag tot en met zaterdag 8.00 tot 13.00 en 15.00 tot 20.00 uur, zondag 8.00 tot 13.00 uur. In de winter op maandag dicht
 - Bakker in Vézelay: 7.30 tot 19.00 uur, woensdag dicht
-- Grote supermarkten in Avallon: maandag tot en met zaterdag vanaf 8.30 uur
-- Markt in Avallon: donderdag- en zaterdagochtend
+- Supermarkt in Asquins: maandag, donderdag, vrijdag en zaterdag 8.00 tot 13.00 en 17.00 tot 20.00 uur, zondag vanaf 10.00 uur
+- Grote supermarkten in Avallon: maandag tot en met zaterdag vanaf 8.30 uur. Op zondag is er 's ochtends meestal één open
+- Postkantoor in Vézelay: maandag tot en met vrijdag 9.00 tot 12.00 en 14.00 tot 15.30 uur, zaterdag 8.45 tot 11.45 uur
 
-Franse openingstijden zijn een richtlijn. Haal dus op zaterdag genoeg in huis voor de zondag.
+Franse openingstijden zijn een richtlijn, dus bel of kijk online als het erop aankomt. En haal op zaterdag genoeg in huis voor de zondag.
 @prac.heat
 Stoken in de koude maanden
 @prac.heat.t
@@ -637,11 +715,53 @@ Na je aanbetaling krijg je een uitgebreide handleiding met sleutel, wifi en afva
 @prac.faq
 Nog een vraag?
 @prac.faq.cta
-Bekijk de veelgestelde vragen
+Bekijk alle vragen en antwoorden
+@prac.market
+Markten
+@prac.market.t
+- Dinsdag: Quarré-les-Tombes
+- Woensdag: Vézelay, van mei tot en met oktober op de Place du Champ de Foire, 8.00 tot 13.00 uur
+- Donderdag: Avallon, Lormes, Saulieu
+- Vrijdag: Corbigny
+- Zaterdag: Avallon en Saulieu. Die in Avallon is de grootste in de buurt
+- Zondag: Ouroux-en-Morvan met streekproducten, Quarré-les-Tombes
+
+Ze zijn bijna altijd alleen 's ochtends. Kom voor elven, dan is het brood er nog.
+@prac.waste
+Afval
+@prac.waste.t
+- Rode deksel: restafval
+- Gele deksel: plastic, papier en blik
+- Glas: in de glasbak over de brug
+- As en houtskool: koud in de rode container, nooit in de tuin
+
+De wagen komt om de week, heel vroeg op dinsdag. Zet de containers maandag aan het eind van de middag op de hoek van de steeg. De data liggen in het huis. De rode zet je alleen buiten als hij vol is, want hij mag maar vijftien keer per jaar mee.
 @faq.title
-Vragen die gasten stellen
+Vragen en antwoorden
 @faq.more
 Staat je vraag er niet bij?
+@faq.intro
+Zoek op een woord of kies een onderwerp.
+@faq.search
+Zoek in de vragen
+@faq.none
+Daar staat nog niets over. Vraag het Koert, dan weet je het zeker.
+@faq.cat.boek
+Boeken en betalen
+@faq.cat.komst
+Aankomst en vertrek
+@faq.cat.huis
+De huizen
+@faq.cat.bed
+Slapen en linnen
+@faq.cat.gezin
+Kinderen en honden
+@faq.cat.warm
+Stoken en winter
+@faq.cat.water
+Rivier en kano's
+@faq.cat.reis
+Vervoer en winkels
 @contact.title
 Vraag het Koert
 @contact.body
