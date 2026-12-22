@@ -7,6 +7,8 @@ const HOLDING = "('requested','accepted','paid')";
 function expire_requests(): void {
     q("UPDATE bookings SET status='expired' WHERE status='requested' AND expires < ?", [time()]);
 }
+/** Tot wanneer de gast kan betalen: het einde van de laatste dag, en altijd voor de aankomst. */
+function pay_until(array $b): int { return strtotime(max(today(), min(add_days(today(), (int)setting('pay_days')), add_days($b['start'], -1))) . ' 23:59:59'); }
 function is_free(string $h, string $a, string $b, int $except = 0): bool {
     expire_requests();
     return !val('SELECT 1 FROM bookings WHERE house=? AND start<? AND end>? AND id<>? AND status IN ' . HOLDING, [$h, $b, $a, $except])
@@ -66,7 +68,7 @@ function set_status(int $id, string $to, bool $mail = true): ?string {
         $b = row('SELECT * FROM bookings WHERE id=?', [$id]);
         if (!$b || !in_array($b['status'], $from[$to] ?? [], true)) { db()->exec('ROLLBACK'); return 'state'; }
         if ($to === 'accepted' && !is_free($b['house'], $b['start'], $b['end'], $id)) { db()->exec('ROLLBACK'); return 'taken'; }
-        q('UPDATE bookings SET status=?, expires=NULL WHERE id=?', [$to, $id]);
+        q('UPDATE bookings SET status=?, expires=?, reminded=0 WHERE id=?', [$to, $to === 'accepted' ? pay_until($b) : null, $id]);
         if ($to === 'accepted') q('UPDATE bookings SET contract=? WHERE id=?', [make_contract($b), $id]);
         db()->exec('COMMIT');
     } catch (Throwable $x) { db()->exec('ROLLBACK'); throw $x; }

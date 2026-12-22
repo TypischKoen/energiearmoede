@@ -461,7 +461,7 @@ Votre réservation : {house}
 @status.requested
 Votre demande est arrivée. Koert répond dans les {hours} heures. D’ici là, il vous garde la semaine et vous ne payez rien.
 @status.accepted
-Koert a accepté votre demande. Lisez le contrat, donnez votre accord et payez. Votre réservation sera alors confirmée.
+Koert a accepté votre demande. Lisez le contrat, donnez votre accord et payez. Votre réservation sera alors confirmée. Faites-le au plus tard le {paydate}, sinon votre réservation sera annulée et la semaine de nouveau libre.
 
 @status.paid
 Votre réservation est confirmée. Vous trouverez ci-dessous tout ce qu’il faut pour votre séjour.
@@ -788,7 +788,7 @@ Voir sur la carte
 Conditions
 @terms.body
 ## Réserver
-Votre demande n’est pas encore une réservation. Koert l’accepte ou la refuse. Après son accord, vous recevez un contrat. Vous l’acceptez et versez {down_pct} % d’acompte. La réservation est confirmée dès réception. Vous réglez le reste au plus tard {rest_weeks} semaines avant l’arrivée. Si vous réservez plus tard, vous payez tout en une fois.
+Votre demande n’est pas encore une réservation. Koert l’accepte ou la refuse. Après son accord, vous recevez un contrat. Vous l’acceptez et versez {down_pct} % d’acompte. La réservation est confirmée dès réception. Sans paiement reçu sous {pay_days} jours, elle est annulée. Vous réglez le reste au plus tard {rest_weeks} semaines avant l’arrivée. Si vous réservez plus tard, vous payez tout en une fois.
 
 ## Séjour
 La location va du samedi 15 h au samedi 10 h, sauf si votre contrat indique d’autres jours. Une maison accueille {max_people} personnes au maximum. Un chien n’est possible qu’avec l’accord préalable de Koert.
@@ -845,7 +845,7 @@ Votre contrat ({house}) à partir du {from}
 @mail.accepted.body
 Bonjour {name},
 
-Vous pouvez venir ! Votre contrat se trouve ci-dessous. Lisez-le, puis ouvrez votre page de réservation pour donner votre accord et payer. Votre réservation sera confirmée dès réception du paiement.
+Vous pouvez venir ! Votre contrat se trouve ci-dessous. Lisez-le, puis ouvrez votre page de réservation pour donner votre accord et payer. Votre réservation sera confirmée dès réception du paiement. Payez au plus tard le {paydate}. Sans paiement à cette date, votre réservation sera annulée et la semaine de nouveau libre.
 
 Accepter et payer :
 {link}
@@ -876,6 +876,15 @@ Votre réservation est annulée : {house}
 Bonjour {name},
 
 Votre réservation ({house}, du {from} au {to}) est annulée. Pour toute question, répondez simplement à cet e-mail.
+@mail.unpaid.subject
+Votre réservation est annulée, faute de paiement : {house}
+@mail.unpaid.body
+Bonjour {name},
+
+Nous n’avons pas reçu de paiement pour votre réservation ({house}, du {from} au {to}). Elle est donc annulée et la semaine est de nouveau libre. Vous n’avez rien à payer.
+
+Vous avez tout de même fait un virement, ou vous souhaitez encore venir ? Répondez vite à cet e-mail.
+
 @mail.sign
 Cordialement,
 Koert van der Velde

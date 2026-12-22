@@ -461,7 +461,7 @@ Eure Buchung: {house}
 @status.requested
 Die Anfrage ist da. Koert antwortet innerhalb von {hours} Stunden. Bis dahin hält er die Woche frei und es ist nichts zu zahlen.
 @status.accepted
-Koert hat zugesagt. Lest den Vertrag, stimmt zu und bezahlt. Danach ist die Buchung fest.
+Koert hat zugesagt. Lest den Vertrag, stimmt zu und bezahlt. Danach ist die Buchung fest. Bitte erledigt das bis zum {paydate}. Sonst verfällt die Buchung und die Woche wird wieder frei.
 
 @status.paid
 Die Buchung ist fest. Hier steht alles für den Aufenthalt.
@@ -788,7 +788,7 @@ Auf der Karte ansehen
 Bedingungen
 @terms.body
 ## Buchen
-Eine Anfrage ist noch keine Buchung. Koert sagt zu oder ab. Nach der Zusage bekommt ihr einen Vertrag. Ihr stimmt zu und zahlt {down_pct}% an. Sobald das Geld da ist, ist die Buchung fest. Den Rest zahlt ihr spätestens {rest_weeks} Wochen vor der Anreise. Bucht ihr später, zahlt ihr alles auf einmal.
+Eine Anfrage ist noch keine Buchung. Koert sagt zu oder ab. Nach der Zusage bekommt ihr einen Vertrag. Ihr stimmt zu und zahlt {down_pct}% an. Sobald das Geld da ist, ist die Buchung fest. Geht innerhalb von {pay_days} Tagen nichts ein, verfällt die Buchung. Den Rest zahlt ihr spätestens {rest_weeks} Wochen vor der Anreise. Bucht ihr später, zahlt ihr alles auf einmal.
 
 ## Aufenthalt
 Die Miete läuft von Samstag 15.00 Uhr bis Samstag 10.00 Uhr, sofern im Vertrag keine anderen Tage stehen. In einem Haus schlafen höchstens {max_people} Personen. Ein Hund ist nur möglich, wenn Koert vorher zustimmt.
@@ -845,7 +845,7 @@ Euer Vertrag: {house} ab {from}
 @mail.accepted.body
 Guten Tag {name},
 
-ihr könnt kommen! Unten steht der Vertrag. Lest ihn bitte durch und öffnet dann eure Buchungsseite. Dort stimmt ihr zu und bezahlt. Sobald das Geld da ist, ist die Buchung fest.
+ihr könnt kommen! Unten steht der Vertrag. Lest ihn bitte durch und öffnet dann eure Buchungsseite. Dort stimmt ihr zu und bezahlt. Sobald das Geld da ist, ist die Buchung fest. Bitte zahlt bis zum {paydate}. Ist bis dahin nichts eingegangen, verfällt die Buchung und die Woche wird wieder frei.
 
 Zustimmen und bezahlen:
 {link}
@@ -876,6 +876,15 @@ Die Buchung wurde storniert: {house}
 Guten Tag {name},
 
 die Buchung ({house}, {from} bis {to}) wurde storniert. Bei Fragen einfach auf diese E-Mail antworten.
+@mail.unpaid.subject
+Die Buchung ist verfallen: {house}
+@mail.unpaid.body
+Guten Tag {name},
+
+für die Buchung ({house}, {from} bis {to}) ist keine Zahlung eingegangen. Deshalb ist sie verfallen und die Woche ist wieder frei. Ihr müsst nichts bezahlen.
+
+Habt ihr doch überwiesen oder möchtet ihr noch kommen? Dann antwortet bitte bald auf diese E-Mail.
+
 @mail.sign
 Viele Grüße
 Koert van der Velde

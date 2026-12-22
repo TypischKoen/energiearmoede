@@ -461,7 +461,7 @@ Your booking of the {house}
 @status.requested
 Your request has arrived. Koert replies within {hours} hours. Until then he holds the week for you and you don't pay anything.
 @status.accepted
-Koert has approved your request. Read the contract, agree and pay. Your booking is then final.
+Koert has approved your request. Read the contract, agree and pay. Your booking is then final. Please do so by {paydate}. Otherwise your booking lapses and the week becomes available again.
 
 @status.paid
 Your booking is final. Below is everything you need for your stay.
@@ -788,7 +788,7 @@ View on the map
 Terms
 @terms.body
 ## Booking
-Your request is not a booking yet. Koert approves or declines it. After approval you receive a contract. You agree and pay {down_pct}% down. The booking is final once that has arrived. You pay the rest at least {rest_weeks} weeks before arrival. If you book later than that, you pay everything at once.
+Your request is not a booking yet. Koert approves or declines it. After approval you receive a contract. You agree and pay {down_pct}% down. The booking is final once that has arrived. If nothing arrives within {pay_days} days, the booking lapses. You pay the rest at least {rest_weeks} weeks before arrival. If you book later than that, you pay everything at once.
 
 ## Stay
 You rent from Saturday 15:00 to Saturday 10:00, unless your contract states other days. A house sleeps {max_people} people at most. A dog is only possible if Koert agrees in advance.
@@ -845,7 +845,7 @@ Your contract for the {house} from {from}
 @mail.accepted.body
 Dear {name},
 
-You can come! Your contract is below. Please read it and then open your booking page, where you can agree and pay. Your booking is final once the money has arrived.
+You can come! Your contract is below. Please read it and then open your booking page, where you can agree and pay. Your booking is final once the money has arrived. Please pay by {paydate}. If nothing has arrived by then, your booking lapses and the week becomes available again.
 
 Agree and pay:
 {link}
@@ -876,6 +876,15 @@ Your booking of the {house} has been cancelled
 Dear {name},
 
 Your booking of the {house} from {from} to {to} has been cancelled. If you have any questions, just reply to this email.
+@mail.unpaid.subject
+Your booking of the {house} has lapsed
+@mail.unpaid.body
+Dear {name},
+
+We have not received a payment for the {house} from {from} to {to}. Your booking has therefore lapsed and the week is available again. You don't have to pay anything.
+
+Did you transfer the money after all, or would you still like to come? Please reply to this email soon.
+
 @mail.sign
 Kind regards,
 Koert van der Velde

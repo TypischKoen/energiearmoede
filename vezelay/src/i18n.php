@@ -63,7 +63,7 @@ function price_vars(): array {
     $v = [];
     foreach (['cleaning', 'tax', 'extra_adult', 'extra_child', 'dog', 'sheets_single', 'sheets_double', 'kitchen', 'towels', 'kwh', 'borg', 'borg_heating', 'solo_price', 'wood'] as $k) $v[$k] = money((int)setting($k));
     $v['kwh2'] = money(2 * (int)setting('kwh'));
-    return $v + ['down_pct' => setting('down_pct'), 'max_people' => setting('max_people'), 'hours' => setting('hold_hours'), 'kwh_free' => setting('kwh_free'), 'rest_weeks' => setting('rest_weeks'), 'email' => setting('email')];
+    return $v + ['down_pct' => setting('down_pct'), 'max_people' => setting('max_people'), 'hours' => setting('hold_hours'), 'kwh_free' => setting('kwh_free'), 'rest_weeks' => setting('rest_weeks'), 'pay_days' => setting('pay_days'), 'email' => setting('email')];
 }
 function quote_html(array $x): string {
     $h = '<table class="quote"><tbody>';

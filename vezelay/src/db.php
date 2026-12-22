@@ -12,7 +12,7 @@ function db(): PDO {
         if (!$db->query("SELECT 1 FROM sqlite_master WHERE name='ready'")->fetch()) { schema($db); seed($db); }
         $db->exec('COMMIT');
     }
-    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 1) migrate($db);
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 2) migrate($db);
     return $db;
 }
 function q(string $sql, array $p = []): PDOStatement { $s = db()->prepare($sql); $s->execute($p); return $s; }
@@ -56,6 +56,7 @@ function migrate(PDO $db): void {
         foreach (['mail_name' => 'Koert | Vezelay.eu', 'copy_to' => '', 'address' => '', 'city' => '', 'kwh_free' => '70', 'wood' => '800', 'rest_weeks' => '4', 'stripe_key' => '', 'stripe_hook' => '', 'last_tick' => '0', 'reset' => ''] as $k => $v) $s->execute([$k, $v]);
         $db->exec("DELETE FROM settings WHERE k='cancel_published'; PRAGMA user_version=1;");
     }
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 2) $db->exec("INSERT OR IGNORE INTO settings(k,v) VALUES('pay_days','7'); PRAGMA user_version=2;");
     $db->exec('COMMIT');
 }
 

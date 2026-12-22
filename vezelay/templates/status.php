@@ -1,5 +1,5 @@
 <?php $s = $b['status']; $h = $b['house']; $own = in_array($b['source'], OWN, true); $got = received((int)$b['id']); $due = next_payment($b); $here = url(lang() . "/b/{$b['token']}"); $busy = $back === '1' && $due && val("SELECT 1 FROM payments WHERE booking_id=? AND status='open'", [$b['id']]);
-$p = ['hours' => setting('hold_hours'), 'iban' => setting('iban'), 'holder' => setting('iban_name'), 'ref' => booking_ref($b), 'amount' => $due ? money($due['cents']) : '', 'date' => $due && $due['by'] ? fmt_date($due['by']) : '']; ?>
+$p = ['paydate' => $b['expires'] ? fmt_date(date('Y-m-d', (int)$b['expires'])) : '', 'hours' => setting('hold_hours'), 'iban' => setting('iban'), 'holder' => setting('iban_name'), 'ref' => booking_ref($b), 'amount' => $due ? money($due['cents']) : '', 'date' => $due && $due['by'] ? fmt_date($due['by']) : '']; ?>
 <section class="wrap status s-<?= e($s) ?>">
   <?= plate($h, 'big') ?>
   <h1><?= e(t('status.title', ['house' => house_name($h)])) ?></h1>

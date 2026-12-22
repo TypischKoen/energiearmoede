@@ -24,7 +24,7 @@ function quote_text(array $b, string $l): string {
 function mail_guest(array $b, string $key, array $more = []): bool {
     $l = $b['lang']; $left = max(0, grand($b) - received((int)$b['id']));
     $p = $more + ['name' => $b['name'], 'house' => house_name($b['house'], $l), 'from' => fmt_date($b['start'], true, $l), 'to' => fmt_date($b['end'], true, $l), 'quote' => quote_text($b, $l), 'left' => money($left, $l),
-        'restdate' => fmt_date(max(rest_date($b), today()), true, $l), 'hours' => setting('hold_hours'), 'link' => abs_url("$l/b/{$b['token']}"), 'contract' => contract_mail($b['contract']), 'phone' => setting('phone')];
+        'restdate' => fmt_date(max(rest_date($b), today()), true, $l), 'hours' => setting('hold_hours'), 'paydate' => $b['expires'] ? fmt_date(date('Y-m-d', (int)$b['expires']), true, $l) : '', 'link' => abs_url("$l/b/{$b['token']}"), 'contract' => contract_mail($b['contract']), 'phone' => setting('phone')];
     return send_mail($b['email'], t("mail.$key.subject", $p, $l), t("mail.$key.body", $p, $l) . "\n\n" . t('mail.sign', $p, $l), setting('email'));
 }
 function mail_owner(string $subject, string $body, string $replyTo = ''): bool { return send_mail(setting('email'), $subject, $body, $replyTo); }

@@ -461,7 +461,7 @@ Je boeking van het {house}
 @status.requested
 Je aanvraag is binnen. Koert reageert binnen {hours} uur. Tot die tijd houdt hij de week voor je vast en hoef je niets te betalen.
 @status.accepted
-Koert heeft je aanvraag goedgekeurd. Lees het contract, ga akkoord en betaal. Daarna staat je boeking vast.
+Koert heeft je aanvraag goedgekeurd. Lees het contract, ga akkoord en betaal. Daarna staat je boeking vast. Doe dat uiterlijk {paydate}, anders vervalt je boeking en komt de week weer vrij.
 
 @status.paid
 Je boeking staat vast. Hieronder vind je alles voor je verblijf.
@@ -788,7 +788,7 @@ Bekijk op de kaart
 Voorwaarden
 @terms.body
 ## Boeken
-Je aanvraag is nog geen boeking. Koert keurt hem goed of wijst hem af. Na goedkeuring krijg je een contract. Je gaat akkoord en betaalt {down_pct}% aan. Zodra dat binnen is, staat de boeking vast. De rest betaal je uiterlijk {rest_weeks} weken voor aankomst. Boek je later, dan betaal je alles in één keer.
+Je aanvraag is nog geen boeking. Koert keurt hem goed of wijst hem af. Na goedkeuring krijg je een contract. Je gaat akkoord en betaalt {down_pct}% aan. Zodra dat binnen is, staat de boeking vast. Komt er binnen {pay_days} dagen niets binnen, dan vervalt de boeking. De rest betaal je uiterlijk {rest_weeks} weken voor aankomst. Boek je later, dan betaal je alles in één keer.
 
 ## Verblijf
 Je huurt van zaterdag 15.00 uur tot zaterdag 10.00 uur, tenzij in je contract andere dagen staan. Er mogen hoogstens {max_people} mensen in een huis slapen. Een hond kan alleen als Koert dat vooraf goedvindt.
@@ -845,7 +845,7 @@ Je contract voor het {house} vanaf {from}
 @mail.accepted.body
 Dag {name},
 
-Je kunt komen! Hieronder staat je contract. Lees het door en open daarna je boekingspagina. Daar geef je akkoord en betaal je. Zodra het geld binnen is, staat je boeking vast.
+Je kunt komen! Hieronder staat je contract. Lees het door en open daarna je boekingspagina. Daar geef je akkoord en betaal je. Zodra het geld binnen is, staat je boeking vast. Betaal uiterlijk {paydate}. Is er dan niets binnen, dan vervalt je boeking en komt de week weer vrij.
 
 Akkoord geven en betalen:
 {link}
@@ -876,6 +876,15 @@ Je boeking van het {house} is geannuleerd
 Dag {name},
 
 Je boeking van het {house} van {from} tot {to} is geannuleerd. Heb je vragen, antwoord dan op deze mail.
+@mail.unpaid.subject
+Je boeking van het {house} is vervallen
+@mail.unpaid.body
+Dag {name},
+
+We hebben geen betaling ontvangen voor het {house} van {from} tot {to}. Daarom is je boeking vervallen en komt de week weer vrij. Je hoeft niets te betalen.
+
+Heb je wel geld overgemaakt, of wil je toch nog komen? Antwoord dan snel op deze mail.
+
 @mail.sign
 Groet,
 Koert van der Velde
