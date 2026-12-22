@@ -221,6 +221,8 @@ Dormir
 Quelle maison vous convient ?
 @cmp.intro
 Le prix est le même et elles sont voisines. Un grand groupe peut louer les deux.
+@cmp.both
+Jusqu’à {max_people} personnes par maison, {low} à {high} par semaine
 @cmp.out
 Dehors
 @cmp.out.26
@@ -251,10 +253,6 @@ Idéal pour
 Les lecteurs, les cuisiniers et ceux qui veulent entendre la rivière
 @cmp.best.28
 Les familles qui veulent de la place pour jouer
-@cmp.people
-Personnes
-@cmp.people.x
-Jusqu’à {max_people}
 @cmp.beds
 Lits
 @cmp.beds.26
@@ -279,10 +277,6 @@ Pour les enfants
 Rivière, canoës, jeux, lit bébé, chaise haute
 @cmp.kids.28
 Aussi une balançoire et une table de ping-pong
-@cmp.price
-Prix
-@cmp.price.x
-{low} à {high} par semaine
 @river.title
 Le cours de la Cure
 @river.intro

@@ -166,4 +166,11 @@ ok('oude eetpagina\'s gaan naar de restaurants', [old_page('eten'), old_page('e/
 ok('vet in teksten', rich('**[A](page:eat)** <b> **c**'), '<p><strong><a href="' . tip_url('eat') . '">A</a></strong> &lt;b&gt; <strong>c</strong></p>');
 ok('oude pdf\'s en plugin-adressen', [old_page("inhoud/89_guide de pêche dans l'Yonne_2011.pdf"), old_page('wp-content/uploads/2018/11/Vertrek-28.pdf'), old_page('wp-content/plugins/helpie-faq/'), old_page('f/wp-content/plugins/helpie-faq/includes/')], [tip_url('do', 'nl'), url('nl/praktisch#house'), url('nl/vragen'), url('fr/questions')]);
 ok('oude adressen wijzen naar bestaande pagina\'s', [$gone, old_page('e/vezelay'), old_page('markten'), old_page('faq/boodschappen'), old_page('onzin')], [[], url('en/vezelay'), tip_url('market', 'nl'), tip_url('market', 'nl'), null]);
+// Voorpagina in vier talen
+$bad4 = []; foreach (array_keys(LANGS) as $l) { lang($l); $h = (function () { $page = 'home'; ob_start(); require ROOT . '/templates/home.php'; return ob_get_clean(); })();
+    $x = new DOMDocument(); @$x->loadHTML('<?xml encoding="utf-8">' . $h); $xp = new DOMXPath($x); $c = fn($q) => $xp->query($q)->length;
+    $got = [$c('//*[@id="vergelijk"]//tbody/tr'), $c('//*[@id="vergelijk"]//tbody/tr/td'), $c('//section[@class="duo"]/article'), $c('//section[@class="duo"]//img'), $c('//div[contains(@class,"verh")]/a'), $c('//div[contains(@class,"tips")]/a')];
+    if ($got !== [9, 18, 2, 6, count(STORY_PAGES), 4]) $bad4[] = "$l " . json_encode($got);
+    if (preg_match('/\{\w+\}|>(cmp|home|house|season|river|tip|stories|reviews|hero|koert)\.[\w.]+</', $h, $m)) $bad4[] = "$l $m[0]"; if (!str_contains($h, e(t('cmp.toilet.28')))) $bad4[] = "$l toilet"; }
+lang('nl'); ok('voorpagina compleet in vier talen', $bad4, []);
 echo $bad ? "$bad van $n fout\n" : "Alle $n tests goed\n"; exit($bad ? 1 : 0);

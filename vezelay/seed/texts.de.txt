@@ -221,6 +221,8 @@ Ab {price} pro Woche
 Welches Haus passt zu euch?
 @cmp.intro
 Der Preis ist gleich und sie stehen nebeneinander. Eine große Gruppe kann auch beide mieten.
+@cmp.both
+Bis zu {max_people} Personen pro Haus, {low} bis {high} pro Woche
 @cmp.out
 Draußen
 @cmp.out.26
@@ -251,10 +253,6 @@ Schön für
 Leser, Köche und alle, die den Fluss hören wollen
 @cmp.best.28
 Familien, die Platz zum Spielen suchen
-@cmp.people
-Personen
-@cmp.people.x
-Bis zu {max_people}
 @cmp.beds
 Betten
 @cmp.beds.26
@@ -279,10 +277,6 @@ Für Kinder
 Fluss, Kanus, Spiele, Kinderbett, Hochstuhl
 @cmp.kids.28
 Auch Schaukel und Tischtennisplatte
-@cmp.price
-Preis
-@cmp.price.x
-{low} bis {high} pro Woche
 @river.title
 So fließt die Cure
 @river.intro

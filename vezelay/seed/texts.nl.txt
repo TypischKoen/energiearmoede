@@ -221,6 +221,8 @@ Vanaf {price} per week
 Welk huis past bij jullie?
 @cmp.intro
 De prijs is gelijk en ze staan naast elkaar. Met een grote groep kun je ze ook samen huren.
+@cmp.both
+Tot {max_people} personen per huis, {low} tot {high} per week
 @cmp.out
 Buiten
 @cmp.out.26
@@ -251,10 +253,6 @@ Fijn voor
 Lezers, koks en wie de rivier wil horen
 @cmp.best.28
 Gezinnen die ruimte willen om te spelen
-@cmp.people
-Personen
-@cmp.people.x
-Tot {max_people}
 @cmp.beds
 Bedden
 @cmp.beds.26
@@ -279,10 +277,6 @@ Voor kinderen
 Rivier, kano's, spelletjes, bedje, kinderstoel
 @cmp.kids.28
 Ook een schommel en pingpongtafel
-@cmp.price
-Prijs
-@cmp.price.x
-{low} tot {high} per week
 @river.title
 Zo loopt de Cure
 @river.intro

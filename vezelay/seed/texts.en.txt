@@ -221,6 +221,8 @@ From {price} per week
 Which house suits you?
 @cmp.intro
 The price is the same and they are next door to each other. With a large group you can rent both.
+@cmp.both
+Up to {max_people} people per house, {low} to {high} per week
 @cmp.out
 Outside
 @cmp.out.26
@@ -251,10 +253,6 @@ Good for
 Readers, cooks and anyone who wants to hear the river
 @cmp.best.28
 Families who want space to play
-@cmp.people
-Guests
-@cmp.people.x
-Up to {max_people}
 @cmp.beds
 Beds
 @cmp.beds.26
@@ -279,10 +277,6 @@ For children
 River, canoes, games, cot, high chair
 @cmp.kids.28
 Also a swing and ping-pong table
-@cmp.price
-Price
-@cmp.price.x
-{low} to {high} per week
 @river.title
 How the Cure runs
 @river.intro
