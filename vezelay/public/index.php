@@ -48,6 +48,12 @@ $old = ['rivierhuis' => ['nl', '26'], 'vissershuis' => ['nl', '28'], 'prijzen' =
 if (isset($old[$path])) redirect(page_url($old[$path][1], $old[$path][0]), 301);
 $old = ['omgeving' => '', 'doen' => '', 'zien' => '#trips', 'wandelen' => '#walk', 'fietsen' => '#bike', 'kanoen' => '#canoe', 'zwemmen' => '#swim', 'eten' => '#eat', 'markten' => '#eat', 'bodemschatten' => '#nature', 'vanalles' => '#nature', 'laagseizoen' => ''];
 if (isset($old[$path])) redirect(page_url('area', 'nl') . $old[$path], 301);
+// Alles onder /nieuw stond op de testsite. De rest van de oude site gaat naar de pagina die er het meest op lijkt
+if (($seg[0] ?? '') === 'nieuw' && base() === '') redirect(url(implode('/', array_slice($seg, 1))) . (($_SERVER['QUERY_STRING'] ?? '') !== '' ? '?' . $_SERVER['QUERY_STRING'] : ''), 302);
+$l = ['e' => 'en', 'd' => 'de', 'f' => 'fr'][$seg[0] ?? ''] ?? 'nl'; $rest = $l === 'nl' ? $seg : array_slice($seg, 1);
+$to = match ($rest[0] ?? '') { 'helpie_faq', 'helpie_faq_group', 'helpie_faq_category', '3d-flip-book', 'info' => 'faq', 'service', 'booking-confirmation', 'zoekresultaten' => 'book', 'vertrek' => 'practical', 'sabbaticals' => 'vezelay', 'author' => 'home',
+    'accommodation' => preg_match('/fisher|visser/', $rest[1] ?? '') ? '28' : '26', 'faq' => $l !== 'nl' && isset($rest[1]) ? 'faq' : null, default => null };
+if ($to !== null) redirect(page_url($to, $l), 301);
 if (count($seg) === 2 && ($l = ['e' => 'en', 'd' => 'de', 'f' => 'fr'][$seg[0]] ?? null)) redirect(page_url('area', $l), 301);
 
 if (!$seg) {
