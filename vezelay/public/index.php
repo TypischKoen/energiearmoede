@@ -29,7 +29,7 @@ if ($path === 'sitemap.xml') {
     exit('</urlset>');
 }
 if (($seg[0] ?? '') === 'api' && ($seg[1] ?? '') === 'v1') api($method, array_slice($seg, 2));
-if (($seg[0] ?? '') === 'ical' && preg_match('/^([a-f0-9]{32})\.ics$/', $seg[1] ?? '', $m) && ($c = row('SELECT * FROM channels WHERE token=?', [$m[1]]))) {
+if (($seg[0] ?? '') === 'ical' && preg_match('/^([a-f0-9]{32})\.ics$/', $seg[1] ?? '', $m) && ($c = ical_channel($m[1]))) {
     header('Content-Type: text/calendar; charset=utf-8'); header('Cache-Control: no-store'); exit(ical_export($c));
 }
 if (($seg[0] ?? '') === 'cron' && hash_equals(setting('cron_key'), $seg[1] ?? '')) { tick(); exit('ok'); }

@@ -40,6 +40,7 @@ foreach (['A', 'B'] as $x) q('INSERT INTO channels(house,name,url,token) VALUES(
 ok('ophalen', sync_channel($A, fn() => $ics), true); ok('eigen blokkade niet terug', (int)val('SELECT COUNT(*) FROM blocks'), 1); ok('platform blokkeert week', is_free('26', $w(2), $w(3)), false);
 ok('fout bij ophalen', sync_channel($A, fn() => throw new RuntimeException('weg')), false); ok('blokkade blijft', (int)val('SELECT COUNT(*) FROM blocks'), 1);
 ok('halve agenda telt als fout', sync_channel($A, fn() => "BEGIN:VCALENDAR\r\n"), false); ok('blokkade blijft nog steeds', (int)val('SELECT COUNT(*) FROM blocks'), 1);
+ok('eigen link per huis', [ical_channel(ical_token('26')), ical_channel(ical_token('28'))['house'], ical_token('26') !== ical_token('28'), ical_channel('A')['name'], ical_channel(str_repeat('0', 32)), substr_count(ical_export(ical_channel(ical_token('26'))), 'BEGIN:VEVENT') >= 2], [['house' => '26', 'id' => 0], '28', true, 'A', null, true]);
 ok('niet terug naar zelfde platform', substr_count(ical_export($A), 'BEGIN:VEVENT'), 1); ok('wel naar ander platform', substr_count(ical_export($B), 'BEGIN:VEVENT'), 2); ok('geen gastnaam in agenda', str_contains(ical_export($B), 'Test'), false);
 ok('lege agenda geeft vrij', [sync_channel($A, fn() => "BEGIN:VCALENDAR\r\nEND:VCALENDAR"), is_free('26', $w(2), $w(3))], [true, true]);
 ok('interne adressen geweigerd', [safe_url('http://127.0.0.1/'), safe_url('http://169.254.169.254/'), safe_url('file:///etc/passwd')], [null, null, null]);

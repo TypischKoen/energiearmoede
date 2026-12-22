@@ -21,6 +21,12 @@ function ical_parse(string $ics): array {
     return $out;
 }
 /** Agenda voor een platform: alles behalve wat van dat platform zelf kwam. Zonder gastgegevens. */
+/** Vaste, niet te raden link met alle bezette dagen van een huis. */
+function ical_token(string $house): string { return substr(hash_hmac('sha256', $house, setting('ical_key')), 0, 32); }
+function ical_channel(string $token): ?array {
+    foreach (HOUSES as $h => $_) if (setting('ical_key') !== '' && hash_equals(ical_token((string)$h), $token)) return ['house' => (string)$h, 'id' => 0];
+    return row('SELECT * FROM channels WHERE token=?', [$token]);
+}
 function ical_export(array $ch): string {
     expire_requests();
     $r = rows("SELECT 'b'||id id,start,end FROM bookings WHERE house=? AND end>=? AND status IN " . HOLDING . " UNION ALL SELECT 'k'||id,start,end FROM blocks WHERE house=? AND end>=? AND (channel_id IS NULL OR channel_id<>?)", [$ch['house'], today(), $ch['house'], today(), $ch['id']]);
