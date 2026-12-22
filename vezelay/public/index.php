@@ -34,9 +34,10 @@ if (($seg[0] ?? '') === 'ical' && preg_match('/^([a-f0-9]{32})\.ics$/', $seg[1] 
 }
 if (($seg[0] ?? '') === 'cron' && hash_equals(setting('cron_key'), $seg[1] ?? '')) { tick(); exit('ok'); }
 register_shutdown_function('maybe_tick');
-if ($path === 'mollie' && $method === 'POST') {
-    // Alleen een seintje: of er echt betaald is, vragen we zelf aan Mollie
-    if (is_string($_POST['id'] ?? null) && $_POST['id'] !== '') check_payments(null, $_POST['id']);
+if ($path === 'stripe' && $method === 'POST') {
+    // Alleen een seintje: of er echt betaald is, vragen we zelf aan Stripe
+    $ref = json_decode((string)file_get_contents('php://input', false, null, 0, 200000), true)['data']['object']['id'] ?? '';
+    if (is_string($ref) && $ref !== '') check_payments(null, $ref);
     exit('ok');
 }
 if (($seg[0] ?? '') === 'beheer') { require ROOT . '/src/admin.php'; exit; }
@@ -60,14 +61,14 @@ lang($seg[0]);
 if (($seg[1] ?? '') === 'b' && ($b = row('SELECT * FROM bookings WHERE token=?', [$seg[2] ?? '']))) {
     expire_requests(); $id = (int)$b['id']; $here = url(lang() . "/b/{$b['token']}"); $err = null; $back = $_GET['betaald'] ?? null;
     header('Cache-Control: no-store'); header('Referrer-Policy: no-referrer'); header('X-Robots-Tag: noindex');
-    header("Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self' https:; frame-ancestors 'none'");
+    header("Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self' https://checkout.stripe.com https://payments.stripe.com; frame-ancestors 'none'");
     try {
         if ($back === '1' || transfer_pending($id)) check_payments($id);
         if ($method === 'POST') {
             $do = (string)($_POST['do'] ?? ''); $who = clean_line(is_string($_POST['who'] ?? null) ? $_POST['who'] : '');
             if (str_starts_with($do, 'sign') && ($_POST['v'] ?? '') !== md5($b['contract'])) redirect($here); // contract is intussen aangepast
             if (str_starts_with($do, 'sign') && $b['status'] === 'accepted' && !$b['signed']) { if ($who === '' || empty($_POST['agree'])) $err = 'sign'; else sign_contract($id, $who); }
-            if ($do === 'other') drop_transfers($id);
+            if ($do === 'other') drop_open($id);
             if (!$err && in_array($do, ['sign_pay', 'pay'], true) && rate_ok('pay', 20, 3600)) {
                 $b = row('SELECT * FROM bookings WHERE id=?', [$id]);
                 if ($b['signed'] || $b['status'] === 'paid') redirect(start_checkout($b) ?? "$here?betaald=1");

@@ -812,7 +812,7 @@ Privacy
 @privacy.body
 When you send a request or message, we keep your name, email address, phone number and what you write. We need this to answer you and arrange your booking. We don't send advertising.
 
-If you pay online, the payment goes through Mollie. Mollie receives your email address and the amount. We never see your bank details. We share nothing else with others.
+If you pay online, the payment goes through Stripe. Stripe receives your email address and the amount. We never see your bank details. We share nothing else with others.
 
 Other platforms that list the houses only see which days are taken. They don't see who is coming.
 
@@ -991,10 +991,13 @@ Agree, I will transfer it myself
 Pay {amount}
 
 @pay.note
-You pay securely through Mollie, with iDEAL | Wero.
+You pay securely through Stripe, with iDEAL | Wero.
 
 @pay.note.bank
-You pay securely through Mollie, where you choose between iDEAL | Wero and a bank transfer.
+You pay securely through Stripe, where you choose between iDEAL | Wero and a bank transfer.
+
+@pay.note.only
+You pay by bank transfer through Stripe. The next page shows where to send the money. Your booking is updated automatically.
 
 @pay.transfer
 Your bank transfer has not arrived yet. This usually takes one or two working days. You will get an email once the money is here.
@@ -1073,6 +1076,9 @@ You are getting {amount} back for your booking of the {house} ({from} to {to}).
 {reason}
 
 It usually arrives in your account within five to ten working days.
+
+@refund.stripe
+You will also get an email from Stripe, our payment service. Enter your bank account number there to receive the money.
 
 @refund.lines
 Deposit | Extra electricity ({kwh} kWh) | Extra firewood ({wood} x) | Other: {why}

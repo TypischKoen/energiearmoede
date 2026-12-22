@@ -17,15 +17,15 @@ $p = ['paydate' => $b['expires'] ? fmt_date(date('Y-m-d', (int)$b['expires'])) :
     <?php if ($err): ?><p class="err" role="alert"><?= e(t("err.$err")) ?></p><?php endif ?>
     <label><?= e(t('contract.name')) ?><input name="who" required maxlength="120" autocomplete="name" value="<?= e(is_string($_POST['who'] ?? null) ? $_POST['who'] : '') ?>"></label>
     <label class="check"><input type="checkbox" name="agree" value="1" required> <?= e(t('contract.agree')) ?></label>
-    <?php if ($due && mollie_on()): ?><button class="btn" name="do" value="sign_pay"><?= e(t('pay.sign_pay', $p)) ?></button><?php endif ?>
-    <button class="<?= mollie_on() ? 'recalc' : 'btn' ?>" name="do" value="sign_bank"><?= e(t('pay.sign_bank')) ?></button>
-    <?php if (mollie_on()): ?><p class="hint"><?= e(t(in_array('banktransfer', mollie_methods(), true) ? 'pay.note.bank' : 'pay.note')) ?></p><?php endif ?>
+    <?php if ($due && stripe_on()): ?><button class="btn" name="do" value="sign_pay"><?= e(t('pay.sign_pay', $p)) ?></button><?php endif ?>
+    <button class="<?= stripe_on() ? 'recalc' : 'btn' ?>" name="do" value="sign_bank"><?= e(t('pay.sign_bank')) ?></button>
+    <?php if (stripe_on()): ?><p class="hint"><?= e(t(match (true) { !in_array('customer_balance', stripe_methods(), true) => 'pay.note', stripe_methods() === ['customer_balance'] => 'pay.note.only', default => 'pay.note.bank' })) ?></p><?php endif ?>
   </form>
   <?php elseif ($due && !$busy): ?>
   <div class="paybox"><h2><?= e(t('pay.title')) ?></h2>
     <?php if ($got > 0): ?><p><?= e(t('pay.got', ['amount' => money($got)])) ?></p><?php endif ?>
     <p class="amount"><?= e(t("pay.{$due['kind']}", $p)) ?></p>
-    <?php if (mollie_on()): ?><form method="post" action="<?= e($here) ?>"><button class="btn" name="do" value="pay"><?= e(t('pay.button', $p)) ?></button></form><p class="hint"><?= e(t(in_array('banktransfer', mollie_methods(), true) ? 'pay.note.bank' : 'pay.note')) ?></p><?php endif ?>
+    <?php if (stripe_on()): ?><form method="post" action="<?= e($here) ?>"><button class="btn" name="do" value="pay"><?= e(t('pay.button', $p)) ?></button></form><p class="hint"><?= e(t(match (true) { !in_array('customer_balance', stripe_methods(), true) => 'pay.note', stripe_methods() === ['customer_balance'] => 'pay.note.only', default => 'pay.note.bank' })) ?></p><?php endif ?>
     <?php if (setting('iban') !== ''): ?><p><?= e(t('pay.bank', $p)) ?></p><?php endif ?></div>
   <?php elseif ($s === 'paid' && $own && !$due): ?><p class="pay"><?= e(t('pay.done')) ?></p><?php endif ?>
   <?php if (in_array($s, ['requested', 'accepted', 'paid'], true)): ?>

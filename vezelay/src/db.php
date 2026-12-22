@@ -12,7 +12,7 @@ function db(): PDO {
         if (!$db->query("SELECT 1 FROM sqlite_master WHERE name='ready'")->fetch()) { schema($db); seed($db); }
         $db->exec('COMMIT');
     }
-    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 3) migrate($db);
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 4) migrate($db);
     return $db;
 }
 function q(string $sql, array $p = []): PDOStatement { $s = db()->prepare($sql); $s->execute($p); return $s; }
@@ -58,6 +58,7 @@ function migrate(PDO $db): void {
     }
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 2) $db->exec("INSERT OR IGNORE INTO settings(k,v) VALUES('pay_days','7'); PRAGMA user_version=2;");
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 3) $db->exec("DELETE FROM settings WHERE k IN ('stripe_key','stripe_hook'); INSERT OR IGNORE INTO settings(k,v) VALUES('mollie_key',''),('mollie_methods',''),('mollie_day',''); PRAGMA user_version=3;");
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 4) $db->exec("DELETE FROM settings WHERE k LIKE 'mollie!_%' ESCAPE '!'; INSERT OR IGNORE INTO settings(k,v) VALUES('stripe_key',''),('stripe_methods',''),('stripe_day',''),('stripe_hook',''); PRAGMA user_version=4;");
     $db->exec('COMMIT');
 }
 

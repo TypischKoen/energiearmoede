@@ -812,7 +812,7 @@ Privacy
 @privacy.body
 Als je een aanvraag of bericht stuurt, bewaren we je naam, mailadres, telefoonnummer en wat je schrijft. Dat is nodig om je te antwoorden en je boeking te regelen. We sturen geen reclame.
 
-Betaal je online, dan gaat dat via Mollie. Mollie krijgt daarvoor je mailadres en het bedrag. Je bankgegevens zien wij niet. Verder geven we niets door aan anderen.
+Betaal je online, dan gaat dat via Stripe. Stripe krijgt daarvoor je mailadres en het bedrag. Je bankgegevens zien wij niet. Verder geven we niets door aan anderen.
 
 Platforms waar de huizen ook op staan, zien alleen welke dagen bezet zijn. Ze zien niet wie er komt.
 
@@ -991,10 +991,13 @@ Akkoord, ik maak het zelf over
 Betaal {amount}
 
 @pay.note
-Je betaalt veilig via Mollie, met iDEAL | Wero.
+Je betaalt veilig via Stripe, met iDEAL | Wero.
 
 @pay.note.bank
-Je betaalt veilig via Mollie. Daar kies je zelf: iDEAL | Wero of overmaken.
+Je betaalt veilig via Stripe. Daar kies je zelf: iDEAL | Wero of overmaken.
+
+@pay.note.only
+Je maakt het geld over via Stripe. Op de volgende pagina zie je waarheen. Je boeking wordt vanzelf bijgewerkt.
 
 @pay.transfer
 Je overboeking is nog niet binnen. Dat duurt meestal een of twee werkdagen. Je krijgt een mail zodra het geld er is.
@@ -1073,6 +1076,9 @@ Je krijgt {amount} terug voor je boeking van het {house} ({from} tot {to}).
 {reason}
 
 Het staat meestal binnen vijf tot tien werkdagen op je rekening.
+
+@refund.stripe
+Je krijgt nog een mail van Stripe, onze betaaldienst. Vul daar je rekeningnummer in, dan komt het geld naar je toe.
 
 @refund.lines
 Borg | Extra stroom ({kwh} kWh) | Extra hout ({wood} x) | Overig: {why}

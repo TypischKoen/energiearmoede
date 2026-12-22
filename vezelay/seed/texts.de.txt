@@ -812,7 +812,7 @@ Datenschutz
 @privacy.body
 Bei einer Anfrage oder Nachricht speichern wir Name, E-Mail-Adresse, Telefonnummer und den Text. Das brauchen wir, um zu antworten und die Buchung zu regeln. Wir verschicken keine Werbung.
 
-Online-Zahlungen laufen über Mollie. Mollie erhält dafür die E-Mail-Adresse und den Betrag. Bankdaten sehen wir nicht. Sonst geben wir nichts an andere weiter.
+Online-Zahlungen laufen über Stripe. Stripe erhält dafür die E-Mail-Adresse und den Betrag. Bankdaten sehen wir nicht. Sonst geben wir nichts an andere weiter.
 
 Andere Portale, auf denen die Häuser stehen, sehen nur, welche Tage belegt sind. Sie sehen nicht, wer kommt.
 
@@ -991,10 +991,13 @@ Zustimmen, ich überweise selbst
 {amount} bezahlen
 
 @pay.note
-Die Zahlung läuft sicher über Mollie, mit iDEAL | Wero.
+Die Zahlung läuft sicher über Stripe, mit iDEAL | Wero.
 
 @pay.note.bank
-Die Zahlung läuft sicher über Mollie. Dort wählt ihr zwischen iDEAL | Wero und Überweisung.
+Die Zahlung läuft sicher über Stripe. Dort wählt ihr zwischen iDEAL | Wero und Überweisung.
+
+@pay.note.only
+Ihr überweist das Geld über Stripe. Die Bankdaten stehen auf der nächsten Seite. Eure Buchung wird automatisch aktualisiert.
 
 @pay.transfer
 Die Überweisung ist noch nicht eingegangen. Das dauert meist ein bis zwei Werktage. Sobald das Geld da ist, kommt eine E-Mail.
@@ -1073,6 +1076,9 @@ ihr bekommt {amount} für eure Buchung zurück ({house}, {from} bis {to}).
 {reason}
 
 Das Geld ist meist nach fünf bis zehn Werktagen auf dem Konto.
+
+@refund.stripe
+Ihr bekommt noch eine E-Mail von Stripe, unserem Zahlungsdienst. Tragt dort eure Kontonummer ein, damit das Geld bei euch ankommt.
 
 @refund.lines
 Kaution | Zusätzlicher Strom ({kwh} kWh) | Zusätzliches Holz ({wood} x) | Sonstiges: {why}
