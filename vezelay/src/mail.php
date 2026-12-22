@@ -4,13 +4,14 @@ declare(strict_types=1);
 /** Afzender met naam tussen aanhalingstekens. Alleen gewone letters en geen komma: Namecheap weigert de mail anders ("Relaying not permitted"). */
 function mail_from(string $address): string { return '"' . trim(preg_replace('/[^A-Za-z0-9 .|&-]/', '', setting('mail_name'))) . "\" <$address>"; }
 /** Alles gaat uit vanaf het adres in de instellingen. Van mail aan gasten gaat een blinde kopie naar copy_to; mail aan onszelf stuurt de mailbox al door. */
-function send_mail(string $to, string $subject, string $body, string $replyTo = '', bool $keep = true): bool {
+function send_mail(string $to, string $subject, string $body, string $replyTo = '', bool $keep = true, bool $button = false): bool {
     $from = setting('email'); $subject = clean_line($subject, 200); $ok = false;
     if (filter_var($to, FILTER_VALIDATE_EMAIL) && filter_var($from, FILTER_VALIDATE_EMAIL) && !getenv('VEZELAY_NO_MAIL')) {
         $h = ['From' => mail_from($from), 'MIME-Version' => '1.0', 'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => '8bit'];
         if (filter_var($replyTo, FILTER_VALIDATE_EMAIL)) $h['Reply-To'] = $replyTo;
         if ($to !== $from && filter_var(setting('copy_to'), FILTER_VALIDATE_EMAIL)) $h['Bcc'] = setting('copy_to');
-        $ok = @mail($to, mb_encode_mimeheader($subject, 'UTF-8'), $body, $h, preg_match('/^[\w.+-]+@[\w.-]+$/', $from) ? "-f$from" : '');
+        $send = $body; if ($button) { $x = 'deel-' . bin2hex(random_bytes(12)); $h['Content-Type'] = "multipart/alternative; boundary=\"$x\""; $send = ''; foreach (['plain' => $body, 'html' => mail_html($body)] as $k => $v) $send .= "--$x\r\nContent-Type: text/$k; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n" . chunk_split(base64_encode($v)); $send .= "--$x--\r\n"; }
+        $ok = @mail($to, mb_encode_mimeheader($subject, 'UTF-8'), $send, $h, preg_match('/^[\w.+-]+@[\w.-]+$/', $from) ? "-f$from" : '');
     }
     q('INSERT INTO mails(rcpt,subject,body,ok,ts) VALUES(?,?,?,?,?)', [$to, $subject, $keep ? $body : '(niet bewaard)', $ok ? 1 : 0, time()]);
     return $ok;
@@ -27,7 +28,12 @@ function mail_guest(array $b, string $key, array $more = []): bool {
         'restdate' => fmt_date(max(rest_date($b), today()), true, $l), 'hours' => setting('hold_hours'), 'paydate' => $b['expires'] ? fmt_date(date('Y-m-d', (int)$b['expires']), true, $l) : '', 'link' => abs_url("$l/b/{$b['token']}"), 'contract' => contract_mail($b['contract']), 'phone' => setting('phone')];
     return send_mail($b['email'], t("mail.$key.subject", $p, $l), t("mail.$key.body", $p, $l) . "\n\n" . t('mail.sign', $p, $l), setting('email'));
 }
-function mail_owner(string $subject, string $body, string $replyTo = ''): bool { return send_mail(setting('email'), $subject, $body, $replyTo); }
+/** Zelfde mail met een grote knop in plaats van de link naar het beheer. */
+function mail_html(string $body): string {
+    $html = preg_replace('#(' . preg_quote(e(abs_url('beheer/boeking/')), '#') . '\d+)\s*$#', '</p><p style="margin:24px 0"><a href="$1" style="background:#5B2E31;color:#ffffff;padding:16px 28px;font-size:19px;font-weight:bold;text-decoration:none;display:inline-block">Open deze boeking</a></p><p>', e($body));
+    return '<!doctype html><html lang="nl"><body style="font-family:Arial,sans-serif;font-size:17px;line-height:1.5;color:#1d2422"><p>' . nl2br($html) . '</p></body></html>';
+}
+function mail_owner(string $subject, string $body, string $replyTo = ''): bool { return send_mail(setting('email'), $subject, $body, $replyTo, true, true); }
 function mail_request(array $b): void {
     mail_owner("Nieuwe aanvraag: {$b['name']}, huis {$b['house']}, " . fmt_date($b['start'], true, 'nl'), "{$b['name']} wil huis {$b['house']} van " . fmt_date($b['start'], true, 'nl') . ' tot ' . fmt_date($b['end'], true, 'nl') . ".\nPersonen: {$b['adults']} volwassenen, {$b['children']} kinderen\nE-mail: {$b['email']}\nTelefoon: {$b['phone']}\n\n{$b['message']}\n\n" . quote_text($b, 'nl') . "\n\nBekijken en goedkeuren:\n" . abs_url("beheer/boeking/{$b['id']}"), $b['email']);
 }

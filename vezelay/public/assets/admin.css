@@ -28,3 +28,4 @@ blockquote{margin:1rem 0;padding:1rem 1.3rem;background:var(--mist);max-width:62
 .admin .legend{flex-wrap:wrap;gap:.6rem 1.6rem}.admin .legend span{white-space:nowrap}.admin .tabs{margin-bottom:0}
 @media(max-width:800px){.bar nav{flex:0 0 100%}}
 .admin .split{padding:0;margin:1.5rem 0 0}.admin .save{max-width:none}
+.cards form{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:center;margin:0}@media(max-width:800px){.cards .btn,.cards form,.now .row .btn,.now .acts .btn{width:100%;text-align:center}.cards li{align-items:stretch}.cards form{justify-content:center}}

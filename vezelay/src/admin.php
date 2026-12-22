@@ -19,11 +19,16 @@ $eur = fn(int|string $c) => preg_replace('/,00$/', '', number_format($c / 100, 2
 function page(string $title, string $html, bool $nav = true): never {
     global $sec, $to; $f = $_SESSION['flash'] ?? null; unset($_SESSION['flash']); ?>
 <!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= e($title) ?> | Beheer</title><meta name="robots" content="noindex">
-<link rel="stylesheet" href="<?= asset('site.css') ?>"><link rel="stylesheet" href="<?= asset('admin.css') ?>"><link rel="icon" href="<?= asset('img/icon.svg') ?>"></head><body class="admin">
+<link rel="stylesheet" href="<?= asset('site.css') ?>"><link rel="stylesheet" href="<?= asset('admin.css') ?>"><link rel="icon" href="<?= asset('img/icon.svg') ?>">
+<link rel="manifest" href="<?= e($to('app.webmanifest')) ?>" crossorigin="use-credentials"><link rel="apple-touch-icon" href="<?= asset('img/app-192.png') ?>"><meta name="apple-mobile-web-app-title" content="Vezelay"><meta name="theme-color" content="#1F3A36"></head><body class="admin">
 <?php if ($nav): $cur = PARENT[$sec] ?? $sec; ?><header class="bar"><nav><?php foreach (NAV as $k => $n): ?><a href="<?= e($to($k)) ?>"<?= $cur === $k ? ' aria-current="page"' : '' ?>><?= e($n) ?></a><?php endforeach ?></nav>
 <a href="<?= e(url('nl/')) ?>" target="_blank" rel="noopener">Bekijk de website</a><form method="post" action="<?= e($to('uit')) ?>"><?= csrf() ?><button class="plain">Uitloggen</button></form></header><?php endif ?>
 <main><?php if ($f): ?><p class="<?= $f[1] ? 'err' : 'ok' ?>" role="status"><?= e($f[0]) ?></p><?php endif ?><h1><?= e($title) ?></h1><?= $html ?></main><script src="<?= asset('admin.js') ?>" defer></script></body></html><?php exit;
 }
+
+// Hiermee kan het beheer als icoon op een telefoon
+if ($sec === 'app.webmanifest') { header('Content-Type: application/manifest+json'); exit(json_encode(['name' => 'Beheer Vezelay', 'short_name' => 'Vezelay', 'lang' => 'nl', 'id' => $to(), 'start_url' => $to(), 'scope' => $to(), 'display' => 'standalone', 'background_color' => '#ffffff', 'theme_color' => '#1F3A36',
+    'icons' => array_map(fn($n) => ['src' => asset("img/app-$n.png"), 'sizes' => "{$n}x$n", 'type' => 'image/png', 'purpose' => 'any maskable'], [192, 512])], JSON_UNESCAPED_SLASHES)); }
 
 // Eerste keer: wachtwoord kiezen met de code uit data/instelcode.txt
 if (setting('password') === '' || is_file(setup_file())) {
@@ -58,13 +63,14 @@ if (!logged_in()) {
     }
     if ($post && $sec === 'login') {
         if (!rate_ok('login', 8, 900)) $flash('Te veel pogingen. Wacht een kwartier.', 'login', true);
-        if (login((string)($_POST['pw'] ?? ''))) redirect($to());
+        if (login((string)($_POST['pw'] ?? ''))) { if (isset($_POST['stay'])) stay(); $go = $_SESSION['na'] ?? ''; unset($_SESSION['na']); redirect($to($go)); }
         $flash('Dit wachtwoord klopt niet.', 'login', true);
     }
+    if ($sec === 'boeking' && !$post) $_SESSION['na'] = "boeking/$id"; // na het inloggen meteen door naar de boeking uit de mail
     if ($sec !== 'login') redirect($to('login'));
-    page('Inloggen', '<form method="post" class="small">' . csrf() . '<label>Wachtwoord<input type="password" name="pw" required autofocus autocomplete="current-password"></label><button class="btn">Inloggen</button></form><p><a href="' . e($to('vergeten')) . '">Wachtwoord vergeten?</a></p>', false);
+    page('Inloggen', '<form method="post" class="small">' . csrf() . '<label>Wachtwoord<input type="password" name="pw" required autofocus autocomplete="current-password"></label><label class="check"><input type="checkbox" name="stay" value="1" checked> Ingelogd blijven op dit apparaat</label><p class="hint">Vink dit uit op een computer die niet van jou is.</p><button class="btn">Inloggen</button></form><p><a href="' . e($to('vergeten')) . '">Wachtwoord vergeten?</a></p>', false);
 }
-if ($sec === 'uit' && $post) { $_SESSION = []; session_destroy(); redirect($to('login')); }
+if ($sec === 'uit' && $post) { logout(); redirect($to('login')); }
 if (in_array($sec, ['login', 'instellen', 'vergeten', 'herstel'], true)) redirect($to());
 
 $range = fn(string $a, string $b) => e(fmt_date($a, false) . ' - ' . fmt_date($b));
@@ -75,15 +81,21 @@ ob_start();
 switch ($sec) {
 case '':
     expire_requests();
-    echo '<p class="acts"><a class="btn" href="' . e($to('nieuw')) . '">Nieuwe boeking invoeren</a></p>';
     foreach (conflicts() as $c) echo '<p class="err">Let op, dubbel geboekt: ' . plate($c['house']) . ' ' . e($c['name']) . ' (' . $range($c['start'], $c['end']) . ') botst met ' . e($c['channel'] ?? 'een blokkade') . ' (' . $range($c['kstart'], $c['kend']) . '). Bel een van de gasten.</p>';
-    $card = function (array $b, string $what, string $btn) use ($to, $huis, $range) { echo '<li><div><strong>' . e($b['name']) . '</strong><span>' . $huis($b) . ', ' . $range($b['start'], $b['end']) . '</span><p>' . e($what) . '</p></div><a class="btn" href="' . e($to("boeking/{$b['id']}")) . '">' . e($btn) . '</a></li>'; };
+    $card = function (array $b, string $what, string $btn, int $money = 0) use ($to, $huis, $range, $eur) { $open = '<a class="' . ($money ? 'more' : 'btn') . '" href="' . e($to("boeking/{$b['id']}")) . '">' . e($btn) . '</a>';
+        if ($money) $open = '<form method="post" action="' . e($to("boeking/{$b['id']}")) . '">' . csrf() . '<input type="hidden" name="nonce" value="' . bin2hex(random_bytes(8)) . '"><input type="hidden" name="amount" value="' . e($eur($money)) . '"><button class="btn" name="do" value="bank" data-confirm="Heb je ' . e(money($money)) . ' van ' . e($b['name']) . ' op je bankrekening zien staan?">' . e(money($money)) . ' is binnen</button> ' . $open . '</form>';
+        echo '<li><div><strong>' . e($b['name']) . '</strong><span>' . $huis($b) . ', ' . $range($b['start'], $b['end']) . '</span><p>' . e($what) . '</p></div>' . $open . '</li>'; };
     ob_start();
     foreach (rows("SELECT * FROM bookings WHERE status='requested' ORDER BY created") as $b) $b['source'] === 'beheer' ? $card($b, 'Je hebt deze boeking ingevoerd. Het contract is nog niet verstuurd.', 'Contract nakijken') : $card($b, 'Wil graag komen. Beslis voor ' . date('j-n', (int)$b['expires']) . ' om ' . date('H:i', (int)$b['expires']) . ' uur, daarna komt de week weer vrij.', 'Bekijken en beslissen');
-    foreach (rows("SELECT * FROM bookings WHERE status='accepted' ORDER BY start") as $b) $card($b, ($b['signed'] ? 'Is akkoord met het contract, maar het geld is nog niet binnen.' : 'Heeft het contract gekregen, maar is nog niet akkoord.') . ($b['expires'] && !received((int)$b['id']) ? ' Vervalt vanzelf na ' . fmt_date(date('Y-m-d', (int)$b['expires']), false) . '.' : ''), 'Openen');
-    foreach (rows("SELECT * FROM bookings WHERE status='paid' AND end>=? ORDER BY start", [today()]) as $b) if (($n = next_payment($b)) && rest_date($b) < today()) $card($b, 'Moet nog ' . money($n['cents']) . ' betalen. Dat had al binnen moeten zijn.', 'Openen');
+    foreach (rows("SELECT * FROM bookings WHERE status='accepted' ORDER BY start") as $b) $card($b, ($b['signed'] ? 'Is akkoord met het contract, maar het geld is nog niet binnen.' : 'Heeft het contract gekregen, maar is nog niet akkoord.') . ($b['expires'] && !received((int)$b['id']) ? ' Vervalt vanzelf na ' . fmt_date(date('Y-m-d', (int)$b['expires']), false) . '.' : ''), 'Openen', $b['signed'] ? (int)(next_payment($b)['cents'] ?? 0) : 0);
+    foreach (rows("SELECT * FROM bookings WHERE status='paid' AND end>=? ORDER BY start", [today()]) as $b) if (($n = next_payment($b)) && add_days(rest_date($b), -14) <= today()) $card($b, 'Moet nog ' . money($n['cents']) . ' betalen' . (rest_date($b) < today() ? '. Dat had al binnen moeten zijn.' : ', uiterlijk ' . fmt_date(rest_date($b), false) . '.'), 'Openen', $n['cents']);
     foreach (rows("SELECT * FROM bookings WHERE settled=0 AND ((status='paid' AND end<=?) OR status='cancelled') AND EXISTS(SELECT 1 FROM payments p WHERE p.booking_id=bookings.id AND p.status='paid') ORDER BY end", [today()]) as $b) $card($b, $b['status'] === 'paid' ? 'Is vertrokken. Betaal de borg terug.' : 'Heeft geannuleerd. Kijk of er geld terug moet.', 'Afhandelen');
     $x = ob_get_clean(); echo '<h2>Wat moet je doen?</h2>' . ($x !== '' ? "<ul class=\"cards\">$x</ul>" : '<p class="allok">Niets. Alles is bijgewerkt.</p>');
+    echo '<p class="acts"><a class="btn" href="' . e($to('nieuw')) . '">Nieuwe boeking invoeren</a></p>';
+    echo '<h2>Wie komt er?</h2>'; $r = rows("SELECT * FROM bookings WHERE status='paid' AND end>=? ORDER BY start", [today()]);
+    if (!$r) echo '<p class="hint">Nog geen vaste boekingen.</p>';
+    else { echo '<table class="list"><thead><tr><th>Wanneer</th><th>Huis</th><th>Gast</th><th>Betaald</th></tr></thead><tbody>'; foreach ($r as $b) echo '<tr><td>' . $range($b['start'], $b['end']) . '</td><td>' . $huis($b) . '</td><td><a href="' . e($to("boeking/{$b['id']}")) . '">' . e($b['name']) . '</a>, ' . ((int)$b['adults'] + (int)$b['children']) . ' pers.</td><td>' . (!in_array($b['source'], OWN, true) ? 'via ' . e($b['source']) : (($n = next_payment($b)) ? 'nog ' . e(money($n['cents'])) . ' voor ' . e(fmt_date($n['by'], false)) : 'alles')) . '</td></tr>'; echo '</tbody></table>'; }
+    echo '<p><a href="' . e($to('oud')) . '">Oude en afgewezen boekingen</a></p>';
     $todo = [];
     if (setting('iban') === '') $todo[] = ['Vul je rekeningnummer in. Zonder kun je geen contract versturen.', 'instellingen/betalen'];
     if (setting('address') === '') $todo[] = ['Vul je adres in. Dat staat onder het contract.', 'instellingen/gegevens'];
@@ -95,10 +107,6 @@ case '':
     if (val('SELECT ok FROM mails ORDER BY id DESC LIMIT 1') === 0) $todo[] = ['De laatste mail is niet verstuurd. Kijk welke dat was.', 'instellingen/mails'];
     if (setting('live') !== '1') $todo[] = ['De site is nog verborgen voor Google.', 'instellingen/google'];
     if ($todo) { echo '<section class="todo"><h2>Nog regelen</h2><ul>'; foreach ($todo as [$m, $w]) echo '<li><a href="' . e($to($w)) . '">' . e($m) . '</a></li>'; echo '</ul></section>'; }
-    echo '<h2>Wie komt er?</h2>'; $r = rows("SELECT * FROM bookings WHERE status='paid' AND end>=? ORDER BY start", [today()]);
-    if (!$r) echo '<p class="hint">Nog geen vaste boekingen.</p>';
-    else { echo '<table class="list"><thead><tr><th>Wanneer</th><th>Huis</th><th>Gast</th><th>Betaald</th></tr></thead><tbody>'; foreach ($r as $b) echo '<tr><td>' . $range($b['start'], $b['end']) . '</td><td>' . $huis($b) . '</td><td><a href="' . e($to("boeking/{$b['id']}")) . '">' . e($b['name']) . '</a>, ' . ((int)$b['adults'] + (int)$b['children']) . ' pers.</td><td>' . (!in_array($b['source'], OWN, true) ? 'via ' . e($b['source']) : (($n = next_payment($b)) ? 'nog ' . e(money($n['cents'])) . ' voor ' . e(fmt_date($n['by'], false)) : 'alles')) . '</td></tr>'; echo '</tbody></table>'; }
-    echo '<p><a href="' . e($to('oud')) . '">Oude en afgewezen boekingen</a></p>';
     $title = 'Hallo Koert'; break;
 
 case 'oud':

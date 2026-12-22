@@ -12,7 +12,7 @@ function db(): PDO {
         if (!$db->query("SELECT 1 FROM sqlite_master WHERE name='ready'")->fetch()) { schema($db); seed($db); }
         $db->exec('COMMIT');
     }
-    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 8) migrate($db);
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 9) migrate($db);
     return $db;
 }
 function q(string $sql, array $p = []): PDOStatement { $s = db()->prepare($sql); $s->execute($p); return $s; }
@@ -63,6 +63,7 @@ function migrate(PDO $db): void {
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 6) $db->exec("INSERT OR IGNORE INTO settings(k,v) VALUES('siret',''); PRAGMA user_version=6;");
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 7) $db->exec("DELETE FROM settings WHERE k LIKE 'stripe!_%' ESCAPE '!'; DELETE FROM payments WHERE status<>'paid'; PRAGMA user_version=7;");
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 8) $db->exec("INSERT OR IGNORE INTO settings(k,v) VALUES('stripe_key',''),('stripe_methods',''),('stripe_day',''),('stripe_hook',''); PRAGMA user_version=8;");
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 9) $db->exec('CREATE TABLE IF NOT EXISTS logins(hash TEXT PRIMARY KEY, until INTEGER NOT NULL); PRAGMA user_version=9;');
     $db->exec('COMMIT');
 }
 
