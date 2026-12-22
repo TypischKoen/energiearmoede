@@ -1,5 +1,5 @@
 <section class="hero"><?= pic('winter', t('nav.vezelay'), '100vw', true) ?><div class="wrap"><h1><?= e(t('vez.title')) ?></h1><p><?= e(t('vez.intro')) ?></p></div></section>
-<section class="wrap split"><div class="prose first"><h2><?= e(t('vez.light')) ?></h2><?= rich(t('vez.light.t')) ?></div><?= pic('schip', t('vez.title'), '(max-width:860px) 100vw, 45vw') ?></section>
+<section class="wrap split"><div class="prose first"><h2><?= e(t('vez.light')) ?></h2><?= rich(t('vez.light.t')) ?></div><?= nave_pic('(max-width:860px) 100vw, 45vw') ?></section>
 <section class="wrap split rev"><?= pic('koor', t('vez.title'), '(max-width:860px) 100vw, 45vw') ?><div class="prose"><h2><?= e(t('vez.visit')) ?></h2><?= rich(t('vez.visit.t')) ?><h3><?= e(t('vez.practical')) ?></h3><?= rich(t('vez.practical.t')) ?></div></section>
 <?php $caps = table_rows(t('vez.capitals'), 4); $at = []; foreach ($caps as [$c, $n]) if (preg_match('/^([LR])([1-9])$/', $c, $m)) $at[$m[1]][$m[2]][] = $n; ?>
 <section class="stones"><div class="wrap">

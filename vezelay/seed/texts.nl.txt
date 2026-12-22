@@ -1829,3 +1829,30 @@ Restaurants in en rond Vézelay: zes adressen van ons
 
 @seo.tip-eat.desc
 Waar eet je goed in Vézelay en de dorpen eromheen? Zes restaurants die de eigenaar aanraadt, van dorpscafé tot uitgebreid tafelen.
+
+@sky.set
+Vandaag gaat de zon in Saint-Père onder om {set}.
+
+@sky.dark
+In Saint-Père is het nu donker. Morgen komt de zon op om {rise}.
+
+@sky.early
+In Saint-Père slaapt iedereen nog. De zon komt op om {rise}.
+
+@sky.light
+Rond kwart voor twee ligt er deze dagen een pad van zonlicht door de basiliek.
+
+@sky.mary
+Het is de feestdag van Maria Magdalena, en dat vieren ze boven op de heuvel.
+
+@sky.stars
+Vannacht vallen er sterren. Achter het huis is het donker genoeg.
+
+@sky.turn
+De kortste dag is geweest, vanaf nu wordt het elke dag een beetje lichter.
+
+@sky.full
+En het is volle maan.
+
+@sky.map
+Schatkaart

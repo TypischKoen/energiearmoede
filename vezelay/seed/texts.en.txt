@@ -1829,3 +1829,30 @@ Restaurants in and around Vézelay: six of our own tips
 
 @seo.tip-eat.desc
 Where do you eat well in Vézelay and the villages around it? Six restaurants recommended by the owner, from village café to a proper long dinner.
+
+@sky.set
+Today the sun sets in Saint-Père at {set}.
+
+@sky.dark
+It is dark in Saint-Père now. The sun comes up tomorrow at {rise}.
+
+@sky.early
+Everyone in Saint-Père is still asleep. The sun comes up at {rise}.
+
+@sky.light
+Around a quarter to two these days, a path of sunlight runs through the basilica.
+
+@sky.mary
+It is the feast of Mary Magdalene, and they celebrate it up on the hill.
+
+@sky.stars
+There are shooting stars tonight. Behind the house it is dark enough.
+
+@sky.turn
+The shortest day is behind us, from now on there is a little more light every day.
+
+@sky.full
+And the moon is full.
+
+@sky.map
+Treasure map

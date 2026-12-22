@@ -1,6 +1,6 @@
 <?php $free = array_filter(weeks(), fn($w) => in_array(true, $w['free'], true)); $low = price_range(); ?>
-<section class="hero">
-  <?= pic('rivier-herfst', t('river.4.t'), '(max-aspect-ratio:2/1) 220vh, 100vw', true) ?>
+<?php $sky = sky() ?><section class="hero sky-<?= $sky['part'] ?>">
+  <?= pic('rivier-herfst', t('river.4.t'), '(max-aspect-ratio:2/1) 220vh, 100vw', true) ?><?= sky_layer($sky) ?>
   <div class="wrap"><h1><?= e(t('hero.title')) ?></h1><p><?= e(t('hero.sub')) ?></p></div>
 </section>
 <?php if ($free): ?>
@@ -50,7 +50,7 @@
 </section>
 
 <section class="nave">
-  <?= pic('schip', t('vez.title'), '(max-width:860px) 100vw, 50vw') ?>
+  <?= nave_pic('(max-width:860px) 100vw, 50vw') ?>
   <div><h2><?= e(t('home.vez.title')) ?></h2><?= rich(t('home.vez.t')) ?><a class="more" href="<?= e(page_url('vezelay')) ?>"><?= e(t('home.vez.cta')) ?></a></div>
 </section>
 

@@ -1829,3 +1829,30 @@ Restaurants à Vézelay et alentours : nos six adresses
 
 @seo.tip-eat.desc
 Où bien manger à Vézelay et dans les villages voisins ? Six restaurants conseillés par le propriétaire, du café de village à la bonne table.
+
+@sky.set
+Aujourd’hui, le soleil se couche à {set} à Saint-Père.
+
+@sky.dark
+Il fait nuit à Saint-Père. Demain, le soleil se lève à {rise}.
+
+@sky.early
+À Saint-Père, tout le monde dort encore. Le soleil se lève à {rise}.
+
+@sky.light
+Ces jours-ci, vers deux heures moins le quart, un chemin de lumière traverse la basilique.
+
+@sky.mary
+C’est la fête de Marie-Madeleine, et on la célèbre là-haut sur la colline.
+
+@sky.stars
+Cette nuit, il y a des étoiles filantes. Derrière la maison, il fait assez noir.
+
+@sky.turn
+Le jour le plus court est passé, la lumière revient un peu chaque jour.
+
+@sky.full
+Et c’est la pleine lune.
+
+@sky.map
+Carte au trésor
