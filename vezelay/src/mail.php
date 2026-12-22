@@ -26,7 +26,7 @@ function quote_text(array $b, string $l): string {
 function guest_vars(array $b, array $more = []): array {
     $l = $b['lang']; $left = max(0, grand($b) - received((int)$b['id']));
     return $more + ['name' => $b['name'], 'house' => house_name($b['house'], $l), 'from' => fmt_date($b['start'], true, $l), 'to' => fmt_date($b['end'], true, $l), 'quote' => quote_text($b, $l), 'left' => money($left, $l),
-        'restdate' => fmt_date(max(rest_date($b), today()), true, $l), 'hours' => setting('hold_hours'), 'paydate' => $b['expires'] ? fmt_date(date('Y-m-d', (int)$b['expires']), true, $l) : '', 'link' => abs_url("$l/b/{$b['token']}"), 'contract' => contract_mail($b['contract']), 'phone' => setting('phone'), 'eigen' => in_array($b['source'], OWN, true) ? 1 : 0];
+        'restdate' => fmt_date(max(rest_date($b), today()), true, $l), 'hours' => setting('hold_hours'), 'paydate' => $b['expires'] ? fmt_date(date('Y-m-d', (int)$b['expires']), true, $l) : '', 'link' => abs_url("$l/b/{$b['token']}"), 'contract' => contract_mail($b['contract']), 'phone' => setting('phone'), 'mail' => 1, 'eigen' => in_array($b['source'], OWN, true) ? 1 : 0];
 }
 function mail_guest(array $b, string $key, array $more = []): bool {
     if ($b['email'] === '') return false;

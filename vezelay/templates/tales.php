@@ -1,0 +1,1 @@
+<?php foreach (STORY_PAGES as $n => [$f]): if (($story ?? null) === $n) continue; ?><a href="<?= e(story_url($n)) ?>"><?= story_photo($f, '') ?><h3><?= e(t("story.$n.head")) ?></h3></a><?php endforeach ?>

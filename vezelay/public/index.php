@@ -24,9 +24,7 @@ function render(string $tpl, array $v = [], int $code = 200): never {
 
 if ($path === 'robots.txt') { header('Content-Type: text/plain'); exit(setting('live') === '1' ? "User-agent: *\nDisallow: " . url('beheer') . "\nSitemap: " . abs_url('sitemap.xml') . "\n" : "User-agent: *\nDisallow: /\n"); }
 if ($path === 'sitemap.xml') {
-    header('Content-Type: application/xml'); echo '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
-    foreach (SLUGS as $l => $s) foreach ($s as $x) echo '<url><loc>' . e(abs_url("$l/$x")) . '</loc></url>';
-    exit('</urlset>');
+    header('Content-Type: application/xml; charset=utf-8'); exit(sitemap());
 }
 if (($seg[0] ?? '') === 'api' && ($seg[1] ?? '') === 'v1') api($method, array_slice($seg, 2));
 if (($seg[0] ?? '') === 'ical' && preg_match('/^([a-f0-9]{32})\.ics$/', $seg[1] ?? '', $m) && ($c = ical_channel($m[1]))) {
@@ -43,9 +41,10 @@ if ($path === 'stripe' && $method === 'POST') {
 if (($seg[0] ?? '') === 'beheer') { require ROOT . '/src/admin.php'; exit; }
 
 // Oude adressen van de WordPress-site
-$old = ['rivierhuis' => ['nl', '26'], 'vissershuis' => ['nl', '28'], 'prijzen' => ['nl', 'book'], 'praktisch' => ['nl', 'practical'], 'auto' => ['nl', 'practical'], 'ov' => ['nl', 'practical'], 'bereikbaarheid' => ['nl', 'practical'], 'vezelay' => ['nl', 'vezelay'], 'mariamagdalena' => ['nl', 'vezelay'], 'sabbatical' => ['nl', 'vezelay'], 'arthur' => ['nl', 'vezelay'], '26info' => ['nl', '26'], '28info' => ['nl', '28'], 'e/riverhouse' => ['en', '26'], 'e/fisherhouse' => ['en', '28'], 'e/prices' => ['en', 'book'],
+$old = ['rivierhuis' => ['nl', '26'], 'vissershuis' => ['nl', '28'], 'prijzen' => ['nl', 'book'], 'praktisch' => ['nl', 'practical'], 'auto' => ['nl', 'practical'], 'ov' => ['nl', 'practical'], 'bereikbaarheid' => ['nl', 'practical'], 'vezelay' => ['nl', 'vezelay'], 'sabbatical' => ['nl', 'vezelay'], 'contact' => ['nl', 'contact'], '26info' => ['nl', '26'], '28info' => ['nl', '28'], 'e/riverhouse' => ['en', '26'], 'e/fisherhouse' => ['en', '28'], 'e/prices' => ['en', 'book'],
     'd/flusshaus' => ['de', '26'], 'd/fischerhaus' => ['de', '28'], 'd/preise' => ['de', 'book'], 'f/maison-riviere' => ['fr', '26'], 'f/maison-pecheur' => ['fr', '28'], 'f/prix' => ['fr', 'book'], 'e' => ['en', 'home'], 'd' => ['de', 'home'], 'f' => ['fr', 'home']];
 if (isset($old[$path])) redirect(page_url($old[$path][1], $old[$path][0]), 301);
+if ($n = ['mariamagdalena' => 5, 'arthur' => 3][$path] ?? 0) redirect(story_url($n, 'nl'), 301);
 $old = ['omgeving' => '', 'doen' => '', 'zien' => '#trips', 'wandelen' => '#walk', 'fietsen' => '#bike', 'kanoen' => '#canoe', 'zwemmen' => '#swim', 'eten' => '#eat', 'markten' => '#eat', 'bodemschatten' => '#nature', 'vanalles' => '#nature', 'laagseizoen' => ''];
 if (isset($old[$path])) redirect(page_url('area', 'nl') . $old[$path], 301);
 // Alles onder /nieuw stond op de testsite. De rest van de oude site gaat naar de pagina die er het meest op lijkt
@@ -87,6 +86,7 @@ if (($seg[1] ?? '') === 'b' && ($b = row('SELECT * FROM bookings WHERE token=?',
     if (($seg[3] ?? '') === 'contract' && $b['contract'] !== '') render('contract-page', ['page' => null, 'b' => $b, 'title' => t('contract.title')]);
     render('status', ['page' => null, 'b' => $b, 'err' => $err, 'back' => $back, 'title' => t('status.title', ['house' => house_name($b['house'])])]);
 }
+if (count($seg) === 3 && $seg[1] === SLUGS[lang()]['stories']) foreach (STORY_PAGES as $n => [, $s]) if ($s[lang()] === $seg[2]) render('story', ['page' => 'stories', 'story' => $n, 'title' => t("story.$n.head")]);
 $page = count($seg) > 2 ? false : array_search($seg[1] ?? '', SLUGS[lang()], true);
 if ($page === false) render('404', ['page' => null, 'title' => t('404.title')], 404);
 $page = (string)$page;

@@ -19,7 +19,7 @@ Vézelay
 @nav.practical
 Praktisch
 @hero.title
-Twee oude huizen aan de rivier
+Twee oude vakantiehuizen aan de rivier
 @hero.sub
 Saint-Père, aan de voet van Vézelay, in het hart van Bourgondië
 @hero.house
@@ -1199,7 +1199,7 @@ Hoe in Saint-Père de eeuwen voorbij stroomden
 @story.1.body
 Dag {name},
 
-Over een week of zes ben je hier. Tot die tijd stuur ik je af en toe een verhaal over de plek waar je straks zit. Dit is het eerste.
+{mail|Over een week of zes ben je hier. Tot die tijd stuur ik je af en toe een verhaal over de plek waar je straks zit. Dit is het eerste.|}
 
 Al in de prehistorie leefden er mensen langs de oevers van de Cure. Het was de tijd van de mammoeten en de bizons, zo'n 30.000 jaar geleden. 's Winters bewoonden ze de ingangen van de grotten van Arcy, een eind stroomafwaarts, en stroopten al vissend en jagend de rivier af. In de warme zomers woonden ze waarschijnlijk in hutjes langs het water. Handig vanwege drinkwater, vis en was.
 
@@ -1275,7 +1275,7 @@ Is koning Arthur bij Saint-Père gestorven?
 @story.3.body
 Dag {name},
 
-Nog een week of twee. Tijd voor een raadsel dat je hier zelf kunt gaan onderzoeken.
+{mail|Nog een week of twee. |}Tijd voor een raadsel dat je hier zelf kunt gaan onderzoeken.
 
 De legendarische koning Arthur leidde een leven zo spectaculair, heldhaftig en nobel, dat de legendemakers er tot op de dag van vandaag niet over uitgeschreven raken. Als we terugkeren tot de oudste bronnen doemen uit de mist van fantasie mogelijk flarden realiteit op, die wellicht mondeling zijn overgeleverd uit de zesde eeuw.
 
@@ -1381,3 +1381,111 @@ Stuur geen verhalen meer
 
 @story.off.done
 Je krijgt geen verhalen meer. Mails over je boeking komen gewoon door.
+
+@footer.what
+Twee vakantiehuizen onder Vézelay, in Bourgondië
+
+@seo.name
+Vakantiehuizen Vézelay
+
+@seo.home.title
+Vakantiehuis Vézelay huren, aan de rivier in Bourgondië
+
+@seo.home.desc
+Twee vakantiehuizen voor 7 personen aan de rivier de Cure in Saint-Père, onder Vézelay. Met kano's, fietsen en houtkachel. Direct boeken bij de eigenaar.
+
+@seo.26.title
+Vakantiehuis aan de rivier bij Vézelay | Rivierhuis, 7 pers.
+
+@seo.26.desc
+Oud boerenhuis met terras boven de Cure in Saint-Père, onder Vézelay. Tot 7 personen, houtkachels, kano's, fietsen en wifi. Bekijk foto's en prijzen.
+
+@seo.28.title
+Vakantiehuis met tuin aan de rivier, Vézelay | Vissershuis
+
+@seo.28.desc
+Vissershuis met vier slaapkamers, eigen erf en een zonnige tuin aan de Cure. Tot 7 personen, in Saint-Père bij Vézelay. Bekijk foto's en vrije weken.
+
+@seo.book.title
+Prijzen en vrije weken | Vakantiehuis Vézelay
+
+@seo.book.desc
+Bekijk per week wat vrij is en wat het kost. Boek direct bij de eigenaar en betaal met iDEAL, Bancontact of bankoverschrijving.
+
+@seo.area.title
+Wandelen, kanoën en fietsen rond Vézelay en de Morvan
+
+@seo.area.desc
+Wandelroutes vanaf de voordeur, kanoën en zwemmen in de Cure, fietsen, markten en uitstapjes rond Vézelay en in de Morvan. Tips van de eigenaar.
+
+@seo.vezelay.title
+Basiliek van Vézelay: het licht, de beelden en bezoektips
+
+@seo.vezelay.desc
+Wat je moet zien in de basiliek van Maria Magdalena in Vézelay: het lichtpad rond 24 juni, de mooiste kapitelen en tips voor je bezoek.
+
+@seo.practical.title
+Reis naar Vézelay met auto of trein, en praktische tips
+
+@seo.practical.desc
+Hoe kom je in Saint-Père bij Vézelay? Route met de auto of trein, boodschappen en markten, en wat je meeneemt naar het vakantiehuis.
+
+@seo.faq.title
+Veelgestelde vragen | Vakantiehuis Vézelay
+
+@seo.faq.desc
+Antwoorden over boeken, bedden, honden, de rivier en de reis naar onze vakantiehuizen in Saint-Père bij Vézelay.
+
+@seo.contact.title
+Contact met de eigenaar | Vakantiehuis Vézelay
+
+@seo.contact.desc
+Vraag over de vakantiehuizen in Saint-Père bij Vézelay? Bel of mail Koert van der Velde, de eigenaar.
+
+@seo.stories.title
+Verhalen over Vézelay, Saint-Père en de Morvan
+
+@seo.stories.desc
+Hoe Maria Magdalena in Vézelay terechtkwam, waarom Parijs stookte op hout uit de Cure en of koning Arthur hier ligt. Verhalen van Koert van der Velde.
+
+@seo.story1.title
+Geschiedenis van Saint-Père en Les Fontaines Salées
+
+@seo.story1.desc
+Van mammoetjagers tot Romeinse baden en Noormannen: hoe in Saint-Père bij Vézelay de eeuwen voorbij stroomden.
+
+@seo.story3.title
+Koning Arthur en Avallon: ligt hij bij Vézelay begraven?
+
+@seo.story3.desc
+Was het eiland Avalon in werkelijkheid Avallon in Bourgondië? Op zoek naar koning Arthur rond Vézelay, met schatkaart.
+
+@seo.story4.title
+Houtvlotten op de Cure: hoe de Morvan Parijs verwarmde
+
+@seo.story4.desc
+Bijna 400 jaar lang dreef brandhout uit de Morvan over de Cure naar Parijs. Het verhaal van de houtvlotten en het Lac des Settons.
+
+@seo.story5.title
+Maria Magdalena in Vézelay: het verhaal van de relikwieën
+
+@seo.story5.desc
+Hoe kwamen de botten van Maria Magdalena in Vézelay? Over een slimme abt, een monnik met een lijk en miljoenen pelgrims.
+
+@stories.title
+Verhalen uit de streek
+
+@stories.intro
+Koert schrijft voor zijn gasten over de plek waar de huizen staan. Je leest ze hier ook als je nog niet geboekt hebt.
+
+@stories.by
+Geschreven door Koert van der Velde
+
+@stories.stay
+Slapen waar het gebeurde?
+
+@stories.stay.t
+Onze twee vakantiehuizen staan aan de Cure in Saint-Père, onder Vézelay. Elk huis is voor maximaal 7 personen.
+
+@stories.more
+Lees verder

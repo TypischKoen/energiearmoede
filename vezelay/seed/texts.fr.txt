@@ -19,7 +19,7 @@ Vézelay
 @nav.practical
 Pratique
 @hero.title
-Deux vieilles maisons au bord de la rivière
+Deux gîtes anciens au bord de la rivière
 @hero.sub
 Saint-Père, au pied de Vézelay, au cœur de la Bourgogne
 @hero.house
@@ -1199,7 +1199,7 @@ Comment les siècles ont coulé à Saint-Père
 @story.1.body
 Bonjour {name},
 
-Dans six semaines environ, vous serez ici. D’ici là, je vous enverrai de temps en temps une histoire sur l’endroit où vous allez séjourner. Voici la première.
+{mail|Dans six semaines environ, vous serez ici. D’ici là, je vous enverrai de temps en temps une histoire sur l’endroit où vous allez séjourner. Voici la première.|}
 
 Dès la préhistoire, des gens vivaient sur les rives de la Cure. C’était le temps des mammouths et des bisons, il y a environ 30 000 ans. L’hiver, ils habitaient l’entrée des grottes d’Arcy, un peu en aval, et parcouraient la rivière en pêchant et en chassant. Pendant les étés chauds, ils vivaient sans doute dans des huttes au bord de l’eau. Pratique pour boire, pêcher et faire la lessive.
 
@@ -1275,7 +1275,7 @@ Le roi Arthur est-il mort près de Saint-Père ?
 @story.3.body
 Bonjour {name},
 
-Plus que deux semaines environ. C’est le moment d’une énigme sur laquelle vous pourrez enquêter ici.
+{mail|Plus que deux semaines environ. |}C’est le moment d’une énigme sur laquelle vous pourrez enquêter ici.
 
 Le légendaire roi Arthur a mené une vie si spectaculaire, héroïque et noble qu’on n’a toujours pas fini d’en écrire l’histoire. Si l’on revient aux sources les plus anciennes, des bribes de réalité surgissent peut-être de la brume de l’imagination, transmises de bouche à oreille depuis le VIe siècle.
 
@@ -1381,3 +1381,111 @@ Ne plus recevoir d’histoires
 
 @story.off.done
 Vous ne recevrez plus d’histoires. Les mails sur votre réservation continueront d’arriver.
+
+@footer.what
+Deux gîtes au pied de Vézelay, en Bourgogne
+
+@seo.name
+Gîtes à Vézelay
+
+@seo.home.title
+Gîte à Vézelay au bord de la rivière, en Bourgogne
+
+@seo.home.desc
+Deux gîtes pour 7 personnes au bord de la Cure à Saint-Père, au pied de Vézelay. Canoës, vélos et poêle à bois. Réservez en direct avec le propriétaire.
+
+@seo.26.title
+Gîte au bord de la rivière près de Vézelay, 7 personnes
+
+@seo.26.desc
+Ancienne ferme avec terrasse au-dessus de la Cure à Saint-Père, au pied de Vézelay. 7 personnes, poêles à bois, canoës, vélos et wifi. Photos et prix.
+
+@seo.28.title
+Gîte avec jardin au bord de l’eau, Vézelay | 4 chambres
+
+@seo.28.desc
+Maison de pêcheur avec quatre chambres, cour et jardin ensoleillé au bord de la Cure. 7 personnes, à Saint-Père près de Vézelay. Photos et semaines libres.
+
+@seo.book.title
+Prix et semaines libres | Gîte à Vézelay
+
+@seo.book.desc
+Voyez les semaines libres et leur prix. Réservez en direct avec le propriétaire et payez par virement, iDEAL ou Bancontact.
+
+@seo.area.title
+Randonnée, canoë et vélo autour de Vézelay et du Morvan
+
+@seo.area.desc
+Randonnées au départ de la maison, canoë et baignade dans la Cure, vélo, marchés et sorties autour de Vézelay et dans le Morvan. Conseils du propriétaire.
+
+@seo.vezelay.title
+Basilique de Vézelay : lumière, chapiteaux et visite
+
+@seo.vezelay.desc
+Que voir dans la basilique Sainte-Marie-Madeleine de Vézelay : le chemin de lumière autour du 24 juin, les plus beaux chapiteaux et des conseils de visite.
+
+@seo.practical.title
+Venir à Vézelay en voiture ou en train, infos pratiques
+
+@seo.practical.desc
+Comment venir à Saint-Père près de Vézelay, en voiture ou en train. Courses, marchés et ce qu’il faut apporter au gîte.
+
+@seo.faq.title
+Questions et réponses | Gîte à Vézelay
+
+@seo.faq.desc
+Réponses sur la réservation, les lits, les chiens, la rivière et le voyage vers nos gîtes à Saint-Père, près de Vézelay.
+
+@seo.contact.title
+Contacter le propriétaire | Gîte à Vézelay
+
+@seo.contact.desc
+Une question sur les gîtes de Saint-Père, près de Vézelay ? Appelez Koert van der Velde, le propriétaire, ou écrivez-lui.
+
+@seo.stories.title
+Histoires de Vézelay, de Saint-Père et du Morvan
+
+@seo.stories.desc
+Comment Marie Madeleine est arrivée à Vézelay, pourquoi Paris brûlait le bois de la Cure et si le roi Arthur repose ici. Par Koert van der Velde.
+
+@seo.story1.title
+Histoire de Saint-Père et des Fontaines Salées
+
+@seo.story1.desc
+Des chasseurs de mammouths aux thermes romains et aux Normands : comment les siècles ont coulé à Saint-Père, près de Vézelay.
+
+@seo.story3.title
+Le roi Arthur et Avallon : repose-t-il près de Vézelay ?
+
+@seo.story3.desc
+L’île d’Avalon était-elle Avallon, en Bourgogne ? Sur les traces du roi Arthur autour de Vézelay, avec une carte au trésor.
+
+@seo.story4.title
+Flottage du bois sur la Cure : le Morvan chauffait Paris
+
+@seo.story4.desc
+Pendant près de 400 ans, le bois du Morvan a descendu la Cure jusqu’à Paris. L’histoire des trains de bois et du lac des Settons.
+
+@seo.story5.title
+Marie Madeleine à Vézelay : l’histoire des reliques
+
+@seo.story5.desc
+Comment les os de Marie Madeleine sont-ils arrivés à Vézelay ? Un abbé malin, un moine avec un corps et des millions de pèlerins.
+
+@stories.title
+Histoires de la région
+
+@stories.intro
+Koert écrit pour ses hôtes sur l’endroit où se trouvent les maisons. Vous pouvez aussi les lire ici, même sans avoir réservé.
+
+@stories.by
+Écrit par Koert van der Velde
+
+@stories.stay
+Dormir là où tout s’est passé ?
+
+@stories.stay.t
+Nos deux gîtes se trouvent au bord de la Cure à Saint-Père, au pied de Vézelay. Chaque maison accueille jusqu’à 7 personnes.
+
+@stories.more
+À lire aussi

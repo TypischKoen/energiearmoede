@@ -1,0 +1,68 @@
+<?php
+declare(strict_types=1);
+
+/** Verhalen die als pagina op de site staan: nummer van de nieuwsbrief => foto bovenaan en adres per taal. */
+const STORY_PAGES = [
+    5 => ['nb-magdalena', ['nl' => 'maria-magdalena-vezelay', 'en' => 'mary-magdalene-vezelay', 'de' => 'maria-magdalena-vezelay', 'fr' => 'marie-madeleine-vezelay']],
+    4 => ['nb-hout', ['nl' => 'houtvlotten-cure-morvan', 'en' => 'timber-rafting-cure-morvan', 'de' => 'floesserei-cure-morvan', 'fr' => 'flottage-du-bois-cure-morvan']],
+    1 => ['nb-grot', ['nl' => 'geschiedenis-saint-pere', 'en' => 'history-of-saint-pere', 'de' => 'geschichte-saint-pere', 'fr' => 'histoire-de-saint-pere']],
+    3 => ['nb-arthur', ['nl' => 'koning-arthur-avallon', 'en' => 'king-arthur-avallon', 'de' => 'koenig-artus-avallon', 'fr' => 'roi-arthur-avallon']],
+];
+const OG_PHOTO = ['26' => 'r-terras', '28' => 'v-achtertuin', 'vezelay' => 'luchtfoto', 'area' => 'pad', 'practical' => 'ochtend'];
+
+function story_url(int $n, ?string $l = null): string { $l ??= lang(); return url("$l/" . SLUGS[$l]['stories'] . '/' . STORY_PAGES[$n][1][$l]); }
+function full(string $u): string { return rtrim(setting('site_url'), '/') . substr($u, strlen(base())); }
+/** Het verhaal zonder aanhef. Stukjes die alleen in de mail horen, staan als {mail|tekst|} in de tekst. */
+function story_text(int $n): string {
+    $s = trim(preg_split('/\R\s*\R/', t("story.$n.body", ['name' => '', 'mail' => 0]), 2)[1] ?? '');
+    return mb_strtoupper(mb_substr($s, 0, 1)) . mb_substr($s, 1);
+}
+function story_photo(string $f, string $alt, bool $first = false): string {
+    $p = ROOT . "/public/assets/mail/$f.jpg"; if (!is_file($p)) return ''; [$w, $h] = getimagesize($p);
+    return '<img src="' . e(url("assets/mail/$f.jpg")) . "\" width=\"$w\" height=\"$h\" alt=\"" . e($alt) . '"' . ($first ? ' fetchpriority="high"' : ' loading="lazy"') . '>';
+}
+function story_html(int $n): string {
+    $o = '';
+    foreach (preg_split('/\R\s*\R/', story_text($n)) as $b) {
+        $b = trim($b); if ($b === '') continue;
+        if (preg_match(MAIL_FIG, $b, $m)) { $u = ($m[3] ?? '') ?: url("assets/mail/$m[1].jpg"); $o .= '<figure><a href="' . e($u) . '">' . story_photo($m[1], $m[2] ?? '') . '</a><figcaption>' . e($m[2] ?? '') . '</figcaption></figure>'; }
+        elseif (str_starts_with($b, '## ')) $o .= '<h2>' . e(substr($b, 3)) . '</h2>';
+        elseif (preg_match('#^(.{1,60}?) *:\R(https?://\S+)$#u', $b, $m)) $o .= '<p><a class="more" href="' . e($m[2]) . '" rel="noopener">' . e($m[1]) . '</a></p>';
+        else $o .= '<p>' . nl2br(e($b)) . '</p>';
+    }
+    return $o;
+}
+/** Titel en omschrijving zoals Google ze toont. */
+function seo_text(?string $page, ?int $story, string $what): string {
+    $k = $story ? "seo.story$story.$what" : "seo.$page.$what"; $s = t($k); return $s === $k ? '' : $s;
+}
+/** Gegevens voor zoekmachines (schema.org). */
+function seo_data(?string $page, ?int $story, string $url, string $img, string $name = ''): string {
+    $l = lang(); $home = full(url("$l/")); $adr = fn(string $nr) => ['@type' => 'PostalAddress', 'streetAddress' => "$nr Rue du Colombier", 'postalCode' => '89450', 'addressLocality' => 'Saint-Père', 'addressRegion' => 'Bourgogne-Franche-Comté', 'addressCountry' => 'FR'];
+    $owner = ['@type' => 'Person', 'name' => 'Koert van der Velde']; $g = []; $trail = [];
+    if ($page === 'home') {
+        $g[] = ['@type' => 'WebSite', '@id' => full(url('')) . '#site', 'url' => full(url('')), 'name' => t('seo.name'), 'alternateName' => 'vezelay.eu', 'inLanguage' => array_keys(LANGS)];
+        $low = price_range();
+        $g[] = ['@type' => 'LodgingBusiness', '@id' => full(url('')) . '#huizen', 'name' => t('seo.name'), 'description' => seo_text('home', null, 'desc'), 'url' => $home, 'image' => $img, 'telephone' => setting('phone'), 'email' => setting('email'), 'address' => $adr('26-28'), 'founder' => $owner, 'checkinTime' => '15:00', 'checkoutTime' => '10:00', 'currenciesAccepted' => 'EUR', 'availableLanguage' => array_keys(LANGS)]
+            + ($low ? ['priceRange' => money($low[0]) . ' - ' . money($low[1])] : []);
+    } elseif (isset(HOUSES[$page ?? ''])) {
+        $g[] = ['@type' => 'VacationRental', '@id' => $url . '#huis', 'identifier' => "vezelay-$page", 'name' => house_name($page) . ', ' . t('seo.name'), 'description' => seo_text($page, null, 'desc'), 'url' => $url, 'telephone' => setting('phone'), 'address' => $adr($page), 'checkinTime' => '15:00', 'checkoutTime' => '10:00', 'knowsLanguage' => array_keys(LANGS),
+            'image' => array_map(fn($p) => full(url($p['file'] . '-1800.webp')), array_slice(photos($page), 0, 12)),
+            'containsPlace' => ['@type' => 'Accommodation', 'additionalType' => 'EntirePlace', 'occupancy' => ['@type' => 'QuantitativeValue', 'maxValue' => (int)setting('max_people')], 'amenityFeature' => array_map(fn($x) => ['@type' => 'LocationFeatureSpecification', 'name' => $x, 'value' => true], ['kitchen', 'wifi', 'fireplace', $page === '26' ? 'patio' : 'outdoorGrill'])]];
+        if (count($p = explode(',', setting("geo_$page"))) === 2) { $g[0]['latitude'] = (float)$p[0]; $g[0]['longitude'] = (float)$p[1]; }
+    } elseif ($page === 'faq') {
+        $q = []; foreach (faq_items() as $list) foreach ($list as $x) $q[] = ['@type' => 'Question', 'name' => $x['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => rich($x['a'])]];
+        $g[] = ['@type' => 'FAQPage', 'mainEntity' => $q];
+    } elseif ($story) $g[] = ['@type' => 'Article', 'headline' => t("story.$story.head"), 'description' => seo_text($page, $story, 'desc'), 'image' => $img, 'inLanguage' => $l, 'mainEntityOfPage' => $url, 'author' => $owner];
+    if ($page !== 'home') { $trail[] = [t('seo.name'), $home]; if ($story) $trail[] = [t('stories.title'), full(page_url('stories'))]; $trail[] = [$story ? t("story.$story.head") : (isset(HOUSES[$page ?? '']) ? house_name($page) : explode(' | ', seo_text($page, null, 'title') ?: $name)[0]), $url];
+        $g[] = ['@type' => 'BreadcrumbList', 'itemListElement' => array_map(fn($x, $i) => ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $x[0], 'item' => $x[1]], $trail, array_keys($trail))]; }
+    return '<script type="application/ld+json">' . json_encode(['@context' => 'https://schema.org', '@graph' => $g], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP) . '</script>';
+}
+/** Alle pagina's met hun adres per taal, voor de sitemap. */
+function sitemap(): string {
+    $sets = []; foreach (array_keys(SLUGS['nl']) as $p) $sets[] = array_combine(array_keys(LANGS), array_map(fn($l) => full(page_url((string)$p, $l)), array_keys(LANGS)));
+    foreach (array_keys(STORY_PAGES) as $n) $sets[] = array_combine(array_keys(LANGS), array_map(fn($l) => full(story_url($n, $l)), array_keys(LANGS)));
+    $o = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">';
+    foreach ($sets as $set) { $alt = ''; foreach ($set as $l => $u) $alt .= '<xhtml:link rel="alternate" hreflang="' . $l . '" href="' . e($u) . '"/>'; foreach ($set as $u) $o .= '<url><loc>' . e($u) . '</loc>' . $alt . '</url>'; }
+    return $o . '</urlset>';
+}

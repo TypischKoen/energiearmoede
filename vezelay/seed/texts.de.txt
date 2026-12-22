@@ -19,7 +19,7 @@ Vézelay
 @nav.practical
 Praktisches
 @hero.title
-Zwei alte Häuser am Fluss
+Zwei alte Ferienhäuser am Fluss
 @hero.sub
 Saint-Père, am Fuß von Vézelay, im Herzen von Burgund
 @hero.house
@@ -1199,7 +1199,7 @@ Wie in Saint-Père die Jahrhunderte vorbeiflossen
 @story.1.body
 Guten Tag {name},
 
-in etwa sechs Wochen seid ihr hier. Bis dahin schicke ich euch ab und zu eine Geschichte über den Ort, an dem ihr dann wohnt. Das ist die erste.
+{mail|in etwa sechs Wochen seid ihr hier. Bis dahin schicke ich euch ab und zu eine Geschichte über den Ort, an dem ihr dann wohnt. Das ist die erste.|}
 
 Schon in der Urzeit lebten Menschen an den Ufern der Cure. Es war die Zeit der Mammuts und Bisons, vor etwa 30.000 Jahren. Im Winter bewohnten sie die Eingänge der Höhlen von Arcy, ein Stück flussabwärts, und zogen fischend und jagend den Fluss entlang. In den warmen Sommern wohnten sie wahrscheinlich in Hütten am Wasser. Praktisch zum Trinken, Fischen und Waschen.
 
@@ -1275,7 +1275,7 @@ Ist König Artus bei Saint-Père gestorben?
 @story.3.body
 Guten Tag {name},
 
-noch etwa zwei Wochen. Zeit für ein Rätsel, dem ihr hier selbst nachgehen könnt.
+{mail|noch etwa zwei Wochen. |}Zeit für ein Rätsel, dem ihr hier selbst nachgehen könnt.
 
 Der legendäre König Artus führte ein so spektakuläres, heldenhaftes und edles Leben, dass bis heute darüber geschrieben wird. Gehen wir zu den ältesten Quellen zurück, tauchen aus dem Nebel der Fantasie vielleicht Fetzen von Wirklichkeit auf, die seit dem sechsten Jahrhundert mündlich weitergegeben wurden.
 
@@ -1381,3 +1381,111 @@ Keine Geschichten mehr schicken
 
 @story.off.done
 Ihr bekommt keine Geschichten mehr. Mails zu eurer Buchung kommen weiterhin an.
+
+@footer.what
+Zwei Ferienhäuser unterhalb von Vézelay, in Burgund
+
+@seo.name
+Ferienhäuser Vézelay
+
+@seo.home.title
+Ferienhaus in Vézelay, Burgund, direkt am Fluss
+
+@seo.home.desc
+Zwei Ferienhäuser für 7 Personen an der Cure in Saint-Père, unterhalb von Vézelay. Mit Kanus, Rädern und Holzofen. Direkt beim Eigentümer buchen.
+
+@seo.26.title
+Ferienhaus am Fluss bei Vézelay | Flusshaus, 7 Personen
+
+@seo.26.desc
+Altes Bauernhaus mit Terrasse über der Cure in Saint-Père, unterhalb von Vézelay. Bis 7 Personen, Holzöfen, Kanus, Räder und WLAN. Fotos und Preise.
+
+@seo.28.title
+Ferienhaus mit Garten am Fluss, Vézelay | Fischerhaus
+
+@seo.28.desc
+Fischerhaus mit vier Schlafzimmern, Hof und sonnigem Garten an der Cure. Bis 7 Personen, in Saint-Père bei Vézelay. Fotos und freie Wochen.
+
+@seo.book.title
+Preise und freie Wochen | Ferienhaus Vézelay
+
+@seo.book.desc
+Seht, welche Wochen frei sind und was sie kosten. Direkt beim Eigentümer buchen und per Überweisung, iDEAL oder Bancontact zahlen.
+
+@seo.area.title
+Wandern, Kanu und Radfahren um Vézelay und im Morvan
+
+@seo.area.desc
+Wanderungen ab der Haustür, Kanufahren und Baden in der Cure, Radfahren, Märkte und Ausflüge um Vézelay und im Morvan. Tipps vom Eigentümer.
+
+@seo.vezelay.title
+Basilika von Vézelay: Licht, Kapitelle und Besuchstipps
+
+@seo.vezelay.desc
+Was man in der Basilika Maria Magdalena in Vézelay sehen sollte: den Lichtweg um den 24. Juni, die schönsten Kapitelle und Tipps für den Besuch.
+
+@seo.practical.title
+Anreise nach Vézelay mit Auto oder Bahn, praktische Tipps
+
+@seo.practical.desc
+So kommt ihr nach Saint-Père bei Vézelay, mit Auto oder Bahn. Dazu Einkaufen, Märkte und was ihr ins Ferienhaus mitbringt.
+
+@seo.faq.title
+Fragen und Antworten | Ferienhaus Vézelay
+
+@seo.faq.desc
+Antworten zu Buchung, Betten, Hunden, Fluss und Anreise zu unseren Ferienhäusern in Saint-Père bei Vézelay.
+
+@seo.contact.title
+Kontakt zum Eigentümer | Ferienhaus Vézelay
+
+@seo.contact.desc
+Eine Frage zu den Ferienhäusern in Saint-Père bei Vézelay? Ruft Koert van der Velde an oder schreibt ihm.
+
+@seo.stories.title
+Geschichten über Vézelay, Saint-Père und den Morvan
+
+@seo.stories.desc
+Wie Maria Magdalena nach Vézelay kam, warum Paris mit Holz aus der Cure heizte und ob König Artus hier liegt. Von Koert van der Velde.
+
+@seo.story1.title
+Geschichte von Saint-Père und Les Fontaines Salées
+
+@seo.story1.desc
+Von Mammutjägern über römische Bäder bis zu den Normannen: wie in Saint-Père bei Vézelay die Jahrhunderte vorbeiflossen.
+
+@seo.story3.title
+König Artus und Avallon: liegt er bei Vézelay begraben?
+
+@seo.story3.desc
+War die Insel Avalon in Wirklichkeit Avallon in Burgund? Auf den Spuren von König Artus um Vézelay, mit Schatzkarte.
+
+@seo.story4.title
+Flößerei auf der Cure: wie der Morvan Paris heizte
+
+@seo.story4.desc
+Fast 400 Jahre lang trieb Brennholz aus dem Morvan über die Cure nach Paris. Die Geschichte der Holzflöße und des Lac des Settons.
+
+@seo.story5.title
+Maria Magdalena in Vézelay: die Geschichte der Reliquien
+
+@seo.story5.desc
+Wie kamen die Knochen von Maria Magdalena nach Vézelay? Über einen schlauen Abt, einen Mönch mit einer Leiche und Millionen Pilger.
+
+@stories.title
+Geschichten aus der Gegend
+
+@stories.intro
+Koert schreibt für seine Gäste über den Ort, an dem die Häuser stehen. Ihr könnt sie hier auch lesen, wenn ihr noch nicht gebucht habt.
+
+@stories.by
+Geschrieben von Koert van der Velde
+
+@stories.stay
+Schlafen, wo es passiert ist?
+
+@stories.stay.t
+Unsere zwei Ferienhäuser stehen an der Cure in Saint-Père, unterhalb von Vézelay. Jedes Haus ist für bis zu 7 Personen.
+
+@stories.more
+Weiterlesen

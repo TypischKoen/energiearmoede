@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /** Ophogen bij elke nieuwe stap in migrate(). */
-const DB_VERSION = 12;
+const DB_VERSION = 13;
 function db(): PDO {
     static $db = null;
     if ($db) return $db;
@@ -69,6 +69,7 @@ function migrate(PDO $db): void {
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 10) $db->exec("INSERT OR IGNORE INTO settings(k,v) VALUES('ical_key',lower(hex(randomblob(32)))); PRAGMA user_version=10;");
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 11) $db->exec("ALTER TABLE bookings ADD COLUMN auto TEXT NOT NULL DEFAULT ''; INSERT OR IGNORE INTO settings(k,v) VALUES('backup_dir',''),('last_backup','0'); PRAGMA user_version=11;");
     if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 12) $db->exec('ALTER TABLE bookings ADD COLUMN channel_id INTEGER; PRAGMA user_version=12;');
+    if ((int)$db->query('PRAGMA user_version')->fetchColumn() < 13) $db->exec("INSERT OR IGNORE INTO settings(k,v) VALUES('google_verify',''),('geo_26',''),('geo_28',''); PRAGMA user_version=13;");
     $db->exec('COMMIT');
 }
 

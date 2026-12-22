@@ -2,10 +2,10 @@
 declare(strict_types=1);
 
 const SLUGS = [
-    'nl' => ['home' => '', '26' => 'rivierhuis', '28' => 'vissershuis', 'book' => 'prijzen-boeken', 'area' => 'omgeving', 'vezelay' => 'vezelay', 'practical' => 'praktisch', 'faq' => 'vragen', 'contact' => 'contact', 'terms' => 'voorwaarden', 'privacy' => 'privacy'],
-    'en' => ['home' => '', '26' => 'riverhouse', '28' => 'fisherhouse', 'book' => 'prices-booking', 'area' => 'surroundings', 'vezelay' => 'vezelay', 'practical' => 'practical', 'faq' => 'questions', 'contact' => 'contact', 'terms' => 'terms', 'privacy' => 'privacy'],
-    'de' => ['home' => '', '26' => 'flusshaus', '28' => 'fischerhaus', 'book' => 'preise-buchen', 'area' => 'umgebung', 'vezelay' => 'vezelay', 'practical' => 'praktisches', 'faq' => 'fragen', 'contact' => 'kontakt', 'terms' => 'bedingungen', 'privacy' => 'datenschutz'],
-    'fr' => ['home' => '', '26' => 'maison-riviere', '28' => 'maison-pecheur', 'book' => 'prix-reserver', 'area' => 'alentours', 'vezelay' => 'vezelay', 'practical' => 'pratique', 'faq' => 'questions', 'contact' => 'contact', 'terms' => 'conditions', 'privacy' => 'confidentialite'],
+    'nl' => ['home' => '', '26' => 'rivierhuis', '28' => 'vissershuis', 'book' => 'prijzen-boeken', 'area' => 'omgeving', 'vezelay' => 'vezelay', 'stories' => 'verhalen', 'practical' => 'praktisch', 'faq' => 'vragen', 'contact' => 'contact', 'terms' => 'voorwaarden', 'privacy' => 'privacy'],
+    'en' => ['home' => '', '26' => 'riverhouse', '28' => 'fisherhouse', 'book' => 'prices-booking', 'area' => 'surroundings', 'vezelay' => 'vezelay', 'stories' => 'stories', 'practical' => 'practical', 'faq' => 'questions', 'contact' => 'contact', 'terms' => 'terms', 'privacy' => 'privacy'],
+    'de' => ['home' => '', '26' => 'flusshaus', '28' => 'fischerhaus', 'book' => 'preise-buchen', 'area' => 'umgebung', 'vezelay' => 'vezelay', 'stories' => 'geschichten', 'practical' => 'praktisches', 'faq' => 'fragen', 'contact' => 'kontakt', 'terms' => 'bedingungen', 'privacy' => 'datenschutz'],
+    'fr' => ['home' => '', '26' => 'maison-riviere', '28' => 'maison-pecheur', 'book' => 'prix-reserver', 'area' => 'alentours', 'vezelay' => 'vezelay', 'stories' => 'histoires', 'practical' => 'pratique', 'faq' => 'questions', 'contact' => 'contact', 'terms' => 'conditions', 'privacy' => 'confidentialite'],
 ];
 const MONTHS = [
     'nl' => ['januari', 'februari', 'maart', 'april', 'mei', 'juni', 'juli', 'augustus', 'september', 'oktober', 'november', 'december'],

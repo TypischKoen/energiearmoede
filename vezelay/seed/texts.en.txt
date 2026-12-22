@@ -19,7 +19,7 @@ Vézelay
 @nav.practical
 Practical
 @hero.title
-Two old houses on the river
+Two old holiday houses on the river
 @hero.sub
 Saint-Père, at the foot of Vézelay, in the heart of Burgundy
 @hero.house
@@ -1199,7 +1199,7 @@ How the centuries flowed past Saint-Père
 @story.1.body
 Dear {name},
 
-In about six weeks you will be here. Until then I'll send you a story now and again about the place you are coming to. This is the first one.
+{mail|In about six weeks you will be here. Until then I'll send you a story now and again about the place you are coming to. This is the first one.|}
 
 People were already living along the banks of the Cure in prehistoric times. It was the age of mammoths and bison, some 30,000 years ago. In winter they lived in the mouths of the caves at Arcy, some way downstream, and roamed the river fishing and hunting. In the warm summers they probably lived in huts by the water. Handy for drinking, fishing and the washing.
 
@@ -1275,7 +1275,7 @@ Did King Arthur die near Saint-Père?
 @story.3.body
 Dear {name},
 
-About two weeks to go. Time for a riddle you can look into yourself once you are here.
+{mail|About two weeks to go. |}Time for a riddle you can look into yourself once you are here.
 
 The legendary King Arthur led a life so spectacular, heroic and noble that people are still writing about it today. If we go back to the oldest sources, scraps of reality may loom up out of the mist of fantasy, perhaps passed on by word of mouth since the sixth century.
 
@@ -1381,3 +1381,111 @@ Stop sending stories
 
 @story.off.done
 You won't get any more stories. Emails about your booking will still arrive.
+
+@footer.what
+Two holiday houses below Vézelay, in Burgundy
+
+@seo.name
+Holiday Houses Vézelay
+
+@seo.home.title
+Holiday house in Vézelay, Burgundy, right on the river
+
+@seo.home.desc
+Two holiday houses for 7 on the river Cure in Saint-Père, below Vézelay. Canoes, bikes and wood stoves included. Book direct with the owner.
+
+@seo.26.title
+Riverside holiday house near Vézelay | Riverhouse, sleeps 7
+
+@seo.26.desc
+Old farmhouse with a terrace above the Cure in Saint-Père, below Vézelay. Sleeps 7, wood stoves, canoes, bikes and wifi. See photos and prices.
+
+@seo.28.title
+Holiday house with river garden, Vézelay | Fisherhouse
+
+@seo.28.desc
+Fisherman's house with four bedrooms, a courtyard and a sunny garden on the Cure. Sleeps 7, in Saint-Père near Vézelay. See photos and free weeks.
+
+@seo.book.title
+Prices and free weeks | Holiday house Vézelay
+
+@seo.book.desc
+See which weeks are free and what they cost. Book direct with the owner and pay by bank transfer, iDEAL or Bancontact.
+
+@seo.area.title
+Walking, canoeing and cycling around Vézelay and the Morvan
+
+@seo.area.desc
+Walks from the front door, canoeing and swimming in the Cure, cycling, markets and day trips around Vézelay and the Morvan. Tips from the owner.
+
+@seo.vezelay.title
+Vézelay Basilica: the light, the carvings and visiting tips
+
+@seo.vezelay.desc
+What to see in the basilica of Mary Magdalene in Vézelay: the path of light around 24 June, the finest capitals and tips for your visit.
+
+@seo.practical.title
+Getting to Vézelay by car or train, and practical tips
+
+@seo.practical.desc
+How to get to Saint-Père near Vézelay by car or train, where to shop, market days and what to bring to the holiday house.
+
+@seo.faq.title
+Questions and answers | Holiday house Vézelay
+
+@seo.faq.desc
+Answers about booking, beds, dogs, the river and the journey to our holiday houses in Saint-Père near Vézelay.
+
+@seo.contact.title
+Contact the owner | Holiday house Vézelay
+
+@seo.contact.desc
+A question about the holiday houses in Saint-Père near Vézelay? Call or email Koert van der Velde, the owner.
+
+@seo.stories.title
+Stories about Vézelay, Saint-Père and the Morvan
+
+@seo.stories.desc
+How Mary Magdalene ended up in Vézelay, why Paris burned wood from the Cure and whether King Arthur is buried here. By Koert van der Velde.
+
+@seo.story1.title
+History of Saint-Père and Les Fontaines Salées
+
+@seo.story1.desc
+From mammoth hunters to Roman baths and Vikings: how the centuries flowed past Saint-Père, near Vézelay in Burgundy.
+
+@seo.story3.title
+King Arthur and Avallon: is he buried near Vézelay?
+
+@seo.story3.desc
+Was the isle of Avalon really Avallon in Burgundy? Looking for King Arthur around Vézelay, with a treasure map.
+
+@seo.story4.title
+Timber rafting on the Cure: how the Morvan heated Paris
+
+@seo.story4.desc
+For almost 400 years firewood from the Morvan floated down the Cure to Paris. The story of the timber rafts and the Lac des Settons.
+
+@seo.story5.title
+Mary Magdalene in Vézelay: the story of the relics
+
+@seo.story5.desc
+How did the bones of Mary Magdalene get to Vézelay? About a clever abbot, a monk with a body and millions of pilgrims.
+
+@stories.title
+Stories from the area
+
+@stories.intro
+Koert writes for his guests about the place where the houses stand. You can read them here too, even if you haven't booked yet.
+
+@stories.by
+Written by Koert van der Velde
+
+@stories.stay
+Sleep where it happened?
+
+@stories.stay.t
+Our two holiday houses stand on the Cure in Saint-Père, below Vézelay. Each house sleeps up to 7.
+
+@stories.more
+Read on

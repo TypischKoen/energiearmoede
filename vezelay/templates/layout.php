@@ -1,20 +1,29 @@
-<?php $alt = fn($l) => $page !== null ? page_url($page, $l) : (isset($b['token']) ? url("$l/b/{$b['token']}") : page_url('home', $l));
+<?php $story ??= null; $alt = fn($l) => $story ? story_url($story, $l) : ($page !== null ? page_url($page, $l) : (isset($b['token']) ? url("$l/b/{$b['token']}") : page_url('home', $l)));
 $photo = in_array($page, ['home', '26', '28', 'area', 'vezelay'], true);
-$desc = ['26' => 'house.26.short', '28' => 'house.28.short', 'vezelay' => 'vez.intro', 'area' => 'area.intro', 'practical' => 'prac.intro'][$page ?? ''] ?? 'site.desc'; ?>
+$self = full($alt(lang())); $seo = $page !== null; $head = $seo ? seo_text($page, $story, 'title') : ''; $desc = ($seo ? seo_text($page, $story, 'desc') : '') ?: t('site.desc');
+$og = full(url('assets/mail/' . ($story ? STORY_PAGES[$story][0] : (OG_PHOTO[$page ?? ''] ?? 'rivier-herfst')) . '.jpg')); ?>
 <!doctype html>
 <html lang="<?= lang() ?>">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title><?= e($title ? "$title | " . t('site.name') : 'Vézelay, ' . t('site.name')) ?></title>
-<meta name="description" content="<?= e(t($desc)) ?>">
+<title><?= e($head ?: ($title ? "$title | " : '') . t('seo.name')) ?></title>
+<meta name="description" content="<?= e($desc) ?>">
 <?php if (setting('live') !== '1' || $page === null): ?><meta name="robots" content="noindex"><?php endif ?>
 <?php if ($page !== null): ?>
-<link rel="canonical" href="<?= e(abs_url(lang() . '/' . SLUGS[lang()][$page])) ?>">
-<?php foreach (LANGS as $l => $_): ?><link rel="alternate" hreflang="<?= $l ?>" href="<?= e(abs_url("$l/" . SLUGS[$l][$page])) ?>">
-<?php endforeach ?>
-<meta property="og:title" content="<?= e($title ?: t('hero.title')) ?>">
-<meta property="og:image" content="<?= e(abs_url('assets/img/rivier-herfst-1800.webp')) ?>">
+<link rel="canonical" href="<?= e($self) ?>">
+<?php foreach (LANGS as $l => $_): ?><link rel="alternate" hreflang="<?= $l ?>" href="<?= e(full($alt($l))) ?>">
+<?php endforeach ?><link rel="alternate" hreflang="x-default" href="<?= e($page === 'home' ? full(url('')) : full($alt('en'))) ?>">
+<meta property="og:type" content="<?= $story ? 'article' : 'website' ?>">
+<meta property="og:site_name" content="<?= e(t('seo.name')) ?>">
+<meta property="og:url" content="<?= e($self) ?>">
+<meta property="og:locale" content="<?= ['nl' => 'nl_NL', 'en' => 'en_GB', 'de' => 'de_DE', 'fr' => 'fr_FR'][lang()] ?>">
+<meta property="og:title" content="<?= e($story ? t("story.$story.head") : ($head ?: (string)$title)) ?>">
+<meta property="og:description" content="<?= e($desc) ?>">
+<meta property="og:image" content="<?= e($og) ?>">
+<meta name="twitter:card" content="summary_large_image">
+<?php if (setting('google_verify') !== ''): ?><meta name="google-site-verification" content="<?= e(setting('google_verify')) ?>"><?php endif ?>
+<?= seo_data($page, $story, $self, $og, (string)$title) ?>
 <?php endif ?>
 <meta name="theme-color" content="#1F3A36">
 <link rel="icon" href="<?= asset('img/icon.svg') ?>" type="image/svg+xml">
@@ -37,9 +46,9 @@ $desc = ['26' => 'house.26.short', '28' => 'house.28.short', 'vezelay' => 'vez.i
 </header>
 <main id="main"><?= $content ?></main>
 <footer class="foot"><div class="wrap">
-  <p class="addr">26 &amp; 28, Rue du Colombier<br>89450 Saint-Père<br>France</p>
+  <p class="addr">26 &amp; 28, Rue du Colombier<br>89450 Saint-Père<br>France<br><small><?= e(t('footer.what')) ?></small></p>
   <p>Koert van der Velde<br><a href="tel:<?= e(preg_replace('/[^+\d]/', '', setting('phone'))) ?>"><?= e(setting('phone')) ?></a><br><a href="mailto:<?= e(setting('email')) ?>"><?= e(setting('email')) ?></a><?php if (setting('siret') !== ''): ?><br>SIRET <?= e(preg_replace('/^(\d{3})(\d{3})(\d{3})(\d{5})$/', '$1 $2 $3 $4', setting('siret'))) ?><?php endif ?></p>
-  <p><a href="<?= e(page_url('book')) ?>"><?= e(t('nav.book')) ?></a><br><a href="<?= e(page_url('faq')) ?>"><?= e(t('nav.faq')) ?></a><br><a href="<?= e(page_url('practical')) ?>"><?= e(t('nav.practical')) ?></a></p>
+  <p><a href="<?= e(page_url('book')) ?>"><?= e(t('nav.book')) ?></a><br><a href="<?= e(page_url('faq')) ?>"><?= e(t('nav.faq')) ?></a><br><a href="<?= e(page_url('practical')) ?>"><?= e(t('nav.practical')) ?></a><br><a href="<?= e(page_url('stories')) ?>"><?= e(t('stories.title')) ?></a></p>
   <p><a href="<?= e(page_url('terms')) ?>"><?= e(t('footer.legal')) ?></a><br><a href="<?= e(page_url('privacy')) ?>"><?= e(t('footer.privacy')) ?></a></p>
 </div></footer>
 </body>

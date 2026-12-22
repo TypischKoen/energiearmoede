@@ -7,7 +7,7 @@ function photos(string $house): array {
 /** <img> in de formaten die er zijn. */
 function img(string $file, string $alt, string $sizes = '100vw', bool $eager = false, int $w = 1800, int $h = 1200): string {
     $set = []; $src = '';
-    foreach ([720 => 720, 1800 => $w, 2800 => 2800] as $n => $real) {
+    foreach ([720 => 720, 1200 => 1200, 1800 => $w, 2800 => 2800] as $n => $real) {
         $f = ROOT . "/public/$file-$n.webp"; if (!is_file($f)) continue;
         $u = e(url("$file-$n.webp") . '?v=' . filemtime($f)); $set[] = "$u {$real}w"; if ($n === 1800) $src = $u;
     }
@@ -32,7 +32,7 @@ function save_photo(string $tmp, string $house): ?string {
     }
     imagepalettetotruecolor($im);
     $name = 'uploads/' . bin2hex(random_bytes(8)); $w = $h = 0;
-    foreach ([720, 1800] as $max) {
+    foreach ([720, 1200, 1800] as $max) {
         $w = min($max, imagesx($im)); $c = imagescale($im, $w); $h = imagesy($c);
         if (!imagewebp($c, ROOT . "/public/$name-$max.webp", 80)) return 'Opslaan mislukt. Is de map uploads schrijfbaar?';
     }
