@@ -1454,6 +1454,12 @@ History of Saint-Père and Les Fontaines Salées
 @seo.story1.desc
 From mammoth hunters to Roman baths and Vikings: how the centuries flowed past Saint-Père, near Vézelay in Burgundy.
 
+@seo.story2.title
+Marc Meneau and L'Espérance in Saint-Père, near Vézelay
+
+@seo.story2.desc
+How a boy from the village won three Michelin stars, drew presidents to Saint-Père and lost it all again. The story of chef Marc Meneau.
+
 @seo.story3.title
 King Arthur and Avallon: is he buried near Vézelay?
 

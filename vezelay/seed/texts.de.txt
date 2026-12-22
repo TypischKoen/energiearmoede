@@ -1454,6 +1454,12 @@ Geschichte von Saint-Père und Les Fontaines Salées
 @seo.story1.desc
 Von Mammutjägern über römische Bäder bis zu den Normannen: wie in Saint-Père bei Vézelay die Jahrhunderte vorbeiflossen.
 
+@seo.story2.title
+Marc Meneau und L'Espérance in Saint-Père bei Vézelay
+
+@seo.story2.desc
+Wie ein Junge aus dem Dorf drei Michelin-Sterne bekam, Präsidenten nach Saint-Père holte und alles wieder verlor. Die Geschichte von Marc Meneau.
+
 @seo.story3.title
 König Artus und Avallon: liegt er bei Vézelay begraben?
 

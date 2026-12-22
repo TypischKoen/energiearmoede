@@ -1454,6 +1454,12 @@ Histoire de Saint-Père et des Fontaines Salées
 @seo.story1.desc
 Des chasseurs de mammouths aux thermes romains et aux Normands : comment les siècles ont coulé à Saint-Père, près de Vézelay.
 
+@seo.story2.title
+Marc Meneau et L’Espérance à Saint-Père, près de Vézelay
+
+@seo.story2.desc
+Comment un enfant du village a obtenu trois étoiles Michelin, attiré les présidents à Saint-Père, puis tout perdu. L’histoire de Marc Meneau.
+
 @seo.story3.title
 Le roi Arthur et Avallon : repose-t-il près de Vézelay ?
 

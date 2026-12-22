@@ -4,6 +4,7 @@ declare(strict_types=1);
 /** Verhalen die als pagina op de site staan: nummer van de nieuwsbrief => foto bovenaan en adres per taal. */
 const STORY_PAGES = [
     5 => ['nb-magdalena', ['nl' => 'maria-magdalena-vezelay', 'en' => 'mary-magdalene-vezelay', 'de' => 'maria-magdalena-vezelay', 'fr' => 'marie-madeleine-vezelay']],
+    2 => ['nb-dorp', ['nl' => 'marc-meneau-l-esperance', 'en' => 'marc-meneau-l-esperance', 'de' => 'marc-meneau-l-esperance', 'fr' => 'marc-meneau-l-esperance']],
     4 => ['nb-hout', ['nl' => 'houtvlotten-cure-morvan', 'en' => 'timber-rafting-cure-morvan', 'de' => 'floesserei-cure-morvan', 'fr' => 'flottage-du-bois-cure-morvan']],
     1 => ['nb-grot', ['nl' => 'geschiedenis-saint-pere', 'en' => 'history-of-saint-pere', 'de' => 'geschichte-saint-pere', 'fr' => 'histoire-de-saint-pere']],
     3 => ['nb-arthur', ['nl' => 'koning-arthur-avallon', 'en' => 'king-arthur-avallon', 'de' => 'koenig-artus-avallon', 'fr' => 'roi-arthur-avallon']],
@@ -18,6 +19,8 @@ const TIP_PAGES = [
 ];
 const OG_PHOTO = ['26' => 'r-terras', '28' => 'v-achtertuin', 'vezelay' => 'luchtfoto', 'area' => 'pad', 'practical' => 'ochtend'];
 
+/** Kop waarin Saint-Père niet halverwege afbreekt. */
+function kop(string $s): string { return str_replace('Saint-Père', '<span class="nw">Saint-Père</span>', e($s)); }
 function story_url(int $n, ?string $l = null): string { $l ??= lang(); return url("$l/" . SLUGS[$l]['stories'] . '/' . STORY_PAGES[$n][1][$l]); }
 function tip_url(string $k, ?string $l = null): string { $l ??= lang(); return url("$l/" . SLUGS[$l]['area'] . '/' . TIP_PAGES[$k][2][$l]); }
 function full(string $u): string { return rtrim(setting('site_url'), '/') . substr($u, strlen(base())); }

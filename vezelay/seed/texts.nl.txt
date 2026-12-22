@@ -1454,6 +1454,12 @@ Geschiedenis van Saint-Père en Les Fontaines Salées
 @seo.story1.desc
 Van mammoetjagers tot Romeinse baden en Noormannen: hoe in Saint-Père bij Vézelay de eeuwen voorbij stroomden.
 
+@seo.story2.title
+Marc Meneau en L'Espérance in Saint-Père bij Vézelay
+
+@seo.story2.desc
+Hoe een jongen uit het dorp drie Michelinsterren kreeg, presidenten liet landen in Saint-Père en alles weer verloor. Het verhaal van Marc Meneau.
+
 @seo.story3.title
 Koning Arthur en Avallon: ligt hij bij Vézelay begraven?
 
