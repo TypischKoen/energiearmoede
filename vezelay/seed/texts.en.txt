@@ -812,7 +812,7 @@ Privacy
 @privacy.body
 When you send a request or message, we keep your name, email address, phone number and what you write. We need this to answer you and arrange your booking. We don't send advertising.
 
-If you pay online, the payment goes through Stripe. Stripe receives your email address and the amount. We never see your card or bank details. We share nothing else with others.
+If you pay online, the payment goes through Mollie. Mollie receives your email address and the amount. We never see your bank details. We share nothing else with others.
 
 Other platforms that list the houses only see which days are taken. They don't see who is coming.
 
@@ -991,7 +991,19 @@ Agree, I will transfer it myself
 Pay {amount}
 
 @pay.note
-You pay securely through Stripe, for example by card or iDEAL.
+You pay securely through Mollie, with iDEAL | Wero.
+
+@pay.note.bank
+You pay securely through Mollie, where you choose between iDEAL | Wero and a bank transfer.
+
+@pay.transfer
+Your bank transfer has not arrived yet. This usually takes one or two working days. You will get an email once the money is here.
+
+@pay.show
+See where to send the money
+
+@pay.other
+Pay another way
 
 @pay.bank
 You can also transfer it yourself: {amount} to {iban} in the name of {holder}. Add this reference: {ref}.

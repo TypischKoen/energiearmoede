@@ -812,7 +812,7 @@ Datenschutz
 @privacy.body
 Bei einer Anfrage oder Nachricht speichern wir Name, E-Mail-Adresse, Telefonnummer und den Text. Das brauchen wir, um zu antworten und die Buchung zu regeln. Wir verschicken keine Werbung.
 
-Online-Zahlungen laufen über Stripe. Stripe erhält dafür die E-Mail-Adresse und den Betrag. Karten- oder Bankdaten sehen wir nicht. Sonst geben wir nichts an andere weiter.
+Online-Zahlungen laufen über Mollie. Mollie erhält dafür die E-Mail-Adresse und den Betrag. Bankdaten sehen wir nicht. Sonst geben wir nichts an andere weiter.
 
 Andere Portale, auf denen die Häuser stehen, sehen nur, welche Tage belegt sind. Sie sehen nicht, wer kommt.
 
@@ -991,7 +991,19 @@ Zustimmen, ich überweise selbst
 {amount} bezahlen
 
 @pay.note
-Die Zahlung läuft sicher über Stripe, zum Beispiel per Kreditkarte.
+Die Zahlung läuft sicher über Mollie, mit iDEAL | Wero.
+
+@pay.note.bank
+Die Zahlung läuft sicher über Mollie. Dort wählt ihr zwischen iDEAL | Wero und Überweisung.
+
+@pay.transfer
+Die Überweisung ist noch nicht eingegangen. Das dauert meist ein bis zwei Werktage. Sobald das Geld da ist, kommt eine E-Mail.
+
+@pay.show
+Bankdaten für die Überweisung ansehen
+
+@pay.other
+Doch anders bezahlen
 
 @pay.bank
 Ihr könnt auch selbst überweisen: {amount} an {iban}, Kontoinhaber {holder}. Verwendungszweck: {ref}.

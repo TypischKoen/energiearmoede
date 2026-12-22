@@ -812,7 +812,7 @@ Confidentialité
 @privacy.body
 Quand vous envoyez une demande ou un message, nous gardons votre nom, votre e-mail, votre téléphone et votre texte. C’est nécessaire pour vous répondre et gérer la réservation. Nous n’envoyons pas de publicité.
 
-Si vous payez en ligne, le paiement passe par Stripe. Stripe reçoit votre e-mail et le montant. Nous ne voyons jamais vos données bancaires. Nous ne transmettons rien d’autre.
+Si vous payez en ligne, le paiement passe par Mollie. Mollie reçoit votre e-mail et le montant. Nous ne voyons jamais vos données bancaires. Nous ne transmettons rien d’autre.
 
 Les autres plateformes où figurent les maisons voient seulement quels jours sont pris. Elles ne voient pas qui vient.
 
@@ -991,7 +991,19 @@ J’accepte et je fais un virement
 Payer {amount}
 
 @pay.note
-Vous payez en toute sécurité par Stripe, par exemple par carte bancaire.
+Vous payez en toute sécurité par Mollie, avec iDEAL | Wero.
+
+@pay.note.bank
+Vous payez en toute sécurité par Mollie, au choix par iDEAL | Wero ou par virement.
+
+@pay.transfer
+Votre virement n’est pas encore arrivé. Il faut en général un ou deux jours ouvrés. Vous recevrez un e-mail dès sa réception.
+
+@pay.show
+Voir où envoyer le virement
+
+@pay.other
+Payer autrement
 
 @pay.bank
 Vous pouvez aussi faire un virement : {amount} sur le compte {iban} au nom de {holder}, avec la référence {ref}.

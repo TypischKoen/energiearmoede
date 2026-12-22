@@ -19,47 +19,66 @@ function next_payment(array $b): ?array {
     return ['kind' => 'rest', 'cents' => $left, 'by' => max(rest_date($b), today())];
 }
 
-/** @throws RuntimeException met een leesbare melding */
-function stripe(string $method, string $path, array $p = [], string $idem = '', ?string $key = null): array {
-    $c = curl_init((getenv('VEZELAY_STRIPE') ?: 'https://api.stripe.com') . "/v1/$path" . ($method === 'GET' && $p ? '?' . http_build_query($p) : ''));
-    curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_CONNECTTIMEOUT => 8, CURLOPT_CUSTOMREQUEST => $method,
-        CURLOPT_HTTPHEADER => array_merge(['Authorization: Bearer ' . ($key ?? setting('stripe_key'))], $idem !== '' ? ["Idempotency-Key: $idem"] : [])]);
-    if ($method === 'POST') curl_setopt($c, CURLOPT_POSTFIELDS, http_build_query($p));
-    $r = curl_exec($c); $code = curl_getinfo($c, CURLINFO_HTTP_CODE);
-    if ($r === false) throw new RuntimeException('Stripe is niet bereikbaar: ' . curl_error($c));
-    $j = json_decode((string)$r, true);
-    if ($code >= 400 || !is_array($j)) throw new RuntimeException('Stripe: ' . ($j['error']['message'] ?? "fout $code"));
-    return $j;
-}
-function stripe_on(): bool { return setting('stripe_key') !== ''; }
+const PAY_METHODS = ['ideal' => 'iDEAL | Wero', 'wero' => 'Wero voor andere landen', 'banktransfer' => 'Overmaken via Mollie']; // bewust geen creditcard
 
-/** Maakt een betaalpagina bij Stripe en geeft het adres. Een open betaalpagina wordt hergebruikt, zodat niemand dubbel betaalt. */
+/** @throws RuntimeException met een leesbare melding */
+function mollie(string $method, string $path, array $p = [], string $idem = '', ?string $key = null): array {
+    $c = curl_init((getenv('VEZELAY_MOLLIE') ?: 'https://api.mollie.com') . "/v2/$path");
+    curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_CONNECTTIMEOUT => 8, CURLOPT_CUSTOMREQUEST => $method,
+        CURLOPT_HTTPHEADER => array_merge(['Authorization: Bearer ' . ($key ?? setting('mollie_key')), 'Content-Type: application/json'], $idem !== '' ? ["Idempotency-Key: $idem"] : [])]);
+    if ($p) curl_setopt($c, CURLOPT_POSTFIELDS, json_encode($p));
+    $r = curl_exec($c); $code = curl_getinfo($c, CURLINFO_HTTP_CODE);
+    if ($r === false) throw new RuntimeException('Mollie is niet bereikbaar: ' . curl_error($c));
+    $j = json_decode((string)$r, true);
+    if ($code >= 400 || (!is_array($j) && $code !== 204)) throw new RuntimeException('Mollie: ' . ($j['detail'] ?? "fout $code"));
+    return $j ?? [];
+}
+function mollie_amount(int $cents): array { return ['currency' => 'EUR', 'value' => number_format($cents / 100, 2, '.', '')]; }
+/** Welke van onze betaalwijzen staan bij Mollie aan? */
+function mollie_methods(): array { return array_values(array_intersect(array_keys(PAY_METHODS), explode(',', setting('mollie_methods')))); }
+function refresh_methods(?string $key = null): void {
+    $on = array_column(mollie('GET', 'methods', [], '', $key)['_embedded']['methods'] ?? [], 'id');
+    set_setting('mollie_methods', implode(',', array_intersect(array_keys(PAY_METHODS), $on))); set_setting('mollie_day', today());
+}
+function mollie_on(): bool { return setting('mollie_key') !== '' && mollie_methods(); }
+/** De gast koos voor overmaken via Mollie en dat geld is nog onderweg. */
+function transfer_pending(int $id): bool { return (bool)val("SELECT 1 FROM payments WHERE booking_id=? AND status='open' AND intent='banktransfer'", [$id]); }
+
+/** Maakt een betaalpagina bij Mollie en geeft het adres. Een open betaling wordt hergebruikt, zodat niemand dubbel betaalt. */
 function start_checkout(array $b): ?string {
     check_payments((int)$b['id']);
     $b = row('SELECT * FROM bookings WHERE id=?', [$b['id']]); $n = next_payment($b);
-    if (!$n || !stripe_on()) return null;
+    if (!$n || !mollie_on()) return null;
     foreach (rows("SELECT * FROM payments WHERE booking_id=? AND status='open'", [$b['id']]) as $p) {
-        $s = stripe('GET', "checkout/sessions/{$p['ref']}");
-        if ((int)$p['cents'] === $n['cents'] && $s['status'] === 'open' && !empty($s['url'])) return $s['url'];
-        if ($s['status'] === 'complete') return null; // betaald, maar de bank verwerkt het nog
-        if ($s['status'] === 'open') stripe('POST', "checkout/sessions/{$p['ref']}/expire");
-        q("UPDATE payments SET status='expired' WHERE id=? AND status='open'", [$p['id']]);
+        $m = mollie('GET', "payments/{$p['ref']}");
+        if ((int)$p['cents'] === $n['cents']) return $m['_links']['checkout']['href'] ?? $m['_links']['status']['href'] ?? null; // geen adres: de bank verwerkt het nog
+        drop_payment($p['ref'], $m);
     }
     $l = $b['lang']; $u = abs_url("$l/b/{$b['token']}");
-    $s = stripe('POST', 'checkout/sessions', ['mode' => 'payment', 'locale' => $l, 'customer_email' => $b['email'], 'client_reference_id' => booking_ref($b),
-        'line_items' => [['quantity' => 1, 'price_data' => ['currency' => 'eur', 'unit_amount' => $n['cents'], 'product_data' => ['name' => house_name($b['house'], $l) . ', ' . fmt_date($b['start'], true, $l) . ' - ' . fmt_date($b['end'], true, $l)]]]],
-        'payment_intent_data' => ['description' => 'Boeking ' . booking_ref($b)], 'success_url' => "$u?betaald=1", 'cancel_url' => "$u?betaald=0"]);
-    q("INSERT INTO payments(booking_id,kind,method,cents,status,ref,created) VALUES(?,?,'stripe',?,'open',?,?)", [$b['id'], $n['kind'], $n['cents'], $s['id'], time()]);
-    return $s['url'];
+    $new = fn() => mollie('POST', 'payments', ['amount' => mollie_amount($n['cents']), 'description' => booking_ref($b) . ' ' . house_name($b['house'], $l), 'method' => mollie_methods(),
+        'locale' => ['nl' => 'nl_NL', 'en' => 'en_GB', 'de' => 'de_DE', 'fr' => 'fr_FR'][$l], 'redirectUrl' => "$u?betaald=1", 'cancelUrl' => "$u?betaald=0"] + (setting('live') === '1' ? ['webhookUrl' => abs_url('mollie')] : []));
+    try { $m = $new(); } catch (RuntimeException $x) { // staat er intussen een betaalwijze uit?
+        $was = mollie_methods(); refresh_methods(); if (!mollie_methods() || $was === mollie_methods()) throw $x; $m = $new();
+    }
+    q("INSERT INTO payments(booking_id,kind,method,cents,status,ref,created) VALUES(?,?,'mollie',?,'open',?,?)", [$b['id'], $n['kind'], $n['cents'], $m['id'], time()]);
+    return $m['_links']['checkout']['href'];
 }
-/** Vraagt Stripe zelf of openstaande betalingen gelukt zijn. Een melding van buiten wordt dus nooit op haar woord geloofd. */
+/** Trekt een open betaling in als dat kan. Anders blijven we hem volgen: hij kan nog binnenkomen. */
+function drop_payment(string $ref, array $m): bool {
+    if (empty($m['isCancelable'])) return false;
+    mollie('DELETE', "payments/$ref"); q("UPDATE payments SET status='expired' WHERE ref=? AND status='open'", [$ref]); return true;
+}
+function drop_transfers(int $id): void { foreach (rows("SELECT ref FROM payments WHERE booking_id=? AND status='open'", [$id]) as $p) drop_payment($p['ref'], mollie('GET', "payments/{$p['ref']}")); }
+/** Vraagt Mollie zelf of openstaande betalingen gelukt zijn. Een melding van buiten wordt dus nooit op haar woord geloofd. */
 function check_payments(?int $booking = null, ?string $ref = null): void {
-    if (!stripe_on()) return;
-    foreach (rows("SELECT * FROM payments WHERE status='open' AND method='stripe'" . ($booking ? ' AND booking_id=' . $booking : '') . ($ref !== null ? ' AND ref=?' : ''), $ref !== null ? [$ref] : []) as $p) {
-        $s = stripe('GET', "checkout/sessions/{$p['ref']}");
-        if ($s['payment_status'] === 'paid' && (int)$s['amount_total'] === (int)$p['cents'] && $s['currency'] === 'eur') {
-            if (q("UPDATE payments SET status='paid',intent=?,paid=? WHERE id=? AND status='open'", [(string)($s['payment_intent'] ?? ''), time(), $p['id']])->rowCount()) after_payment((int)$p['booking_id'], (int)$p['cents'], 'Stripe');
-        } elseif ($s['status'] === 'expired') q("UPDATE payments SET status='expired' WHERE id=? AND status='open'", [$p['id']]);
+    if (setting('mollie_key') === '') return;
+    foreach (rows("SELECT * FROM payments WHERE status='open' AND method='mollie'" . ($booking ? ' AND booking_id=' . $booking : '') . ($ref !== null ? ' AND ref=?' : ''), $ref !== null ? [$ref] : []) as $p) {
+        $m = mollie('GET', "payments/{$p['ref']}");
+        if ($m['status'] === 'paid') {
+            if ($m['amount'] != mollie_amount((int)$p['cents'])) { error_log("Mollie {$p['ref']}: ander bedrag"); continue; }
+            if (q("UPDATE payments SET status='paid',intent=?,paid=? WHERE id=? AND status='open'", [$p['ref'], time(), $p['id']])->rowCount()) after_payment((int)$p['booking_id'], (int)$p['cents'], 'Mollie');
+        } elseif (in_array($m['status'], ['expired', 'canceled', 'failed'], true)) q("UPDATE payments SET status='expired' WHERE id=? AND status='open'", [$p['id']]);
+        elseif (($m['method'] ?? '') === 'banktransfer') q("UPDATE payments SET intent='banktransfer' WHERE id=? AND status='open'", [$p['id']]);
     }
 }
 function bank_payment(int $booking, int $cents, string $nonce): bool {
@@ -85,25 +104,25 @@ function cancel_refund(array $b, ?string $day = null): int {
     $cost = match (true) { $day <= $months => 10000, $day <= add_days($b['start'], -42) => (int)$b['down'], $day <= add_days($b['start'], -3) => (int)$b['total'] - $clean, default => (int)$b['total'] };
     return max(0, $got - $cost);
 }
-/** Deel dat via Stripe terug kan: [[intent, centen], ...] of null als het niet genoeg is. */
-function stripe_refundable(int $id, int $cents): ?array {
+/** Deel dat via Mollie terug kan: [[intent, centen], ...] of null als het niet genoeg is. */
+function mollie_refundable(int $id, int $cents): ?array {
     $out = [];
-    foreach (rows("SELECT intent,cents FROM payments WHERE booking_id=? AND method='stripe' AND status='paid' AND kind<>'refund' AND intent<>'' ORDER BY id DESC", [$id]) as $p) {
+    foreach (rows("SELECT intent,cents FROM payments WHERE booking_id=? AND method='mollie' AND status='paid' AND kind<>'refund' AND intent<>'' ORDER BY id DESC", [$id]) as $p) {
         $free = (int)$p['cents'] - (int)val("SELECT COALESCE(SUM(cents),0) FROM payments WHERE kind='refund' AND intent=?", [$p['intent']]);
         if ($free > 0 && $cents > 0) { $out[] = [$p['intent'], $x = min($free, $cents)]; $cents -= $x; }
     }
     return $cents > 0 ? null : $out;
 }
 /** Betaalt terug. $nonce komt uit het formulier: twee keer klikken betaalt dus maar één keer terug. */
-function refund(array $b, int $cents, string $nonce, bool $viaStripe, string $reason): ?string {
+function refund(array $b, int $cents, string $nonce, bool $viaMollie, string $reason): ?string {
     $id = (int)$b['id'];
     if (val('SELECT 1 FROM payments WHERE ref LIKE ?', ["refund-$nonce-%"])) return null;
     if ($cents <= 0 || $cents > received($id)) return 'Dit bedrag is hoger dan wat er ontvangen is.';
-    $parts = $viaStripe ? stripe_refundable($id, $cents) : [['', $cents]];
-    if ($parts === null) return 'Zoveel kan niet via Stripe terug. Maak het zelf over.';
+    $parts = $viaMollie ? mollie_refundable($id, $cents) : [['', $cents]];
+    if ($parts === null) return 'Zoveel kan niet via Mollie terug. Maak het zelf over.';
     foreach ($parts as $i => [$intent, $c]) {
-        if ($viaStripe) try { stripe('POST', 'refunds', ['payment_intent' => $intent, 'amount' => $c], "refund-$nonce-$i"); } catch (RuntimeException $x) { return $x->getMessage(); }
-        q("INSERT OR IGNORE INTO payments(booking_id,kind,method,cents,status,ref,intent,created,paid) VALUES(?,'refund',?,?,'paid',?,?,?,?)", [$id, $viaStripe ? 'stripe' : 'bank', $c, "refund-$nonce-$i", $intent, time(), time()]);
+        if ($viaMollie) try { mollie('POST', "payments/$intent/refunds", ['amount' => mollie_amount($c), 'description' => 'Boeking ' . booking_ref($b)], "refund-$nonce-$i"); } catch (RuntimeException $x) { return $x->getMessage(); }
+        q("INSERT OR IGNORE INTO payments(booking_id,kind,method,cents,status,ref,intent,created,paid) VALUES(?,'refund',?,?,'paid',?,?,?,?)", [$id, $viaMollie ? 'mollie' : 'bank', $c, "refund-$nonce-$i", $intent, time(), time()]);
     }
     q('UPDATE bookings SET settled=1 WHERE id=?', [$id]);
     mail_guest($b, 'refund', ['amount' => money($cents, $b['lang']), 'reason' => $reason]);
@@ -121,11 +140,13 @@ function cancel_unpaid(): void {
         }
         try {
             check_payments($id);
-            if (stripe_on()) foreach (rows("SELECT ref FROM payments WHERE booking_id=? AND status='open'", [$id]) as $p) {
-                if (stripe('GET', "checkout/sessions/{$p['ref']}")['status'] !== 'open') continue 2; // betaald, maar nog in verwerking
-                stripe('POST', "checkout/sessions/{$p['ref']}/expire"); q("UPDATE payments SET status='expired' WHERE ref=?", [$p['ref']]);
+            if (received($id) > 0) continue;
+            foreach (rows("SELECT ref FROM payments WHERE booking_id=? AND status='open'", [$id]) as $p) {
+                $m = mollie('GET', "payments/{$p['ref']}");
+                if (($m['method'] ?? '') === 'banktransfer' && (int)$b['expires'] + 3 * 86400 > time()) continue 2; // een overboeking is soms een paar dagen onderweg
+                if (!drop_payment($p['ref'], $m)) continue 2; // de gast is misschien net aan het betalen
             }
-        } catch (RuntimeException $x) { error_log((string)$x); continue; } // Stripe onbereikbaar: volgende keer opnieuw
+        } catch (RuntimeException $x) { error_log((string)$x); continue; } // Mollie onbereikbaar: volgende keer opnieuw
         if (!q("UPDATE bookings SET status='cancelled',expires=NULL WHERE id=? AND status='accepted' AND expires<? AND NOT EXISTS(SELECT 1 FROM payments WHERE booking_id=bookings.id AND status='paid')", [$id, time()])->rowCount()) continue;
         mail_guest($b, 'unpaid'); mail_owner("Vervallen: {$b['name']}", "{$b['name']} heeft niet op tijd betaald voor huis {$b['house']} ({$b['start']} tot {$b['end']}). De boeking is geannuleerd en de dagen zijn weer vrij. De gast heeft een mail gekregen." . $url($b));
     }
@@ -133,7 +154,7 @@ function cancel_unpaid(): void {
 /** Klusjes op de achtergrond: agenda's ophalen, betalingen nakijken, herinneringen sturen. */
 function tick(): void {
     sync_all(840); expire_requests();
-    try { check_payments(); if (stripe_on() && setting('live') === '1') ensure_hook(); } catch (RuntimeException $x) { error_log((string)$x); }
+    try { check_payments(); if (setting('mollie_key') !== '' && setting('mollie_day') !== today()) refresh_methods(); } catch (RuntimeException $x) { error_log((string)$x); }
     cancel_unpaid();
     foreach (rows("SELECT * FROM bookings WHERE status='paid' AND reminded<2 AND end>?", [today()]) as $b) {
         $n = next_payment($b); if (!$n) continue; $rest = rest_date($b);
@@ -150,11 +171,4 @@ function maybe_tick(): void {
     if (session_status() === PHP_SESSION_ACTIVE) session_write_close();
     $done(); ignore_user_abort(true); set_time_limit(120);
     try { tick(); } catch (Throwable $x) { error_log((string)$x); }
-}
-/** Zet bij Stripe het adres klaar waar betalingen gemeld worden. */
-function ensure_hook(): void {
-    $url = abs_url('stripe'); $mark = hash('sha256', $url . setting('stripe_key'));
-    if (setting('stripe_hook') === $mark) return;
-    stripe('POST', 'webhook_endpoints', ['url' => $url, 'enabled_events' => ['checkout.session.completed', 'checkout.session.async_payment_succeeded']]);
-    set_setting('stripe_hook', $mark);
 }
