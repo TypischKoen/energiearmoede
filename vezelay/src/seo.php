@@ -15,6 +15,7 @@ const TIP_PAGES = [
     'kids' => ['kinderen-kano', 'k-dammen', ['nl' => 'vezelay-met-kinderen', 'en' => 'vezelay-with-children', 'de' => 'vezelay-mit-kindern', 'fr' => 'vezelay-avec-des-enfants']],
     'walk' => ['pad', 'pad', ['nl' => 'wandelen-vezelay', 'en' => 'walks-around-vezelay', 'de' => 'wandern-vezelay', 'fr' => 'randonnees-vezelay']],
     'pilgrim' => ['schelp', 'luchtfoto', ['nl' => 'pelgrimsroute-vezelay', 'en' => 'way-of-st-james-vezelay', 'de' => 'jakobsweg-vezelay', 'fr' => 'chemin-de-saint-jacques-vezelay']],
+    'market' => ['wijngaard', 'k-wijngaard', ['nl' => 'markten-vezelay', 'en' => 'markets-vezelay', 'de' => 'maerkte-vezelay', 'fr' => 'marches-vezelay']],
     'dog' => ['bospad', 'k-bospad', ['nl' => 'met-de-hond', 'en' => 'with-your-dog', 'de' => 'mit-hund', 'fr' => 'avec-un-chien']],
 ];
 /** De vermelding van de huizen op Google Maps, dezelfde als bij de reviews. */
@@ -25,10 +26,13 @@ const OG_PHOTO = ['26' => 'r-terras', '28' => 'v-achtertuin', 'vezelay' => 'luch
 function kop(string $s): string { return str_replace('Saint-Père', '<span class="nw">Saint-Père</span>', e($s)); }
 function story_url(int $n, ?string $l = null): string { $l ??= lang(); return url("$l/" . SLUGS[$l]['stories'] . '/' . STORY_PAGES[$n][1][$l]); }
 function tip_url(string $k, ?string $l = null): string { $l ??= lang(); return url("$l/" . SLUGS[$l]['area'] . '/' . TIP_PAGES[$k][2][$l]); }
+/** Bedragen, marktdagen en openingstijden voor in de tips. De dagen en tijden staan bij Praktisch. */
+function tip_vars(?string $l = null): array { return price_vars() + ['market' => t('prac.market.t', [], $l), 'shop' => t('prac.shop.t', [], $l)]; }
 function full(string $u): string { return rtrim(setting('site_url'), '/') . substr($u, strlen(base())); }
 /** Het verhaal zonder aanhef. Stukjes die alleen in de mail horen, staan als {mail|tekst|} in de tekst. */
 function story_text(int $n): string {
     $s = trim(preg_split('/\R\s*\R/', t("story.$n.body", ['name' => '', 'mail' => 0]), 2)[1] ?? '');
+    if (($x = t("story.$n.web")) !== "story.$n.web") $s .= "\n\n$x"; // extra stuk dat niet in de mail staat
     return mb_strtoupper(mb_substr($s, 0, 1)) . mb_substr($s, 1);
 }
 function story_photo(string $f, string $alt, bool $first = false): string {
@@ -42,7 +46,7 @@ function story_html(int $n): string {
         if (preg_match(MAIL_FIG, $b, $m)) { $u = ($m[3] ?? '') ?: url("assets/mail/$m[1].jpg"); $o .= '<figure><a href="' . e($u) . '">' . story_photo($m[1], $m[2] ?? '') . '</a><figcaption>' . e($m[2] ?? '') . '</figcaption></figure>'; }
         elseif (str_starts_with($b, '## ')) $o .= '<h2>' . e(substr($b, 3)) . '</h2>';
         elseif (preg_match('#^(.{1,60}?) *:\R(https?://\S+)$#u', $b, $m)) $o .= '<p><a class="more" href="' . e($m[2]) . '" rel="noopener">' . e($m[1]) . '</a></p>';
-        else $o .= '<p>' . nl2br(e($b)) . '</p>';
+        else $o .= rich($b);
     }
     return $o;
 }
@@ -80,4 +84,18 @@ function sitemap(): string {
     $o = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">';
     foreach ($sets as $set) { $alt = ''; foreach ($set as $l => $u) $alt .= '<xhtml:link rel="alternate" hreflang="' . $l . '" href="' . e($u) . '"/>'; foreach ($set as $u) $o .= '<url><loc>' . e($u) . '</loc>' . $alt . '</url>'; }
     return $o . '</urlset>';
+}
+
+/** Pagina's van de oude WordPress-site => pagina of tip waar dat nu staat. */
+const OLD_PAGES = [
+    'nl' => ['wandelen' => 'walk', 'kanoen' => 'canoe', 'markten' => 'market', 'ov' => 'practical#train', 'auto' => 'practical#car', 'bereikbaarheid' => 'practical#car', 'inhoud/De reis.pdf' => 'practical#car',
+        'faq/boodschappen' => 'market', 'faq/boodschappen-2' => 'market', 'faq/yours-first-faq-question' => 'practical#car', 'faq/parkeren' => 'practical#car', 'faq/dammen-bouwen-in-de-rivier' => 'kids', 'faq/ziekte-en-ongeval' => 'practical#health', 'faq/zwemmen' => 'area#swim'],
+    'en' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'walking' => 'walk', 'canoeing' => 'canoe', 'biking' => 'area#bike', 'swimming' => 'area#swim', 'eat' => 'area#eat', 'schatten' => 'area#nature', 'rest' => 'area#nature', '26info' => '26', '28info' => '28', 'departure' => 'practical', 'search-availability' => 'book', 'search-results' => 'book'],
+    'de' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'wandern' => 'walk', 'kanufahren' => 'canoe', 'radfahren' => 'area#bike', 'schwimmen' => 'area#swim', 'essen' => 'area#eat', 'schatten' => 'area#nature', 'ausserdem' => 'area#nature', '26info' => '26', '28info' => '28', 'abreise' => 'practical', 'suchergebnisse' => 'book', 'verfuegbarkeitsuche' => 'book', 'unterkuenfte' => 'home'],
+    'fr' => ['vezelay' => 'vezelay', 'sabbatical' => 'vezelay', 'promener' => 'walk', 'canoe' => 'canoe', 'velo' => 'area#bike', 'nager' => 'area#swim', 'manger' => 'area#eat', 'schatten' => 'area#nature', 'ailleurs' => 'area#nature', '26info' => '26', '28info' => '28', 'depart' => 'practical', 'manuel28' => 'practical', 'zoekresultaten' => 'book', 'accommodaties' => 'home'],
+];
+function old_page(string $path): ?string {
+    $l = ['e/' => 'en', 'd/' => 'de', 'f/' => 'fr'][substr($path, 0, 2)] ?? 'nl'; $p = $l === 'nl' ? $path : substr($path, 2);
+    $to = OLD_PAGES[$l][$p] ?? (str_starts_with($p, 'faq/') ? 'faq' : null); if ($to === null) return null;
+    [$k, $a] = explode('#', $to) + [1 => '']; return (isset(TIP_PAGES[$k]) ? tip_url($k, $l) : page_url($k, $l)) . ($a !== '' ? "#$a" : '');
 }

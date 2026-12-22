@@ -1419,10 +1419,10 @@ Walking, canoeing and cycling around Vézelay and the Morvan
 Walks from the front door, canoeing and swimming in the Cure, cycling, markets and day trips around Vézelay and the Morvan. Tips from the owner.
 
 @seo.vezelay.title
-Vézelay Basilica: the light, the carvings and visiting tips
+Vézelay Abbey: the light, the carvings and visiting tips
 
 @seo.vezelay.desc
-What to see in the basilica of Mary Magdalene in Vézelay: the path of light around 24 June, the finest capitals and tips for your visit.
+What to see in Vézelay Abbey, the church of Mary Magdalene: the path of light around 24 June, the finest capitals and tips for your visit.
 
 @seo.practical.title
 Getting to Vézelay by car or train, and practical tips
@@ -1473,10 +1473,10 @@ Timber rafting on the Cure: how the Morvan heated Paris
 For almost 400 years firewood from the Morvan floated down the Cure to Paris. The story of the timber rafts and the Lac des Settons.
 
 @seo.story5.title
-Mary Magdalene in Vézelay: the story of the relics
+Where is Mary Magdalene buried? The story of Vézelay
 
 @seo.story5.desc
-How did the bones of Mary Magdalene get to Vézelay? About a clever abbot, a monk with a body and millions of pilgrims.
+Is Mary Magdalene in Vézelay, in the south of France or in Ephesus? About her bones, a clever abbot, a monk with a body and millions of pilgrims.
 
 @stories.title
 Stories from the area
@@ -1659,3 +1659,53 @@ Dog-friendly holiday house in Burgundy, near Vézelay
 
 @seo.tip-dog.desc
 Taking your dog to Burgundy? In our houses near Vézelay you can, by arrangement. What it costs, what to sort out first and where to walk.
+
+@story.5.web
+## The crusades
+
+Before it came to that, there were the crusades. The second was launched from Vézelay in 1146, with great fanfare, by Bernard of Clairvaux, the popular mystic and founder of monasteries. In a fiery speech he argued that Jesus, God and Mary wanted it: that you should sign up to go to Palestine. It was such a success that, according to old sources, the region was left without men for a generation, because for most of the foot soldiers there was no return journey. In 1190 even the kings of England and France stood side by side in Vézelay, ready for the third. That one failed too. It did nothing to harm the fame of Vézelay.
+
+And when the pilgrims stayed away after all? The crypt where Magdalene's bones lay had always been firmly closed to ordinary people. They could shiver along through small peepholes under the choir. By opening the crypt the monks hoped to turn the tide.
+
+## The value of fraud
+
+Of course Mary Magdalene, if she existed, never set foot in France. In the early Middle Ages people longed to bring the main characters from the life of Christ closer. They did so with stories about them having been nearby, and by spreading their holy remains across the new Christian world. The result was a kind of sacred map, and a feeling of closeness.
+
+The relics of Mary Magdalene really worked. Faith makes them special, but so do their history and their age. She stood for forgiveness out of understanding: I was like that too. Today she is more the saint of love. Perhaps she was the beloved of Jesus, and that makes her the ultimate go-between.
+
+She also suited the Celtic background of the new Christians. In 858 Peter and Paul were the patron saints of Vézelay, but that meant little to people. Mary Magdalene did. The Celts had many goddesses, of fertility, earth and water, of springs and caves.
+
+## Where is Mary Magdalene buried?
+
+Nobody knows. Three places claim her:
+
+- Vézelay, in Burgundy. A reliquary in the crypt of the basilica holds what is said to be left of her. You can simply go and see it
+- Saint-Maximin-la-Sainte-Baume, in Provence. Her tomb is said to have been found there in 1279. Nearby is the cave of Sainte-Baume, where legend has it that she lived for thirty years
+- Ephesus, in what is now Turkey. That is where she was buried according to the Eastern Orthodox tradition. Her remains are said to have been taken to Constantinople around 900
+
+@tip.market.head
+Markets and shops around Vézelay
+
+@tip.market.intro
+Which town has a market on which day, when the Vival is open and where to find bread on a Sunday.
+
+@tip.market.body
+## Markets by day
+
+{market}
+
+## Shops and opening hours
+
+{shop}
+
+## What to buy
+At the market, look out for jambon persillé, ham with parsley in jelly. In Avallon the fish counters of the big supermarkets are surprisingly good. And when it comes to wine, ask for crémant de Bourgogne, champagne at a friendly price.
+
+## Getting there
+From our houses in Saint-Père you can walk to the market in Vézelay, which saves you the parking fee. Avallon is 15 kilometres by car. More useful things are under [Practical](page:practical).
+
+@seo.tip-market.title
+Markets and supermarkets near Vézelay, with opening hours
+
+@seo.tip-market.desc
+Market in Vézelay on Wednesday, in Avallon on Saturday. All market days nearby, and opening hours of the Vival, the bakery and the supermarkets.

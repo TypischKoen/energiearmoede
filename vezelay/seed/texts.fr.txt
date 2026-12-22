@@ -1392,7 +1392,7 @@ Gîtes à Vézelay
 Gîte à Vézelay au bord de la rivière, en Bourgogne
 
 @seo.home.desc
-Deux gîtes pour 7 personnes au bord de la Cure à Saint-Père, au pied de Vézelay. Canoës, vélos et poêle à bois. Réservez en direct avec le propriétaire.
+Location de vacances au pied de Vézelay : deux gîtes pour 7 personnes au bord de la Cure. Canoës, vélos et poêle à bois. Réservez en direct.
 
 @seo.26.title
 Gîte au bord de la rivière près de Vézelay, 7 personnes
@@ -1473,10 +1473,10 @@ Flottage du bois sur la Cure : le Morvan chauffait Paris
 Pendant près de 400 ans, le bois du Morvan a descendu la Cure jusqu’à Paris. L’histoire des trains de bois et du lac des Settons.
 
 @seo.story5.title
-Marie Madeleine à Vézelay : l’histoire des reliques
+Où est enterrée Marie Madeleine ? L’histoire de Vézelay
 
 @seo.story5.desc
-Comment les os de Marie Madeleine sont-ils arrivés à Vézelay ? Un abbé malin, un moine avec un corps et des millions de pèlerins.
+Marie Madeleine repose-t-elle à Vézelay, en Provence ou à Éphèse ? Ses os, un abbé malin, un moine avec un corps et des millions de pèlerins.
 
 @stories.title
 Histoires de la région
@@ -1659,3 +1659,53 @@ Gîte avec chien en Bourgogne, près de Vézelay
 
 @seo.tip-dog.desc
 Partir en Bourgogne avec son chien ? C’est possible dans nos gîtes près de Vézelay, sur demande. Le prix, ce qu’il faut prévoir et où marcher.
+
+@story.5.web
+## Les croisades
+
+Avant d’en arriver là, il y a eu les croisades. La deuxième a été lancée en 1146 à Vézelay, en grande pompe, par Bernard de Clairvaux, mystique populaire et fondateur de monastères. Dans un discours enflammé, il expliquait que Jésus, Dieu et Marie le voulaient : il fallait s’engager pour la Palestine. Le succès fut tel que, selon d’anciennes sources, la région resta sans hommes pendant une génération, car la plupart des fantassins n’avaient pas de voyage de retour. En 1190, même les rois d’Angleterre et de France se retrouvèrent côte à côte à Vézelay, prêts pour la troisième. Elle échoua aussi. La gloire de Vézelay n’en souffrit pas.
+
+Et quand les pèlerins ont fini par ne plus venir ? La crypte où reposaient les os de Marie Madeleine était toujours restée fermée aux gens ordinaires. Ils pouvaient frissonner en regardant par de petites ouvertures sous le chœur. En ouvrant la crypte, les moines espéraient renverser la situation.
+
+## La valeur de la fraude
+
+Bien sûr, Marie Madeleine, si elle a existé, n’est jamais venue en France. Au début du Moyen Âge, on voulait rapprocher de soi les personnages de la vie du Christ. On le faisait en racontant qu’ils étaient passés tout près, et en répandant leurs saints restes dans le nouveau monde chrétien. Il en est sorti une sorte de carte sacrée et un sentiment de proximité.
+
+Les reliques de Marie Madeleine agissaient vraiment. La foi les rend particulières, mais aussi leur histoire et leur âge. Elle représentait le pardon par la compréhension : moi aussi, j’étais comme ça. Aujourd’hui, elle est plutôt la sainte de l’amour. Elle était peut-être l’aimée de Jésus, ce qui fait d’elle la médiatrice idéale.
+
+Elle convenait bien aussi au fond celtique des nouveaux chrétiens. En 858, Pierre et Paul étaient les saints patrons de Vézelay, mais cela ne disait pas grand-chose aux gens. Marie Madeleine, si. Les Celtes avaient beaucoup de déesses, de la fécondité, de la terre et de l’eau, des sources et des grottes.
+
+## Où est enterrée Marie Madeleine ?
+
+Personne ne le sait. Trois lieux la revendiquent :
+
+- Vézelay, en Bourgogne. Dans la crypte de la basilique, un reliquaire contient ce qui resterait d’elle. Vous pouvez simplement aller le voir
+- Saint-Maximin-la-Sainte-Baume, en Provence. Son tombeau y aurait été découvert en 1279. Tout près se trouve la grotte de la Sainte-Baume, où elle aurait vécu trente ans selon la légende
+- Éphèse, dans l’actuelle Turquie. C’est là qu’elle repose selon la tradition orthodoxe. Ses restes auraient été transportés à Constantinople vers 900
+
+@tip.market.head
+Marchés et commerces autour de Vézelay
+
+@tip.market.intro
+Quel jour a lieu quel marché, quand le Vival est ouvert et où trouver du pain le dimanche.
+
+@tip.market.body
+## Les marchés jour par jour
+
+{market}
+
+## Commerces et horaires
+
+{shop}
+
+## Qu’acheter ?
+Au marché, cherchez le jambon persillé. À Avallon, le rayon poisson des grands supermarchés est étonnamment bon. Et côté vin, demandez du crémant de Bourgogne, du champagne à prix d’ami.
+
+## Comment y aller ?
+Depuis nos maisons à Saint-Père, vous pouvez aller à pied au marché de Vézelay, ce qui évite de payer le parking. Avallon est à 15 kilomètres en voiture. D’autres infos utiles sont sur la page [Pratique](page:practical).
+
+@seo.tip-market.title
+Marchés et supermarchés près de Vézelay, avec horaires
+
+@seo.tip-market.desc
+Marché à Vézelay le mercredi, à Avallon le samedi. Tous les jours de marché des environs, et les horaires du Vival, de la boulangerie et des supermarchés.

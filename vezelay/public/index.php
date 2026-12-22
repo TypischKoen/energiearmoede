@@ -43,6 +43,7 @@ if (($seg[0] ?? '') === 'beheer') { require ROOT . '/src/admin.php'; exit; }
 // Oude adressen van de WordPress-site
 $old = ['rivierhuis' => ['nl', '26'], 'vissershuis' => ['nl', '28'], 'prijzen' => ['nl', 'book'], 'praktisch' => ['nl', 'practical'], 'auto' => ['nl', 'practical'], 'ov' => ['nl', 'practical'], 'bereikbaarheid' => ['nl', 'practical'], 'vezelay' => ['nl', 'vezelay'], 'sabbatical' => ['nl', 'vezelay'], 'contact' => ['nl', 'contact'], '26info' => ['nl', '26'], '28info' => ['nl', '28'], 'e/riverhouse' => ['en', '26'], 'e/fisherhouse' => ['en', '28'], 'e/prices' => ['en', 'book'],
     'd/flusshaus' => ['de', '26'], 'd/fischerhaus' => ['de', '28'], 'd/preise' => ['de', 'book'], 'f/maison-riviere' => ['fr', '26'], 'f/maison-pecheur' => ['fr', '28'], 'f/prix' => ['fr', 'book'], 'e' => ['en', 'home'], 'd' => ['de', 'home'], 'f' => ['fr', 'home']];
+if ($n = old_page(rawurldecode($path))) redirect($n, 301);
 if (isset($old[$path])) redirect(page_url($old[$path][1], $old[$path][0]), 301);
 if ($n = ['mariamagdalena' => 5, 'arthur' => 3][$path] ?? 0) redirect(story_url($n, 'nl'), 301);
 $old = ['omgeving' => '', 'doen' => '', 'zien' => '#trips', 'wandelen' => '#walk', 'fietsen' => '#bike', 'kanoen' => '#canoe', 'zwemmen' => '#swim', 'eten' => '#eat', 'markten' => '#eat', 'bodemschatten' => '#nature', 'vanalles' => '#nature', 'laagseizoen' => ''];

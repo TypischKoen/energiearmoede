@@ -1473,10 +1473,10 @@ Houtvlotten op de Cure: hoe de Morvan Parijs verwarmde
 Bijna 400 jaar lang dreef brandhout uit de Morvan over de Cure naar Parijs. Het verhaal van de houtvlotten en het Lac des Settons.
 
 @seo.story5.title
-Maria Magdalena in Vézelay: het verhaal van de relikwieën
+Waar ligt Maria Magdalena begraven? Het verhaal van Vézelay
 
 @seo.story5.desc
-Hoe kwamen de botten van Maria Magdalena in Vézelay? Over een slimme abt, een monnik met een lijk en miljoenen pelgrims.
+Ligt Maria Magdalena in Vézelay, in Zuid-Frankrijk of in Efeze? Over haar botten, een slimme abt, een monnik met een lijk en miljoenen pelgrims.
 
 @stories.title
 Verhalen uit de streek
@@ -1659,3 +1659,53 @@ Vakantiehuis met hond in Bourgondië, bij Vézelay
 
 @seo.tip-dog.desc
 Met je hond op vakantie in Bourgondië? In onze huizen bij Vézelay mag dat in overleg. Dit kost het, dit regel je vooraf en hier kun je lopen.
+
+@story.5.web
+## De kruistochten
+
+Voor het zover was, kwamen de kruistochten. De tweede werd in 1146 met veel bombarie vanuit Vézelay gestart door de populaire mysticus en kloosterstichter Bernardus van Clairvaux. Hij hield een vlammend betoog dat Jezus, God en Maria het wilden: dat jij je meldde om naar Palestina te gaan. Het werd zo'n succes dat de streek volgens oude bronnen een generatie lang zonder mannen achterbleef, want een retourtocht zat er voor het gros van het voetvolk niet in. In 1190 stonden zelfs de koningen van Engeland en Frankrijk gebroederlijk klaar in Vézelay, voor de derde. Ook die mislukte. Voor de roem van Vézelay maakte dat niet uit.
+
+En toen de pelgrims later toch wegbleven? De crypte waar de botjes van Magdalena lagen, was voor gewone mensen altijd potdicht gebleven. Die mochten huiverend meegenieten door kleine kijkgaten onder het koor. Door de crypte open te stellen hoopten de monniken het tij te keren.
+
+## De waarde van fraude
+
+Natuurlijk is Maria Magdalena, als ze heeft bestaan, nooit in Frankrijk geweest. In de vroege middeleeuwen wilden mensen de hoofdpersonen uit het leven van Christus dichterbij halen. Dat deden ze met verhalen over hun aanwezigheid in de buurt, en door hun heilige resten over de nieuwe christelijke wereld te verspreiden. Zo ontstond een soort heilige landkaart en een gevoel van nabijheid.
+
+De relikwieën van Maria Magdalena werkten echt. Het geloof erin maakt ze bijzonder, maar ook hun geschiedenis en ouderdom. Zij stond voor vergeving uit begrip: ik was ook zo. Tegenwoordig is ze eerder de heilige van de liefde. Misschien was ze de geliefde van Jezus, en dat maakt haar de ultieme bemiddelaar.
+
+Ze paste ook goed bij de Keltische achtergrond van de nieuwe christenen. In 858 waren Petrus en Paulus de beschermheiligen van Vézelay, maar dat zei de mensen weinig. Maria Magdalena wel. De Kelten hadden veel godinnen, van vruchtbaarheid, aarde en water, van bronnen en grotten.
+
+## Waar ligt Maria Magdalena begraven?
+
+Dat weet niemand. Er zijn drie plekken die haar opeisen:
+
+- Vézelay, in Bourgondië. In de crypte van de basiliek staat een reliekschrijn met wat er van haar over zou zijn. Je kunt er gewoon naartoe
+- Saint-Maximin-la-Sainte-Baume, in de Provence. Daar zou in 1279 haar graf zijn gevonden. In de buurt ligt de grot van Sainte-Baume, waar ze volgens de legende dertig jaar leefde
+- Efeze, in het huidige Turkije. Daar ligt ze volgens de oosters-orthodoxe traditie. Haar resten zouden rond 900 naar Constantinopel zijn gebracht
+
+@tip.market.head
+Markten en winkels rond Vézelay
+
+@tip.market.intro
+Op welke dag waar markt is, wanneer de Vival open is en waar je op zondag nog brood vindt.
+
+@tip.market.body
+## De markten per dag
+
+{market}
+
+## Winkels en openingstijden
+
+{shop}
+
+## Wat neem je mee?
+Kijk op de markt uit naar jambon persillé, ham met peterselie in gelei. In Avallon is de visafdeling van de grote supermarkten verrassend goed. En vraag bij de wijn om crémant de Bourgogne, champagne voor een vriendenprijs.
+
+## Hoe kom je er?
+Vanuit onze huizen in Saint-Père loop je naar de markt in Vézelay. Dat scheelt parkeergeld. Naar Avallon is het 15 kilometer met de auto. Meer handige dingen staan bij [Praktisch](page:practical).
+
+@seo.tip-market.title
+Markten en supermarkten bij Vézelay, met openingstijden
+
+@seo.tip-market.desc
+Markt in Vézelay op woensdag, in Avallon op zaterdag. Alle marktdagen in de buurt, en de openingstijden van de Vival, de bakker en de supermarkten.

@@ -1473,10 +1473,10 @@ Flößerei auf der Cure: wie der Morvan Paris heizte
 Fast 400 Jahre lang trieb Brennholz aus dem Morvan über die Cure nach Paris. Die Geschichte der Holzflöße und des Lac des Settons.
 
 @seo.story5.title
-Maria Magdalena in Vézelay: die Geschichte der Reliquien
+Wo liegt Maria Magdalena begraben? Vézelay und die Reliquien
 
 @seo.story5.desc
-Wie kamen die Knochen von Maria Magdalena nach Vézelay? Über einen schlauen Abt, einen Mönch mit einer Leiche und Millionen Pilger.
+Liegt Maria Magdalena in Vézelay, in Südfrankreich oder in Ephesus? Über ihre Knochen, einen schlauen Abt, einen Mönch mit Leiche und Millionen Pilger.
 
 @stories.title
 Geschichten aus der Gegend
@@ -1659,3 +1659,53 @@ Ferienhaus mit Hund in Burgund, bei Vézelay
 
 @seo.tip-dog.desc
 Mit Hund in den Urlaub nach Burgund? In unseren Häusern bei Vézelay geht das nach Absprache. Was es kostet, was ihr vorher regelt und wo ihr lauft.
+
+@story.5.web
+## Die Kreuzzüge
+
+Bevor es so weit war, kamen die Kreuzzüge. Den zweiten rief 1146 Bernhard von Clairvaux, der beliebte Mystiker und Klostergründer, mit großem Getöse in Vézelay aus. In einer flammenden Rede erklärte er, Jesus, Gott und Maria wollten es: dass man sich meldete, um nach Palästina zu ziehen. Der Erfolg war so groß, dass die Gegend alten Quellen zufolge eine Generation lang ohne Männer blieb, denn eine Rückreise gab es für die meisten Fußsoldaten nicht. 1190 standen sogar die Könige von England und Frankreich einträchtig in Vézelay bereit, für den dritten. Auch der scheiterte. Dem Ruhm von Vézelay schadete das nicht.
+
+Und als die Pilger später doch ausblieben? Die Krypta mit Magdalenas Knochen war für einfache Leute immer fest verschlossen gewesen. Sie durften schaudernd durch kleine Gucklöcher unter dem Chor hineinsehen. Indem sie die Krypta öffneten, hofften die Mönche, das Blatt zu wenden.
+
+## Der Wert des Betrugs
+
+Natürlich war Maria Magdalena, falls es sie gab, nie in Frankreich. Im frühen Mittelalter wollten die Menschen die Hauptfiguren aus dem Leben Christi näher zu sich holen. Das taten sie mit Geschichten über deren Anwesenheit in der Nähe und indem sie ihre heiligen Überreste über die neue christliche Welt verteilten. So entstand eine Art heilige Landkarte und ein Gefühl von Nähe.
+
+Die Reliquien von Maria Magdalena wirkten wirklich. Der Glaube macht sie besonders, aber auch ihre Geschichte und ihr Alter. Sie stand für Vergebung aus Verständnis: Ich war auch so. Heute ist sie eher die Heilige der Liebe. Vielleicht war sie die Geliebte von Jesus, und das macht sie zur idealen Vermittlerin.
+
+Sie passte auch gut zum keltischen Hintergrund der neuen Christen. 858 waren Petrus und Paulus die Schutzheiligen von Vézelay, aber das sagte den Leuten wenig. Maria Magdalena schon. Die Kelten hatten viele Göttinnen, für Fruchtbarkeit, Erde und Wasser, für Quellen und Höhlen.
+
+## Wo liegt Maria Magdalena begraben?
+
+Das weiß niemand. Drei Orte beanspruchen sie:
+
+- Vézelay in Burgund. In der Krypta der Basilika steht ein Reliquienschrein mit dem, was von ihr übrig sein soll. Ihr könnt einfach hingehen
+- Saint-Maximin-la-Sainte-Baume in der Provence. Dort soll 1279 ihr Grab gefunden worden sein. In der Nähe liegt die Grotte von Sainte-Baume, in der sie der Legende nach dreißig Jahre lebte
+- Ephesus in der heutigen Türkei. Dort liegt sie nach der orthodoxen Überlieferung. Ihre Überreste sollen um 900 nach Konstantinopel gebracht worden sein
+
+@tip.market.head
+Märkte und Läden rund um Vézelay
+
+@tip.market.intro
+An welchem Tag wo Markt ist, wann der Vival geöffnet hat und wo es sonntags noch Brot gibt.
+
+@tip.market.body
+## Die Märkte nach Tagen
+
+{market}
+
+## Läden und Öffnungszeiten
+
+{shop}
+
+## Was kauft man?
+Haltet auf dem Markt Ausschau nach jambon persillé, Schinken mit Petersilie in Gelee. In Avallon ist die Fischabteilung der großen Supermärkte überraschend gut. Und fragt beim Wein nach Crémant de Bourgogne, Champagner zum Freundschaftspreis.
+
+## Wie kommt ihr hin?
+Von unseren Häusern in Saint-Père könnt ihr zum Markt in Vézelay laufen. Das spart die Parkgebühr. Nach Avallon sind es 15 Kilometer mit dem Auto. Mehr Nützliches steht unter [Praktisches](page:practical).
+
+@seo.tip-market.title
+Märkte und Supermärkte bei Vézelay, mit Öffnungszeiten
+
+@seo.tip-market.desc
+Markt in Vézelay am Mittwoch, in Avallon am Samstag. Alle Markttage in der Nähe und die Öffnungszeiten von Vival, Bäcker und Supermärkten.
