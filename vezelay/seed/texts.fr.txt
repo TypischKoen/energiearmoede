@@ -1489,3 +1489,167 @@ Nos deux gîtes se trouvent au bord de la Cure à Saint-Père, au pied de Vézel
 
 @stories.more
 À lire aussi
+
+@tip.title
+Conseils pour votre séjour
+
+@tip.more
+Autres conseils
+
+@tip.canoe.head
+Canoë sur la Cure
+
+@tip.canoe.intro
+Pas besoin de louer un canoë ni de prendre la voiture. Vous embarquez derrière la maison.
+
+@tip.canoe.body
+## La petite sortie : jusqu’à Asquins
+C’est par là qu’il faut commencer. Il y a environ trois kilomètres vers l’aval et l’eau est calme, à part un petit rapide. À Asquins, vous trouverez un café et un supermarché. Si vous voulez juste pagayer un peu, remontez à peu près jusqu’au pont et laissez-vous redescendre.
+
+## Les longues sorties
+- Du barrage de Malassis jusqu’à la maison. En chemin, vous passez à Pierre-Perthuis, le petit village perché au-dessus de la rivière
+- De la maison à Sermizelles, où se trouve aussi la gare
+
+Vous déposez ou reprenez les canoës vous-mêmes en voiture. Pas envie de porter ? Deux loueurs du village vous déposent ou viennent vous chercher.
+
+## Y a-t-il assez d’eau ?
+Avant de partir, regardez la station de Foissy-lès-Vézelay sur [Vigicrues](https://www.vigicrues.gouv.fr/). Sous 33 cm, on touche sans cesse le fond et on marche plus qu’on ne pagaie. Après de fortes pluies, c’est l’inverse : le courant est rapide et il vaut mieux attendre. Un doute ? Appelez Koert.
+
+## Qu’y a-t-il sur place ?
+Chaque maison a deux canoës, compris dans le prix. Mettez un gilet, même si vous nagez bien, et prenez des chaussures pour l’eau. Laissez le téléphone à la maison ou emballez-le au sec.
+
+## Avec des enfants
+Commencez par le bout de rivière derrière la maison, le temps qu’ils s’habituent. N’emmenez jamais d’enfants sur l’eau quand le courant est fort. D’autres idées dans [Vézelay avec des enfants](page:kids).
+
+@seo.tip-canoe.title
+Canoë sur la Cure près de Vézelay : parcours et conseils
+
+@seo.tip-canoe.desc
+Faire du canoë sur la Cure depuis Saint-Père : une sortie calme vers Asquins, une longue depuis Malassis, et comment savoir s’il y a assez d’eau.
+
+@tip.kids.head
+Vézelay avec des enfants
+
+@tip.kids.intro
+La rivière bat tous les parcs d’attractions. Et quand il pleut, il y a les mammouths.
+
+@tip.kids.body
+## À la maison
+Le premier jour, la plupart des enfants ne vont pas plus loin que la rivière. Ils construisent des barrages, cherchent des fossiles et ne veulent plus en sortir. Pensez à défaire le barrage ensuite, car les feuilles s’accumulent derrière.
+
+Les deux maisons ont des jeux, un lit parapluie et une chaise haute. À la [Maison du Pêcheur](page:28), il y a aussi une balançoire, une table de ping-pong, une baignoire pour bébé et des jouets d’extérieur.
+
+## Quand il fait chaud
+Un peu en aval, l’eau arrive à la taille et on peut nager. Pour une petite plage, comptez un quart d’heure de route jusqu’au lac du Crescent. Le [canoë](page:canoe), lui, part de derrière la maison.
+
+## Quand il pleut
+- [Les grottes d’Arcy-sur-Cure](https://www.grottes-arcy.net/), 19 km. Des mammouths y ont été dessinés il y a près de 30 000 ans. Ouvert d’avril à mi-novembre, uniquement avec un guide, donc réservez
+- La piscine d’Avallon, 15 km
+
+## Une journée entière
+- [Guédelon](https://www.guedelon.fr/), 62 km. On y construit un château avec des outils du Moyen Âge. Ouvert d’avril à début novembre, mais pas tous les jours
+- Bazoches, 14 km, avec le château de Vauban
+
+Pour les enfants capables de marcher dix kilomètres, il y a une [balade en forêt le long des « maisons de lutins »](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
+
+## La rivière, franchement
+Les deux maisons sont au bord de l’eau et le courant est fort après la pluie. Ne laissez jamais de jeunes enfants seuls. Il y a aussi des escaliers dans les maisons. Si le vôtre rampe partout ou s’échappe facilement, [appelez Koert](page:contact) avant de réserver.
+
+@seo.tip-kids.title
+Vézelay avec des enfants : rivière, château et grottes
+
+@seo.tip-kids.desc
+Que faire avec des enfants autour de Vézelay ? Construire des barrages, canoë, baignade, un château en chantier et des grottes à mammouths.
+
+@tip.walk.head
+Randonnées au départ de Saint-Père
+
+@tip.walk.intro
+Huit randonnées, de la montée à l’église aux 12 kilomètres sur des voies romaines. Koert les a tracées lui-même.
+
+@tip.walk.body
+## Laquelle choisir ?
+- Le premier jour, encore fatigués de la route : montez à Vézelay
+- Avec un pique-nique au bord de l’eau : Les Fontaines Salées
+- Pour la vue : le Tour de Vézelay, où le village réapparaît sans cesse
+- Sans voiture : partez de la gare de Sermizelles et marchez jusqu’à la maison
+- Pour voir quelque chose d’étrange : la forêt aux « maisons de lutins »
+
+Pour la randonnée depuis Bazoches, il faut que quelqu’un vous dépose.
+
+## Avant de partir
+Mettez de bonnes chaussures, car les chemins glissent après la pluie. Prenez de l’eau, il y a peu de choses en route. Cherchez les tiques après une marche en forêt. L’automne et l’hiver, c’est la saison de la chasse : portez une couleur vive et faites demi-tour si vous voyez un panneau « chasse en cours ».
+
+## Cartes
+Les parcours ci-dessous s’ouvrent sur votre téléphone. En forêt, le réseau ne passe pas partout, alors ouvrez-les avant de partir. Dans les maisons, il y a aussi des cartes plastifiées avec tous les petits chemins du coin.
+
+Envie d’aller plus loin ? Lisez la page sur [le chemin des pèlerins](page:pilgrim). Votre chien peut venir aussi, voyez [avec un chien](page:dog).
+
+@seo.tip-walk.title
+Randonnées autour de Vézelay : huit parcours à pied
+
+@seo.tip-walk.desc
+Huit randonnées autour de Vézelay et de Saint-Père, jusqu’à 12 kilomètres, avec carte. Le long de la Cure, en forêt et sur d’anciens chemins de pèlerins.
+
+@tip.pilgrim.head
+Sur le chemin des pèlerins à Vézelay
+
+@tip.pilgrim.intro
+Depuis près de mille ans, on part d’ici pour Saint-Jacques. Vous pouvez aussi marcher juste une journée.
+
+@tip.pilgrim.body
+## Pourquoi Vézelay ?
+Au Moyen Âge, tant de pèlerins venaient pour Marie Madeleine que Vézelay est devenu l’un des quatre grands points de départ en France vers Saint-Jacques-de-Compostelle. Les trois autres sont Paris, Le Puy et Arles. Le chemin s’appelle la Via Lemovicensis, d’après Limoges, qu’il traverse. Comment Marie Madeleine est arrivée ici, c’est [une autre histoire](page:stories).
+
+## Marcher une journée
+Pas besoin d’aller jusqu’en Espagne. Saint-Père est au pied de la colline et le chemin des pèlerins passe tout près des maisons.
+
+- [De Sermizelles à Saint-Père](https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY), 12 km sur d’anciens chemins de pèlerins. On peut partir de la gare
+- [La montée à Vézelay](https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA), courte et raide, comme il se doit
+- [De Bazoches à Saint-Père](https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf), 12 km sur des voies romaines
+
+D’autres parcours sont sur la page [randonnées](page:walk).
+
+## Vous marchez jusqu’à Saint-Jacques ?
+Alors nos maisons ne sont sans doute pas ce qu’il vous faut pour une seule nuit. De mi-avril à mi-octobre, nous louons à la semaine. À Vézelay même, il y a des hébergements pour pèlerins.
+
+Ce qui marche bien : une semaine avec la famille ou les amis venus vous dire au revoir ou vous chercher. Ou quelques jours hors saison, pour vous reposer ou vous préparer. [Demandez à Koert](page:contact).
+
+## Dans l’église
+On part de la basilique Sainte-Marie-Madeleine. Ce qu’il faut y regarder est sur la page [Vézelay](page:vezelay).
+
+@seo.tip-pilgrim.title
+Vézelay et le chemin de Saint-Jacques-de-Compostelle
+
+@seo.tip-pilgrim.desc
+Vézelay est l’un des quatre points de départ historiques du chemin de Saint-Jacques en France. Ce qu’on peut marcher depuis Saint-Père, même en un jour.
+
+@tip.dog.head
+En Bourgogne avec son chien
+
+@tip.dog.intro
+La forêt, la rivière et les chemins dès la porte. Votre chien est le bienvenu, mais demandez d’abord.
+
+@tip.dog.body
+## Peut-il venir ?
+Oui, sur demande. Cochez la case chien dans [votre demande](page:book) et dites-nous de quel chien il s’agit. Koert regarde alors si c’est possible. Un chien coûte {dog} par semaine. Si vous en amenez deux, dites-le aussi.
+
+## Quelle maison choisir ?
+La [Maison du Pêcheur](page:28) a une cour et un jardin de seize mètres jusqu’à la rivière. La [Maison de la Rivière](page:26) a un jardin devant et une terrasse au-dessus de l’eau. Les deux sont au bord de la rivière et ont des escaliers. Si votre chien aime s’échapper, demandez d’abord à Koert ce qu’il en est des clôtures.
+
+## Se promener
+Vous passez la porte et vous y êtes. Toutes les [randonnées au départ de Saint-Père](page:walk) se font avec un chien, mais nous ne savons pas s’il peut entrer dans chaque site. En France, du 15 avril au 30 juin, un chien doit être en laisse en forêt dès que l’on quitte les allées, à cause des jeunes animaux. En période de chasse, gardez-le partout près de vous.
+
+## Avant de partir
+- Si vous venez de l’étranger : un passeport européen, une puce et un vaccin contre la rage en cours de validité. Après une première vaccination, il faut attendre 21 jours
+- Un produit contre les tiques, car il y en a ici
+- Son panier et une vieille serviette, pour après la rivière
+
+## Dans l’eau
+La plupart des chiens sont dans la Cure au bout de cinq minutes. Après de fortes pluies, le courant est rapide, alors gardez-le sur la rive.
+
+@seo.tip-dog.title
+Gîte avec chien en Bourgogne, près de Vézelay
+
+@seo.tip-dog.desc
+Partir en Bourgogne avec son chien ? C’est possible dans nos gîtes près de Vézelay, sur demande. Le prix, ce qu’il faut prévoir et où marcher.

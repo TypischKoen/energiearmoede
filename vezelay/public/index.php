@@ -87,6 +87,7 @@ if (($seg[1] ?? '') === 'b' && ($b = row('SELECT * FROM bookings WHERE token=?',
     render('status', ['page' => null, 'b' => $b, 'err' => $err, 'back' => $back, 'title' => t('status.title', ['house' => house_name($b['house'])])]);
 }
 if (count($seg) === 3 && $seg[1] === SLUGS[lang()]['stories']) foreach (STORY_PAGES as $n => [, $s]) if ($s[lang()] === $seg[2]) render('story', ['page' => 'stories', 'story' => $n, 'title' => t("story.$n.head")]);
+if (count($seg) === 3 && $seg[1] === SLUGS[lang()]['area']) foreach (TIP_PAGES as $n => [, , $s]) if ($s[lang()] === $seg[2]) render('tip', ['page' => 'area', 'story' => $n, 'title' => t("tip.$n.head")]);
 $page = count($seg) > 2 ? false : array_search($seg[1] ?? '', SLUGS[lang()], true);
 if ($page === false) render('404', ['page' => null, 'title' => t('404.title')], 404);
 $page = (string)$page;

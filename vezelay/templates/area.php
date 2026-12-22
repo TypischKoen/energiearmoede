@@ -2,8 +2,7 @@
 <?php require __DIR__ . '/river.php' ?>
 <section class="wrap walks" id="walk">
   <div><h2><?= e(t('area.walk')) ?></h2><?= rich(t('area.walk.t')) ?></div>
-  <ul><?php foreach (preg_split('/\R/', t('area.walks')) as $w): [$n, $d, $x, $u] = array_map('trim', explode('|', $w)) + ['', '', '', '']; if ($n === '') continue; ?>
-    <li><h3><?php if (str_starts_with($u, 'https://')): ?><a href="<?= e($u) ?>" rel="noopener"><?= e($n) ?></a><?php else: echo e($n); endif ?></h3><span><?= e($d) ?></span><p><?= e($x) ?></p></li><?php endforeach ?></ul>
+  <?php require __DIR__ . '/walklist.php' ?>
 </section>
 <section class="wrap walks" id="trips">
   <div><h2><?= e(t('area.trips')) ?></h2><?= rich(t('area.trips.t')) ?><?= pic('opgraving', 'Les Fontaines Salées', '(max-width:860px) 100vw, 35vw') ?></div>
@@ -11,4 +10,5 @@
 </section>
 <div class="wide"><?= pic('schelp', '', '100vw') ?></div>
 <div class="wrap areas"><?php foreach (['canoe' => 'kano', 'swim' => 'zomer', 'bike' => 'koolzaad', 'eat' => 'wijngaard', 'kids' => 'kinderen-kano', 'nature' => 'bospad'] as $k => $f): ?>
-  <section id="<?= $k ?>"><?= pic($f, '', '(max-width:860px) 100vw, 55vw') ?><div><h2><?= e(t("area.$k")) ?></h2><?= rich(t("area.$k.t")) ?></div></section><?php endforeach ?></div>
+  <section id="<?= $k ?>"><?= pic($f, '', '(max-width:860px) 100vw, 55vw') ?><div><h2><?= e(t("area.$k")) ?></h2><?= rich(t("area.$k.t")) ?><?php if (isset(TIP_PAGES[$k])): ?><p><a class="more" href="<?= e(tip_url($k)) ?>"><?= e(t("tip.$k.head")) ?></a></p><?php endif ?></div></section><?php endforeach ?></div>
+<section class="wrap"><h2><?= e(t('tip.title')) ?></h2><div class="tales tips"><?php require __DIR__ . '/tips.php' ?></div></section>

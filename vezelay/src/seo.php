@@ -8,9 +8,18 @@ const STORY_PAGES = [
     1 => ['nb-grot', ['nl' => 'geschiedenis-saint-pere', 'en' => 'history-of-saint-pere', 'de' => 'geschichte-saint-pere', 'fr' => 'histoire-de-saint-pere']],
     3 => ['nb-arthur', ['nl' => 'koning-arthur-avallon', 'en' => 'king-arthur-avallon', 'de' => 'koenig-artus-avallon', 'fr' => 'roi-arthur-avallon']],
 ];
+/** Tips over de streek: onderwerp => foto op de pagina, foto voor het delen, adres per taal. */
+const TIP_PAGES = [
+    'canoe' => ['kano', 'k-kano', ['nl' => 'kanoen-op-de-cure', 'en' => 'canoeing-on-the-cure', 'de' => 'kanufahren-auf-der-cure', 'fr' => 'canoe-sur-la-cure']],
+    'kids' => ['kinderen-kano', 'k-dammen', ['nl' => 'vezelay-met-kinderen', 'en' => 'vezelay-with-children', 'de' => 'vezelay-mit-kindern', 'fr' => 'vezelay-avec-des-enfants']],
+    'walk' => ['pad', 'pad', ['nl' => 'wandelen-vezelay', 'en' => 'walks-around-vezelay', 'de' => 'wandern-vezelay', 'fr' => 'randonnees-vezelay']],
+    'pilgrim' => ['schelp', 'luchtfoto', ['nl' => 'pelgrimsroute-vezelay', 'en' => 'way-of-st-james-vezelay', 'de' => 'jakobsweg-vezelay', 'fr' => 'chemin-de-saint-jacques-vezelay']],
+    'dog' => ['bospad', 'k-bospad', ['nl' => 'met-de-hond', 'en' => 'with-your-dog', 'de' => 'mit-hund', 'fr' => 'avec-un-chien']],
+];
 const OG_PHOTO = ['26' => 'r-terras', '28' => 'v-achtertuin', 'vezelay' => 'luchtfoto', 'area' => 'pad', 'practical' => 'ochtend'];
 
 function story_url(int $n, ?string $l = null): string { $l ??= lang(); return url("$l/" . SLUGS[$l]['stories'] . '/' . STORY_PAGES[$n][1][$l]); }
+function tip_url(string $k, ?string $l = null): string { $l ??= lang(); return url("$l/" . SLUGS[$l]['area'] . '/' . TIP_PAGES[$k][2][$l]); }
 function full(string $u): string { return rtrim(setting('site_url'), '/') . substr($u, strlen(base())); }
 /** Het verhaal zonder aanhef. Stukjes die alleen in de mail horen, staan als {mail|tekst|} in de tekst. */
 function story_text(int $n): string {
@@ -33,11 +42,11 @@ function story_html(int $n): string {
     return $o;
 }
 /** Titel en omschrijving zoals Google ze toont. */
-function seo_text(?string $page, ?int $story, string $what): string {
-    $k = $story ? "seo.story$story.$what" : "seo.$page.$what"; $s = t($k); return $s === $k ? '' : $s;
+function seo_text(?string $page, int|string|null $story, string $what): string {
+    $k = $story ? 'seo.' . (is_int($story) ? "story$story" : "tip-$story") . ".$what" : "seo.$page.$what"; $s = t($k); return $s === $k ? '' : $s;
 }
 /** Gegevens voor zoekmachines (schema.org). */
-function seo_data(?string $page, ?int $story, string $url, string $img, string $name = ''): string {
+function seo_data(?string $page, int|string|null $story, string $url, string $img, string $name = ''): string {
     $l = lang(); $home = full(url("$l/")); $adr = fn(string $nr) => ['@type' => 'PostalAddress', 'streetAddress' => "$nr Rue du Colombier", 'postalCode' => '89450', 'addressLocality' => 'Saint-Père', 'addressRegion' => 'Bourgogne-Franche-Comté', 'addressCountry' => 'FR'];
     $owner = ['@type' => 'Person', 'name' => 'Koert van der Velde']; $g = []; $trail = [];
     if ($page === 'home') {
@@ -53,8 +62,8 @@ function seo_data(?string $page, ?int $story, string $url, string $img, string $
     } elseif ($page === 'faq') {
         $q = []; foreach (faq_items() as $list) foreach ($list as $x) $q[] = ['@type' => 'Question', 'name' => $x['q'], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => rich($x['a'])]];
         $g[] = ['@type' => 'FAQPage', 'mainEntity' => $q];
-    } elseif ($story) $g[] = ['@type' => 'Article', 'headline' => t("story.$story.head"), 'description' => seo_text($page, $story, 'desc'), 'image' => $img, 'inLanguage' => $l, 'mainEntityOfPage' => $url, 'author' => $owner];
-    if ($page !== 'home') { $trail[] = [t('seo.name'), $home]; if ($story) $trail[] = [t('stories.title'), full(page_url('stories'))]; $trail[] = [$story ? t("story.$story.head") : (isset(HOUSES[$page ?? '']) ? house_name($page) : explode(' | ', seo_text($page, null, 'title') ?: $name)[0]), $url];
+    } elseif (is_int($story)) $g[] = ['@type' => 'Article', 'headline' => t("story.$story.head"), 'description' => seo_text($page, $story, 'desc'), 'image' => $img, 'inLanguage' => $l, 'mainEntityOfPage' => $url, 'author' => $owner];
+    if ($page !== 'home') { $trail[] = [t('seo.name'), $home]; if ($story) $trail[] = is_int($story) ? [t('stories.title'), full(page_url('stories'))] : [t('area.title'), full(page_url('area'))]; $trail[] = [$story ? t((is_int($story) ? 'story' : 'tip') . ".$story.head") : (isset(HOUSES[$page ?? '']) ? house_name($page) : explode(' | ', seo_text($page, null, 'title') ?: $name)[0]), $url];
         $g[] = ['@type' => 'BreadcrumbList', 'itemListElement' => array_map(fn($x, $i) => ['@type' => 'ListItem', 'position' => $i + 1, 'name' => $x[0], 'item' => $x[1]], $trail, array_keys($trail))]; }
     return '<script type="application/ld+json">' . json_encode(['@context' => 'https://schema.org', '@graph' => $g], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP) . '</script>';
 }
@@ -62,6 +71,7 @@ function seo_data(?string $page, ?int $story, string $url, string $img, string $
 function sitemap(): string {
     $sets = []; foreach (array_keys(SLUGS['nl']) as $p) $sets[] = array_combine(array_keys(LANGS), array_map(fn($l) => full(page_url((string)$p, $l)), array_keys(LANGS)));
     foreach (array_keys(STORY_PAGES) as $n) $sets[] = array_combine(array_keys(LANGS), array_map(fn($l) => full(story_url($n, $l)), array_keys(LANGS)));
+    foreach (array_keys(TIP_PAGES) as $n) $sets[] = array_combine(array_keys(LANGS), array_map(fn($l) => full(tip_url($n, $l)), array_keys(LANGS)));
     $o = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">';
     foreach ($sets as $set) { $alt = ''; foreach ($set as $l => $u) $alt .= '<xhtml:link rel="alternate" hreflang="' . $l . '" href="' . e($u) . '"/>'; foreach ($set as $u) $o .= '<url><loc>' . e($u) . '</loc>' . $alt . '</url>'; }
     return $o . '</urlset>';

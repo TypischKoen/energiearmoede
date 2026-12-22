@@ -1489,3 +1489,167 @@ Our two holiday houses stand on the Cure in Saint-Père, below Vézelay. Each ho
 
 @stories.more
 Read on
+
+@tip.title
+Tips for your stay
+
+@tip.more
+More tips
+
+@tip.canoe.head
+Canoeing on the Cure
+
+@tip.canoe.intro
+No need to rent a canoe or drive anywhere. You get in behind the house.
+
+@tip.canoe.body
+## The short trip: to Asquins
+This is the one to start with. It is about three kilometres downstream and the water is calm, apart from one small rapid. Asquins has a café and a supermarket. If you just want a quick paddle, go upstream to about the bridge and let yourself drift back.
+
+## The long trips
+- From the Malassis dam back to the house. On the way you pass Pierre-Perthuis, the little village high above the river
+- From the house to Sermizelles, where the train station is too
+
+You drop off or pick up the canoes yourself by car. Don't fancy the hauling? Two rental companies in the village will drive you there or collect you.
+
+## Is there enough water?
+Before you go, look up the Foissy-lès-Vézelay station on [Vigicrues](https://www.vigicrues.gouv.fr/). Below 33 cm you keep scraping the bottom and do more walking than paddling. After heavy rain it is the other way round: the current is strong and you had better wait. Not sure? Call Koert.
+
+## What is there?
+Each house has two canoes, included in the price. Wear a life jacket, even if you swim well, and bring water shoes. Leave your phone at home or pack it watertight.
+
+## With children
+Start with the stretch behind the house and let them get used to it. Never take children out when the current is strong. More ideas under [Vézelay with children](page:kids).
+
+@seo.tip-canoe.title
+Canoeing on the Cure near Vézelay: routes and water
+
+@seo.tip-canoe.desc
+Canoeing on the Cure from Saint-Père: an easy trip to Asquins, a long one from Malassis, and how to tell whether there is enough water.
+
+@tip.kids.head
+Vézelay with children
+
+@tip.kids.intro
+The river beats any theme park. And for rainy days there are mammoths.
+
+@tip.kids.body
+## At the house
+On the first day most children get no further than the river. They build dams, look for fossils in the riverbed and refuse to come out. Do take the dam down afterwards, because leaves pile up behind it.
+
+Both houses have games, a travel cot and a high chair. The [Fisherhouse](page:28) also has a swing, a table tennis table, a baby bath and outdoor toys.
+
+## When it is hot
+A little way downstream the water comes up to your waist and you can swim. For a small beach, drive a quarter of an hour to the Lac du Crescent. You can go [canoeing](page:canoe) straight from behind the house.
+
+## When it rains
+- [The caves of Arcy-sur-Cure](https://www.grottes-arcy.net/), 19 km. Mammoths were drawn on the walls here almost 30,000 years ago. Open from April to mid-November, with a guide only, so book ahead
+- The swimming pool in Avallon, 15 km
+
+## A full day out
+- [Guédelon](https://www.guedelon.fr/), 62 km. They are building a castle here with medieval tools. Open from April to early November, but not every day
+- Bazoches, 14 km, with Vauban's castle
+
+For children who can manage ten kilometres there is a [forest walk past the 'gnome houses'](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
+
+## Being honest about the river
+Both houses are right on the water and the current is strong after rain. Never leave young children alone there. The houses also have stairs. If you have a crawler or an escape artist, [call Koert](page:contact) before you book.
+
+@seo.tip-kids.title
+Vézelay with children: river, castle and caves
+
+@seo.tip-kids.desc
+What to do with children around Vézelay? Building dams, canoeing, swimming, a castle under construction and caves with mammoths.
+
+@tip.walk.head
+Walking from Saint-Père
+
+@tip.walk.intro
+Eight walks, from the climb to the church to 12 kilometres on Roman roads. Koert mapped them himself.
+
+@tip.walk.body
+## Which one?
+- First day, still tired from the journey: walk up to Vézelay
+- With a picnic by the water: to Les Fontaines Salées
+- For the views: the Tour de Vézelay, where the little town keeps popping up again
+- Without a car: start at Sermizelles station and walk to the house
+- If you want to see something odd: the forest with the 'gnome houses'
+
+For the walk from Bazoches you need someone to drop you off.
+
+## Before you go
+Wear sturdy shoes, because the paths are slippery after rain. Take water, as there is little along the way. Check yourself for ticks after walking in the forest. Autumn and winter are hunting season in France: wear something bright and turn back if you see signs saying 'chasse en cours'.
+
+## Maps
+You can open the routes below on your phone. There is no signal in parts of the forest, so open them before you leave. The houses also have laminated maps with all the little paths nearby.
+
+Want to keep going? Read about [the pilgrim road](page:pilgrim). You can bring your dog too, see [with your dog](page:dog).
+
+@seo.tip-walk.title
+Walks around Vézelay: eight routes from Saint-Père
+
+@seo.tip-walk.desc
+Eight walks around Vézelay and Saint-Père, from short to 12 kilometres, with maps. Along the Cure, through the forest and on old pilgrim roads.
+
+@tip.pilgrim.head
+On the pilgrim road at Vézelay
+
+@tip.pilgrim.intro
+People have been leaving here for Santiago for almost a thousand years. You can also just walk along for a day.
+
+@tip.pilgrim.body
+## Why Vézelay?
+In the Middle Ages so many pilgrims came for Mary Magdalene that Vézelay became one of the four great starting points in France for the journey to Santiago de Compostela. The other three are Paris, Le Puy and Arles. The route is called the Via Lemovicensis, after Limoges, which it passes through. How Mary Magdalene ended up here is [another story](page:stories).
+
+## Walk along for a day
+You don't have to go to Spain. Saint-Père lies at the foot of the hill and the pilgrim path runs close by the houses.
+
+- [From Sermizelles to Saint-Père](https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY), 12 km on old pilgrim roads. You can start at the train station
+- [Up to Vézelay](https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA), short and steep, as it should be
+- [From Bazoches to Saint-Père](https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf), 12 km on Roman roads
+
+There are more routes under [walking](page:walk).
+
+## Walking to Santiago?
+Then our houses are probably not what you need for a single night. From mid-April to mid-October we rent by the week. In Vézelay itself there are hostels for pilgrims.
+
+What does work well: a week with family or friends who come to see you off or pick you up. Or a few days outside the season, to rest or prepare. [Ask Koert](page:contact).
+
+## In the church
+You set off from the basilica of Mary Magdalene. What to look for inside is on the [Vézelay](page:vezelay) page.
+
+@seo.tip-pilgrim.title
+Vézelay and the Way of St James to Santiago
+
+@seo.tip-pilgrim.desc
+Vézelay is one of the four historic starting points in France of the road to Santiago. What you can walk from Saint-Père, even with only a day.
+
+@tip.dog.head
+To Burgundy with your dog
+
+@tip.dog.intro
+Forest, river and paths from the front door. Your dog is welcome, but ask first.
+
+@tip.dog.body
+## Can your dog come?
+Yes, by arrangement. Tick the dog box in [your request](page:book) and tell us what kind of dog it is. Koert will see if it is possible. A dog costs {dog} per week. If you are bringing two, mention that as well.
+
+## Which house suits best?
+The [Fisherhouse](page:28) has a courtyard and a garden running sixteen metres down to the river. The [Riverhouse](page:26) has a front garden and a terrace above the water. Both are right on the river and have stairs. If your dog likes to escape, ask Koert about fences first.
+
+## Walking
+You step out of the door and you are on your way. You can do all the [walks from Saint-Père](page:walk) with your dog, though we can't promise every sight will let dogs in. In France, from 15 April to 30 June, dogs must be on a lead in the forest as soon as you leave the paths, because of the young animals. In the hunting season it is best to keep your dog close everywhere.
+
+## Before you leave
+- An EU pet passport, a microchip and a valid rabies vaccination. After a first vaccination you have to wait 21 days, so start early. Coming from Great Britain you need an animal health certificate instead of the passport
+- Something against ticks, because there are ticks here
+- Your dog's own bed and an old towel, for after the river
+
+## In the water
+Most dogs are in the Cure within five minutes. After heavy rain the current is strong, so keep your dog on the bank then.
+
+@seo.tip-dog.title
+Dog-friendly holiday house in Burgundy, near Vézelay
+
+@seo.tip-dog.desc
+Taking your dog to Burgundy? In our houses near Vézelay you can, by arrangement. What it costs, what to sort out first and where to walk.

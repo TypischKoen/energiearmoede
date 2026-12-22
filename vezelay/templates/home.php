@@ -68,6 +68,8 @@
   <div class="faq"><?php $qs = faq_items(); foreach ([['boek', 1], ['boek', 7], ['bed', 1], ['gezin', 2], ['water', 0], ['reis', 2]] as [$c, $i]): if (!isset($qs[$c][$i])) continue; ?><details><summary><?= e($qs[$c][$i]['q']) ?></summary><div><?= rich($qs[$c][$i]['a']) ?></div></details><?php endforeach ?></div>
 </section>
 
+<section class="wrap"><h2><?= e(t('tip.title')) ?></h2><div class="tales tips"><?php require __DIR__ . '/tips.php' ?></div></section>
+
 <section class="wrap"><h2><?= e(t('stories.title')) ?></h2><div class="tales"><?php require __DIR__ . '/tales.php' ?></div></section>
 
 <section class="koert">

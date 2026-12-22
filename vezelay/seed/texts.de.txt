@@ -1489,3 +1489,167 @@ Unsere zwei Ferienhäuser stehen an der Cure in Saint-Père, unterhalb von Véze
 
 @stories.more
 Weiterlesen
+
+@tip.title
+Tipps für euren Aufenthalt
+
+@tip.more
+Mehr Tipps
+
+@tip.canoe.head
+Kanufahren auf der Cure
+
+@tip.canoe.intro
+Ihr müsst kein Kanu mieten und nirgends hinfahren. Ihr steigt hinter dem Haus ein.
+
+@tip.canoe.body
+## Die kurze Tour: nach Asquins
+Mit dieser Tour fangt ihr am besten an. Es sind etwa drei Kilometer flussabwärts und das Wasser ist ruhig, bis auf eine kleine Stromschnelle. In Asquins gibt es ein Café und einen Supermarkt. Wollt ihr nur kurz paddeln, dann fahrt ihr flussaufwärts etwa bis zur Brücke und lasst euch zurücktreiben.
+
+## Die langen Touren
+- Vom Staudamm von Malassis zurück nach Hause. Unterwegs kommt ihr an Pierre-Perthuis vorbei, dem kleinen Dorf hoch über dem Fluss
+- Vom Haus nach Sermizelles, wo auch der Bahnhof ist
+
+Die Kanus bringt oder holt ihr selbst mit dem Auto. Keine Lust auf Schleppen? Im Dorf gibt es zwei Verleiher, die euch hinbringen oder abholen.
+
+## Ist genug Wasser da?
+Schaut vorher auf [Vigicrues](https://www.vigicrues.gouv.fr/) nach der Messstelle Foissy-lès-Vézelay. Unter 33 cm setzt ihr ständig auf und lauft mehr, als ihr paddelt. Nach viel Regen ist es umgekehrt: Dann ist die Strömung stark und ihr wartet besser. Unsicher? Ruft Koert an.
+
+## Was steht bereit?
+Zu jedem Haus gehören zwei Kanus, sie sind im Preis enthalten. Zieht eine Schwimmweste an, auch wenn ihr gut schwimmt, und bringt Wasserschuhe mit. Das Handy bleibt zu Hause oder kommt wasserdicht verpackt mit.
+
+## Mit Kindern
+Fangt mit dem Stück hinter dem Haus an und lasst sie sich erst daran gewöhnen. Fahrt nie mit Kindern los, wenn die Strömung stark ist. Mehr Ideen stehen unter [Vézelay mit Kindern](page:kids).
+
+@seo.tip-canoe.title
+Kanufahren auf der Cure bei Vézelay: Touren und Tipps
+
+@seo.tip-canoe.desc
+Kanufahren auf der Cure ab Saint-Père: eine ruhige Tour nach Asquins, eine lange ab Malassis und wie ihr seht, ob genug Wasser da ist.
+
+@tip.kids.head
+Vézelay mit Kindern
+
+@tip.kids.intro
+Der Fluss schlägt jeden Freizeitpark. Und wenn es regnet, gibt es Mammuts.
+
+@tip.kids.body
+## Am Haus
+Am ersten Tag kommen die meisten Kinder nicht weiter als bis zum Fluss. Sie bauen Dämme, suchen Fossilien im Flussbett und wollen nicht mehr heraus. Baut den Damm danach bitte wieder ab, denn dahinter sammelt sich Laub.
+
+Beide Häuser haben Spiele, ein Reisebett und einen Hochstuhl. Beim [Fischerhaus](page:28) gibt es außerdem eine Schaukel, eine Tischtennisplatte, eine Babybadewanne und Spielzeug für draußen.
+
+## Wenn es heiß ist
+Ein kleines Stück flussabwärts reicht das Wasser bis zur Hüfte und man kann schwimmen. Zu einem kleinen Strand am Lac du Crescent fahrt ihr eine Viertelstunde. [Kanu fahren](page:canoe) könnt ihr direkt hinter dem Haus.
+
+## Wenn es regnet
+- [Die Höhlen von Arcy-sur-Cure](https://www.grottes-arcy.net/), 19 km. Hier wurden vor fast 30.000 Jahren Mammuts an die Wand gemalt. Geöffnet von April bis Mitte November, nur mit Führung, also reserviert vorher
+- Das Schwimmbad in Avallon, 15 km
+
+## Ein ganzer Tag unterwegs
+- [Guédelon](https://www.guedelon.fr/), 62 km. Hier wird mit mittelalterlichem Werkzeug eine Burg gebaut. Geöffnet von April bis Anfang November, aber nicht jeden Tag
+- Bazoches, 14 km, mit dem Schloss von Vauban
+
+Für Kinder, die zehn Kilometer schaffen, gibt es eine [Waldwanderung an den 'Zwergenhäuschen' vorbei](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
+
+## Ehrlich zum Fluss
+Beide Häuser liegen direkt am Wasser und nach Regen ist die Strömung stark. Lasst kleine Kinder dort nie allein. In den Häusern gibt es auch Treppen. Habt ihr ein Krabbelkind oder einen kleinen Ausreißer, dann [ruft Koert an](page:contact), bevor ihr bucht.
+
+@seo.tip-kids.title
+Vézelay mit Kindern: Fluss, Burg und Höhlen
+
+@seo.tip-kids.desc
+Was macht man mit Kindern rund um Vézelay? Dämme bauen, Kanu fahren, baden, eine Burg im Bau und Höhlen mit Mammuts.
+
+@tip.walk.head
+Wandern ab Saint-Père
+
+@tip.walk.intro
+Acht Wanderungen, vom Aufstieg zur Kirche bis zu 12 Kilometern auf Römerstraßen. Koert hat sie selbst zusammengestellt.
+
+@tip.walk.body
+## Welche passt?
+- Am ersten Tag, noch müde von der Fahrt: hinauf nach Vézelay
+- Mit Picknick am Wasser: nach Les Fontaines Salées
+- Für die Aussicht: die Tour de Vézelay, bei der das Städtchen immer wieder auftaucht
+- Ohne Auto: am Bahnhof von Sermizelles starten und zum Haus laufen
+- Für alle, die etwas Seltsames sehen wollen: der Wald mit den 'Zwergenhäuschen'
+
+Für die Wanderung ab Bazoches braucht ihr jemanden, der euch hinbringt.
+
+## Bevor ihr losgeht
+Zieht feste Schuhe an, denn nach Regen sind die Wege rutschig. Nehmt Wasser mit, unterwegs gibt es wenig. Sucht euch nach einer Waldwanderung nach Zecken ab. Im Herbst und Winter wird in Frankreich gejagt: Tragt dann etwas Auffälliges und kehrt um, wenn ihr Schilder mit 'chasse en cours' seht.
+
+## Karten
+Die Routen unten öffnet ihr auf dem Handy. Im Wald gibt es nicht überall Empfang, also öffnet sie, bevor ihr losgeht. In den Häusern liegen auch laminierte Karten mit allen kleinen Wegen in der Nähe.
+
+Lieber noch weiter? Dann lest über [den Pilgerweg](page:pilgrim). Euer Hund kann auch mit, siehe [mit Hund](page:dog).
+
+@seo.tip-walk.title
+Wandern um Vézelay: acht Routen ab Saint-Père
+
+@seo.tip-walk.desc
+Acht Wanderungen um Vézelay und Saint-Père, von kurz bis 12 Kilometer, mit Karte. An der Cure entlang, durch den Wald und auf alten Pilgerwegen.
+
+@tip.pilgrim.head
+Auf dem Pilgerweg bei Vézelay
+
+@tip.pilgrim.intro
+Seit fast tausend Jahren brechen hier Menschen nach Santiago auf. Ihr könnt auch einfach einen Tag mitlaufen.
+
+@tip.pilgrim.body
+## Warum Vézelay?
+Im Mittelalter kamen so viele Pilger zu Maria Magdalena, dass Vézelay einer der vier großen Ausgangspunkte in Frankreich für den Weg nach Santiago de Compostela wurde. Die anderen drei sind Paris, Le Puy und Arles. Die Route heißt Via Lemovicensis, nach Limoges, durch das sie führt. Wie Maria Magdalena hierher kam, ist [eine andere Geschichte](page:stories).
+
+## Einen Tag mitlaufen
+Ihr müsst nicht bis nach Spanien. Saint-Père liegt am Fuß des Hügels und der Pilgerweg führt nah an den Häusern vorbei.
+
+- [Von Sermizelles nach Saint-Père](https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY), 12 km auf alten Pilgerwegen. Ihr könnt am Bahnhof starten
+- [Hinauf nach Vézelay](https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA), kurz und steil, wie es sich gehört
+- [Von Bazoches nach Saint-Père](https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf), 12 km auf Römerstraßen
+
+Weitere Routen stehen unter [Wandern](page:walk).
+
+## Lauft ihr nach Santiago?
+Dann sind unsere Häuser für eine einzelne Nacht wahrscheinlich nicht das Richtige. Von Mitte April bis Mitte Oktober vermieten wir wochenweise. In Vézelay selbst gibt es Herbergen für Pilger.
+
+Was gut passt: eine Woche mit Familie oder Freunden, die euch verabschieden oder abholen. Oder ein paar Tage außerhalb der Saison, zum Ausruhen oder Vorbereiten. [Fragt Koert](page:contact).
+
+## In der Kirche
+Los geht es an der Basilika Maria Magdalena. Worauf ihr drinnen achten solltet, lest ihr unter [Vézelay](page:vezelay).
+
+@seo.tip-pilgrim.title
+Vézelay und der Jakobsweg nach Santiago de Compostela
+
+@seo.tip-pilgrim.desc
+Vézelay ist einer der vier alten Ausgangspunkte des Jakobswegs in Frankreich. Das könnt ihr ab Saint-Père laufen, auch an nur einem Tag.
+
+@tip.dog.head
+Mit Hund nach Burgund
+
+@tip.dog.intro
+Wald, Fluss und Wege ab der Haustür. Euer Hund ist willkommen, aber nach Absprache.
+
+@tip.dog.body
+## Darf er mit?
+Ja, nach Absprache. Kreuzt den Hund in [eurer Anfrage](page:book) an und schreibt dazu, was für ein Hund es ist. Koert schaut dann, ob es geht. Ein Hund kostet {dog} pro Woche. Bringt ihr zwei mit, schreibt das auch dazu.
+
+## Welches Haus passt besser?
+Das [Fischerhaus](page:28) hat einen Hof und einen Garten, der sechzehn Meter bis zum Fluss reicht. Das [Flusshaus](page:26) hat einen Vorgarten und eine Terrasse über dem Wasser. Beide liegen direkt am Fluss und haben Treppen. Läuft euer Hund gern weg, dann fragt Koert vorher nach den Zäunen.
+
+## Laufen
+Ihr geht zur Tür hinaus und seid unterwegs. Alle [Wanderungen ab Saint-Père](page:walk) könnt ihr mit Hund machen. Ob er bei jeder Sehenswürdigkeit hinein darf, wissen wir allerdings nicht. In Frankreich müssen Hunde vom 15. April bis zum 30. Juni im Wald an die Leine, sobald ihr die Wege verlasst, wegen der Jungtiere. In der Jagdzeit behaltet ihr ihn besser überall in der Nähe.
+
+## Vor der Abreise
+- Ein EU-Heimtierausweis, ein Chip und eine gültige Tollwutimpfung. Nach einer ersten Impfung müsst ihr 21 Tage warten, also kümmert euch früh darum
+- Etwas gegen Zecken, denn die gibt es hier
+- Ein eigenes Körbchen und ein altes Handtuch, für nach dem Fluss
+
+## Im Wasser
+Die meisten Hunde liegen nach fünf Minuten in der Cure. Nach viel Regen ist die Strömung stark, dann haltet ihn am Ufer.
+
+@seo.tip-dog.title
+Ferienhaus mit Hund in Burgund, bei Vézelay
+
+@seo.tip-dog.desc
+Mit Hund in den Urlaub nach Burgund? In unseren Häusern bei Vézelay geht das nach Absprache. Was es kostet, was ihr vorher regelt und wo ihr lauft.

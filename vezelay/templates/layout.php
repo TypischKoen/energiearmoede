@@ -1,7 +1,7 @@
-<?php $story ??= null; $alt = fn($l) => $story ? story_url($story, $l) : ($page !== null ? page_url($page, $l) : (isset($b['token']) ? url("$l/b/{$b['token']}") : page_url('home', $l)));
+<?php $story ??= null; $alt = fn($l) => $story ? (is_int($story) ? story_url($story, $l) : tip_url($story, $l)) : ($page !== null ? page_url($page, $l) : (isset($b['token']) ? url("$l/b/{$b['token']}") : page_url('home', $l)));
 $photo = in_array($page, ['home', '26', '28', 'area', 'vezelay'], true);
 $self = full($alt(lang())); $seo = $page !== null; $head = $seo ? seo_text($page, $story, 'title') : ''; $desc = ($seo ? seo_text($page, $story, 'desc') : '') ?: t('site.desc');
-$og = full(url('assets/mail/' . ($story ? STORY_PAGES[$story][0] : (OG_PHOTO[$page ?? ''] ?? 'rivier-herfst')) . '.jpg')); ?>
+$og = full(url('assets/mail/' . ($story ? (is_int($story) ? STORY_PAGES[$story][0] : TIP_PAGES[$story][1]) : (OG_PHOTO[$page ?? ''] ?? 'rivier-herfst')) . '.jpg')); ?>
 <!doctype html>
 <html lang="<?= lang() ?>">
 <head>
@@ -14,11 +14,11 @@ $og = full(url('assets/mail/' . ($story ? STORY_PAGES[$story][0] : (OG_PHOTO[$pa
 <link rel="canonical" href="<?= e($self) ?>">
 <?php foreach (LANGS as $l => $_): ?><link rel="alternate" hreflang="<?= $l ?>" href="<?= e(full($alt($l))) ?>">
 <?php endforeach ?><link rel="alternate" hreflang="x-default" href="<?= e($page === 'home' ? full(url('')) : full($alt('en'))) ?>">
-<meta property="og:type" content="<?= $story ? 'article' : 'website' ?>">
+<meta property="og:type" content="<?= is_int($story) ? 'article' : 'website' ?>">
 <meta property="og:site_name" content="<?= e(t('seo.name')) ?>">
 <meta property="og:url" content="<?= e($self) ?>">
 <meta property="og:locale" content="<?= ['nl' => 'nl_NL', 'en' => 'en_GB', 'de' => 'de_DE', 'fr' => 'fr_FR'][lang()] ?>">
-<meta property="og:title" content="<?= e($story ? t("story.$story.head") : ($head ?: (string)$title)) ?>">
+<meta property="og:title" content="<?= e($story ? t((is_int($story) ? 'story' : 'tip') . ".$story.head") : ($head ?: (string)$title)) ?>">
 <meta property="og:description" content="<?= e($desc) ?>">
 <meta property="og:image" content="<?= e($og) ?>">
 <meta name="twitter:card" content="summary_large_image">

@@ -1,0 +1,1 @@
+<?php foreach (TIP_PAGES as $n => [$f]): if (($story ?? null) === $n) continue; ?><a href="<?= e(tip_url($n)) ?>"><?= pic($f, '', '(max-width:700px) 100vw, 25vw') ?><h3><?= e(t("tip.$n.head")) ?></h3></a><?php endforeach ?>

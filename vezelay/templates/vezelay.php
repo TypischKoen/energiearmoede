@@ -14,5 +14,5 @@
   <div class="srcs"><?= rich(t('vez.stones.src')) ?></div>
 </div></section>
 <section class="wrap split"><div class="prose"><h2><?= e(t('vez.mary')) ?></h2><?= rich(t('vez.mary.t')) ?></div><?= pic('luchtfoto', t('nav.vezelay'), '(max-width:860px) 100vw, 45vw') ?></section>
-<section class="wrap split rev"><?= pic('pad', '', '(max-width:860px) 100vw, 45vw') ?><div class="prose"><h2><?= e(t('vez.quiet')) ?></h2><?= rich(t('vez.quiet.t')) ?><p><a class="more" href="<?= e(page_url('area')) ?>#walk"><?= e(t('area.walk')) ?></a></p></div></section>
+<section class="wrap split rev"><?= pic('pad', '', '(max-width:860px) 100vw, 45vw') ?><div class="prose"><h2><?= e(t('vez.quiet')) ?></h2><?= rich(t('vez.quiet.t')) ?><p><a class="more" href="<?= e(tip_url('walk')) ?>"><?= e(t('tip.walk.head')) ?></a><br><a class="more" href="<?= e(tip_url('pilgrim')) ?>"><?= e(t('tip.pilgrim.head')) ?></a></p></div></section>
 <section class="wrap"><h2><?= e(t('stories.title')) ?></h2><div class="tales"><?php require __DIR__ . '/tales.php' ?></div></section>

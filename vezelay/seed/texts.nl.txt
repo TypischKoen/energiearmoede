@@ -1489,3 +1489,167 @@ Onze twee vakantiehuizen staan aan de Cure in Saint-Père, onder Vézelay. Elk h
 
 @stories.more
 Lees verder
+
+@tip.title
+Tips voor je verblijf
+
+@tip.more
+Meer tips
+
+@tip.canoe.head
+Kanoën op de Cure
+
+@tip.canoe.intro
+Je hoeft geen kano te huren en nergens heen te rijden. Je stapt achter het huis in.
+
+@tip.canoe.body
+## De korte tocht: naar Asquins
+Dit is de tocht om mee te beginnen. Het is ongeveer drie kilometer stroomafwaarts en het water is rustig, op één kleine stroomversnelling na. In Asquins vind je een café en een supermarkt. Wil je alleen even peddelen, dan ga je stroomopwaarts tot ongeveer de brug en laat je je terugdrijven.
+
+## De lange tochten
+- Van de stuwdam van Malassis terug naar huis. Onderweg kom je langs Pierre-Perthuis, het dorpje hoog boven de rivier
+- Van huis naar Sermizelles, waar ook het treinstation is
+
+Je brengt of haalt de kano's zelf met de auto. Geen zin in gesjouw? In het dorp zitten twee verhuurders die je wegbrengen of ophalen.
+
+## Staat er genoeg water?
+Kijk voor je gaat op [Vigicrues](https://www.vigicrues.gouv.fr/) naar het meetpunt Foissy-lès-Vézelay. Onder de 33 cm raak je steeds de bodem en ben je meer aan het lopen dan aan het varen. Na veel regen heb je het omgekeerde probleem: dan stroomt het hard en kun je beter wachten. Twijfel je, bel Koert.
+
+## Wat ligt er klaar?
+Elk huis heeft twee kano's, en die zitten bij de prijs in. Trek een zwemvest aan, ook als je goed zwemt, en neem waterschoenen mee. Je telefoon laat je thuis of doe je waterdicht weg.
+
+## Met kinderen
+Begin met het stukje achter het huis en laat ze eerst wennen. Ga nooit met kinderen het water op als het hard stroomt. Meer ideeën staan bij [Vézelay met kinderen](page:kids).
+
+@seo.tip-canoe.title
+Kanoën op de Cure bij Vézelay: routes, water en tips
+
+@seo.tip-canoe.desc
+Kanoën op de Cure vanuit Saint-Père: een rustige tocht naar Asquins, een lange vanaf Malassis en hoe je ziet of er genoeg water staat.
+
+@tip.kids.head
+Vézelay met kinderen
+
+@tip.kids.intro
+De rivier wint het van elk pretpark. En voor als het regent, zijn er mammoeten.
+
+@tip.kids.body
+## Bij het huis
+De meeste kinderen komen de eerste dag niet verder dan de rivier. Ze bouwen dammen, zoeken fossielen in de bedding en willen er niet meer uit. Breek de dam daarna wel weer af, want er hopen bladeren achter op.
+
+Beide huizen hebben spelletjes, een campingbedje en een kinderstoel. Bij het [Vissershuis](page:28) zijn er ook een schommel, een pingpongtafel, een badje en speelgoed voor buiten.
+
+## Als het warm is
+Een klein stukje stroomafwaarts komt het water tot je middel en kun je zwemmen. Voor een strandje rijd je in een kwartier naar het Lac du Crescent. [Kanoën](page:canoe) kan zo achter het huis vandaan.
+
+## Als het regent
+- [De grotten van Arcy-sur-Cure](https://www.grottes-arcy.net/), 19 km. Daar zijn mammoeten van bijna 30.000 jaar oud op de wand getekend. Open van april tot half november, alleen met gids, dus reserveer
+- Het zwembad in Avallon, 15 km
+
+## Een hele dag weg
+- [Guédelon](https://www.guedelon.fr/), 62 km. Hier bouwen ze een kasteel met middeleeuws gereedschap. Open van april tot begin november, maar niet elke dag
+- Bazoches, 14 km, met het kasteel van Vauban
+
+Voor kinderen die tien kilometer kunnen lopen, is er een [boswandeling langs de 'kabouterhuisjes'](https://drive.google.com/open?id=1X7kch6MsvEu18u_oHs-xNryiT3kc9cyD).
+
+## Eerlijk over de rivier
+Beide huizen liggen direct aan het water en na regen stroomt het hard. Laat jonge kinderen er nooit alleen. In de huizen zijn ook trappen. Heb je een kruiper of een ontsnapper, [bel Koert](page:contact) dan even voor je boekt.
+
+@seo.tip-kids.title
+Vézelay met kinderen: rivier, kasteel en grotten
+
+@seo.tip-kids.desc
+Wat doe je met kinderen rond Vézelay? Dammen bouwen, kanoën, zwemmen, een kasteel in aanbouw en grotten met mammoeten. Tips per soort dag.
+
+@tip.walk.head
+Wandelen vanuit Saint-Père
+
+@tip.walk.intro
+Acht wandelingen, van een klim naar de kerk tot 12 kilometer over Romeinse wegen. Koert heeft ze zelf uitgezet.
+
+@tip.walk.body
+## Welke kies je?
+- Eerste dag, nog moe van de reis: loop omhoog naar Vézelay
+- Met een picknick langs het water: naar Les Fontaines Salées
+- Voor het uitzicht: de Tour de Vézelay, waarbij het stadje steeds weer opduikt
+- Zonder auto: begin bij het station van Sermizelles en loop naar het huis
+- Als je iets raars wilt zien: het bos met de 'kabouterhuisjes'
+
+Bij de wandeling vanaf Bazoches heb je iemand nodig die je brengt.
+
+## Voor je gaat
+Trek stevige schoenen aan, want na regen zijn de paden glad. Neem water mee, onderweg kom je weinig tegen. Controleer jezelf na een boswandeling op teken. In het najaar en de winter wordt er in Frankrijk gejaagd: draag dan iets opvallends en keer om als je borden met 'chasse en cours' ziet.
+
+## Kaarten
+De routes hieronder open je op je telefoon. In de bossen heb je niet overal bereik, dus open ze voor je vertrekt. In de huizen liggen ook geplastificeerde kaarten met alle paadjes in de buurt.
+
+Loop je liever verder door? Lees dan over [de pelgrimsweg](page:pilgrim). Met je hond mee kan ook, zie [met de hond](page:dog).
+
+@seo.tip-walk.title
+Wandelen rond Vézelay: acht routes vanuit Saint-Père
+
+@seo.tip-walk.desc
+Acht wandelingen rond Vézelay en Saint-Père, van kort tot 12 kilometer, met kaart. Langs de Cure, door het bos en over oude pelgrimswegen.
+
+@tip.pilgrim.head
+Op de pelgrimsweg bij Vézelay
+
+@tip.pilgrim.intro
+Al bijna duizend jaar vertrekken hier mensen naar Santiago. Je kunt ook gewoon een dag meelopen.
+
+@tip.pilgrim.body
+## Waarom Vézelay?
+In de middeleeuwen kwamen er zoveel pelgrims voor Maria Magdalena dat Vézelay een van de vier grote vertrekpunten in Frankrijk werd voor de tocht naar Santiago de Compostela. De andere drie zijn Parijs, Le Puy en Arles. De route heet de Via Lemovicensis, naar Limoges, waar hij langs komt. Hoe Maria Magdalena hier terechtkwam, is [een verhaal apart](page:stories).
+
+## Een dag meelopen
+Je hoeft niet naar Spanje. Saint-Père ligt aan de voet van de heuvel en het pelgrimspad loopt vlak langs de huizen.
+
+- [Van Sermizelles naar Saint-Père](https://drive.google.com/open?id=1syF7GhBvyitmMGCb_baM14RVeF4YrzBY), 12 km over oude pelgrimswegen. Je kunt bij het treinstation beginnen
+- [Omhoog naar Vézelay](https://drive.google.com/open?id=148x_rZZCX67NIJQ8U4GFEohSsOMpPjbA), kort en steil, zoals het hoort
+- [Van Bazoches naar Saint-Père](https://drive.google.com/open?id=1NjuMA3XeF7IQSmZgyPvgV9ZlsMpcxKBf), 12 km over Romeinse wegen
+
+Meer routes staan bij [wandelen](page:walk).
+
+## Loop je naar Santiago?
+Dan zijn onze huizen waarschijnlijk niet wat je zoekt voor één nacht. Van half april tot half oktober verhuren we per week. In Vézelay zelf vind je herbergen voor pelgrims.
+
+Wel een goed idee: een week met familie of vrienden die je komen uitzwaaien of ophalen. Of een paar dagen buiten het seizoen, om te rusten of je voor te bereiden. [Vraag het Koert](page:contact).
+
+## In de kerk
+Het vertrek is bij de basiliek van Maria Magdalena. Waar je binnen op moet letten, lees je bij [Vézelay](page:vezelay).
+
+@seo.tip-pilgrim.title
+Vézelay en de pelgrimsroute naar Santiago de Compostela
+
+@seo.tip-pilgrim.desc
+Vézelay is een van de vier oude beginpunten in Frankrijk van de weg naar Santiago. Dit kun je lopen vanuit Saint-Père, ook als je maar een dag hebt.
+
+@tip.dog.head
+Met de hond naar Bourgondië
+
+@tip.dog.intro
+Bos, rivier en paden vanaf de voordeur. Je hond is welkom, maar wel in overleg.
+
+@tip.dog.body
+## Mag hij mee?
+Ja, in overleg. Vink de hond aan bij [je aanvraag](page:book) en schrijf erbij wat voor hond het is. Koert kijkt dan of het kan. Een hond kost {dog} per week. Neem je er twee mee, zet dat dan ook in je bericht.
+
+## Welk huis past het best?
+Het [Vissershuis](page:28) heeft een erf en een tuin van zestien meter tot aan de rivier. Het [Rivierhuis](page:26) heeft een voortuin en een terras boven het water. Beide liggen direct aan de rivier en hebben trappen. Is je hond een ontsnapper, vraag dan eerst aan Koert hoe het met hekken zit.
+
+## Lopen
+Je stapt de deur uit en je bent op pad. Alle [wandelingen vanuit Saint-Père](page:walk) kun je met de hond doen, al weten we niet of hij bij elke bezienswaardigheid naar binnen mag. In Frankrijk moet een hond van 15 april tot en met 30 juni in het bos aan de lijn zodra je van de paden af gaat, omdat er dan jonge dieren zijn. In het jachtseizoen hou je hem overal beter dichtbij.
+
+## Voor je vertrekt
+- Een Europees dierenpaspoort, een chip en een geldige inenting tegen hondsdolheid. Bij een eerste inenting moet je daarna nog 21 dagen wachten, dus wees op tijd
+- Iets tegen teken, want die zitten hier
+- Een eigen mand en een oude handdoek, voor na de rivier
+
+## In het water
+De meeste honden liggen binnen vijf minuten in de Cure. Na veel regen stroomt het hard, hou hem dan aan de kant.
+
+@seo.tip-dog.title
+Vakantiehuis met hond in Bourgondië, bij Vézelay
+
+@seo.tip-dog.desc
+Met je hond op vakantie in Bourgondië? In onze huizen bij Vézelay mag dat in overleg. Dit kost het, dit regel je vooraf en hier kun je lopen.
